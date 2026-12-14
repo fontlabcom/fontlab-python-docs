@@ -1,15 +1,10 @@
-
-
 <a name="fontgate.fgGlyphDict"></a>
 
 # `fgGlyphDict`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgGlyphDict</span> = <a name="fontgate.fgGlyphDict" href="#fontgate.fgGlyphDict">class fgGlyphDict</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Glyph dictionaries</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGlyphDict-__cmp__" href="#fgGlyphDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -42,7 +37,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>flags</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>flags</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -71,7 +66,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgGlyphDict-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 

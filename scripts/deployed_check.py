@@ -80,8 +80,15 @@ def targets(site: Path) -> list[str]:
         "objects.inv",
         "sitemap.xml",
     ]
-    legacy = sorted({r["old_route"] for r in routes} | {r["archive_route"] for r in routes})
-    return [t for t in fixed if (site / t).exists()] + legacy + pages[::SAMPLE_EVERY] + assets
+    legacy = sorted(
+        {r["old_route"] for r in routes} | {r["archive_route"] for r in routes}
+    )
+    return (
+        [t for t in fixed if (site / t).exists()]
+        + legacy
+        + pages[::SAMPLE_EVERY]
+        + assets
+    )
 
 
 def check(base: str, site: Path) -> dict:
@@ -92,16 +99,27 @@ def check(base: str, site: Path) -> dict:
         if status != 200:
             failures.append({"path": relative, "status": status})
             continue
-        if hashlib.sha256(body).digest() != hashlib.sha256((site / relative).read_bytes()).digest():
-            failures.append({"path": relative, "reason": "bytes differ from local build"})
+        if (
+            hashlib.sha256(body).digest()
+            != hashlib.sha256((site / relative).read_bytes()).digest()
+        ):
+            failures.append(
+                {"path": relative, "reason": "bytes differ from local build"}
+            )
         problem = header_problem(relative, header)
         if problem:
             failures.append({"path": relative, "reason": problem})
-        suffix = "".join(Path(relative).suffixes[-2:]) if relative.endswith(".gz") else Path(relative).suffix
+        suffix = (
+            "".join(Path(relative).suffixes[-2:])
+            if relative.endswith(".gz")
+            else Path(relative).suffix
+        )
         headers.setdefault(suffix, {k: header.get(k) for k in HEADERS})
     status, _, _ = fetch(base + "no-such-page-r042.html")
     if status != 404:
-        failures.append({"path": "no-such-page-r042.html", "status": status, "expected": 404})
+        failures.append(
+            {"path": "no-such-page-r042.html", "status": status, "expected": 404}
+        )
     return {
         "schema_version": 1,
         "base": base,
@@ -120,6 +138,13 @@ if __name__ == "__main__":
     args = parser.parse_args()
     report = check(args.base, args.site)
     args.out.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n")
-    print(json.dumps({"passed": report["passed"], "checked": report["checked"],
-                      "failures": len(report["failures"])}))
+    print(
+        json.dumps(
+            {
+                "passed": report["passed"],
+                "checked": report["checked"],
+                "failures": len(report["failures"]),
+            }
+        )
+    )
     raise SystemExit(0 if report["passed"] else 1)

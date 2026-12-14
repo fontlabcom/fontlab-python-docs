@@ -1,19 +1,14 @@
-
-
 <a name="fontlab.flEvent"></a>
 
 # `flEvent`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flEvent</span> = <a name="fontlab.flEvent" href="#fontlab.flEvent">class flEvent</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flEvent representation
 
 Constructors:
   flEvent(flEvent)
   flEvent(flEvent(EventType type[, int modifiers=-1])</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flEvent-__delattr__" href="#flEvent-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -41,7 +36,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>modifiers</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>modifiers</dt>
 <dd>
 
 <pre class="doc" markdown="0">int</pre>
@@ -56,7 +51,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">EventType</span> = {'MouseEvent': 1, 'MovementEvent': 3, 'WheelEvent': 2}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">EventType</span> = {'MouseEvent': 1, 'MovementEvent': 3, 'WheelEvent': 2}</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flEvent-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
@@ -64,19 +59,15 @@ Constructors:
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.flEvent.EventType"></a>
 
 ## `EventType`
 
-
 <span class="other-name">fontlab.flEvent.EventType</span> = {'MouseEvent': 1, 'MovementEvent': 3, 'WheelEvent': 2}
-
 
 <a name="fontlab.flEvent.modifiers"></a>
 
 ## `modifiers`
-
 
 <dl class="descriptor"><dt>fontlab.flEvent.modifiers</dt>
 <dd>
@@ -86,12 +77,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flEvent.type"></a>
 
 ## `type`
-
 
 <dl class="descriptor"><dt>fontlab.flEvent.type</dt>
 <dd>
@@ -100,4 +88,3 @@ Constructors:
 
 </dd>
 </dl>
-

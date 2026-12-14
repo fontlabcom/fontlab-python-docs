@@ -20,15 +20,9 @@
  * IN THE SOFTWARE.
  */
 
-import {
-  Observable,
-  Subject,
-  finalize,
-  map,
-  tap
-} from "rxjs"
+import { Observable, Subject, finalize, map, tap } from "rxjs";
 
-import { Component } from "../_"
+import { Component } from "../_";
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -38,15 +32,15 @@ import { Component } from "../_"
  * Consent
  */
 export interface Consent {
-  hidden: boolean                      /* Consent is hidden */
+	hidden: boolean /* Consent is hidden */;
 }
 
 /**
  * Consent defaults
  */
 export interface ConsentDefaults {
-  analytics?: boolean                  /* Consent for Analytics */
-  github?: boolean                     /* Consent for GitHub */
+	analytics?: boolean /* Consent for Analytics */;
+	github?: boolean /* Consent for GitHub */;
 }
 
 /* ----------------------------------------------------------------------------
@@ -57,14 +51,14 @@ export interface ConsentDefaults {
  * Watch options
  */
 interface WatchOptions {
-  target$: Observable<HTMLElement>     /* Target observable */
+	target$: Observable<HTMLElement> /* Target observable */;
 }
 
 /**
  * Mount options
  */
 interface MountOptions {
-  target$: Observable<HTMLElement>     /* Target observable */
+	target$: Observable<HTMLElement> /* Target observable */;
 }
 
 /* ----------------------------------------------------------------------------
@@ -80,12 +74,10 @@ interface MountOptions {
  * @returns Consent observable
  */
 export function watchConsent(
-  el: HTMLElement, { target$ }: WatchOptions
+	el: HTMLElement,
+	{ target$ }: WatchOptions,
 ): Observable<Consent> {
-  return target$
-    .pipe(
-      map(target => ({ hidden: target !== el }))
-    )
+	return target$.pipe(map((target) => ({ hidden: target !== el })));
 }
 
 /* ------------------------------------------------------------------------- */
@@ -99,18 +91,18 @@ export function watchConsent(
  * @returns Consent component observable
  */
 export function mountConsent(
-  el: HTMLElement, options: MountOptions
+	el: HTMLElement,
+	options: MountOptions,
 ): Observable<Component<Consent>> {
-  const internal$ = new Subject<Consent>()
-  internal$.subscribe(({ hidden }) => {
-    el.hidden = hidden
-  })
+	const internal$ = new Subject<Consent>();
+	internal$.subscribe(({ hidden }) => {
+		el.hidden = hidden;
+	});
 
-  /* Create and return component */
-  return watchConsent(el, options)
-    .pipe(
-      tap(state => internal$.next(state)),
-      finalize(() => internal$.complete()),
-      map(state => ({ ref: el, ...state }))
-    )
+	/* Create and return component */
+	return watchConsent(el, options).pipe(
+		tap((state) => internal$.next(state)),
+		finalize(() => internal$.complete()),
+		map((state) => ({ ref: el, ...state })),
+	);
 }

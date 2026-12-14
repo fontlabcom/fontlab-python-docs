@@ -21,25 +21,25 @@
  */
 
 import {
-  EMPTY,
-  Observable,
-  Subject,
-  defer,
-  distinctUntilKeyChanged,
-  finalize,
-  map,
-  tap
-} from "rxjs"
+	EMPTY,
+	Observable,
+	Subject,
+	defer,
+	distinctUntilKeyChanged,
+	finalize,
+	map,
+	tap,
+} from "rxjs";
 
 import {
-  Viewport,
-  getElementSize,
-  getOptionalElement,
-  watchViewportAt
-} from "~/browser"
+	Viewport,
+	getElementSize,
+	getOptionalElement,
+	watchViewportAt,
+} from "~/browser";
 
-import { Component } from "../../_"
-import { Header } from "../_"
+import { Component } from "../../_";
+import { Header } from "../_";
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -49,7 +49,7 @@ import { Header } from "../_"
  * Header
  */
 export interface HeaderTitle {
-  active: boolean                      /* Header title is active */
+	active: boolean /* Header title is active */;
 }
 
 /* ----------------------------------------------------------------------------
@@ -60,16 +60,16 @@ export interface HeaderTitle {
  * Watch options
  */
 interface WatchOptions {
-  viewport$: Observable<Viewport>      /* Viewport observable */
-  header$: Observable<Header>          /* Header observable */
+	viewport$: Observable<Viewport> /* Viewport observable */;
+	header$: Observable<Header> /* Header observable */;
 }
 
 /**
  * Mount options
  */
 interface MountOptions {
-  viewport$: Observable<Viewport>      /* Viewport observable */
-  header$: Observable<Header>          /* Header observable */
+	viewport$: Observable<Viewport> /* Viewport observable */;
+	header$: Observable<Header> /* Header observable */;
 }
 
 /* ----------------------------------------------------------------------------
@@ -85,18 +85,18 @@ interface MountOptions {
  * @returns Header title observable
  */
 export function watchHeaderTitle(
-  el: HTMLElement, { viewport$, header$ }: WatchOptions
+	el: HTMLElement,
+	{ viewport$, header$ }: WatchOptions,
 ): Observable<HeaderTitle> {
-  return watchViewportAt(el, { viewport$, header$ })
-    .pipe(
-      map(({ offset: { y } }) => {
-        const { height } = getElementSize(el)
-        return {
-          active: height > 0 && y >= height
-        }
-      }),
-      distinctUntilKeyChanged("active")
-    )
+	return watchViewportAt(el, { viewport$, header$ }).pipe(
+		map(({ offset: { y } }) => {
+			const { height } = getElementSize(el);
+			return {
+				active: height > 0 && y >= height,
+			};
+		}),
+		distinctUntilKeyChanged("active"),
+	);
 }
 
 /**
@@ -111,34 +111,32 @@ export function watchHeaderTitle(
  * @returns Header title component observable
  */
 export function mountHeaderTitle(
-  el: HTMLElement, options: MountOptions
+	el: HTMLElement,
+	options: MountOptions,
 ): Observable<Component<HeaderTitle>> {
-  return defer(() => {
-    const push$ = new Subject<HeaderTitle>()
-    push$.subscribe({
+	return defer(() => {
+		const push$ = new Subject<HeaderTitle>();
+		push$.subscribe({
+			/* Handle emission */
+			next({ active }) {
+				el.classList.toggle("md-header__title--active", active);
+			},
 
-      /* Handle emission */
-      next({ active }) {
-        el.classList.toggle("md-header__title--active", active)
-      },
+			/* Handle complete */
+			complete() {
+				el.classList.remove("md-header__title--active");
+			},
+		});
 
-      /* Handle complete */
-      complete() {
-        el.classList.remove("md-header__title--active")
-      }
-    })
+		/* Obtain headline, if any */
+		const heading = getOptionalElement(".md-content h1");
+		if (typeof heading === "undefined") return EMPTY;
 
-    /* Obtain headline, if any */
-    const heading = getOptionalElement(".md-content h1")
-    if (typeof heading === "undefined")
-      return EMPTY
-
-    /* Create and return component */
-    return watchHeaderTitle(heading, options)
-      .pipe(
-        tap(state => push$.next(state)),
-        finalize(() => push$.complete()),
-        map(state => ({ ref: el, ...state }))
-      )
-  })
+		/* Create and return component */
+		return watchHeaderTitle(heading, options).pipe(
+			tap((state) => push$.next(state)),
+			finalize(() => push$.complete()),
+			map((state) => ({ ref: el, ...state })),
+		);
+	});
 }

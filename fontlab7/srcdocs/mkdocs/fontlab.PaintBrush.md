@@ -1,17 +1,12 @@
-
-
 <a name="fontlab.PaintBrush"></a>
 
 # `PaintBrush`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.PaintBrush</span> = <a name="fontlab.PaintBrush" href="#fontlab.PaintBrush">class PaintBrush</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">PaintBrush representation
 
 Constructors:</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="PaintBrush-__delattr__" href="#PaintBrush-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -59,7 +54,7 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
 <dd>
 
 <pre class="doc" markdown="0">double</pre>
@@ -88,18 +83,16 @@ Constructors:</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.PaintBrush-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.PaintBrush.angle"></a>
 
 ## `angle`
-
 
 <dl class="descriptor"><dt>fontlab.PaintBrush.angle</dt>
 <dd>
@@ -109,12 +102,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.PaintBrush.assign"></a>
 
 ## `assign`
-
 
 <dl class="function"><dt><a name="-fontlab.PaintBrush.assign" href="#-fontlab.PaintBrush.assign"><span class="function-name">fontlab.PaintBrush.assign</span></a> = assign<span class="argspec">(...)</span></dt><dd>
 
@@ -122,12 +112,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.PaintBrush.flatness"></a>
 
 ## `flatness`
-
 
 <dl class="descriptor"><dt>fontlab.PaintBrush.flatness</dt>
 <dd>
@@ -137,12 +124,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.PaintBrush.init"></a>
 
 ## `init`
-
 
 <dl class="function"><dt><a name="-fontlab.PaintBrush.init" href="#-fontlab.PaintBrush.init"><span class="function-name">fontlab.PaintBrush.init</span></a> = init<span class="argspec">(...)</span></dt><dd>
 
@@ -150,12 +134,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.PaintBrush.render"></a>
 
 ## `render`
-
 
 <dl class="function"><dt><a name="-fontlab.PaintBrush.render" href="#-fontlab.PaintBrush.render"><span class="function-name">fontlab.PaintBrush.render</span></a> = render<span class="argspec">(...)</span></dt><dd>
 
@@ -163,12 +144,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.PaintBrush.shape"></a>
 
 ## `shape`
-
 
 <dl class="descriptor"><dt>fontlab.PaintBrush.shape</dt>
 <dd>
@@ -178,12 +156,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.PaintBrush.size"></a>
 
 ## `size`
-
 
 <dl class="descriptor"><dt>fontlab.PaintBrush.size</dt>
 <dd>
@@ -193,16 +168,12 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.PaintBrush.toString"></a>
 
 ## `toString`
-
 
 <dl class="function"><dt><a name="-fontlab.PaintBrush.toString" href="#-fontlab.PaintBrush.toString"><span class="function-name">fontlab.PaintBrush.toString</span></a> = toString<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">QString toString()</pre>
 
 </dd></dl>
-

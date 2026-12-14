@@ -1,12 +1,8 @@
-
-
 <a name="FL.Guide"></a>
 
 # `Guide`
 
-
 <dt class="class"><h2><span class="class-name">FL.Guide</span> = <a name="FL.Guide" href="#FL.Guide">class Guide</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">===============================================
   Guide - class to represent guideline
@@ -32,7 +28,6 @@ OPERATIONS:
 METHODS
   Transform(Matrix m) - applies Matrix transformation to the Guide (see Matrix().__doc__)
   TransformLayer(Matrix m, layernum) - applies Matrix transformation to the selected layer of the Guide</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Guide-Transform" href="#Guide-Transform"><span class="function-name">Transform</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -70,7 +65,7 @@ METHODS
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#FL.Guide-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 

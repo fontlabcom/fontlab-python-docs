@@ -1,19 +1,14 @@
-
-
 <a name="fontgate.fgOtInfo"></a>
 
 # `fgOtInfo`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgOtInfo</span> = <a name="fontgate.fgOtInfo" href="#fontgate.fgOtInfo">class fgOtInfo</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">OT Info representation
 
 Constructors:
   fgOtInfo() - default
   fgOtInfo(fgOtInfo) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOtInfo-__cmp__" href="#fgOtInfo-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -51,7 +46,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>glyphClass</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>glyphClass</dt>
 <dd>
 
 <pre class="doc" markdown="0">('Unspecified'/'Simple'/'Ligature'/'Mark'/'Component')</pre>
@@ -73,18 +68,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgOtInfo-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgOtInfo.glyphClass"></a>
 
 ## `glyphClass`
-
 
 <dl class="descriptor"><dt>fontgate.fgOtInfo.glyphClass</dt>
 <dd>
@@ -94,12 +87,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgOtInfo.markClass"></a>
 
 ## `markClass`
-
 
 <dl class="descriptor"><dt>fontgate.fgOtInfo.markClass</dt>
 <dd>
@@ -109,12 +99,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgOtInfo.otClasses"></a>
 
 ## `otClasses`
-
 
 <dl class="descriptor"><dt>fontgate.fgOtInfo.otClasses</dt>
 <dd>
@@ -123,4 +110,3 @@ Constructors:
 
 </dd>
 </dl>
-

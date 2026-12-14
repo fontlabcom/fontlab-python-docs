@@ -1,17 +1,12 @@
-
-
 <a name="fontlab.Interval"></a>
 
 # `Interval`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.Interval</span> = <a name="fontlab.Interval" href="#fontlab.Interval">class Interval</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Interval representation
 
 Constructors:</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Interval-__delattr__" href="#Interval-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -99,7 +94,7 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>d</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>d</dt>
 <dd>
 
 <pre class="doc" markdown="0">double d</pre>
@@ -128,18 +123,16 @@ Constructors:</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.Interval-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.Interval.d"></a>
 
 ## `d`
-
 
 <dl class="descriptor"><dt>fontlab.Interval.d</dt>
 <dd>
@@ -149,12 +142,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Interval.isEmpty"></a>
 
 ## `isEmpty`
-
 
 <dl class="function"><dt><a name="-fontlab.Interval.isEmpty" href="#-fontlab.Interval.isEmpty"><span class="function-name">fontlab.Interval.isEmpty</span></a> = isEmpty<span class="argspec">(...)</span></dt><dd>
 
@@ -162,12 +152,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.Interval.key"></a>
 
 ## `key`
-
 
 <dl class="descriptor"><dt>fontlab.Interval.key</dt>
 <dd>
@@ -177,12 +164,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Interval.middle"></a>
 
 ## `middle`
-
 
 <dl class="function"><dt><a name="-fontlab.Interval.middle" href="#-fontlab.Interval.middle"><span class="function-name">fontlab.Interval.middle</span></a> = middle<span class="argspec">(...)</span></dt><dd>
 
@@ -190,12 +174,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.Interval.reversed"></a>
 
 ## `reversed`
-
 
 <dl class="function"><dt><a name="-fontlab.Interval.reversed" href="#-fontlab.Interval.reversed"><span class="function-name">fontlab.Interval.reversed</span></a> = reversed<span class="argspec">(...)</span></dt><dd>
 
@@ -203,12 +184,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.Interval.setT0T1"></a>
 
 ## `setT0T1`
-
 
 <dl class="function"><dt><a name="-fontlab.Interval.setT0T1" href="#-fontlab.Interval.setT0T1"><span class="function-name">fontlab.Interval.setT0T1</span></a> = setT0T1<span class="argspec">(...)</span></dt><dd>
 
@@ -216,12 +194,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.Interval.t0"></a>
 
 ## `t0`
-
 
 <dl class="descriptor"><dt>fontlab.Interval.t0</dt>
 <dd>
@@ -231,12 +206,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Interval.t1"></a>
 
 ## `t1`
-
 
 <dl class="descriptor"><dt>fontlab.Interval.t1</dt>
 <dd>
@@ -246,12 +218,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Interval.toAbsolute"></a>
 
 ## `toAbsolute`
-
 
 <dl class="function"><dt><a name="-fontlab.Interval.toAbsolute" href="#-fontlab.Interval.toAbsolute"><span class="function-name">fontlab.Interval.toAbsolute</span></a> = toAbsolute<span class="argspec">(...)</span></dt><dd>
 
@@ -259,16 +228,12 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.Interval.toInterval"></a>
 
 ## `toInterval`
-
 
 <dl class="function"><dt><a name="-fontlab.Interval.toInterval" href="#-fontlab.Interval.toInterval"><span class="function-name">fontlab.Interval.toInterval</span></a> = toInterval<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">double toInterval(double absv)</pre>
 
 </dd></dl>
-

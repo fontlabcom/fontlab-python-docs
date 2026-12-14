@@ -1,9 +1,6 @@
-
-
 <a name="typerig.core.fileio"></a>
 
 # `typerig.core.fileio`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.core.html">core</a>.fileio</h2> <div class="module">  <div class="docstring">
 

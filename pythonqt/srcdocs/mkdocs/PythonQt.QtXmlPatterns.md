@@ -1,9 +1,6 @@
-
-
 <a name="PythonQt.QtXmlPatterns"></a>
 
 # `PythonQt.QtXmlPatterns`
-
 
 <h2><a href="./PythonQt.html">PythonQt</a>.QtXmlPatterns</h2> <div class="module">  <div class="docstring">
 
@@ -11,9 +8,7 @@
 
 </div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name">PythonQt.PythonQtInstanceWrapper</span>(<span class="bases">__builtin__.object</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./PythonQt.QtXmlPatterns.html#QAbstractMessageHandler">QAbstractMessageHandler</a></span></li><li><span class="class-name"><a href="./PythonQt.QtXmlPatterns.html#QAbstractUriResolver">QAbstractUriResolver</a></span></li><li><span class="class-name"><a href="./PythonQt.QtXmlPatterns.html#QAbstractXmlNodeModel">QAbstractXmlNodeModel</a></span></li><li><span class="class-name"><a href="./PythonQt.QtXmlPatterns.html#QAbstractXmlReceiver">QAbstractXmlReceiver</a></span></li><li><span class="class-name"><a href="./PythonQt.QtXmlPatterns.html#QPatternist">QPatternist</a></span></li><li><span class="class-name"><a href="./PythonQt.QtXmlPatterns.html#QPatternistSDK">QPatternistSDK</a></span></li><li><span class="class-name"><a href="./PythonQt.QtXmlPatterns.html#QSimpleXmlNodeModel">QSimpleXmlNodeModel</a></span></li><li><span class="class-name"><a href="./PythonQt.QtXmlPatterns.html#QSourceLocation">QSourceLocation</a></span></li><li><span class="class-name"><a href="./PythonQt.QtXmlPatterns.html#QXmlFormatter">QXmlFormatter</a></span></li><li><span class="class-name"><a href="./PythonQt.QtXmlPatterns.html#QXmlItem">QXmlItem</a></span></li><li><span class="class-name"><a href="./PythonQt.QtXmlPatterns.html#QXmlName">QXmlName</a></span></li><li><span class="class-name"><a href="./PythonQt.QtXmlPatterns.html#QXmlNamePool">QXmlNamePool</a></span></li><li><span class="class-name"><a href="./PythonQt.QtXmlPatterns.html#QXmlNodeModelIndex">QXmlNodeModelIndex</a></span></li><li><span class="class-name"><a href="./PythonQt.QtXmlPatterns.html#QXmlQuery">QXmlQuery</a></span></li><li><span class="class-name"><a href="./PythonQt.QtXmlPatterns.html#QXmlResultItems">QXmlResultItems</a></span></li><li><span class="class-name"><a href="./PythonQt.QtXmlPatterns.html#QXmlSchema">QXmlSchema</a></span></li><li><span class="class-name"><a href="./PythonQt.QtXmlPatterns.html#QXmlSchemaValidator">QXmlSchemaValidator</a></span></li><li><span class="class-name"><a href="./PythonQt.QtXmlPatterns.html#QXmlSerializer">QXmlSerializer</a></span></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="QAbstractMessageHandler" href="#QAbstractMessageHandler">class <span class="class-name">QAbstractMessageHandler</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QAbstractMessageHandler">QAbstractMessageHandler</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QAbstractMessageHandler-__init__" href="#QAbstractMessageHandler-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -21,7 +16,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -36,7 +31,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of QAbstractMessageHandler type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of QAbstractMessageHandler type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#QAbstractMessageHandler-blockSignals">blockSignals</a>(a, b) -> bool</pre>
 
@@ -240,7 +235,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QAbstractMessageHandler-__delattr__" href="#QAbstractMessageHandler-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QAbstractMessageHandler-__delattr__" href="#QAbstractMessageHandler-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QAbstractMessageHandler-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -306,7 +301,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QAbstractMessageHandler-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -314,9 +309,7 @@
 </dd>
 <dt class="class"><h2><a name="QAbstractUriResolver" href="#QAbstractUriResolver">class <span class="class-name">QAbstractUriResolver</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QAbstractUriResolver">QAbstractUriResolver</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QAbstractUriResolver-__init__" href="#QAbstractUriResolver-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -324,7 +317,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -339,7 +332,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of QAbstractUriResolver type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of QAbstractUriResolver type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#QAbstractUriResolver-blockSignals">blockSignals</a>(a, b) -> bool</pre>
 
@@ -538,7 +531,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QAbstractUriResolver-__delattr__" href="#QAbstractUriResolver-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QAbstractUriResolver-__delattr__" href="#QAbstractUriResolver-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QAbstractUriResolver-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -604,7 +597,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QAbstractUriResolver-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -612,9 +605,7 @@
 </dd>
 <dt class="class"><h2><a name="QAbstractXmlNodeModel" href="#QAbstractXmlNodeModel">class <span class="class-name">QAbstractXmlNodeModel</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QAbstractXmlNodeModel">QAbstractXmlNodeModel</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QAbstractXmlNodeModel-__init__" href="#QAbstractXmlNodeModel-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -622,7 +613,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -637,7 +628,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">FirstChild</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">FirstChild</span> = 1</dt></dl>
 <dl><dt><span class="other-name">InheritNamespaces</span> = 1</dt></dl>
 <dl><dt><span class="other-name">NextSibling</span> = 3</dt></dl>
 <dl><dt><span class="other-name">NodeCopySetting</span> = &lt;class 'PythonQt.QtXmlPatterns.NodeCopySetting'&gt;</dt></dl>
@@ -741,7 +732,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QAbstractXmlNodeModel-__delattr__" href="#QAbstractXmlNodeModel-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QAbstractXmlNodeModel-__delattr__" href="#QAbstractXmlNodeModel-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QAbstractXmlNodeModel-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -807,7 +798,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QAbstractXmlNodeModel-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -815,9 +806,7 @@
 </dd>
 <dt class="class"><h2><a name="QAbstractXmlReceiver" href="#QAbstractXmlReceiver">class <span class="class-name">QAbstractXmlReceiver</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QAbstractXmlReceiver">QAbstractXmlReceiver</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QAbstractXmlReceiver-__init__" href="#QAbstractXmlReceiver-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -825,7 +814,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -840,7 +829,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">atomicValue</span> = &lt;unbound qt slot py_q_atomicValue of QAbstractXmlReceiver type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">atomicValue</span> = &lt;unbound qt slot py_q_atomicValue of QAbstractXmlReceiver type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#QAbstractXmlReceiver-atomicValue">atomicValue</a>(a, b)</pre>
 
@@ -926,7 +915,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QAbstractXmlReceiver-__delattr__" href="#QAbstractXmlReceiver-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QAbstractXmlReceiver-__delattr__" href="#QAbstractXmlReceiver-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QAbstractXmlReceiver-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -992,7 +981,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QAbstractXmlReceiver-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -1000,9 +989,7 @@
 </dd>
 <dt class="class"><h2><a name="QPatternist" href="#QPatternist">class <span class="class-name">QPatternist</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QPatternist">QPatternist</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
@@ -1019,7 +1006,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">Return the classname of the object</pre>
 
@@ -1040,7 +1027,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QPatternist-__delattr__" href="#QPatternist-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QPatternist-__delattr__" href="#QPatternist-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QPatternist-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -1111,7 +1098,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QPatternist-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -1119,9 +1106,7 @@
 </dd>
 <dt class="class"><h2><a name="QPatternistSDK" href="#QPatternistSDK">class <span class="class-name">QPatternistSDK</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QPatternistSDK">QPatternistSDK</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
@@ -1138,7 +1123,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">Return the classname of the object</pre>
 
@@ -1159,7 +1144,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QPatternistSDK-__delattr__" href="#QPatternistSDK-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QPatternistSDK-__delattr__" href="#QPatternistSDK-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QPatternistSDK-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -1230,7 +1215,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QPatternistSDK-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -1238,9 +1223,7 @@
 </dd>
 <dt class="class"><h2><a name="QSimpleXmlNodeModel" href="#QSimpleXmlNodeModel">class <span class="class-name">QSimpleXmlNodeModel</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QSimpleXmlNodeModel">QSimpleXmlNodeModel</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QSimpleXmlNodeModel-__init__" href="#QSimpleXmlNodeModel-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1248,7 +1231,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1263,7 +1246,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">FirstChild</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">FirstChild</span> = 1</dt></dl>
 <dl><dt><span class="other-name">InheritNamespaces</span> = 1</dt></dl>
 <dl><dt><span class="other-name">NextSibling</span> = 3</dt></dl>
 <dl><dt><span class="other-name">NodeCopySetting</span> = &lt;class 'PythonQt.QtXmlPatterns.NodeCopySetting'&gt;</dt></dl>
@@ -1372,7 +1355,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QSimpleXmlNodeModel-__delattr__" href="#QSimpleXmlNodeModel-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QSimpleXmlNodeModel-__delattr__" href="#QSimpleXmlNodeModel-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QSimpleXmlNodeModel-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -1438,7 +1421,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QSimpleXmlNodeModel-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -1446,9 +1429,7 @@
 </dd>
 <dt class="class"><h2><a name="QSourceLocation" href="#QSourceLocation">class <span class="class-name">QSourceLocation</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QSourceLocation">QSourceLocation</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QSourceLocation-__eq__" href="#QSourceLocation-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1471,7 +1452,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1486,7 +1467,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">Return the classname of the object</pre>
 
@@ -1542,7 +1523,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QSourceLocation-__delattr__" href="#QSourceLocation-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QSourceLocation-__delattr__" href="#QSourceLocation-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QSourceLocation-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -1593,7 +1574,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QSourceLocation-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -1601,9 +1582,7 @@
 </dd>
 <dt class="class"><h2><a name="QXmlFormatter" href="#QXmlFormatter">class <span class="class-name">QXmlFormatter</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QXmlFormatter">QXmlFormatter</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QXmlFormatter-__init__" href="#QXmlFormatter-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1611,7 +1590,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1626,7 +1605,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">atomicValue</span> = &lt;unbound qt slot py_q_atomicValue of QXmlFormatter type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">atomicValue</span> = &lt;unbound qt slot py_q_atomicValue of QXmlFormatter type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#QXmlFormatter-atomicValue">atomicValue</a>(a, b)</pre>
 
@@ -1737,7 +1716,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlFormatter-__delattr__" href="#QXmlFormatter-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlFormatter-__delattr__" href="#QXmlFormatter-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QXmlFormatter-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -1803,7 +1782,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QXmlFormatter-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -1811,9 +1790,7 @@
 </dd>
 <dt class="class"><h2><a name="QXmlItem" href="#QXmlItem">class <span class="class-name">QXmlItem</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QXmlItem">QXmlItem</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QXmlItem-__init__" href="#QXmlItem-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1826,7 +1803,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1841,7 +1818,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">Return the classname of the object</pre>
 
@@ -1887,7 +1864,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlItem-__delattr__" href="#QXmlItem-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlItem-__delattr__" href="#QXmlItem-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QXmlItem-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -1948,7 +1925,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QXmlItem-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -1956,9 +1933,7 @@
 </dd>
 <dt class="class"><h2><a name="QXmlName" href="#QXmlName">class <span class="class-name">QXmlName</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QXmlName">QXmlName</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QXmlName-__eq__" href="#QXmlName-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1981,7 +1956,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1996,7 +1971,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">Return the classname of the object</pre>
 
@@ -2052,7 +2027,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlName-__delattr__" href="#QXmlName-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlName-__delattr__" href="#QXmlName-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QXmlName-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -2103,7 +2078,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QXmlName-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -2111,9 +2086,7 @@
 </dd>
 <dt class="class"><h2><a name="QXmlNamePool" href="#QXmlNamePool">class <span class="class-name">QXmlNamePool</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QXmlNamePool">QXmlNamePool</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QXmlNamePool-__init__" href="#QXmlNamePool-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -2121,7 +2094,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -2136,7 +2109,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">Return the classname of the object</pre>
 
@@ -2157,7 +2130,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlNamePool-__delattr__" href="#QXmlNamePool-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlNamePool-__delattr__" href="#QXmlNamePool-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QXmlNamePool-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -2223,7 +2196,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QXmlNamePool-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -2231,9 +2204,7 @@
 </dd>
 <dt class="class"><h2><a name="QXmlNodeModelIndex" href="#QXmlNodeModelIndex">class <span class="class-name">QXmlNodeModelIndex</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QXmlNodeModelIndex">QXmlNodeModelIndex</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QXmlNodeModelIndex-__eq__" href="#QXmlNodeModelIndex-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -2256,7 +2227,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -2271,7 +2242,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Attribute</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Attribute</span> = 1</dt></dl>
 <dl><dt><span class="other-name">Comment</span> = 2</dt></dl>
 <dl><dt><span class="other-name">Document</span> = 4</dt></dl>
 <dl><dt><span class="other-name">DocumentOrder</span> = &lt;class 'PythonQt.QtXmlPatterns.DocumentOrder'&gt;</dt></dl>
@@ -2324,7 +2295,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlNodeModelIndex-__delattr__" href="#QXmlNodeModelIndex-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlNodeModelIndex-__delattr__" href="#QXmlNodeModelIndex-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QXmlNodeModelIndex-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -2375,7 +2346,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QXmlNodeModelIndex-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -2383,9 +2354,7 @@
 </dd>
 <dt class="class"><h2><a name="QXmlQuery" href="#QXmlQuery">class <span class="class-name">QXmlQuery</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QXmlQuery">QXmlQuery</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QXmlQuery-__init__" href="#QXmlQuery-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -2393,7 +2362,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -2408,7 +2377,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">QueryLanguage</span> = &lt;class 'PythonQt.QtXmlPatterns.QueryLanguage'&gt;</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">QueryLanguage</span> = &lt;class 'PythonQt.QtXmlPatterns.QueryLanguage'&gt;</dt></dl>
 <dl><dt><span class="other-name">XPath20</span> = 4096</dt></dl>
 <dl><dt><span class="other-name">XQuery10</span> = 1</dt></dl>
 <dl><dt><span class="other-name">XSLT20</span> = 2</dt></dl>
@@ -2515,7 +2484,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlQuery-__delattr__" href="#QXmlQuery-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlQuery-__delattr__" href="#QXmlQuery-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QXmlQuery-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -2581,7 +2550,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QXmlQuery-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -2589,9 +2558,7 @@
 </dd>
 <dt class="class"><h2><a name="QXmlResultItems" href="#QXmlResultItems">class <span class="class-name">QXmlResultItems</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QXmlResultItems">QXmlResultItems</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QXmlResultItems-__init__" href="#QXmlResultItems-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -2599,7 +2566,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -2614,7 +2581,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">Return the classname of the object</pre>
 
@@ -2650,7 +2617,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlResultItems-__delattr__" href="#QXmlResultItems-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlResultItems-__delattr__" href="#QXmlResultItems-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QXmlResultItems-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -2716,7 +2683,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QXmlResultItems-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -2724,9 +2691,7 @@
 </dd>
 <dt class="class"><h2><a name="QXmlSchema" href="#QXmlSchema">class <span class="class-name">QXmlSchema</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QXmlSchema">QXmlSchema</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QXmlSchema-__init__" href="#QXmlSchema-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -2734,7 +2699,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -2749,7 +2714,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">Return the classname of the object</pre>
 
@@ -2825,7 +2790,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlSchema-__delattr__" href="#QXmlSchema-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlSchema-__delattr__" href="#QXmlSchema-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QXmlSchema-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -2891,7 +2856,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QXmlSchema-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -2899,9 +2864,7 @@
 </dd>
 <dt class="class"><h2><a name="QXmlSchemaValidator" href="#QXmlSchemaValidator">class <span class="class-name">QXmlSchemaValidator</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QXmlSchemaValidator">QXmlSchemaValidator</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QXmlSchemaValidator-__init__" href="#QXmlSchemaValidator-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -2909,7 +2872,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -2924,7 +2887,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">Return the classname of the object</pre>
 
@@ -2990,7 +2953,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlSchemaValidator-__delattr__" href="#QXmlSchemaValidator-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlSchemaValidator-__delattr__" href="#QXmlSchemaValidator-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QXmlSchemaValidator-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -3056,7 +3019,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QXmlSchemaValidator-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -3064,9 +3027,7 @@
 </dd>
 <dt class="class"><h2><a name="QXmlSerializer" href="#QXmlSerializer">class <span class="class-name">QXmlSerializer</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QXmlSerializer">QXmlSerializer</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QXmlSerializer-__init__" href="#QXmlSerializer-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -3074,7 +3035,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -3089,7 +3050,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">atomicValue</span> = &lt;unbound qt slot py_q_atomicValue of QXmlSerializer type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">atomicValue</span> = &lt;unbound qt slot py_q_atomicValue of QXmlSerializer type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#QXmlSerializer-atomicValue">atomicValue</a>(a, b)</pre>
 
@@ -3190,7 +3151,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlSerializer-__delattr__" href="#QXmlSerializer-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlSerializer-__delattr__" href="#QXmlSerializer-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QXmlSerializer-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -3256,24 +3217,20 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QXmlSerializer-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd></dl></div></div>
 
-
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler"></a>
 
 ## `QAbstractMessageHandler`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler</span> = <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler" href="#PythonQt.QtXmlPatterns.QAbstractMessageHandler">class QAbstractMessageHandler</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QAbstractMessageHandler">QAbstractMessageHandler</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QAbstractMessageHandler-__init__" href="#QAbstractMessageHandler-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -3281,7 +3238,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -3296,7 +3253,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of QAbstractMessageHandler type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of QAbstractMessageHandler type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#PythonQt.QtXmlPatterns.QAbstractMessageHandler-blockSignals">blockSignals</a>(a, b) -> bool</pre>
 
@@ -3500,7 +3457,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QAbstractMessageHandler-__delattr__" href="#QAbstractMessageHandler-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QAbstractMessageHandler-__delattr__" href="#QAbstractMessageHandler-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtXmlPatterns.QAbstractMessageHandler-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -3566,42 +3523,34 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtXmlPatterns.QAbstractMessageHandler-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.blockSignals</span> = &lt;unbound qt slot blockSignals of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.blockSignals</span> = \<unbound qt slot blockSignals of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.childEvent</span> = &lt;unbound qt slot py_q_childEvent of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.childEvent</span> = \<unbound qt slot py_q_childEvent of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.children"></a>
 
 ### `children`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.children</span> = &lt;unbound qt slot children of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.children</span> = \<unbound qt slot children of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QAbstractMessageHandler.className" href="#-PythonQt.QtXmlPatterns.QAbstractMessageHandler.className"><span class="function-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -3609,28 +3558,21 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.connect</span> = &lt;unbound qt slot connect of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.connect</span> = \<unbound qt slot connect of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.customEvent</span> = &lt;unbound qt slot py_q_customEvent of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.customEvent</span> = \<unbound qt slot py_q_customEvent of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QAbstractMessageHandler.delete" href="#-PythonQt.QtXmlPatterns.QAbstractMessageHandler.delete"><span class="function-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -3638,92 +3580,69 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.deleteLater</span> = &lt;unbound qt slot deleteLater of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.deleteLater</span> = \<unbound qt slot deleteLater of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.disconnect</span> = &lt;unbound qt slot disconnect of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.disconnect</span> = \<unbound qt slot disconnect of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.event"></a>
 
 ### `event`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.event</span> = &lt;unbound qt slot py_q_event of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.event</span> = \<unbound qt slot py_q_event of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.eventFilter</span> = \<unbound qt slot py_q_eventFilter of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.findChild</span> = &lt;unbound qt slot findChild of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.findChild</span> = \<unbound qt slot findChild of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.findChildren</span> = &lt;unbound qt slot findChildren of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.findChildren</span> = \<unbound qt slot findChildren of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.handleMessage"></a>
 
 ### `handleMessage`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.handleMessage</span> = &lt;unbound qt slot py_q_handleMessage of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.handleMessage</span> = \<unbound qt slot py_q_handleMessage of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QAbstractMessageHandler.help" href="#-PythonQt.QtXmlPatterns.QAbstractMessageHandler.help"><span class="function-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -3731,12 +3650,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QAbstractMessageHandler.inherits" href="#-PythonQt.QtXmlPatterns.QAbstractMessageHandler.inherits"><span class="function-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -3744,186 +3660,139 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.installEventFilter</span> = &lt;unbound qt slot installEventFilter of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.installEventFilter</span> = \<unbound qt slot installEventFilter of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.isSignalConnected</span> = \<unbound qt slot isSignalConnected of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.isWidgetType</span> = &lt;unbound qt slot isWidgetType of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.isWidgetType</span> = \<unbound qt slot isWidgetType of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.isWindowType</span> = &lt;unbound qt slot isWindowType of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.isWindowType</span> = \<unbound qt slot isWindowType of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.killTimer</span> = &lt;unbound qt slot killTimer of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.killTimer</span> = \<unbound qt slot killTimer of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.message"></a>
 
 ### `message`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.message</span> = &lt;unbound qt slot message of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.message</span> = \<unbound qt slot message of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.metaObject</span> = &lt;unbound qt slot metaObject of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.metaObject</span> = \<unbound qt slot metaObject of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.moveToThread</span> = &lt;unbound qt slot moveToThread of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.moveToThread</span> = \<unbound qt slot moveToThread of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.parent"></a>
 
 ### `parent`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.parent</span> = &lt;unbound qt slot parent of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.parent</span> = \<unbound qt slot parent of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.property"></a>
 
 ### `property`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.property</span> = &lt;unbound qt slot property of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.property</span> = \<unbound qt slot property of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.removeEventFilter</span> = \<unbound qt slot removeEventFilter of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.sender</span> = &lt;unbound qt slot sender of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.sender</span> = \<unbound qt slot sender of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.setObjectName</span> = &lt;unbound qt slot setObjectName of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.setObjectName</span> = \<unbound qt slot setObjectName of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.setParent</span> = &lt;unbound qt slot setParent of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.setParent</span> = \<unbound qt slot setParent of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.setProperty</span> = &lt;unbound qt slot setProperty of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.setProperty</span> = \<unbound qt slot setProperty of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.signalsBlocked</span> = \<unbound qt slot signalsBlocked of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.startTimer</span> = &lt;unbound qt slot startTimer of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.startTimer</span> = \<unbound qt slot startTimer of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.thread</span> = &lt;unbound qt slot thread of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.thread</span> = \<unbound qt slot thread of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.timerEvent</span> = \<unbound qt slot py_q_timerEvent of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractMessageHandler.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.tr</span> = &lt;unbound qt slot tr of QAbstractMessageHandler type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractMessageHandler.tr</span> = \<unbound qt slot tr of QAbstractMessageHandler type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver"></a>
 
 ## `QAbstractUriResolver`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtXmlPatterns.QAbstractUriResolver</span> = <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver" href="#PythonQt.QtXmlPatterns.QAbstractUriResolver">class QAbstractUriResolver</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QAbstractUriResolver">QAbstractUriResolver</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QAbstractUriResolver-__init__" href="#QAbstractUriResolver-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -3931,7 +3800,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -3946,7 +3815,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of QAbstractUriResolver type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of QAbstractUriResolver type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#PythonQt.QtXmlPatterns.QAbstractUriResolver-blockSignals">blockSignals</a>(a, b) -> bool</pre>
 
@@ -4145,7 +4014,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QAbstractUriResolver-__delattr__" href="#QAbstractUriResolver-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QAbstractUriResolver-__delattr__" href="#QAbstractUriResolver-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtXmlPatterns.QAbstractUriResolver-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -4211,42 +4080,34 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtXmlPatterns.QAbstractUriResolver-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.blockSignals</span> = &lt;unbound qt slot blockSignals of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.blockSignals</span> = \<unbound qt slot blockSignals of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.childEvent</span> = &lt;unbound qt slot py_q_childEvent of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.childEvent</span> = \<unbound qt slot py_q_childEvent of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.children"></a>
 
 ### `children`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.children</span> = &lt;unbound qt slot children of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.children</span> = \<unbound qt slot children of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QAbstractUriResolver.className" href="#-PythonQt.QtXmlPatterns.QAbstractUriResolver.className"><span class="function-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -4254,28 +4115,21 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.connect</span> = &lt;unbound qt slot connect of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.connect</span> = \<unbound qt slot connect of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.customEvent</span> = &lt;unbound qt slot py_q_customEvent of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.customEvent</span> = \<unbound qt slot py_q_customEvent of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QAbstractUriResolver.delete" href="#-PythonQt.QtXmlPatterns.QAbstractUriResolver.delete"><span class="function-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -4283,84 +4137,63 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.deleteLater</span> = &lt;unbound qt slot deleteLater of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.deleteLater</span> = \<unbound qt slot deleteLater of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.disconnect</span> = &lt;unbound qt slot disconnect of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.disconnect</span> = \<unbound qt slot disconnect of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.event"></a>
 
 ### `event`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.event</span> = &lt;unbound qt slot py_q_event of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.event</span> = \<unbound qt slot py_q_event of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.eventFilter</span> = \<unbound qt slot py_q_eventFilter of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.findChild</span> = &lt;unbound qt slot findChild of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.findChild</span> = \<unbound qt slot findChild of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.findChildren</span> = &lt;unbound qt slot findChildren of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.findChildren</span> = \<unbound qt slot findChildren of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QAbstractUriResolver.help" href="#-PythonQt.QtXmlPatterns.QAbstractUriResolver.help"><span class="function-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -4368,12 +4201,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QAbstractUriResolver.inherits" href="#-PythonQt.QtXmlPatterns.QAbstractUriResolver.inherits"><span class="function-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -4381,186 +4211,139 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.installEventFilter</span> = &lt;unbound qt slot installEventFilter of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.installEventFilter</span> = \<unbound qt slot installEventFilter of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.isSignalConnected</span> = \<unbound qt slot isSignalConnected of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.isWidgetType</span> = &lt;unbound qt slot isWidgetType of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.isWidgetType</span> = \<unbound qt slot isWidgetType of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.isWindowType</span> = &lt;unbound qt slot isWindowType of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.isWindowType</span> = \<unbound qt slot isWindowType of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.killTimer</span> = &lt;unbound qt slot killTimer of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.killTimer</span> = \<unbound qt slot killTimer of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.metaObject</span> = &lt;unbound qt slot metaObject of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.metaObject</span> = \<unbound qt slot metaObject of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.moveToThread</span> = &lt;unbound qt slot moveToThread of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.moveToThread</span> = \<unbound qt slot moveToThread of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.parent"></a>
 
 ### `parent`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.parent</span> = &lt;unbound qt slot parent of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.parent</span> = \<unbound qt slot parent of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.property"></a>
 
 ### `property`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.property</span> = &lt;unbound qt slot property of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.property</span> = \<unbound qt slot property of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.removeEventFilter</span> = \<unbound qt slot removeEventFilter of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.resolve"></a>
 
 ### `resolve`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.resolve</span> = &lt;unbound qt slot py_q_resolve of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.resolve</span> = \<unbound qt slot py_q_resolve of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.sender</span> = &lt;unbound qt slot sender of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.sender</span> = \<unbound qt slot sender of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.setObjectName</span> = &lt;unbound qt slot setObjectName of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.setObjectName</span> = \<unbound qt slot setObjectName of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.setParent</span> = &lt;unbound qt slot setParent of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.setParent</span> = \<unbound qt slot setParent of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.setProperty</span> = &lt;unbound qt slot setProperty of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.setProperty</span> = \<unbound qt slot setProperty of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.signalsBlocked</span> = \<unbound qt slot signalsBlocked of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.startTimer</span> = &lt;unbound qt slot startTimer of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.startTimer</span> = \<unbound qt slot startTimer of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.thread</span> = &lt;unbound qt slot thread of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.thread</span> = \<unbound qt slot thread of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.timerEvent</span> = \<unbound qt slot py_q_timerEvent of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractUriResolver.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.tr</span> = &lt;unbound qt slot tr of QAbstractUriResolver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractUriResolver.tr</span> = \<unbound qt slot tr of QAbstractUriResolver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel"></a>
 
 ## `QAbstractXmlNodeModel`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel</span> = <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel" href="#PythonQt.QtXmlPatterns.QAbstractXmlNodeModel">class QAbstractXmlNodeModel</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QAbstractXmlNodeModel">QAbstractXmlNodeModel</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QAbstractXmlNodeModel-__init__" href="#QAbstractXmlNodeModel-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -4568,7 +4351,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -4583,7 +4366,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">FirstChild</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">FirstChild</span> = 1</dt></dl>
 <dl><dt><span class="other-name">InheritNamespaces</span> = 1</dt></dl>
 <dl><dt><span class="other-name">NextSibling</span> = 3</dt></dl>
 <dl><dt><span class="other-name">NodeCopySetting</span> = &lt;class 'PythonQt.QtXmlPatterns.NodeCopySetting'&gt;</dt></dl>
@@ -4687,7 +4470,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QAbstractXmlNodeModel-__delattr__" href="#QAbstractXmlNodeModel-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QAbstractXmlNodeModel-__delattr__" href="#QAbstractXmlNodeModel-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtXmlPatterns.QAbstractXmlNodeModel-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -4753,34 +4536,28 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtXmlPatterns.QAbstractXmlNodeModel-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.attributes"></a>
 
 ### `attributes`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.attributes</span> = &lt;unbound qt slot py_q_attributes of QAbstractXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.attributes</span> = \<unbound qt slot py_q_attributes of QAbstractXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.baseUri"></a>
 
 ### `baseUri`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.baseUri</span> = &lt;unbound qt slot py_q_baseUri of QAbstractXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.baseUri</span> = \<unbound qt slot py_q_baseUri of QAbstractXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.className" href="#-PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.className"><span class="function-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -4788,28 +4565,21 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.compareOrder"></a>
 
 ### `compareOrder`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.compareOrder</span> = &lt;unbound qt slot py_q_compareOrder of QAbstractXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.compareOrder</span> = \<unbound qt slot py_q_compareOrder of QAbstractXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.createIndex"></a>
 
 ### `createIndex`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.createIndex</span> = &lt;unbound qt slot createIndex of QAbstractXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.createIndex</span> = \<unbound qt slot createIndex of QAbstractXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.delete" href="#-PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.delete"><span class="function-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -4817,28 +4587,21 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.documentUri"></a>
 
 ### `documentUri`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.documentUri</span> = &lt;unbound qt slot py_q_documentUri of QAbstractXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.documentUri</span> = \<unbound qt slot py_q_documentUri of QAbstractXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.elementById"></a>
 
 ### `elementById`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.elementById</span> = &lt;unbound qt slot py_q_elementById of QAbstractXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.elementById</span> = \<unbound qt slot py_q_elementById of QAbstractXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.help" href="#-PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.help"><span class="function-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -4846,12 +4609,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.inherits" href="#-PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.inherits"><span class="function-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -4859,90 +4619,67 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.kind"></a>
 
 ### `kind`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.kind</span> = &lt;unbound qt slot py_q_kind of QAbstractXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.kind</span> = \<unbound qt slot py_q_kind of QAbstractXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.name"></a>
 
 ### `name`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.name</span> = &lt;unbound qt slot py_q_name of QAbstractXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.name</span> = \<unbound qt slot py_q_name of QAbstractXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.namespaceBindings"></a>
 
 ### `namespaceBindings`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.namespaceBindings</span> = &lt;unbound qt slot py_q_namespaceBindings of QAbstractXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.namespaceBindings</span> = \<unbound qt slot py_q_namespaceBindings of QAbstractXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.nextFromSimpleAxis"></a>
 
 ### `nextFromSimpleAxis`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.nextFromSimpleAxis</span> = &lt;unbound qt slot py_q_nextFromSimpleAxis of QAbstractXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.nextFromSimpleAxis</span> = \<unbound qt slot py_q_nextFromSimpleAxis of QAbstractXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.nodesByIdref"></a>
 
 ### `nodesByIdref`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.nodesByIdref</span> = &lt;unbound qt slot py_q_nodesByIdref of QAbstractXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.nodesByIdref</span> = \<unbound qt slot py_q_nodesByIdref of QAbstractXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.root"></a>
 
 ### `root`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.root</span> = &lt;unbound qt slot py_q_root of QAbstractXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.root</span> = \<unbound qt slot py_q_root of QAbstractXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.sourceLocation"></a>
 
 ### `sourceLocation`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.sourceLocation</span> = &lt;unbound qt slot sourceLocation of QAbstractXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.sourceLocation</span> = \<unbound qt slot sourceLocation of QAbstractXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.stringValue"></a>
 
 ### `stringValue`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.stringValue</span> = &lt;unbound qt slot py_q_stringValue of QAbstractXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.stringValue</span> = \<unbound qt slot py_q_stringValue of QAbstractXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.typedValue"></a>
 
 ### `typedValue`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.typedValue</span> = &lt;unbound qt slot py_q_typedValue of QAbstractXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlNodeModel.typedValue</span> = \<unbound qt slot py_q_typedValue of QAbstractXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlReceiver"></a>
 
 ## `QAbstractXmlReceiver`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver</span> = <a name="PythonQt.QtXmlPatterns.QAbstractXmlReceiver" href="#PythonQt.QtXmlPatterns.QAbstractXmlReceiver">class QAbstractXmlReceiver</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QAbstractXmlReceiver">QAbstractXmlReceiver</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QAbstractXmlReceiver-__init__" href="#QAbstractXmlReceiver-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -4950,7 +4687,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -4965,7 +4702,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">atomicValue</span> = &lt;unbound qt slot py_q_atomicValue of QAbstractXmlReceiver type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">atomicValue</span> = &lt;unbound qt slot py_q_atomicValue of QAbstractXmlReceiver type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#PythonQt.QtXmlPatterns.QAbstractXmlReceiver-atomicValue">atomicValue</a>(a, b)</pre>
 
@@ -5051,7 +4788,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QAbstractXmlReceiver-__delattr__" href="#QAbstractXmlReceiver-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QAbstractXmlReceiver-__delattr__" href="#QAbstractXmlReceiver-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtXmlPatterns.QAbstractXmlReceiver-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -5117,42 +4854,34 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtXmlPatterns.QAbstractXmlReceiver-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlReceiver.atomicValue"></a>
 
 ### `atomicValue`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.atomicValue</span> = &lt;unbound qt slot py_q_atomicValue of QAbstractXmlReceiver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.atomicValue</span> = \<unbound qt slot py_q_atomicValue of QAbstractXmlReceiver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlReceiver.attribute"></a>
 
 ### `attribute`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.attribute</span> = &lt;unbound qt slot py_q_attribute of QAbstractXmlReceiver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.attribute</span> = \<unbound qt slot py_q_attribute of QAbstractXmlReceiver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlReceiver.characters"></a>
 
 ### `characters`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.characters</span> = &lt;unbound qt slot py_q_characters of QAbstractXmlReceiver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.characters</span> = \<unbound qt slot py_q_characters of QAbstractXmlReceiver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlReceiver.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QAbstractXmlReceiver.className" href="#-PythonQt.QtXmlPatterns.QAbstractXmlReceiver.className"><span class="function-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -5160,20 +4889,15 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlReceiver.comment"></a>
 
 ### `comment`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.comment</span> = &lt;unbound qt slot py_q_comment of QAbstractXmlReceiver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.comment</span> = \<unbound qt slot py_q_comment of QAbstractXmlReceiver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlReceiver.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QAbstractXmlReceiver.delete" href="#-PythonQt.QtXmlPatterns.QAbstractXmlReceiver.delete"><span class="function-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -5181,36 +4905,27 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlReceiver.endDocument"></a>
 
 ### `endDocument`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.endDocument</span> = &lt;unbound qt slot py_q_endDocument of QAbstractXmlReceiver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.endDocument</span> = \<unbound qt slot py_q_endDocument of QAbstractXmlReceiver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlReceiver.endElement"></a>
 
 ### `endElement`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.endElement</span> = &lt;unbound qt slot py_q_endElement of QAbstractXmlReceiver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.endElement</span> = \<unbound qt slot py_q_endElement of QAbstractXmlReceiver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlReceiver.endOfSequence"></a>
 
 ### `endOfSequence`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.endOfSequence</span> = &lt;unbound qt slot py_q_endOfSequence of QAbstractXmlReceiver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.endOfSequence</span> = \<unbound qt slot py_q_endOfSequence of QAbstractXmlReceiver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlReceiver.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QAbstractXmlReceiver.help" href="#-PythonQt.QtXmlPatterns.QAbstractXmlReceiver.help"><span class="function-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -5218,12 +4933,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlReceiver.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QAbstractXmlReceiver.inherits" href="#-PythonQt.QtXmlPatterns.QAbstractXmlReceiver.inherits"><span class="function-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -5231,66 +4943,49 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlReceiver.namespaceBinding"></a>
 
 ### `namespaceBinding`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.namespaceBinding</span> = &lt;unbound qt slot py_q_namespaceBinding of QAbstractXmlReceiver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.namespaceBinding</span> = \<unbound qt slot py_q_namespaceBinding of QAbstractXmlReceiver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlReceiver.processingInstruction"></a>
 
 ### `processingInstruction`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.processingInstruction</span> = &lt;unbound qt slot py_q_processingInstruction of QAbstractXmlReceiver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.processingInstruction</span> = \<unbound qt slot py_q_processingInstruction of QAbstractXmlReceiver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlReceiver.startDocument"></a>
 
 ### `startDocument`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.startDocument</span> = &lt;unbound qt slot py_q_startDocument of QAbstractXmlReceiver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.startDocument</span> = \<unbound qt slot py_q_startDocument of QAbstractXmlReceiver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlReceiver.startElement"></a>
 
 ### `startElement`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.startElement</span> = &lt;unbound qt slot py_q_startElement of QAbstractXmlReceiver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.startElement</span> = \<unbound qt slot py_q_startElement of QAbstractXmlReceiver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlReceiver.startOfSequence"></a>
 
 ### `startOfSequence`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.startOfSequence</span> = &lt;unbound qt slot py_q_startOfSequence of QAbstractXmlReceiver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.startOfSequence</span> = \<unbound qt slot py_q_startOfSequence of QAbstractXmlReceiver type>
 
 <a name="PythonQt.QtXmlPatterns.QAbstractXmlReceiver.whitespaceOnly"></a>
 
 ### `whitespaceOnly`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.whitespaceOnly</span> = &lt;unbound qt slot py_q_whitespaceOnly of QAbstractXmlReceiver type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QAbstractXmlReceiver.whitespaceOnly</span> = \<unbound qt slot py_q_whitespaceOnly of QAbstractXmlReceiver type>
 
 <a name="PythonQt.QtXmlPatterns.QPatternist"></a>
 
 ## `QPatternist`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtXmlPatterns.QPatternist</span> = <a name="PythonQt.QtXmlPatterns.QPatternist" href="#PythonQt.QtXmlPatterns.QPatternist">class QPatternist</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QPatternist">QPatternist</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
@@ -5307,7 +5002,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">Return the classname of the object</pre>
 
@@ -5328,7 +5023,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QPatternist-__delattr__" href="#QPatternist-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QPatternist-__delattr__" href="#QPatternist-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtXmlPatterns.QPatternist-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -5399,18 +5094,16 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtXmlPatterns.QPatternist-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtXmlPatterns.QPatternist.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QPatternist.className" href="#-PythonQt.QtXmlPatterns.QPatternist.className"><span class="function-name">PythonQt.QtXmlPatterns.QPatternist.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -5418,12 +5111,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QPatternist.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QPatternist.delete" href="#-PythonQt.QtXmlPatterns.QPatternist.delete"><span class="function-name">PythonQt.QtXmlPatterns.QPatternist.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -5431,12 +5121,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QPatternist.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QPatternist.help" href="#-PythonQt.QtXmlPatterns.QPatternist.help"><span class="function-name">PythonQt.QtXmlPatterns.QPatternist.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -5444,12 +5131,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QPatternist.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QPatternist.inherits" href="#-PythonQt.QtXmlPatterns.QPatternist.inherits"><span class="function-name">PythonQt.QtXmlPatterns.QPatternist.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -5457,18 +5141,13 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QPatternistSDK"></a>
 
 ## `QPatternistSDK`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtXmlPatterns.QPatternistSDK</span> = <a name="PythonQt.QtXmlPatterns.QPatternistSDK" href="#PythonQt.QtXmlPatterns.QPatternistSDK">class QPatternistSDK</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QPatternistSDK">QPatternistSDK</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
@@ -5485,7 +5164,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">Return the classname of the object</pre>
 
@@ -5506,7 +5185,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QPatternistSDK-__delattr__" href="#QPatternistSDK-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QPatternistSDK-__delattr__" href="#QPatternistSDK-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtXmlPatterns.QPatternistSDK-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -5577,18 +5256,16 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtXmlPatterns.QPatternistSDK-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtXmlPatterns.QPatternistSDK.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QPatternistSDK.className" href="#-PythonQt.QtXmlPatterns.QPatternistSDK.className"><span class="function-name">PythonQt.QtXmlPatterns.QPatternistSDK.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -5596,12 +5273,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QPatternistSDK.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QPatternistSDK.delete" href="#-PythonQt.QtXmlPatterns.QPatternistSDK.delete"><span class="function-name">PythonQt.QtXmlPatterns.QPatternistSDK.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -5609,12 +5283,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QPatternistSDK.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QPatternistSDK.help" href="#-PythonQt.QtXmlPatterns.QPatternistSDK.help"><span class="function-name">PythonQt.QtXmlPatterns.QPatternistSDK.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -5622,12 +5293,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QPatternistSDK.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QPatternistSDK.inherits" href="#-PythonQt.QtXmlPatterns.QPatternistSDK.inherits"><span class="function-name">PythonQt.QtXmlPatterns.QPatternistSDK.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -5635,18 +5303,13 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel"></a>
 
 ## `QSimpleXmlNodeModel`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel</span> = <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel" href="#PythonQt.QtXmlPatterns.QSimpleXmlNodeModel">class QSimpleXmlNodeModel</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QSimpleXmlNodeModel">QSimpleXmlNodeModel</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QSimpleXmlNodeModel-__init__" href="#QSimpleXmlNodeModel-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -5654,7 +5317,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -5669,7 +5332,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">FirstChild</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">FirstChild</span> = 1</dt></dl>
 <dl><dt><span class="other-name">InheritNamespaces</span> = 1</dt></dl>
 <dl><dt><span class="other-name">NextSibling</span> = 3</dt></dl>
 <dl><dt><span class="other-name">NodeCopySetting</span> = &lt;class 'PythonQt.QtXmlPatterns.NodeCopySetting'&gt;</dt></dl>
@@ -5778,7 +5441,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QSimpleXmlNodeModel-__delattr__" href="#QSimpleXmlNodeModel-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QSimpleXmlNodeModel-__delattr__" href="#QSimpleXmlNodeModel-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtXmlPatterns.QSimpleXmlNodeModel-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -5844,34 +5507,28 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtXmlPatterns.QSimpleXmlNodeModel-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.attributes"></a>
 
 ### `attributes`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.attributes</span> = &lt;unbound qt slot py_q_attributes of QSimpleXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.attributes</span> = \<unbound qt slot py_q_attributes of QSimpleXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.baseUri"></a>
 
 ### `baseUri`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.baseUri</span> = &lt;unbound qt slot py_q_baseUri of QSimpleXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.baseUri</span> = \<unbound qt slot py_q_baseUri of QSimpleXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.className" href="#-PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.className"><span class="function-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -5879,28 +5536,21 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.compareOrder"></a>
 
 ### `compareOrder`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.compareOrder</span> = &lt;unbound qt slot py_q_compareOrder of QSimpleXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.compareOrder</span> = \<unbound qt slot py_q_compareOrder of QSimpleXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.createIndex"></a>
 
 ### `createIndex`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.createIndex</span> = &lt;unbound qt slot createIndex of QSimpleXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.createIndex</span> = \<unbound qt slot createIndex of QSimpleXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.delete" href="#-PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.delete"><span class="function-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -5908,28 +5558,21 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.documentUri"></a>
 
 ### `documentUri`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.documentUri</span> = &lt;unbound qt slot py_q_documentUri of QSimpleXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.documentUri</span> = \<unbound qt slot py_q_documentUri of QSimpleXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.elementById"></a>
 
 ### `elementById`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.elementById</span> = &lt;unbound qt slot py_q_elementById of QSimpleXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.elementById</span> = \<unbound qt slot py_q_elementById of QSimpleXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.help" href="#-PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.help"><span class="function-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -5937,12 +5580,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.inherits" href="#-PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.inherits"><span class="function-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -5950,98 +5590,73 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.kind"></a>
 
 ### `kind`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.kind</span> = &lt;unbound qt slot py_q_kind of QSimpleXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.kind</span> = \<unbound qt slot py_q_kind of QSimpleXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.name"></a>
 
 ### `name`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.name</span> = &lt;unbound qt slot py_q_name of QSimpleXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.name</span> = \<unbound qt slot py_q_name of QSimpleXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.namePool"></a>
 
 ### `namePool`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.namePool</span> = &lt;unbound qt slot namePool of QSimpleXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.namePool</span> = \<unbound qt slot namePool of QSimpleXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.namespaceBindings"></a>
 
 ### `namespaceBindings`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.namespaceBindings</span> = &lt;unbound qt slot py_q_namespaceBindings of QSimpleXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.namespaceBindings</span> = \<unbound qt slot py_q_namespaceBindings of QSimpleXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.nextFromSimpleAxis"></a>
 
 ### `nextFromSimpleAxis`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.nextFromSimpleAxis</span> = &lt;unbound qt slot py_q_nextFromSimpleAxis of QSimpleXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.nextFromSimpleAxis</span> = \<unbound qt slot py_q_nextFromSimpleAxis of QSimpleXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.nodesByIdref"></a>
 
 ### `nodesByIdref`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.nodesByIdref</span> = &lt;unbound qt slot py_q_nodesByIdref of QSimpleXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.nodesByIdref</span> = \<unbound qt slot py_q_nodesByIdref of QSimpleXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.root"></a>
 
 ### `root`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.root</span> = &lt;unbound qt slot py_q_root of QSimpleXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.root</span> = \<unbound qt slot py_q_root of QSimpleXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.sourceLocation"></a>
 
 ### `sourceLocation`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.sourceLocation</span> = &lt;unbound qt slot sourceLocation of QSimpleXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.sourceLocation</span> = \<unbound qt slot sourceLocation of QSimpleXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.stringValue"></a>
 
 ### `stringValue`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.stringValue</span> = &lt;unbound qt slot py_q_stringValue of QSimpleXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.stringValue</span> = \<unbound qt slot py_q_stringValue of QSimpleXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.typedValue"></a>
 
 ### `typedValue`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.typedValue</span> = &lt;unbound qt slot py_q_typedValue of QSimpleXmlNodeModel type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSimpleXmlNodeModel.typedValue</span> = \<unbound qt slot py_q_typedValue of QSimpleXmlNodeModel type>
 
 <a name="PythonQt.QtXmlPatterns.QSourceLocation"></a>
 
 ## `QSourceLocation`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtXmlPatterns.QSourceLocation</span> = <a name="PythonQt.QtXmlPatterns.QSourceLocation" href="#PythonQt.QtXmlPatterns.QSourceLocation">class QSourceLocation</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QSourceLocation">QSourceLocation</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QSourceLocation-__eq__" href="#QSourceLocation-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -6064,7 +5679,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -6079,7 +5694,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">Return the classname of the object</pre>
 
@@ -6135,7 +5750,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QSourceLocation-__delattr__" href="#QSourceLocation-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QSourceLocation-__delattr__" href="#QSourceLocation-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtXmlPatterns.QSourceLocation-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -6186,18 +5801,16 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtXmlPatterns.QSourceLocation-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtXmlPatterns.QSourceLocation.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QSourceLocation.className" href="#-PythonQt.QtXmlPatterns.QSourceLocation.className"><span class="function-name">PythonQt.QtXmlPatterns.QSourceLocation.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -6205,20 +5818,15 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QSourceLocation.column"></a>
 
 ### `column`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSourceLocation.column</span> = &lt;unbound qt slot column of QSourceLocation type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSourceLocation.column</span> = \<unbound qt slot column of QSourceLocation type>
 
 <a name="PythonQt.QtXmlPatterns.QSourceLocation.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QSourceLocation.delete" href="#-PythonQt.QtXmlPatterns.QSourceLocation.delete"><span class="function-name">PythonQt.QtXmlPatterns.QSourceLocation.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -6226,12 +5834,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QSourceLocation.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QSourceLocation.help" href="#-PythonQt.QtXmlPatterns.QSourceLocation.help"><span class="function-name">PythonQt.QtXmlPatterns.QSourceLocation.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -6239,12 +5844,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QSourceLocation.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QSourceLocation.inherits" href="#-PythonQt.QtXmlPatterns.QSourceLocation.inherits"><span class="function-name">PythonQt.QtXmlPatterns.QSourceLocation.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -6252,66 +5854,49 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QSourceLocation.isNull"></a>
 
 ### `isNull`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSourceLocation.isNull</span> = &lt;unbound qt slot isNull of QSourceLocation type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSourceLocation.isNull</span> = \<unbound qt slot isNull of QSourceLocation type>
 
 <a name="PythonQt.QtXmlPatterns.QSourceLocation.line"></a>
 
 ### `line`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSourceLocation.line</span> = &lt;unbound qt slot line of QSourceLocation type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSourceLocation.line</span> = \<unbound qt slot line of QSourceLocation type>
 
 <a name="PythonQt.QtXmlPatterns.QSourceLocation.setColumn"></a>
 
 ### `setColumn`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSourceLocation.setColumn</span> = &lt;unbound qt slot setColumn of QSourceLocation type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSourceLocation.setColumn</span> = \<unbound qt slot setColumn of QSourceLocation type>
 
 <a name="PythonQt.QtXmlPatterns.QSourceLocation.setLine"></a>
 
 ### `setLine`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSourceLocation.setLine</span> = &lt;unbound qt slot setLine of QSourceLocation type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSourceLocation.setLine</span> = \<unbound qt slot setLine of QSourceLocation type>
 
 <a name="PythonQt.QtXmlPatterns.QSourceLocation.setUri"></a>
 
 ### `setUri`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSourceLocation.setUri</span> = &lt;unbound qt slot setUri of QSourceLocation type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSourceLocation.setUri</span> = \<unbound qt slot setUri of QSourceLocation type>
 
 <a name="PythonQt.QtXmlPatterns.QSourceLocation.uri"></a>
 
 ### `uri`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QSourceLocation.uri</span> = &lt;unbound qt slot uri of QSourceLocation type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QSourceLocation.uri</span> = \<unbound qt slot uri of QSourceLocation type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter"></a>
 
 ## `QXmlFormatter`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtXmlPatterns.QXmlFormatter</span> = <a name="PythonQt.QtXmlPatterns.QXmlFormatter" href="#PythonQt.QtXmlPatterns.QXmlFormatter">class QXmlFormatter</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QXmlFormatter">QXmlFormatter</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QXmlFormatter-__init__" href="#QXmlFormatter-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -6319,7 +5904,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -6334,7 +5919,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">atomicValue</span> = &lt;unbound qt slot py_q_atomicValue of QXmlFormatter type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">atomicValue</span> = &lt;unbound qt slot py_q_atomicValue of QXmlFormatter type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#PythonQt.QtXmlPatterns.QXmlFormatter-atomicValue">atomicValue</a>(a, b)</pre>
 
@@ -6445,7 +6030,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlFormatter-__delattr__" href="#QXmlFormatter-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlFormatter-__delattr__" href="#QXmlFormatter-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtXmlPatterns.QXmlFormatter-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -6511,42 +6096,34 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtXmlPatterns.QXmlFormatter-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.atomicValue"></a>
 
 ### `atomicValue`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.atomicValue</span> = &lt;unbound qt slot py_q_atomicValue of QXmlFormatter type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.atomicValue</span> = \<unbound qt slot py_q_atomicValue of QXmlFormatter type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.attribute"></a>
 
 ### `attribute`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.attribute</span> = &lt;unbound qt slot py_q_attribute of QXmlFormatter type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.attribute</span> = \<unbound qt slot py_q_attribute of QXmlFormatter type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.characters"></a>
 
 ### `characters`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.characters</span> = &lt;unbound qt slot py_q_characters of QXmlFormatter type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.characters</span> = \<unbound qt slot py_q_characters of QXmlFormatter type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlFormatter.className" href="#-PythonQt.QtXmlPatterns.QXmlFormatter.className"><span class="function-name">PythonQt.QtXmlPatterns.QXmlFormatter.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -6554,28 +6131,21 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.codec"></a>
 
 ### `codec`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.codec</span> = &lt;unbound qt slot codec of QXmlFormatter type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.codec</span> = \<unbound qt slot codec of QXmlFormatter type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.comment"></a>
 
 ### `comment`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.comment</span> = &lt;unbound qt slot py_q_comment of QXmlFormatter type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.comment</span> = \<unbound qt slot py_q_comment of QXmlFormatter type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlFormatter.delete" href="#-PythonQt.QtXmlPatterns.QXmlFormatter.delete"><span class="function-name">PythonQt.QtXmlPatterns.QXmlFormatter.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -6583,36 +6153,27 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.endDocument"></a>
 
 ### `endDocument`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.endDocument</span> = &lt;unbound qt slot py_q_endDocument of QXmlFormatter type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.endDocument</span> = \<unbound qt slot py_q_endDocument of QXmlFormatter type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.endElement"></a>
 
 ### `endElement`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.endElement</span> = &lt;unbound qt slot py_q_endElement of QXmlFormatter type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.endElement</span> = \<unbound qt slot py_q_endElement of QXmlFormatter type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.endOfSequence"></a>
 
 ### `endOfSequence`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.endOfSequence</span> = &lt;unbound qt slot py_q_endOfSequence of QXmlFormatter type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.endOfSequence</span> = \<unbound qt slot py_q_endOfSequence of QXmlFormatter type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlFormatter.help" href="#-PythonQt.QtXmlPatterns.QXmlFormatter.help"><span class="function-name">PythonQt.QtXmlPatterns.QXmlFormatter.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -6620,20 +6181,15 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.indentationDepth"></a>
 
 ### `indentationDepth`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.indentationDepth</span> = &lt;unbound qt slot indentationDepth of QXmlFormatter type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.indentationDepth</span> = \<unbound qt slot indentationDepth of QXmlFormatter type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlFormatter.inherits" href="#-PythonQt.QtXmlPatterns.QXmlFormatter.inherits"><span class="function-name">PythonQt.QtXmlPatterns.QXmlFormatter.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -6641,90 +6197,67 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.namespaceBinding"></a>
 
 ### `namespaceBinding`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.namespaceBinding</span> = &lt;unbound qt slot py_q_namespaceBinding of QXmlFormatter type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.namespaceBinding</span> = \<unbound qt slot py_q_namespaceBinding of QXmlFormatter type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.outputDevice"></a>
 
 ### `outputDevice`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.outputDevice</span> = &lt;unbound qt slot outputDevice of QXmlFormatter type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.outputDevice</span> = \<unbound qt slot outputDevice of QXmlFormatter type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.processingInstruction"></a>
 
 ### `processingInstruction`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.processingInstruction</span> = &lt;unbound qt slot py_q_processingInstruction of QXmlFormatter type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.processingInstruction</span> = \<unbound qt slot py_q_processingInstruction of QXmlFormatter type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.setCodec"></a>
 
 ### `setCodec`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.setCodec</span> = &lt;unbound qt slot setCodec of QXmlFormatter type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.setCodec</span> = \<unbound qt slot setCodec of QXmlFormatter type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.setIndentationDepth"></a>
 
 ### `setIndentationDepth`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.setIndentationDepth</span> = &lt;unbound qt slot setIndentationDepth of QXmlFormatter type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.setIndentationDepth</span> = \<unbound qt slot setIndentationDepth of QXmlFormatter type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.startDocument"></a>
 
 ### `startDocument`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.startDocument</span> = &lt;unbound qt slot py_q_startDocument of QXmlFormatter type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.startDocument</span> = \<unbound qt slot py_q_startDocument of QXmlFormatter type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.startElement"></a>
 
 ### `startElement`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.startElement</span> = &lt;unbound qt slot py_q_startElement of QXmlFormatter type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.startElement</span> = \<unbound qt slot py_q_startElement of QXmlFormatter type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.startOfSequence"></a>
 
 ### `startOfSequence`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.startOfSequence</span> = &lt;unbound qt slot py_q_startOfSequence of QXmlFormatter type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.startOfSequence</span> = \<unbound qt slot py_q_startOfSequence of QXmlFormatter type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlFormatter.whitespaceOnly"></a>
 
 ### `whitespaceOnly`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.whitespaceOnly</span> = &lt;unbound qt slot py_q_whitespaceOnly of QXmlFormatter type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlFormatter.whitespaceOnly</span> = \<unbound qt slot py_q_whitespaceOnly of QXmlFormatter type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlItem"></a>
 
 ## `QXmlItem`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtXmlPatterns.QXmlItem</span> = <a name="PythonQt.QtXmlPatterns.QXmlItem" href="#PythonQt.QtXmlPatterns.QXmlItem">class QXmlItem</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QXmlItem">QXmlItem</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QXmlItem-__init__" href="#QXmlItem-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -6737,7 +6270,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -6752,7 +6285,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">Return the classname of the object</pre>
 
@@ -6798,7 +6331,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlItem-__delattr__" href="#QXmlItem-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlItem-__delattr__" href="#QXmlItem-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtXmlPatterns.QXmlItem-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -6859,18 +6392,16 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtXmlPatterns.QXmlItem-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtXmlPatterns.QXmlItem.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlItem.className" href="#-PythonQt.QtXmlPatterns.QXmlItem.className"><span class="function-name">PythonQt.QtXmlPatterns.QXmlItem.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -6878,12 +6409,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlItem.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlItem.delete" href="#-PythonQt.QtXmlPatterns.QXmlItem.delete"><span class="function-name">PythonQt.QtXmlPatterns.QXmlItem.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -6891,12 +6419,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlItem.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlItem.help" href="#-PythonQt.QtXmlPatterns.QXmlItem.help"><span class="function-name">PythonQt.QtXmlPatterns.QXmlItem.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -6904,12 +6429,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlItem.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlItem.inherits" href="#-PythonQt.QtXmlPatterns.QXmlItem.inherits"><span class="function-name">PythonQt.QtXmlPatterns.QXmlItem.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -6917,58 +6439,43 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlItem.isAtomicValue"></a>
 
 ### `isAtomicValue`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlItem.isAtomicValue</span> = &lt;unbound qt slot isAtomicValue of QXmlItem type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlItem.isAtomicValue</span> = \<unbound qt slot isAtomicValue of QXmlItem type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlItem.isNode"></a>
 
 ### `isNode`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlItem.isNode</span> = &lt;unbound qt slot isNode of QXmlItem type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlItem.isNode</span> = \<unbound qt slot isNode of QXmlItem type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlItem.isNull"></a>
 
 ### `isNull`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlItem.isNull</span> = &lt;unbound qt slot isNull of QXmlItem type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlItem.isNull</span> = \<unbound qt slot isNull of QXmlItem type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlItem.toAtomicValue"></a>
 
 ### `toAtomicValue`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlItem.toAtomicValue</span> = &lt;unbound qt slot toAtomicValue of QXmlItem type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlItem.toAtomicValue</span> = \<unbound qt slot toAtomicValue of QXmlItem type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlItem.toNodeModelIndex"></a>
 
 ### `toNodeModelIndex`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlItem.toNodeModelIndex</span> = &lt;unbound qt slot toNodeModelIndex of QXmlItem type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlItem.toNodeModelIndex</span> = \<unbound qt slot toNodeModelIndex of QXmlItem type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlName"></a>
 
 ## `QXmlName`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtXmlPatterns.QXmlName</span> = <a name="PythonQt.QtXmlPatterns.QXmlName" href="#PythonQt.QtXmlPatterns.QXmlName">class QXmlName</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QXmlName">QXmlName</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QXmlName-__eq__" href="#QXmlName-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -6991,7 +6498,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -7006,7 +6513,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">Return the classname of the object</pre>
 
@@ -7062,7 +6569,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlName-__delattr__" href="#QXmlName-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlName-__delattr__" href="#QXmlName-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtXmlPatterns.QXmlName-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -7113,18 +6620,16 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtXmlPatterns.QXmlName-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtXmlPatterns.QXmlName.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlName.className" href="#-PythonQt.QtXmlPatterns.QXmlName.className"><span class="function-name">PythonQt.QtXmlPatterns.QXmlName.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -7132,12 +6637,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlName.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlName.delete" href="#-PythonQt.QtXmlPatterns.QXmlName.delete"><span class="function-name">PythonQt.QtXmlPatterns.QXmlName.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -7145,20 +6647,15 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlName.fromClarkName"></a>
 
 ### `fromClarkName`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlName.fromClarkName</span> = &lt;unbound qt slot static_QXmlName_fromClarkName of QXmlName type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlName.fromClarkName</span> = \<unbound qt slot static_QXmlName_fromClarkName of QXmlName type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlName.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlName.help" href="#-PythonQt.QtXmlPatterns.QXmlName.help"><span class="function-name">PythonQt.QtXmlPatterns.QXmlName.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -7166,12 +6663,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlName.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlName.inherits" href="#-PythonQt.QtXmlPatterns.QXmlName.inherits"><span class="function-name">PythonQt.QtXmlPatterns.QXmlName.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -7179,66 +6673,49 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlName.isNCName"></a>
 
 ### `isNCName`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlName.isNCName</span> = &lt;unbound qt slot static_QXmlName_isNCName of QXmlName type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlName.isNCName</span> = \<unbound qt slot static_QXmlName_isNCName of QXmlName type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlName.isNull"></a>
 
 ### `isNull`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlName.isNull</span> = &lt;unbound qt slot isNull of QXmlName type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlName.isNull</span> = \<unbound qt slot isNull of QXmlName type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlName.localName"></a>
 
 ### `localName`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlName.localName</span> = &lt;unbound qt slot localName of QXmlName type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlName.localName</span> = \<unbound qt slot localName of QXmlName type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlName.namespaceUri"></a>
 
 ### `namespaceUri`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlName.namespaceUri</span> = &lt;unbound qt slot namespaceUri of QXmlName type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlName.namespaceUri</span> = \<unbound qt slot namespaceUri of QXmlName type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlName.prefix"></a>
 
 ### `prefix`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlName.prefix</span> = &lt;unbound qt slot prefix of QXmlName type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlName.prefix</span> = \<unbound qt slot prefix of QXmlName type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlName.toClarkName"></a>
 
 ### `toClarkName`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlName.toClarkName</span> = &lt;unbound qt slot toClarkName of QXmlName type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlName.toClarkName</span> = \<unbound qt slot toClarkName of QXmlName type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlNamePool"></a>
 
 ## `QXmlNamePool`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtXmlPatterns.QXmlNamePool</span> = <a name="PythonQt.QtXmlPatterns.QXmlNamePool" href="#PythonQt.QtXmlPatterns.QXmlNamePool">class QXmlNamePool</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QXmlNamePool">QXmlNamePool</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QXmlNamePool-__init__" href="#QXmlNamePool-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -7246,7 +6723,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -7261,7 +6738,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">Return the classname of the object</pre>
 
@@ -7282,7 +6759,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlNamePool-__delattr__" href="#QXmlNamePool-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlNamePool-__delattr__" href="#QXmlNamePool-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtXmlPatterns.QXmlNamePool-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -7348,18 +6825,16 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtXmlPatterns.QXmlNamePool-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtXmlPatterns.QXmlNamePool.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlNamePool.className" href="#-PythonQt.QtXmlPatterns.QXmlNamePool.className"><span class="function-name">PythonQt.QtXmlPatterns.QXmlNamePool.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -7367,12 +6842,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlNamePool.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlNamePool.delete" href="#-PythonQt.QtXmlPatterns.QXmlNamePool.delete"><span class="function-name">PythonQt.QtXmlPatterns.QXmlNamePool.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -7380,12 +6852,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlNamePool.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlNamePool.help" href="#-PythonQt.QtXmlPatterns.QXmlNamePool.help"><span class="function-name">PythonQt.QtXmlPatterns.QXmlNamePool.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -7393,12 +6862,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlNamePool.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlNamePool.inherits" href="#-PythonQt.QtXmlPatterns.QXmlNamePool.inherits"><span class="function-name">PythonQt.QtXmlPatterns.QXmlNamePool.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -7406,18 +6872,13 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlNodeModelIndex"></a>
 
 ## `QXmlNodeModelIndex`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtXmlPatterns.QXmlNodeModelIndex</span> = <a name="PythonQt.QtXmlPatterns.QXmlNodeModelIndex" href="#PythonQt.QtXmlPatterns.QXmlNodeModelIndex">class QXmlNodeModelIndex</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QXmlNodeModelIndex">QXmlNodeModelIndex</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QXmlNodeModelIndex-__eq__" href="#QXmlNodeModelIndex-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -7440,7 +6901,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -7455,7 +6916,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Attribute</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Attribute</span> = 1</dt></dl>
 <dl><dt><span class="other-name">Comment</span> = 2</dt></dl>
 <dl><dt><span class="other-name">Document</span> = 4</dt></dl>
 <dl><dt><span class="other-name">DocumentOrder</span> = &lt;class 'PythonQt.QtXmlPatterns.DocumentOrder'&gt;</dt></dl>
@@ -7508,7 +6969,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlNodeModelIndex-__delattr__" href="#QXmlNodeModelIndex-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlNodeModelIndex-__delattr__" href="#QXmlNodeModelIndex-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtXmlPatterns.QXmlNodeModelIndex-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -7559,26 +7020,22 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtXmlPatterns.QXmlNodeModelIndex-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtXmlPatterns.QXmlNodeModelIndex.additionalData"></a>
 
 ### `additionalData`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlNodeModelIndex.additionalData</span> = &lt;unbound qt slot additionalData of QXmlNodeModelIndex type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlNodeModelIndex.additionalData</span> = \<unbound qt slot additionalData of QXmlNodeModelIndex type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlNodeModelIndex.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlNodeModelIndex.className" href="#-PythonQt.QtXmlPatterns.QXmlNodeModelIndex.className"><span class="function-name">PythonQt.QtXmlPatterns.QXmlNodeModelIndex.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -7586,20 +7043,15 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlNodeModelIndex.data"></a>
 
 ### `data`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlNodeModelIndex.data</span> = &lt;unbound qt slot data of QXmlNodeModelIndex type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlNodeModelIndex.data</span> = \<unbound qt slot data of QXmlNodeModelIndex type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlNodeModelIndex.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlNodeModelIndex.delete" href="#-PythonQt.QtXmlPatterns.QXmlNodeModelIndex.delete"><span class="function-name">PythonQt.QtXmlPatterns.QXmlNodeModelIndex.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -7607,12 +7059,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlNodeModelIndex.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlNodeModelIndex.help" href="#-PythonQt.QtXmlPatterns.QXmlNodeModelIndex.help"><span class="function-name">PythonQt.QtXmlPatterns.QXmlNodeModelIndex.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -7620,12 +7069,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlNodeModelIndex.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlNodeModelIndex.inherits" href="#-PythonQt.QtXmlPatterns.QXmlNodeModelIndex.inherits"><span class="function-name">PythonQt.QtXmlPatterns.QXmlNodeModelIndex.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -7633,34 +7079,25 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlNodeModelIndex.isNull"></a>
 
 ### `isNull`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlNodeModelIndex.isNull</span> = &lt;unbound qt slot isNull of QXmlNodeModelIndex type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlNodeModelIndex.isNull</span> = \<unbound qt slot isNull of QXmlNodeModelIndex type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlNodeModelIndex.model"></a>
 
 ### `model`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlNodeModelIndex.model</span> = &lt;unbound qt slot model of QXmlNodeModelIndex type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlNodeModelIndex.model</span> = \<unbound qt slot model of QXmlNodeModelIndex type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlQuery"></a>
 
 ## `QXmlQuery`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtXmlPatterns.QXmlQuery</span> = <a name="PythonQt.QtXmlPatterns.QXmlQuery" href="#PythonQt.QtXmlPatterns.QXmlQuery">class QXmlQuery</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QXmlQuery">QXmlQuery</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QXmlQuery-__init__" href="#QXmlQuery-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -7668,7 +7105,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -7683,7 +7120,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">QueryLanguage</span> = &lt;class 'PythonQt.QtXmlPatterns.QueryLanguage'&gt;</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">QueryLanguage</span> = &lt;class 'PythonQt.QtXmlPatterns.QueryLanguage'&gt;</dt></dl>
 <dl><dt><span class="other-name">XPath20</span> = 4096</dt></dl>
 <dl><dt><span class="other-name">XQuery10</span> = 1</dt></dl>
 <dl><dt><span class="other-name">XSLT20</span> = 2</dt></dl>
@@ -7790,7 +7227,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlQuery-__delattr__" href="#QXmlQuery-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlQuery-__delattr__" href="#QXmlQuery-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtXmlPatterns.QXmlQuery-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -7856,26 +7293,22 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtXmlPatterns.QXmlQuery-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtXmlPatterns.QXmlQuery.bindVariable"></a>
 
 ### `bindVariable`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.bindVariable</span> = &lt;unbound qt slot bindVariable of QXmlQuery type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.bindVariable</span> = \<unbound qt slot bindVariable of QXmlQuery type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlQuery.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlQuery.className" href="#-PythonQt.QtXmlPatterns.QXmlQuery.className"><span class="function-name">PythonQt.QtXmlPatterns.QXmlQuery.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -7883,12 +7316,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlQuery.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlQuery.delete" href="#-PythonQt.QtXmlPatterns.QXmlQuery.delete"><span class="function-name">PythonQt.QtXmlPatterns.QXmlQuery.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -7896,20 +7326,15 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlQuery.evaluateTo"></a>
 
 ### `evaluateTo`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.evaluateTo</span> = &lt;unbound qt slot evaluateTo of QXmlQuery type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.evaluateTo</span> = \<unbound qt slot evaluateTo of QXmlQuery type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlQuery.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlQuery.help" href="#-PythonQt.QtXmlPatterns.QXmlQuery.help"><span class="function-name">PythonQt.QtXmlPatterns.QXmlQuery.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -7917,12 +7342,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlQuery.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlQuery.inherits" href="#-PythonQt.QtXmlPatterns.QXmlQuery.inherits"><span class="function-name">PythonQt.QtXmlPatterns.QXmlQuery.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -7930,130 +7352,97 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlQuery.initialTemplateName"></a>
 
 ### `initialTemplateName`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.initialTemplateName</span> = &lt;unbound qt slot initialTemplateName of QXmlQuery type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.initialTemplateName</span> = \<unbound qt slot initialTemplateName of QXmlQuery type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlQuery.isValid"></a>
 
 ### `isValid`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.isValid</span> = &lt;unbound qt slot isValid of QXmlQuery type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.isValid</span> = \<unbound qt slot isValid of QXmlQuery type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlQuery.messageHandler"></a>
 
 ### `messageHandler`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.messageHandler</span> = &lt;unbound qt slot messageHandler of QXmlQuery type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.messageHandler</span> = \<unbound qt slot messageHandler of QXmlQuery type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlQuery.namePool"></a>
 
 ### `namePool`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.namePool</span> = &lt;unbound qt slot namePool of QXmlQuery type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.namePool</span> = \<unbound qt slot namePool of QXmlQuery type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlQuery.networkAccessManager"></a>
 
 ### `networkAccessManager`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.networkAccessManager</span> = &lt;unbound qt slot networkAccessManager of QXmlQuery type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.networkAccessManager</span> = \<unbound qt slot networkAccessManager of QXmlQuery type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlQuery.operator_assign"></a>
 
 ### `operator_assign`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.operator_assign</span> = &lt;unbound qt slot operator_assign of QXmlQuery type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.operator_assign</span> = \<unbound qt slot operator_assign of QXmlQuery type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlQuery.queryLanguage"></a>
 
 ### `queryLanguage`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.queryLanguage</span> = &lt;unbound qt slot queryLanguage of QXmlQuery type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.queryLanguage</span> = \<unbound qt slot queryLanguage of QXmlQuery type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlQuery.setFocus"></a>
 
 ### `setFocus`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.setFocus</span> = &lt;unbound qt slot setFocus of QXmlQuery type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.setFocus</span> = \<unbound qt slot setFocus of QXmlQuery type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlQuery.setInitialTemplateName"></a>
 
 ### `setInitialTemplateName`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.setInitialTemplateName</span> = &lt;unbound qt slot setInitialTemplateName of QXmlQuery type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.setInitialTemplateName</span> = \<unbound qt slot setInitialTemplateName of QXmlQuery type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlQuery.setMessageHandler"></a>
 
 ### `setMessageHandler`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.setMessageHandler</span> = &lt;unbound qt slot setMessageHandler of QXmlQuery type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.setMessageHandler</span> = \<unbound qt slot setMessageHandler of QXmlQuery type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlQuery.setNetworkAccessManager"></a>
 
 ### `setNetworkAccessManager`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.setNetworkAccessManager</span> = &lt;unbound qt slot setNetworkAccessManager of QXmlQuery type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.setNetworkAccessManager</span> = \<unbound qt slot setNetworkAccessManager of QXmlQuery type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlQuery.setQuery"></a>
 
 ### `setQuery`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.setQuery</span> = &lt;unbound qt slot setQuery of QXmlQuery type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.setQuery</span> = \<unbound qt slot setQuery of QXmlQuery type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlQuery.setUriResolver"></a>
 
 ### `setUriResolver`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.setUriResolver</span> = &lt;unbound qt slot setUriResolver of QXmlQuery type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.setUriResolver</span> = \<unbound qt slot setUriResolver of QXmlQuery type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlQuery.uriResolver"></a>
 
 ### `uriResolver`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.uriResolver</span> = &lt;unbound qt slot uriResolver of QXmlQuery type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlQuery.uriResolver</span> = \<unbound qt slot uriResolver of QXmlQuery type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlResultItems"></a>
 
 ## `QXmlResultItems`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtXmlPatterns.QXmlResultItems</span> = <a name="PythonQt.QtXmlPatterns.QXmlResultItems" href="#PythonQt.QtXmlPatterns.QXmlResultItems">class QXmlResultItems</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QXmlResultItems">QXmlResultItems</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QXmlResultItems-__init__" href="#QXmlResultItems-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -8061,7 +7450,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -8076,7 +7465,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">Return the classname of the object</pre>
 
@@ -8112,7 +7501,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlResultItems-__delattr__" href="#QXmlResultItems-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlResultItems-__delattr__" href="#QXmlResultItems-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtXmlPatterns.QXmlResultItems-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -8178,18 +7567,16 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtXmlPatterns.QXmlResultItems-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtXmlPatterns.QXmlResultItems.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlResultItems.className" href="#-PythonQt.QtXmlPatterns.QXmlResultItems.className"><span class="function-name">PythonQt.QtXmlPatterns.QXmlResultItems.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -8197,20 +7584,15 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlResultItems.current"></a>
 
 ### `current`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlResultItems.current</span> = &lt;unbound qt slot current of QXmlResultItems type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlResultItems.current</span> = \<unbound qt slot current of QXmlResultItems type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlResultItems.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlResultItems.delete" href="#-PythonQt.QtXmlPatterns.QXmlResultItems.delete"><span class="function-name">PythonQt.QtXmlPatterns.QXmlResultItems.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -8218,20 +7600,15 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlResultItems.hasError"></a>
 
 ### `hasError`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlResultItems.hasError</span> = &lt;unbound qt slot hasError of QXmlResultItems type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlResultItems.hasError</span> = \<unbound qt slot hasError of QXmlResultItems type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlResultItems.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlResultItems.help" href="#-PythonQt.QtXmlPatterns.QXmlResultItems.help"><span class="function-name">PythonQt.QtXmlPatterns.QXmlResultItems.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -8239,12 +7616,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlResultItems.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlResultItems.inherits" href="#-PythonQt.QtXmlPatterns.QXmlResultItems.inherits"><span class="function-name">PythonQt.QtXmlPatterns.QXmlResultItems.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -8252,26 +7626,19 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlResultItems.next"></a>
 
 ### `next`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlResultItems.next</span> = &lt;unbound qt slot next of QXmlResultItems type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlResultItems.next</span> = \<unbound qt slot next of QXmlResultItems type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSchema"></a>
 
 ## `QXmlSchema`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtXmlPatterns.QXmlSchema</span> = <a name="PythonQt.QtXmlPatterns.QXmlSchema" href="#PythonQt.QtXmlPatterns.QXmlSchema">class QXmlSchema</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QXmlSchema">QXmlSchema</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QXmlSchema-__init__" href="#QXmlSchema-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -8279,7 +7646,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -8294,7 +7661,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">Return the classname of the object</pre>
 
@@ -8370,7 +7737,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlSchema-__delattr__" href="#QXmlSchema-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlSchema-__delattr__" href="#QXmlSchema-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtXmlPatterns.QXmlSchema-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -8436,18 +7803,16 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtXmlPatterns.QXmlSchema-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtXmlPatterns.QXmlSchema.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlSchema.className" href="#-PythonQt.QtXmlPatterns.QXmlSchema.className"><span class="function-name">PythonQt.QtXmlPatterns.QXmlSchema.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -8455,12 +7820,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlSchema.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlSchema.delete" href="#-PythonQt.QtXmlPatterns.QXmlSchema.delete"><span class="function-name">PythonQt.QtXmlPatterns.QXmlSchema.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -8468,20 +7830,15 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlSchema.documentUri"></a>
 
 ### `documentUri`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.documentUri</span> = &lt;unbound qt slot documentUri of QXmlSchema type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.documentUri</span> = \<unbound qt slot documentUri of QXmlSchema type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSchema.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlSchema.help" href="#-PythonQt.QtXmlPatterns.QXmlSchema.help"><span class="function-name">PythonQt.QtXmlPatterns.QXmlSchema.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -8489,12 +7846,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlSchema.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlSchema.inherits" href="#-PythonQt.QtXmlPatterns.QXmlSchema.inherits"><span class="function-name">PythonQt.QtXmlPatterns.QXmlSchema.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -8502,98 +7856,73 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlSchema.isValid"></a>
 
 ### `isValid`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.isValid</span> = &lt;unbound qt slot isValid of QXmlSchema type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.isValid</span> = \<unbound qt slot isValid of QXmlSchema type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSchema.load"></a>
 
 ### `load`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.load</span> = &lt;unbound qt slot load of QXmlSchema type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.load</span> = \<unbound qt slot load of QXmlSchema type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSchema.messageHandler"></a>
 
 ### `messageHandler`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.messageHandler</span> = &lt;unbound qt slot messageHandler of QXmlSchema type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.messageHandler</span> = \<unbound qt slot messageHandler of QXmlSchema type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSchema.namePool"></a>
 
 ### `namePool`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.namePool</span> = &lt;unbound qt slot namePool of QXmlSchema type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.namePool</span> = \<unbound qt slot namePool of QXmlSchema type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSchema.networkAccessManager"></a>
 
 ### `networkAccessManager`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.networkAccessManager</span> = &lt;unbound qt slot networkAccessManager of QXmlSchema type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.networkAccessManager</span> = \<unbound qt slot networkAccessManager of QXmlSchema type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSchema.operator_assign"></a>
 
 ### `operator_assign`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.operator_assign</span> = &lt;unbound qt slot operator_assign of QXmlSchema type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.operator_assign</span> = \<unbound qt slot operator_assign of QXmlSchema type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSchema.setMessageHandler"></a>
 
 ### `setMessageHandler`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.setMessageHandler</span> = &lt;unbound qt slot setMessageHandler of QXmlSchema type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.setMessageHandler</span> = \<unbound qt slot setMessageHandler of QXmlSchema type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSchema.setNetworkAccessManager"></a>
 
 ### `setNetworkAccessManager`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.setNetworkAccessManager</span> = &lt;unbound qt slot setNetworkAccessManager of QXmlSchema type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.setNetworkAccessManager</span> = \<unbound qt slot setNetworkAccessManager of QXmlSchema type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSchema.setUriResolver"></a>
 
 ### `setUriResolver`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.setUriResolver</span> = &lt;unbound qt slot setUriResolver of QXmlSchema type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.setUriResolver</span> = \<unbound qt slot setUriResolver of QXmlSchema type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSchema.uriResolver"></a>
 
 ### `uriResolver`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.uriResolver</span> = &lt;unbound qt slot uriResolver of QXmlSchema type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchema.uriResolver</span> = \<unbound qt slot uriResolver of QXmlSchema type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSchemaValidator"></a>
 
 ## `QXmlSchemaValidator`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator</span> = <a name="PythonQt.QtXmlPatterns.QXmlSchemaValidator" href="#PythonQt.QtXmlPatterns.QXmlSchemaValidator">class QXmlSchemaValidator</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QXmlSchemaValidator">QXmlSchemaValidator</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QXmlSchemaValidator-__init__" href="#QXmlSchemaValidator-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -8601,7 +7930,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -8616,7 +7945,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">Return the classname of the object</pre>
 
@@ -8682,7 +8011,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlSchemaValidator-__delattr__" href="#QXmlSchemaValidator-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlSchemaValidator-__delattr__" href="#QXmlSchemaValidator-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtXmlPatterns.QXmlSchemaValidator-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -8748,18 +8077,16 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtXmlPatterns.QXmlSchemaValidator-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtXmlPatterns.QXmlSchemaValidator.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlSchemaValidator.className" href="#-PythonQt.QtXmlPatterns.QXmlSchemaValidator.className"><span class="function-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -8767,12 +8094,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlSchemaValidator.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlSchemaValidator.delete" href="#-PythonQt.QtXmlPatterns.QXmlSchemaValidator.delete"><span class="function-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -8780,12 +8104,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlSchemaValidator.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlSchemaValidator.help" href="#-PythonQt.QtXmlPatterns.QXmlSchemaValidator.help"><span class="function-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -8793,12 +8114,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlSchemaValidator.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlSchemaValidator.inherits" href="#-PythonQt.QtXmlPatterns.QXmlSchemaValidator.inherits"><span class="function-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -8806,90 +8124,67 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlSchemaValidator.messageHandler"></a>
 
 ### `messageHandler`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.messageHandler</span> = &lt;unbound qt slot messageHandler of QXmlSchemaValidator type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.messageHandler</span> = \<unbound qt slot messageHandler of QXmlSchemaValidator type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSchemaValidator.namePool"></a>
 
 ### `namePool`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.namePool</span> = &lt;unbound qt slot namePool of QXmlSchemaValidator type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.namePool</span> = \<unbound qt slot namePool of QXmlSchemaValidator type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSchemaValidator.networkAccessManager"></a>
 
 ### `networkAccessManager`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.networkAccessManager</span> = &lt;unbound qt slot networkAccessManager of QXmlSchemaValidator type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.networkAccessManager</span> = \<unbound qt slot networkAccessManager of QXmlSchemaValidator type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSchemaValidator.setMessageHandler"></a>
 
 ### `setMessageHandler`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.setMessageHandler</span> = &lt;unbound qt slot setMessageHandler of QXmlSchemaValidator type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.setMessageHandler</span> = \<unbound qt slot setMessageHandler of QXmlSchemaValidator type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSchemaValidator.setNetworkAccessManager"></a>
 
 ### `setNetworkAccessManager`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.setNetworkAccessManager</span> = &lt;unbound qt slot setNetworkAccessManager of QXmlSchemaValidator type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.setNetworkAccessManager</span> = \<unbound qt slot setNetworkAccessManager of QXmlSchemaValidator type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSchemaValidator.setSchema"></a>
 
 ### `setSchema`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.setSchema</span> = &lt;unbound qt slot setSchema of QXmlSchemaValidator type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.setSchema</span> = \<unbound qt slot setSchema of QXmlSchemaValidator type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSchemaValidator.setUriResolver"></a>
 
 ### `setUriResolver`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.setUriResolver</span> = &lt;unbound qt slot setUriResolver of QXmlSchemaValidator type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.setUriResolver</span> = \<unbound qt slot setUriResolver of QXmlSchemaValidator type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSchemaValidator.uriResolver"></a>
 
 ### `uriResolver`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.uriResolver</span> = &lt;unbound qt slot uriResolver of QXmlSchemaValidator type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.uriResolver</span> = \<unbound qt slot uriResolver of QXmlSchemaValidator type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSchemaValidator.validate"></a>
 
 ### `validate`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.validate</span> = &lt;unbound qt slot validate of QXmlSchemaValidator type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSchemaValidator.validate</span> = \<unbound qt slot validate of QXmlSchemaValidator type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer"></a>
 
 ## `QXmlSerializer`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtXmlPatterns.QXmlSerializer</span> = <a name="PythonQt.QtXmlPatterns.QXmlSerializer" href="#PythonQt.QtXmlPatterns.QXmlSerializer">class QXmlSerializer</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtXmlPatterns.html#QXmlSerializer">QXmlSerializer</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QXmlSerializer-__init__" href="#QXmlSerializer-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -8897,7 +8192,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -8912,7 +8207,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">atomicValue</span> = &lt;unbound qt slot py_q_atomicValue of QXmlSerializer type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">atomicValue</span> = &lt;unbound qt slot py_q_atomicValue of QXmlSerializer type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#PythonQt.QtXmlPatterns.QXmlSerializer-atomicValue">atomicValue</a>(a, b)</pre>
 
@@ -9013,7 +8308,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlSerializer-__delattr__" href="#QXmlSerializer-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QXmlSerializer-__delattr__" href="#QXmlSerializer-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtXmlPatterns.QXmlSerializer-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -9079,42 +8374,34 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtXmlPatterns.QXmlSerializer-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer.atomicValue"></a>
 
 ### `atomicValue`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.atomicValue</span> = &lt;unbound qt slot py_q_atomicValue of QXmlSerializer type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.atomicValue</span> = \<unbound qt slot py_q_atomicValue of QXmlSerializer type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer.attribute"></a>
 
 ### `attribute`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.attribute</span> = &lt;unbound qt slot py_q_attribute of QXmlSerializer type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.attribute</span> = \<unbound qt slot py_q_attribute of QXmlSerializer type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer.characters"></a>
 
 ### `characters`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.characters</span> = &lt;unbound qt slot py_q_characters of QXmlSerializer type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.characters</span> = \<unbound qt slot py_q_characters of QXmlSerializer type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlSerializer.className" href="#-PythonQt.QtXmlPatterns.QXmlSerializer.className"><span class="function-name">PythonQt.QtXmlPatterns.QXmlSerializer.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -9122,28 +8409,21 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer.codec"></a>
 
 ### `codec`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.codec</span> = &lt;unbound qt slot codec of QXmlSerializer type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.codec</span> = \<unbound qt slot codec of QXmlSerializer type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer.comment"></a>
 
 ### `comment`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.comment</span> = &lt;unbound qt slot py_q_comment of QXmlSerializer type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.comment</span> = \<unbound qt slot py_q_comment of QXmlSerializer type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlSerializer.delete" href="#-PythonQt.QtXmlPatterns.QXmlSerializer.delete"><span class="function-name">PythonQt.QtXmlPatterns.QXmlSerializer.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -9151,36 +8431,27 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer.endDocument"></a>
 
 ### `endDocument`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.endDocument</span> = &lt;unbound qt slot py_q_endDocument of QXmlSerializer type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.endDocument</span> = \<unbound qt slot py_q_endDocument of QXmlSerializer type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer.endElement"></a>
 
 ### `endElement`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.endElement</span> = &lt;unbound qt slot py_q_endElement of QXmlSerializer type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.endElement</span> = \<unbound qt slot py_q_endElement of QXmlSerializer type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer.endOfSequence"></a>
 
 ### `endOfSequence`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.endOfSequence</span> = &lt;unbound qt slot py_q_endOfSequence of QXmlSerializer type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.endOfSequence</span> = \<unbound qt slot py_q_endOfSequence of QXmlSerializer type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlSerializer.help" href="#-PythonQt.QtXmlPatterns.QXmlSerializer.help"><span class="function-name">PythonQt.QtXmlPatterns.QXmlSerializer.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -9188,12 +8459,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtXmlPatterns.QXmlSerializer.inherits" href="#-PythonQt.QtXmlPatterns.QXmlSerializer.inherits"><span class="function-name">PythonQt.QtXmlPatterns.QXmlSerializer.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -9201,67 +8469,50 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer.namespaceBinding"></a>
 
 ### `namespaceBinding`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.namespaceBinding</span> = &lt;unbound qt slot py_q_namespaceBinding of QXmlSerializer type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.namespaceBinding</span> = \<unbound qt slot py_q_namespaceBinding of QXmlSerializer type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer.outputDevice"></a>
 
 ### `outputDevice`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.outputDevice</span> = &lt;unbound qt slot outputDevice of QXmlSerializer type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.outputDevice</span> = \<unbound qt slot outputDevice of QXmlSerializer type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer.processingInstruction"></a>
 
 ### `processingInstruction`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.processingInstruction</span> = &lt;unbound qt slot py_q_processingInstruction of QXmlSerializer type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.processingInstruction</span> = \<unbound qt slot py_q_processingInstruction of QXmlSerializer type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer.setCodec"></a>
 
 ### `setCodec`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.setCodec</span> = &lt;unbound qt slot setCodec of QXmlSerializer type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.setCodec</span> = \<unbound qt slot setCodec of QXmlSerializer type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer.startDocument"></a>
 
 ### `startDocument`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.startDocument</span> = &lt;unbound qt slot py_q_startDocument of QXmlSerializer type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.startDocument</span> = \<unbound qt slot py_q_startDocument of QXmlSerializer type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer.startElement"></a>
 
 ### `startElement`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.startElement</span> = &lt;unbound qt slot py_q_startElement of QXmlSerializer type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.startElement</span> = \<unbound qt slot py_q_startElement of QXmlSerializer type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer.startOfSequence"></a>
 
 ### `startOfSequence`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.startOfSequence</span> = &lt;unbound qt slot py_q_startOfSequence of QXmlSerializer type&gt;
-
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.startOfSequence</span> = \<unbound qt slot py_q_startOfSequence of QXmlSerializer type>
 
 <a name="PythonQt.QtXmlPatterns.QXmlSerializer.whitespaceOnly"></a>
 
 ### `whitespaceOnly`
 
-
-<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.whitespaceOnly</span> = &lt;unbound qt slot py_q_whitespaceOnly of QXmlSerializer type&gt;
+<span class="other-name">PythonQt.QtXmlPatterns.QXmlSerializer.whitespaceOnly</span> = \<unbound qt slot py_q_whitespaceOnly of QXmlSerializer type>

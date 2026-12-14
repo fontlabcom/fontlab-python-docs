@@ -13,7 +13,10 @@ def test_normalize_headings_when_level_skipped_then_clamped_to_one_deeper():
 
 def test_normalize_headings_when_code_fence_then_comments_untouched():
     text = "## T\n\n```python\n# ── Step 1\n## not a heading\n```\n"
-    assert normalize_headings(text) == "# T\n\n```python\n# ── Step 1\n## not a heading\n```\n"
+    assert (
+        normalize_headings(text)
+        == "# T\n\n```python\n# ── Step 1\n## not a heading\n```\n"
+    )
 
 
 def test_normalize_headings_when_no_headings_then_unchanged():
@@ -22,11 +25,17 @@ def test_normalize_headings_when_no_headings_then_unchanged():
 
 def test_normalize_headings_when_fl_banner_then_becomes_h1():
     text = "===============\n  Anchor - class to represent Anchor point\n===============\nBody\n## Methods\n"
-    assert normalize_headings(text) == "# Anchor - class to represent Anchor point\nBody\n## Methods\n"
+    assert (
+        normalize_headings(text)
+        == "# Anchor - class to represent Anchor point\nBody\n## Methods\n"
+    )
 
 
 def test_normalize_headings_when_setext_then_converted_to_atx():
-    assert normalize_headings("Title\n=====\n\nPart\n----\n\n#### Deep\n") == "# Title\n\n## Part\n\n### Deep\n"
+    assert (
+        normalize_headings("Title\n=====\n\nPart\n----\n\n#### Deep\n")
+        == "# Title\n\n## Part\n\n### Deep\n"
+    )
 
 
 def test_normalize_headings_when_tilde_inside_backtick_fence_then_fence_stays_open():

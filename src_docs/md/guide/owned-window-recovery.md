@@ -47,6 +47,7 @@ namespace. It never contacts FontLab, reads a font or proves macOS host stacking
 Run the setup afresh for each experiment; retain the QApplication for the process.
 
 <!-- setup: owned-window-qt -->
+
 ```python
 import os
 import sys
@@ -82,6 +83,7 @@ def sandbox(binding=BINDING, parent_type=QtWidgets.QMainWindow):
 ### A hidden host still exposes an owned dock
 
 <!-- example: hidden-parent-floating-dock -->
+
 ```python
 with sandbox() as parent:
     owned = widgets.create_panel(parent, "Report", None, "right")
@@ -98,6 +100,7 @@ with sandbox() as parent:
 ### Docking stays available when the host is visible
 
 <!-- example: later-undocking-keeps-priority -->
+
 ```python
 with sandbox() as parent:
     parent.show()
@@ -115,6 +118,7 @@ with sandbox() as parent:
 ### A refused Close keeps its visible owner
 
 <!-- example: refused-close-retries -->
+
 ```python
 class Draft(QtWidgets.QDialog):
     allow_close = False
@@ -136,6 +140,7 @@ with sandbox() as parent:
 ### Unregistration failure retains the unfinished stage
 
 <!-- example: dock-removal-failure-retries -->
+
 ```python
 class Host(QtWidgets.QMainWindow):
     fail_removal = True
@@ -163,6 +168,7 @@ with sandbox(parent_type=Host) as parent:
 ### Keep both setup and cleanup errors
 
 <!-- example: failed-factory-exposes-recovery-owner -->
+
 ```python
 class Refusing(QtWidgets.QDialog):
     allow_close = False
@@ -189,6 +195,7 @@ with sandbox(binding) as parent:
 ### Parent destruction clears references without another Close
 
 <!-- example: parent-death-releases-refused-owner -->
+
 ```python
 class Refusing(QtWidgets.QDialog):
     def closeEvent(self, event):

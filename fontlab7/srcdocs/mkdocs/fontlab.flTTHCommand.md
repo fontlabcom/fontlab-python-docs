@@ -1,18 +1,13 @@
-
-
 <a name="fontlab.flTTHCommand"></a>
 
 # `flTTHCommand`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flTTHCommand</span> = <a name="fontlab.flTTHCommand" href="#fontlab.flTTHCommand">class flTTHCommand</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flTTHCommand representation
 
 Constructors:
   flTTHCommand() - default</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flTTHCommand-__delattr__" href="#flTTHCommand-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -80,7 +75,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>code</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>code</dt>
 <dd>
 
 <pre class="doc" markdown="0">int</pre>
@@ -102,18 +97,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flTTHCommand-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.flTTHCommand.code"></a>
 
 ## `code`
-
 
 <dl class="descriptor"><dt>fontlab.flTTHCommand.code</dt>
 <dd>
@@ -123,12 +116,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTTHCommand.isDelta"></a>
 
 ## `isDelta`
-
 
 <dl class="function"><dt><a name="-fontlab.flTTHCommand.isDelta" href="#-fontlab.flTTHCommand.isDelta"><span class="function-name">fontlab.flTTHCommand.isDelta</span></a> = isDelta<span class="argspec">(...)</span></dt><dd>
 
@@ -136,12 +126,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTTHCommand.isFinal"></a>
 
 ## `isFinal`
-
 
 <dl class="function"><dt><a name="-fontlab.flTTHCommand.isFinal" href="#-fontlab.flTTHCommand.isFinal"><span class="function-name">fontlab.flTTHCommand.isFinal</span></a> = isFinal<span class="argspec">(...)</span></dt><dd>
 
@@ -149,12 +136,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTTHCommand.isHorizontal"></a>
 
 ## `isHorizontal`
-
 
 <dl class="function"><dt><a name="-fontlab.flTTHCommand.isHorizontal" href="#-fontlab.flTTHCommand.isHorizontal"><span class="function-name">fontlab.flTTHCommand.isHorizontal</span></a> = isHorizontal<span class="argspec">(...)</span></dt><dd>
 
@@ -162,12 +146,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTTHCommand.isVertical"></a>
 
 ## `isVertical`
-
 
 <dl class="function"><dt><a name="-fontlab.flTTHCommand.isVertical" href="#-fontlab.flTTHCommand.isVertical"><span class="function-name">fontlab.flTTHCommand.isVertical</span></a> = isVertical<span class="argspec">(...)</span></dt><dd>
 
@@ -175,12 +156,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTTHCommand.nodesCount"></a>
 
 ## `nodesCount`
-
 
 <dl class="function"><dt><a name="-fontlab.flTTHCommand.nodesCount" href="#-fontlab.flTTHCommand.nodesCount"><span class="function-name">fontlab.flTTHCommand.nodesCount</span></a> = nodesCount<span class="argspec">(...)</span></dt><dd>
 
@@ -188,12 +166,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTTHCommand.parameters"></a>
 
 ## `parameters`
-
 
 <dl class="descriptor"><dt>fontlab.flTTHCommand.parameters</dt>
 <dd>
@@ -203,12 +178,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTTHCommand.parametersCount"></a>
 
 ## `parametersCount`
-
 
 <dl class="function"><dt><a name="-fontlab.flTTHCommand.parametersCount" href="#-fontlab.flTTHCommand.parametersCount"><span class="function-name">fontlab.flTTHCommand.parametersCount</span></a> = parametersCount<span class="argspec">(...)</span></dt><dd>
 
@@ -216,12 +188,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTTHCommand.point_names"></a>
 
 ## `point_names`
-
 
 <dl class="descriptor"><dt>fontlab.flTTHCommand.point_names</dt>
 <dd>
@@ -231,12 +200,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTTHCommand.stemIndex"></a>
 
 ## `stemIndex`
-
 
 <dl class="function"><dt><a name="-fontlab.flTTHCommand.stemIndex" href="#-fontlab.flTTHCommand.stemIndex"><span class="function-name">fontlab.flTTHCommand.stemIndex</span></a> = stemIndex<span class="argspec">(...)</span></dt><dd>
 
@@ -244,16 +210,12 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTTHCommand.zoneIndex"></a>
 
 ## `zoneIndex`
-
 
 <dl class="function"><dt><a name="-fontlab.flTTHCommand.zoneIndex" href="#-fontlab.flTTHCommand.zoneIndex"><span class="function-name">fontlab.flTTHCommand.zoneIndex</span></a> = zoneIndex<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">int zoneIndex()</pre>
 
 </dd></dl>
-

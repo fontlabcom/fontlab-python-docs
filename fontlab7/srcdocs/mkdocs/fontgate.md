@@ -1,9 +1,6 @@
-
-
 <a name="fontgate"></a>
 
 # `fontgate`
-
 
 <h2>fontgate</h2> <div class="module">  <div class="docstring">
 
@@ -132,7 +129,6 @@ fgVector: Vector representation</pre>
 
 </div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name"><a href="./__builtin__.html#object">__builtin__.object</a></span></li><li><ul class="tree"><li><span class="class-name">__builtin__.fgAnchor</span></li><li><span class="class-name">__builtin__.fgAnchors</span></li><li><span class="class-name">__builtin__.fgAxes</span></li><li><span class="class-name">__builtin__.fgAxis</span></li><li><span class="class-name">__builtin__.fgBitmap</span></li><li><span class="class-name">__builtin__.fgBitmaps</span></li><li><span class="class-name">__builtin__.fgBitmapsData</span></li><li><span class="class-name">__builtin__.fgBrush</span></li><li><span class="class-name">__builtin__.fgCMaps</span></li><li><span class="class-name">__builtin__.fgCaret</span></li><li><span class="class-name">__builtin__.fgCarets</span></li><li><span class="class-name">__builtin__.fgCmapRecord</span></li><li><span class="class-name">__builtin__.fgCoding</span></li><li><span class="class-name">__builtin__.fgColor</span></li><li><span class="class-name">__builtin__.fgComponent</span></li><li><span class="class-name">__builtin__.fgComponents</span></li><li><span class="class-name">__builtin__.fgContour</span></li><li><span class="class-name">__builtin__.fgContours</span></li><li><span class="class-name">__builtin__.fgCurve</span></li><li><span class="class-name">__builtin__.fgCuspPoint</span></li><li><span class="class-name">__builtin__.fgCuspPoints</span></li><li><span class="class-name">__builtin__.fgDesignPosition</span></li><li><span class="class-name">__builtin__.fgDeviceRecord</span></li><li><span class="class-name">__builtin__.fgDeviceRecords</span></li><li><span class="class-name">__builtin__.fgExtMapIntTofgShape</span></li><li><span class="class-name">__builtin__.fgExtMapUCharToUChar</span></li><li><span class="class-name">__builtin__.fgExtMapUIntToString</span></li><li><span class="class-name">__builtin__.fgExtMapUShortToShort</span></li><li><span class="class-name">__builtin__.fgFlagsDict</span></li><li><span class="class-name">__builtin__.fgFont</span></li><li><span class="class-name">__builtin__.fgFontGateData</span></li><li><span class="class-name">__builtin__.fgFontHinting</span></li><li><span class="class-name">__builtin__.fgFontInfo</span></li><li><span class="class-name">__builtin__.fgFontInfoDict</span></li><li><span class="class-name">__builtin__.fgGaspRecord</span></li><li><span class="class-name">__builtin__.fgGaspRecords</span></li><li><span class="class-name">__builtin__.fgGlyph</span></li><li><span class="class-name">__builtin__.fgGlyphData</span></li><li><span class="class-name">__builtin__.fgGlyphDict</span></li><li><span class="class-name">__builtin__.fgGlyphIDsSet</span></li><li><span class="class-name">__builtin__.fgGlyphs</span></li><li><span class="class-name">__builtin__.fgGlyphsR</span></li><li><span class="class-name">__builtin__.fgGroup</span></li><li><span class="class-name">__builtin__.fgGroups</span></li><li><span class="class-name">__builtin__.fgGuide</span></li><li><span class="class-name">__builtin__.fgGuides</span></li><li><span class="class-name">__builtin__.fgHint</span></li><li><span class="class-name">__builtin__.fgHintCommand</span></li><li><span class="class-name">__builtin__.fgHintCommands</span></li><li><span class="class-name">__builtin__.fgHints</span></li><li><span class="class-name">__builtin__.fgIntDict</span></li><li><span class="class-name">__builtin__.fgKerning</span></li><li><span class="class-name">__builtin__.fgKerningGroups</span></li><li><span class="class-name">__builtin__.fgKerningObject</span></li><li><span class="class-name">__builtin__.fgKerningObjectPair</span></li><li><span class="class-name">__builtin__.fgLayer</span></li><li><span class="class-name">__builtin__.fgLayers</span></li><li><span class="class-name">__builtin__.fgLib</span></li><li><span class="class-name">__builtin__.fgMapBytes</span></li><li><span class="class-name">__builtin__.fgMaster</span></li><li><span class="class-name">__builtin__.fgMasters</span></li><li><span class="class-name">__builtin__.fgMatrix</span></li><li><span class="class-name">__builtin__.fgMaxP</span></li><li><span class="class-name">__builtin__.fgMetricsClass</span></li><li><span class="class-name">__builtin__.fgMetricsClasses</span></li><li><span class="class-name">__builtin__.fgNametable</span></li><li><span class="class-name">__builtin__.fgNode</span></li><li><span class="class-name">__builtin__.fgNodes</span></li><li><span class="class-name">__builtin__.fgOTLayout</span></li><li><span class="class-name">__builtin__.fgOpt_AutoMetrics</span></li><li><span class="class-name">__builtin__.fgOpt_EOTExport</span></li><li><span class="class-name">__builtin__.fgOpt_ExpandKerning</span></li><li><span class="class-name">__builtin__.fgOpt_Font</span></li><li><span class="class-name">__builtin__.fgOpt_KerningOptions</span></li><li><span class="class-name">__builtin__.fgOpt_OTExport</span></li><li><span class="class-name">__builtin__.fgOpt_OTExportFeaFile</span></li><li><span class="class-name">__builtin__.fgOpt_OTImport</span></li><li><span class="class-name">__builtin__.fgOpt_Optimize</span></li><li><span class="class-name">__builtin__.fgOpt_T1Autohint</span></li><li><span class="class-name">__builtin__.fgOpt_T1Export</span></li><li><span class="class-name">__builtin__.fgOpt_T1Import</span></li><li><span class="class-name">__builtin__.fgOpt_TTAutohint</span></li><li><span class="class-name">__builtin__.fgOpt_TTFAutohint</span></li><li><span class="class-name">__builtin__.fgOpt_UfoFontExport</span></li><li><span class="class-name">__builtin__.fgOpt_UfoFontImport</span></li><li><span class="class-name">__builtin__.fgOpt_VfbExport</span></li><li><span class="class-name">__builtin__.fgOpt_VfbImport</span></li><li><span class="class-name">__builtin__.fgOpt_WOFFExport</span></li><li><span class="class-name">__builtin__.fgOptions</span></li><li><span class="class-name">__builtin__.fgOtInfo</span></li><li><span class="class-name">__builtin__.fgOtValue</span></li><li><span class="class-name">__builtin__.fgPackages</span></li><li><span class="class-name">__builtin__.fgPen</span></li><li><span class="class-name">__builtin__.fgPoint</span></li><li><span class="class-name">__builtin__.fgPointU</span></li><li><span class="class-name">__builtin__.fgRect</span></li><li><span class="class-name">__builtin__.fgRendered</span></li><li><span class="class-name">__builtin__.fgShape</span></li><li><span class="class-name">__builtin__.fgShapes</span></li><li><span class="class-name">__builtin__.fgStem</span></li><li><span class="class-name">__builtin__.fgStems</span></li><li><span class="class-name">__builtin__.fgStringDict</span></li><li><span class="class-name">__builtin__.fgTTInterpreter</span></li><li><span class="class-name">__builtin__.fgTrueTypeData</span></li><li><span class="class-name">__builtin__.fgTrueTypePoint</span></li><li><span class="class-name">__builtin__.fgTrueTypePoints</span></li><li><span class="class-name">__builtin__.fgValuesDict</span></li><li><span class="class-name">__builtin__.fgVdmxRecord</span></li><li><span class="class-name">__builtin__.fgVdmxRecords</span></li><li><span class="class-name">__builtin__.fgVector</span></li><li><span class="class-name">__builtin__.fgVectorBool</span></li><li><span class="class-name">__builtin__.fgVectorChar</span></li><li><span class="class-name">__builtin__.fgVectorDouble</span></li><li><span class="class-name">__builtin__.fgVectorInt</span></li><li><span class="class-name">__builtin__.fgVectorPoint</span></li><li><span class="class-name">__builtin__.fgVectorUInt16</span></li><li><span class="class-name">__builtin__.fgVectorUInt32</span></li><li><span class="class-name">__builtin__.fgZone</span></li><li><span class="class-name">__builtin__.fgZones</span></li><li><span class="class-name">__builtin__.pyfgDataOwnerData</span></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="fgAnchor" href="#fgAnchor">class <span class="class-name">fgAnchor</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Anchor representation
 
 Constructors:
@@ -140,7 +136,6 @@ Constructors:
   fgAnchor(fgAnchor) - copy
   fgAnchor((x, y), 'name') - create with position=(x, y) and name='name'
   fgAnchor(x, y, 'name') - create with position=(x, y) and name='name'</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgAnchor-__cmp__" href="#fgAnchor-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -213,7 +208,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>data</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>data</dt>
 <dd>
 
 <pre class="doc" markdown="0">(uint) - data</pre>
@@ -263,7 +258,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgAnchor-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -271,9 +266,7 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="fgAnchors" href="#fgAnchors">class <span class="class-name">fgAnchors</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgAnchor objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgAnchors-__add__" href="#fgAnchors-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -387,7 +380,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgAnchors-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -395,13 +388,11 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgAxes" href="#fgAxes">class <span class="class-name">fgAxes</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Axes list representation
 
 Constructors:
   fgAxes() - default
   fgAxes(fgAxes) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgAxes-__add__" href="#fgAxes-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -495,7 +486,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>masters</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>masters</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgMasters) - masters</pre>
@@ -503,7 +494,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgAxes-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -511,12 +502,10 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgAxis" href="#fgAxis">class <span class="class-name">fgAxis</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Axis representation
 
 Constructors:
   fgAxis('name') - create with name='name'</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgAxis-__cmp__" href="#fgAxis-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -554,7 +543,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>blendMap</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>blendMap</dt>
 <dd>
 
 <pre class="doc" markdown="0">(list(Point))</pre>
@@ -590,14 +579,13 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgAxis-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="fgBitmap" href="#fgBitmap">class <span class="class-name">fgBitmap</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Bitmap representation
 
@@ -606,7 +594,6 @@ Constructors:
   fgBitmap(fgBitmap) - make orphan copy of another object
   fgBitmap(width, height, bitsPerPixel)
   fgBitmap(width, height, rowBytes, bitsPerPixel, bytesarray)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgBitmap-__add__" href="#fgBitmap-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -805,7 +792,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bpp</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bpp</dt>
 <dd>
 
 <pre class="doc" markdown="0">bits per pixel</pre>
@@ -848,7 +835,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgBitmap-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -856,9 +843,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgBitmaps" href="#fgBitmaps">class <span class="class-name">fgBitmaps</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of  fgBitmap objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgBitmaps-__add__" href="#fgBitmaps-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -972,7 +957,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgBitmaps-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -980,13 +965,11 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgBitmapsData" href="#fgBitmapsData">class <span class="class-name">fgBitmapsData</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">BitmapsData representation
 
 Constructors:
   fgBitmapsData() - default
   fgBitmapsData(fgBitmapsData) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgBitmapsData-OK" href="#fgBitmapsData-OK"><span class="function-name">OK</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1104,7 +1087,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bitmaps</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bitmaps</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgBitmaps) - list of fgRendered objects</pre>
@@ -1112,14 +1095,13 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgBitmapsData-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="fgBrush" href="#fgBrush">class <span class="class-name">fgBrush</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Brush representation
 
@@ -1128,7 +1110,6 @@ Constructors:
   fgBrush(fgBrush) - copy
   fgBrush(fgColor) - solid brush with selected color and default size (1, 0)
   fgBrush(fgColor, fgPoint) - solid brush with selected color and size</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgBrush-__add__" href="#fgBrush-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1267,7 +1248,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="fgBrush-black" href="#fgBrush-black"><span class="function-name">black</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="fgBrush-black" href="#fgBrush-black"><span class="function-name">black</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#fgBrush">fgBrush</a> <a href="#fgBrush-black">black</a>() - get black solid brush</pre>
 
@@ -1278,7 +1259,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>kind</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>kind</dt>
 <dd>
 
 <pre class="doc" markdown="0">('Empty'/'Solid'/'Gradient') brush type</pre>
@@ -1300,7 +1281,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgBrush-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -1308,9 +1289,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgCMaps" href="#fgCMaps">class <span class="class-name">fgCMaps</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgCmapRecord objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgCMaps-__add__" href="#fgCMaps-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1424,7 +1403,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgCMaps-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -1432,14 +1411,12 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgCaret" href="#fgCaret">class <span class="class-name">fgCaret</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Caret representation
 
 Constructors:
 fgCaret() - default
 fgCaret(fgCaret) - copy
 fgCaret((fgOtValue/float/int, 'name')) - by coordinate and name</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgCaret-__cmp__" href="#fgCaret-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1472,7 +1449,7 @@ fgCaret((fgOtValue/float/int, 'name')) - by coordinate and name</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
 <dd>
 
 <pre class="doc" markdown="0">(string) name</pre>
@@ -1487,7 +1464,7 @@ fgCaret((fgOtValue/float/int, 'name')) - by coordinate and name</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgCaret-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -1495,9 +1472,7 @@ fgCaret((fgOtValue/float/int, 'name')) - by coordinate and name</pre>
 </dd>
 <dt class="class"><h2><a name="fgCarets" href="#fgCarets">class <span class="class-name">fgCarets</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgCaret objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgCarets-__add__" href="#fgCarets-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1611,7 +1586,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgCarets-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -1619,9 +1594,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgCmapRecord" href="#fgCmapRecord">class <span class="class-name">fgCmapRecord</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgCmapRecord representation</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgCmapRecord-__add__" href="#fgCmapRecord-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1720,7 +1693,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>eid</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>eid</dt>
 </dl>
 <dl class="descriptor"><dt>format</dt>
 </dl>
@@ -1735,14 +1708,13 @@ Use  of negative indices is not supported.</pre>
 <dl class="descriptor"><dt>type</dt>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgCmapRecord-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="fgCoding" href="#fgCoding">class <span class="class-name">fgCoding</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Coding data representation
 
@@ -1752,7 +1724,6 @@ Constructors:
   fgCoding( bool [unicodeRange], bool [codepageRange], fgCMaps cmaps,
          fgEncoding encoding, fgEncoding importedEncoding,
          'encDefault'/'encStandard'/'encCustom')</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgCoding-__cmp__" href="#fgCoding-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1790,7 +1761,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>cmaps</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>cmaps</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgCMaps)</pre>
@@ -1833,7 +1804,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgCoding-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -1841,14 +1812,12 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="fgColor" href="#fgColor">class <span class="class-name">fgColor</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Color representation
 
 Constructors:  fgColor() - default
   fgColor(fgColor) - copy
   fgColor(float hueValue) - by hue value  fgColor(r, g, b) - by r, g, b, float values from 0 to 1.0
   fgColor(r, g, b, a) - by r, g, b, a float values from 0 to 1.0</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgColor-A" href="#fgColor-A"><span class="function-name">A</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -2052,7 +2021,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="fgColor-black" href="#fgColor-black"><span class="function-name">black</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="fgColor-black" href="#fgColor-black"><span class="function-name">black</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#fgColor">fgColor</a> <a href="#fgColor-black">black</a>() - get black color</pre>
 
@@ -2073,7 +2042,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>a</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>a</dt>
 <dd>
 
 <pre class="doc" markdown="0">(float 0..1.0) - alpha channel</pre>
@@ -2102,7 +2071,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgColor-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -2110,14 +2079,12 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgComponent" href="#fgComponent">class <span class="class-name">fgComponent</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Component representation
 
 Constructors:
   fgComponent() - default
   fgComponent(fgComponent) - copy
   fgComponent('name', fgMatrix) - by 'name' and transformation matrix fgMatrix</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgComponent-__cmp__" href="#fgComponent-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -2170,7 +2137,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>baseGlyph</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>baseGlyph</dt>
 <dd>
 
 <pre class="doc" markdown="0">(string) name of base glyph</pre>
@@ -2220,7 +2187,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgComponent-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -2228,9 +2195,7 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="fgComponents" href="#fgComponents">class <span class="class-name">fgComponents</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgComponent objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgComponents-__add__" href="#fgComponents-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -2354,7 +2319,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgComponents-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -2362,13 +2327,11 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgContour" href="#fgContour">class <span class="class-name">fgContour</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Contour representation
 
 Constructors:
   fgContour() - default
   fgContour(fgContour) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgContour-__add__" href="#fgContour-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -2597,7 +2560,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
 <dd>
 
 <pre class="doc" markdown="0">(string) name of contour</pre>
@@ -2619,7 +2582,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgContour-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -2627,9 +2590,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgContours" href="#fgContours">class <span class="class-name">fgContours</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgContour objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgContours-__add__" href="#fgContours-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -2743,14 +2704,13 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgContours-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="fgCurve" href="#fgCurve">class <span class="class-name">fgCurve</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Curve representation
 
@@ -2763,7 +2723,6 @@ Constructors:
   fgCurve( fgPoint, fgPoint, fgPoint )
   fgCurve( fgPoint, fgPoint, fgPoint, fgPoint )
   fgCurve( fgCurve, float t0, float t1 )</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgCurve-__cmp__" href="#fgCurve-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -2921,7 +2880,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>q0</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>q0</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgPoint)</pre>
@@ -2950,7 +2909,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgCurve-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -2958,13 +2917,11 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="fgCuspPoint" href="#fgCuspPoint">class <span class="class-name">fgCuspPoint</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">CuspPoint representation
 
 Constructors:
   fgCuspPoint() - default
   fgCuspPoint(fgCuspPoint) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgCuspPoint-__cmp__" href="#fgCuspPoint-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -3012,7 +2969,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hlink0</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hlink0</dt>
 <dd>
 
 <pre class="doc" markdown="0">(int)</pre>
@@ -3055,7 +3012,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgCuspPoint-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -3063,9 +3020,7 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="fgCuspPoints" href="#fgCuspPoints">class <span class="class-name">fgCuspPoints</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgCuspPoint objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgCuspPoints-__add__" href="#fgCuspPoints-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -3179,7 +3134,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgCuspPoints-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -3187,14 +3142,12 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgDesignPosition" href="#fgDesignPosition">class <span class="class-name">fgDesignPosition</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Anchor representation
 
 Constructors:
   fgDesignPosition() - default
   fgDesignPosition(fgDesignPosition) - copy
   fgDesignPosition(axisCount) - parametric</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgDesignPosition-__cmp__" href="#fgDesignPosition-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -3232,7 +3185,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>data</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>data</dt>
 <dd>
 
 <pre class="doc" markdown="0">(list(double)) - data</pre>
@@ -3240,14 +3193,13 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgDesignPosition-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="fgDeviceRecord" href="#fgDeviceRecord">class <span class="class-name">fgDeviceRecord</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">DeviceRecord representation
 
@@ -3256,7 +3208,6 @@ Constructors:
   fgDeviceRecord(fgDeviceRecord) - copy
   fgDeviceRecord(tuple( int ppm, int correction) )
   fgDeviceRecord( int ppm, int correction )</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgDeviceRecord-__cmp__" href="#fgDeviceRecord-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -3294,7 +3245,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>correction</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>correction</dt>
 <dd>
 
 <pre class="doc" markdown="0">(int)</pre>
@@ -3309,7 +3260,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgDeviceRecord-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -3317,9 +3268,7 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="fgDeviceRecords" href="#fgDeviceRecords">class <span class="class-name">fgDeviceRecords</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgDeviceRecord objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgDeviceRecords-__add__" href="#fgDeviceRecords-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -3433,7 +3382,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgDeviceRecords-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -3441,9 +3390,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgExtMapIntTofgShape" href="#fgExtMapIntTofgShape">class <span class="class-name">fgExtMapIntTofgShape</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgExtMapIntTofgShape dictionary</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgExtMapIntTofgShape-__cmp__" href="#fgExtMapIntTofgShape-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -3521,7 +3468,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgExtMapIntTofgShape-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -3529,9 +3476,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgExtMapUCharToUChar" href="#fgExtMapUCharToUChar">class <span class="class-name">fgExtMapUCharToUChar</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgExtMapUCharToUChar dictionary</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgExtMapUCharToUChar-__cmp__" href="#fgExtMapUCharToUChar-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -3609,7 +3554,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgExtMapUCharToUChar-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -3617,9 +3562,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgExtMapUIntToString" href="#fgExtMapUIntToString">class <span class="class-name">fgExtMapUIntToString</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgExtMapUIntToString dictionary</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgExtMapUIntToString-__cmp__" href="#fgExtMapUIntToString-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -3697,7 +3640,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgExtMapUIntToString-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -3705,9 +3648,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgExtMapUShortToShort" href="#fgExtMapUShortToShort">class <span class="class-name">fgExtMapUShortToShort</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgExtMapUShortToShort dictionary</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgExtMapUShortToShort-__cmp__" href="#fgExtMapUShortToShort-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -3785,7 +3726,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgExtMapUShortToShort-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -3793,9 +3734,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgFlagsDict" href="#fgFlagsDict">class <span class="class-name">fgFlagsDict</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">bool flags diactionary</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgFlagsDict-__add__" href="#fgFlagsDict-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -3909,7 +3848,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgFlagsDict-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -3917,13 +3856,11 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgFont" href="#fgFont">class <span class="class-name">fgFont</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Font representation
 
 Constructors:
   fgFont() - create new empty font
   fgFont('font_name') -  - create new empty font with name 'font_name'</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgFont-__add__" href="#fgFont-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -4147,7 +4084,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>axes</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>axes</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgAxes) axes info</pre>
@@ -4274,7 +4211,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgFont-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -4282,13 +4219,11 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgFontGateData" href="#fgFontGateData">class <span class="class-name">fgFontGateData</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">FontGateData representation
 
 Constructors:
   fgFontGateData() - default
   fgFontGateData(fgFontGateData) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgFontGateData-OK" href="#fgFontGateData-OK"><span class="function-name">OK</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -4461,7 +4396,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>layers</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>layers</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgLayers) layers list</pre>
@@ -4469,7 +4404,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgFontGateData-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -4477,13 +4412,11 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="fgFontHinting" href="#fgFontHinting">class <span class="class-name">fgFontHinting</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Font Hinting data representation
 
 Constructors:
   fgFontHinting() - default
   fgFontHinting(fgFontHinting) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgFontHinting-__cmp__" href="#fgFontHinting-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -4556,7 +4489,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>blueFuzz</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>blueFuzz</dt>
 <dd>
 
 <pre class="doc" markdown="0">(int)</pre>
@@ -4746,7 +4679,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgFontHinting-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -4754,11 +4687,9 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="fgFontInfo" href="#fgFontInfo">class <span class="class-name">fgFontInfo</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">FontInfo data
 
 No constructors - it's the direct member of the fgFont object</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgFontInfo-__cmp__" href="#fgFontInfo-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -4791,7 +4722,7 @@ No constructors - it's the direct member of the fgFont object</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>ascender</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>ascender</dt>
 <dd>
 
 <pre class="doc" markdown="0">Ascender value</pre>
@@ -5478,7 +5409,7 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgFontInfo-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -5486,9 +5417,7 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 <dt class="class"><h2><a name="fgFontInfoDict" href="#fgFontInfoDict">class <span class="class-name">fgFontInfoDict</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Font info dictionaries</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgFontInfoDict-__cmp__" href="#fgFontInfoDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -5521,7 +5450,7 @@ No constructors - it's the direct member of the fgFont object</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>flags</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>flags</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -5557,7 +5486,7 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgFontInfoDict-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -5565,13 +5494,11 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 <dt class="class"><h2><a name="fgGaspRecord" href="#fgGaspRecord">class <span class="class-name">fgGaspRecord</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">GaspRecord representation
 
 Constructors:  fgGaspRecord() - default
   fgGaspRecord(fgGaspRecord) - copy
   fgGaspRecord(int rangeMaxPPEM, int rangeGaspBehavior) - parametric</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGaspRecord-__cmp__" href="#fgGaspRecord-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -5624,7 +5551,7 @@ Constructors:  fgGaspRecord() - default
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>DOGRAY</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>DOGRAY</dt>
 <dd>
 
 <pre class="doc" markdown="0">(bool)</pre>
@@ -5660,7 +5587,7 @@ Constructors:  fgGaspRecord() - default
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgGaspRecord-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -5668,9 +5595,7 @@ Constructors:  fgGaspRecord() - default
 </dd>
 <dt class="class"><h2><a name="fgGaspRecords" href="#fgGaspRecords">class <span class="class-name">fgGaspRecords</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgGaspRecord objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGaspRecords-__add__" href="#fgGaspRecords-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -5784,7 +5709,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgGaspRecords-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -5792,14 +5717,12 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgGlyph" href="#fgGlyph">class <span class="class-name">fgGlyph</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Glyph representation
 
 Constructors:
   fgGlyph() - default
   fgGlyph(fgGlyph) - copy
   fgGlyph('name') - create by name</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGlyph-__add__" href="#fgGlyph-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -6048,7 +5971,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>activeLayer</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>activeLayer</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgLayer) active layer or Nothing if not found</pre>
@@ -6287,7 +6210,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgGlyph-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -6295,13 +6218,11 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgGlyphData" href="#fgGlyphData">class <span class="class-name">fgGlyphData</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">GlyphData representation
 
 Constructors:
   fgGlyphData() - default
   fgGlyphData(fgGlyphData) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGlyphData-OK" href="#fgGlyphData-OK"><span class="function-name">OK</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -6419,7 +6340,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgGlyphData-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -6427,9 +6348,7 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="fgGlyphDict" href="#fgGlyphDict">class <span class="class-name">fgGlyphDict</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Glyph dictionaries</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGlyphDict-__cmp__" href="#fgGlyphDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -6462,7 +6381,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>flags</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>flags</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -6491,7 +6410,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgGlyphDict-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -6499,13 +6418,11 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="fgGlyphIDsSet" href="#fgGlyphIDsSet">class <span class="class-name">fgGlyphIDsSet</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">GlyphIDs set
 
 Constructors:
   fgGlyphIDsSet() - default
   fgGlyphIDsSet(fgGlyphIDsSet) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGlyphIDsSet-__add__" href="#fgGlyphIDsSet-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -6614,7 +6531,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgGlyphIDsSet-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -6622,9 +6539,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgGlyphs" href="#fgGlyphs">class <span class="class-name">fgGlyphs</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgGlyph objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGlyphs-__add__" href="#fgGlyphs-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -6738,7 +6653,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgGlyphs-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -6746,14 +6661,12 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgGlyphsR" href="#fgGlyphsR">class <span class="class-name">fgGlyphsR</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgGlyphsR representation
 
 Constructors:
   fgGlyphsR() - default
   fgGlyphsR(fgGlyphsR) - copy
   fgGlyphsR(fgGlyphs) - create from list(fgGlyph)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGlyphsR-__cmp__" href="#fgGlyphsR-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -6826,14 +6739,13 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgGlyphsR-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="fgGroup" href="#fgGroup">class <span class="class-name">fgGroup</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Kerning/Metrics group
 
@@ -6842,7 +6754,6 @@ Constructors:
   fgGroup(fgGroup) - copy
   fgGroup( tuple('name', list(ids), mode, 'mainglyphname') ) - parametric
            possible values for mode are 'FeaClassGroupMode', 'KernLeftGroupMode', 'KernRightGroupMode', 'KernBothSideGroupMode'</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGroup-__add__" href="#fgGroup-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -6946,7 +6857,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>id</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>id</dt>
 <dd>
 
 <pre class="doc" markdown="0">(int) group id</pre>
@@ -6968,7 +6879,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgGroup-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -6976,13 +6887,11 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgGroups" href="#fgGroups">class <span class="class-name">fgGroups</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Glyph groups list
 
 Constructors:
   fgGroups() - default
   fgGroups(fgDataOwnerData) - parametric</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGroups-__add__" href="#fgGroups-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -7131,14 +7040,13 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgGroups-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="fgGuide" href="#fgGuide">class <span class="class-name">fgGuide</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Guide representation
 
@@ -7147,7 +7055,6 @@ Constructors:
   fgGuide(fgGuide) - copy
   fgGuide(float pos[, bool horizontal = false])
   fgGuide(fgPoint p0, fgPoint p1[, name=''[, horizonta=false[, color=fgColor]]])</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGuide-__cmp__" href="#fgGuide-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -7185,7 +7092,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>color</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>color</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgColor)</pre>
@@ -7242,7 +7149,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgGuide-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -7250,9 +7157,7 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="fgGuides" href="#fgGuides">class <span class="class-name">fgGuides</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgGuide objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGuides-__add__" href="#fgGuides-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -7376,7 +7281,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgGuides-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -7384,14 +7289,12 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgHint" href="#fgHint">class <span class="class-name">fgHint</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Hint representation
 
 Constructors:
   fgHint() - default
   fgHint(fgHint) - copy
   fgHint(name= , v= , dv= , point0= , point1= , p0= , p1= , points0= , points1= , horizontal= )</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgHint-__cmp__" href="#fgHint-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -7429,7 +7332,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>dv</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>dv</dt>
 <dd>
 
 <pre class="doc" markdown="0">(float)</pre>
@@ -7507,7 +7410,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgHint-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -7515,14 +7418,12 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="fgHintCommand" href="#fgHintCommand">class <span class="class-name">fgHintCommand</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">HintCommand representation
 
 Constructors:
   fgHintCommand() - default
   fgHintCommand(fgHintCommand) - copy
   fgHintCommand(code, index) - parametric, possible values for code are 'none'/'hintH'/'hintV'/'replace'</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgHintCommand-__cmp__" href="#fgHintCommand-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -7560,7 +7461,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>code</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>code</dt>
 <dd>
 
 <pre class="doc" markdown="0">('none'/'hintH'/'hintV'/'replace') code</pre>
@@ -7589,7 +7490,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgHintCommand-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -7597,9 +7498,7 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="fgHintCommands" href="#fgHintCommands">class <span class="class-name">fgHintCommands</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgHintCommand objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgHintCommands-__add__" href="#fgHintCommands-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -7713,7 +7612,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgHintCommands-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -7721,9 +7620,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgHints" href="#fgHints">class <span class="class-name">fgHints</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgHint objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgHints-__add__" href="#fgHints-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -7867,7 +7764,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgHints-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -7875,9 +7772,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgIntDict" href="#fgIntDict">class <span class="class-name">fgIntDict</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">int dictionary</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgIntDict-__add__" href="#fgIntDict-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -7991,7 +7886,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgIntDict-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -7999,12 +7894,10 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgKerning" href="#fgKerning">class <span class="class-name">fgKerning</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Kerning representation
 
 Constructors:
   fgKerning(fgDataOwnerData)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgKerning-__add__" href="#fgKerning-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -8178,7 +8071,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>groups</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>groups</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -8186,7 +8079,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgKerning-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -8194,12 +8087,10 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgKerningGroups" href="#fgKerningGroups">class <span class="class-name">fgKerningGroups</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Dictionary of kerning groups
 
 Constructors:
   fgKerningGroups(fgDataOwnerData) - default</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgKerningGroups-__cmp__" href="#fgKerningGroups-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -8292,7 +8183,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgKerningGroups-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -8300,13 +8191,11 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="fgKerningObject" href="#fgKerningObject">class <span class="class-name">fgKerningObject</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">KerningObject representation
 
 Constructors:  fgKerningObject() - default
   fgKerningObject(fgKerningObject) - copy
   fgKerningObject('name', mode) - mode must be one of 'glyphMode'/'groupMode'</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgKerningObject-__add__" href="#fgKerningObject-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -8405,7 +8294,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>id</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>id</dt>
 <dd>
 
 <pre class="doc" markdown="0">(string) glyph or group name</pre>
@@ -8420,14 +8309,13 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgKerningObject-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="fgKerningObjectPair" href="#fgKerningObjectPair">class <span class="class-name">fgKerningObjectPair</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">KerningObjectPair representation
 
@@ -8437,7 +8325,6 @@ Constructors:  fgKerningObjectPair() - default
   fgKerningObjectPair('nameLeft', 'nameRight')
   fgKerningObjectPair(fgKerningObject, fgKerningObject)
   fgKerningObjectPair('nameLeft', 'nameRight', modeLeft, modeRight) - modeLeft, modeRight must be one of 'glyphMode'/'groupMode'</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgKerningObjectPair-__add__" href="#fgKerningObjectPair-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -8541,7 +8428,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>left</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>left</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgKerningObject) - left glyph or group</pre>
@@ -8556,14 +8443,13 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgKerningObjectPair-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="fgLayer" href="#fgLayer">class <span class="class-name">fgLayer</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Layer representation
 
@@ -8575,7 +8461,6 @@ Constructors:
 Math operation:
   fgLayer + fgLayer
   fgLayer - fgLayer</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgLayer-__add__" href="#fgLayer-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -8779,7 +8664,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>active</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>active</dt>
 <dd>
 
 <pre class="doc" markdown="0">(bool)</pre>
@@ -8871,7 +8756,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgLayer-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -8879,9 +8764,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgLayers" href="#fgLayers">class <span class="class-name">fgLayers</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgLayer objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgLayers-__add__" href="#fgLayers-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -8995,7 +8878,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgLayers-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -9003,9 +8886,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgLib" href="#fgLib">class <span class="class-name">fgLib</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Dictionary with font- or glyph-related data</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgLib-__delattr__" href="#fgLib-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -9083,7 +8964,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgLib-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -9091,9 +8972,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgMapBytes" href="#fgMapBytes">class <span class="class-name">fgMapBytes</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Raw data dictionary</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgMapBytes-__add__" href="#fgMapBytes-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -9207,7 +9086,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgMapBytes-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -9215,14 +9094,12 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgMaster" href="#fgMaster">class <span class="class-name">fgMaster</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Anchor representation
 
 Constructors:
   fgMaster() - default
   fgMaster(fgMaster) - copy
   fgMaster('name') - create with name='name'</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgMaster-__cmp__" href="#fgMaster-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -9260,7 +9137,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
 <dd>
 
 <pre class="doc" markdown="0">(string) - name</pre>
@@ -9282,7 +9159,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgMaster-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -9290,9 +9167,7 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="fgMasters" href="#fgMasters">class <span class="class-name">fgMasters</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgMaster objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgMasters-__add__" href="#fgMasters-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -9406,14 +9281,13 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgMasters-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="fgMatrix" href="#fgMatrix">class <span class="class-name">fgMatrix</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Transformation matrix representation
 
@@ -9424,7 +9298,6 @@ Constructors:
 
 Math operation:
   fgMatrix * fgMatrix</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgMatrix-__add__" href="#fgMatrix-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -9608,7 +9481,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>dx</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>dx</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -9651,7 +9524,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgMatrix-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -9659,9 +9532,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgMaxP" href="#fgMaxP">class <span class="class-name">fgMaxP</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgMaxP representation</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgMaxP-__add__" href="#fgMaxP-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -9765,7 +9636,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>maxFunctionDefs</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>maxFunctionDefs</dt>
 </dl>
 <dl class="descriptor"><dt>maxInstructionDefs</dt>
 </dl>
@@ -9778,7 +9649,7 @@ Use  of negative indices is not supported.</pre>
 <dl class="descriptor"><dt>maxZones</dt>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgMaxP-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -9786,13 +9657,11 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgMetricsClass" href="#fgMetricsClass">class <span class="class-name">fgMetricsClass</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">MetricsClass representation
 
 Constructors:
   fgMetricsClass() - default
   fgMetricsClass(fgMetricsClass) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgMetricsClass-__cmp__" href="#fgMetricsClass-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -9840,7 +9709,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>glyphs</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>glyphs</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgGlyphIDsSet)</pre>
@@ -9876,7 +9745,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgMetricsClass-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -9884,9 +9753,7 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="fgMetricsClasses" href="#fgMetricsClasses">class <span class="class-name">fgMetricsClasses</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgMetricsClass objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgMetricsClasses-__add__" href="#fgMetricsClasses-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -10000,7 +9867,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgMetricsClasses-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -10008,9 +9875,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgNametable" href="#fgNametable">class <span class="class-name">fgNametable</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">NameTable - unicode->name translation and vice versa</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgNametable-__delattr__" href="#fgNametable-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -10063,7 +9928,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>loaded</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>loaded</dt>
 <dd>
 
 <pre class="doc" markdown="0">(bool)</pre>
@@ -10071,14 +9936,13 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgNametable-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="fgNode" href="#fgNode">class <span class="class-name">fgNode</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Node representation
 
@@ -10092,7 +9956,6 @@ Math operation:
   fgNode + fgNode
   fgNode - fgNode
   fgNode * float</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgNode-__add__" href="#fgNode-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -10210,7 +10073,7 @@ Math operation:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>flags</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>flags</dt>
 <dd>
 
 <pre class="doc" markdown="0">(int)</pre>
@@ -10246,7 +10109,7 @@ Math operation:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgNode-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -10254,9 +10117,7 @@ Math operation:
 </dd>
 <dt class="class"><h2><a name="fgNodes" href="#fgNodes">class <span class="class-name">fgNodes</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgNode objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgNodes-__add__" href="#fgNodes-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -10370,7 +10231,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgNodes-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -10378,13 +10239,11 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOTLayout" href="#fgOTLayout">class <span class="class-name">fgOTLayout</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">OpenType Layout representation
 
 Constructors:
   fgOTLayout(fgDataOwnerData)
   fgOTLayout(fgFont)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOTLayout-__add__" href="#fgOTLayout-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -10508,7 +10367,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOTLayout-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -10516,9 +10375,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOpt_AutoMetrics" href="#fgOpt_AutoMetrics">class <span class="class-name">fgOpt_AutoMetrics</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgOpt_AutoMetrics options page</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOpt_AutoMetrics-__delattr__" href="#fgOpt_AutoMetrics-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -10551,7 +10408,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>close</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>close</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -10573,7 +10430,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOpt_AutoMetrics-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -10581,9 +10438,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOpt_EOTExport" href="#fgOpt_EOTExport">class <span class="class-name">fgOpt_EOTExport</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgOpt_EOTExport options page</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOpt_EOTExport-__delattr__" href="#fgOpt_EOTExport-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -10616,7 +10471,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>doCompression</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>doCompression</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -10638,7 +10493,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOpt_EOTExport-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -10646,9 +10501,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOpt_ExpandKerning" href="#fgOpt_ExpandKerning">class <span class="class-name">fgOpt_ExpandKerning</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgOpt_ExpandKerning options page</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOpt_ExpandKerning-__delattr__" href="#fgOpt_ExpandKerning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -10681,7 +10534,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>applyToAssistance</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>applyToAssistance</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -10745,7 +10598,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOpt_ExpandKerning-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -10753,9 +10606,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOpt_Font" href="#fgOpt_Font">class <span class="class-name">fgOpt_Font</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgOpt_Font options page</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOpt_Font-__delattr__" href="#fgOpt_Font-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -10788,7 +10639,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>autoMetrics</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>autoMetrics</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -10887,7 +10738,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOpt_Font-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -10895,9 +10746,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOpt_KerningOptions" href="#fgOpt_KerningOptions">class <span class="class-name">fgOpt_KerningOptions</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgOpt_KerningOptions options page</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOpt_KerningOptions-__delattr__" href="#fgOpt_KerningOptions-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -10930,7 +10779,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>saveTheOnlySubtableInKernTable</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>saveTheOnlySubtableInKernTable</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -10945,7 +10794,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOpt_KerningOptions-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -10953,9 +10802,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOpt_OTExport" href="#fgOpt_OTExport">class <span class="class-name">fgOpt_OTExport</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgOpt_OTExport options page</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOpt_OTExport-__delattr__" href="#fgOpt_OTExport-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -10988,7 +10835,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>CBDT</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>CBDT</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -11325,7 +11172,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOpt_OTExport-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -11333,9 +11180,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOpt_OTExportFeaFile" href="#fgOpt_OTExportFeaFile">class <span class="class-name">fgOpt_OTExportFeaFile</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgOpt_OTExportFeaFile options page</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOpt_OTExportFeaFile-__delattr__" href="#fgOpt_OTExportFeaFile-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -11368,7 +11213,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>doWriteGDEF</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>doWriteGDEF</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -11411,7 +11256,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOpt_OTExportFeaFile-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -11419,9 +11264,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOpt_OTImport" href="#fgOpt_OTImport">class <span class="class-name">fgOpt_OTImport</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgOpt_OTImport options page</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOpt_OTImport-__delattr__" href="#fgOpt_OTImport-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -11454,7 +11297,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>convertCurves</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>convertCurves</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -11546,7 +11389,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOpt_OTImport-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -11554,9 +11397,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOpt_Optimize" href="#fgOpt_Optimize">class <span class="class-name">fgOpt_Optimize</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgOpt_Optimize options page</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOpt_Optimize-__delattr__" href="#fgOpt_Optimize-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -11589,7 +11430,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>align</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>align</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -11604,7 +11445,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOpt_Optimize-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -11612,9 +11453,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOpt_T1Autohint" href="#fgOpt_T1Autohint">class <span class="class-name">fgOpt_T1Autohint</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgOpt_T1Autohint options page</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOpt_T1Autohint-__delattr__" href="#fgOpt_T1Autohint-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -11647,7 +11486,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hHinting</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hHinting</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -11746,7 +11585,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOpt_T1Autohint-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -11754,9 +11593,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOpt_T1Export" href="#fgOpt_T1Export">class <span class="class-name">fgOpt_T1Export</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgOpt_T1Export options page</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOpt_T1Export-__delattr__" href="#fgOpt_T1Export-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -11789,7 +11626,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>AFM</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>AFM</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -11923,7 +11760,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOpt_T1Export-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -11931,9 +11768,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOpt_T1Import" href="#fgOpt_T1Import">class <span class="class-name">fgOpt_T1Import</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgOpt_T1Import options page</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOpt_T1Import-__delattr__" href="#fgOpt_T1Import-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -11966,7 +11801,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>decompose</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>decompose</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -12002,7 +11837,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOpt_T1Import-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -12010,9 +11845,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOpt_TTAutohint" href="#fgOpt_TTAutohint">class <span class="class-name">fgOpt_TTAutohint</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgOpt_TTAutohint options page</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOpt_TTAutohint-__delattr__" href="#fgOpt_TTAutohint-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -12045,7 +11878,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>allow3Stems</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>allow3Stems</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -12109,7 +11942,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOpt_TTAutohint-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -12117,9 +11950,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOpt_TTFAutohint" href="#fgOpt_TTFAutohint">class <span class="class-name">fgOpt_TTFAutohint</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgOpt_TTFAutohint options page</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOpt_TTFAutohint-__delattr__" href="#fgOpt_TTFAutohint-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -12152,7 +11983,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>TTFA_info</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>TTFA_info</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -12307,7 +12138,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOpt_TTFAutohint-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -12315,9 +12146,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOpt_UfoFontExport" href="#fgOpt_UfoFontExport">class <span class="class-name">fgOpt_UfoFontExport</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgOpt_UfoFontExport options page</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOpt_UfoFontExport-__delattr__" href="#fgOpt_UfoFontExport-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -12350,7 +12179,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>base64</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>base64</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -12379,7 +12208,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOpt_UfoFontExport-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -12387,9 +12216,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOpt_UfoFontImport" href="#fgOpt_UfoFontImport">class <span class="class-name">fgOpt_UfoFontImport</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgOpt_UfoFontImport options page</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOpt_UfoFontImport-__delattr__" href="#fgOpt_UfoFontImport-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -12422,7 +12249,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>compileFeatures</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>compileFeatures</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -12451,7 +12278,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOpt_UfoFontImport-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -12459,9 +12286,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOpt_VfbExport" href="#fgOpt_VfbExport">class <span class="class-name">fgOpt_VfbExport</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgOpt_VfbExport options page</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOpt_VfbExport-__delattr__" href="#fgOpt_VfbExport-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -12494,7 +12319,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>saveEncoding</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>saveEncoding</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -12502,7 +12327,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOpt_VfbExport-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -12510,9 +12335,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOpt_VfbImport" href="#fgOpt_VfbImport">class <span class="class-name">fgOpt_VfbImport</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgOpt_VfbImport options page</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOpt_VfbImport-__delattr__" href="#fgOpt_VfbImport-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -12545,7 +12368,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>autoReplace</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>autoReplace</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -12574,7 +12397,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOpt_VfbImport-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -12582,9 +12405,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOpt_WOFFExport" href="#fgOpt_WOFFExport">class <span class="class-name">fgOpt_WOFFExport</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgOpt_WOFFExport options page</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOpt_WOFFExport-__delattr__" href="#fgOpt_WOFFExport-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -12617,7 +12438,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>otExport</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>otExport</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -12625,7 +12446,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOpt_WOFFExport-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -12633,9 +12454,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOptions" href="#fgOptions">class <span class="class-name">fgOptions</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">FontGate options</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOptions-__delattr__" href="#fgOptions-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -12668,7 +12487,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>eotexport</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>eotexport</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -12746,7 +12565,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOptions-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -12754,13 +12573,11 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgOtInfo" href="#fgOtInfo">class <span class="class-name">fgOtInfo</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">OT Info representation
 
 Constructors:
   fgOtInfo() - default
   fgOtInfo(fgOtInfo) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOtInfo-__cmp__" href="#fgOtInfo-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -12798,7 +12615,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>glyphClass</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>glyphClass</dt>
 <dd>
 
 <pre class="doc" markdown="0">('Unspecified'/'Simple'/'Ligature'/'Mark'/'Component')</pre>
@@ -12820,14 +12637,13 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOtInfo-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="fgOtValue" href="#fgOtValue">class <span class="class-name">fgOtValue</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">OT Value representation
 
@@ -12841,7 +12657,6 @@ Math operation:
   fgOtValue + fgOtValue
   fgOtValue - fgOtValue
   fgOtValue * float</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOtValue-__add__" href="#fgOtValue-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -12909,7 +12724,7 @@ Math operation:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>coordinate</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>coordinate</dt>
 <dd>
 
 <pre class="doc" markdown="0">(float)</pre>
@@ -12931,7 +12746,7 @@ Math operation:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgOtValue-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -12939,14 +12754,12 @@ Math operation:
 </dd>
 <dt class="class"><h2><a name="fgPackages" href="#fgPackages">class <span class="class-name">fgPackages</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Font packages representation
 
 Constructors:
   fgPackages() - default
   fgPackages(fgPackages) - copy
   fgPackages('pathToFontFileOrFolder')</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgPackages-__add__" href="#fgPackages-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -13065,7 +12878,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgPackages-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -13073,13 +12886,11 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgPen" href="#fgPen">class <span class="class-name">fgPen</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Pen representation
 
 Constructors:
   fgPen(fgGlyph) - default
   fgPen(fgPen) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgPen-__delattr__" href="#fgPen-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -13147,7 +12958,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>smooth</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>smooth</dt>
 <dd>
 
 <pre class="doc" markdown="0">(bool)</pre>
@@ -13155,14 +12966,13 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgPen-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="fgPoint" href="#fgPoint">class <span class="class-name">fgPoint</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Point representation
 
@@ -13182,7 +12992,6 @@ Math Operations:
   fgPoint << fgPoint - True if first point is less or equal to second
   fgPoint >> fgPoint - True if first point is greater or equal to second
   fgPoint ^ fgPoint - scalar product</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgPoint-__add__" href="#fgPoint-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -13501,7 +13310,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>x</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>x</dt>
 <dd>
 
 <pre class="doc" markdown="0">(float)</pre>
@@ -13516,14 +13325,13 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgPoint-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="fgPointU" href="#fgPointU">class <span class="class-name">fgPointU</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">PointU representation
 
@@ -13544,7 +13352,6 @@ Math Operations:
   fgPointU << fgPointU - True if first point is less or equal to second
   fgPointU >> fgPointU - True if first point is greater or equal to second
   fgPointU ^ fgPointU - scalar product</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgPointU-__add__" href="#fgPointU-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -13863,7 +13670,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>u</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>u</dt>
 <dd>
 
 <pre class="doc" markdown="0">(float)</pre>
@@ -13885,14 +13692,13 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgPointU-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="fgRect" href="#fgRect">class <span class="class-name">fgRect</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Rectangle representation
 
@@ -13914,7 +13720,6 @@ Math Operations:
   fgRect / float
   fgRect & fgRect
   fgRect | fgRect</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgRect-__add__" href="#fgRect-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -14258,7 +14063,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>ll</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>ll</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgPoint) lower left point</pre>
@@ -14273,7 +14078,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgRect-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -14281,9 +14086,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgRendered" href="#fgRendered">class <span class="class-name">fgRendered</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgRendered representation</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgRendered-__add__" href="#fgRendered-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -14387,7 +14190,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bitmap</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bitmap</dt>
 </dl>
 <dl class="descriptor"><dt>metrics</dt>
 </dl>
@@ -14396,14 +14199,13 @@ Use  of negative indices is not supported.</pre>
 <dl class="descriptor"><dt>ppm</dt>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgRendered-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="fgShape" href="#fgShape">class <span class="class-name">fgShape</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Shape representation
 
@@ -14417,7 +14219,6 @@ Math Operations:
   fgShape + fgShape
   fgShape - fgShape
   fgShape * float</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgShape-__add__" href="#fgShape-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -14585,7 +14386,7 @@ Math Operations:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
 <dd>
 
 <pre class="doc" markdown="0">(float)</pre>
@@ -14670,7 +14471,7 @@ Math Operations:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgShape-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -14678,9 +14479,7 @@ Math Operations:
 </dd>
 <dt class="class"><h2><a name="fgShapes" href="#fgShapes">class <span class="class-name">fgShapes</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgShape objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgShapes-__add__" href="#fgShapes-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -14794,7 +14593,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgShapes-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -14802,14 +14601,12 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgStem" href="#fgStem">class <span class="class-name">fgStem</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Stem representation
 
 Constructors:
   fgStem() - default
   fgStem(fgStem) - copy
   fgStem(float)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgStem-__cmp__" href="#fgStem-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -14867,7 +14664,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
 <dd>
 
 <pre class="doc" markdown="0">(string)</pre>
@@ -14889,7 +14686,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgStem-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -14897,9 +14694,7 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="fgStems" href="#fgStems">class <span class="class-name">fgStems</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgStem objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgStems-__add__" href="#fgStems-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -15013,7 +14808,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgStems-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -15021,9 +14816,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgStringDict" href="#fgStringDict">class <span class="class-name">fgStringDict</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">string dictionary</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgStringDict-__add__" href="#fgStringDict-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -15137,7 +14930,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgStringDict-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -15145,13 +14938,11 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgTTInterpreter" href="#fgTTInterpreter">class <span class="class-name">fgTTInterpreter</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">TTInterpreter representation
 
 Constructors:
   fgTTInterpreter() - default
   fgTTInterpreter(fgTTInterpreter) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgTTInterpreter-__delattr__" href="#fgTTInterpreter-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -15184,7 +14975,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgTTInterpreter-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -15192,13 +14983,11 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="fgTrueTypeData" href="#fgTrueTypeData">class <span class="class-name">fgTrueTypeData</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">TrueTypeData representation
 
 Constructors:
   fgTrueTypeData() - default
   fgTrueTypeData(fgTrueTypeData) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgTrueTypeData-OK" href="#fgTrueTypeData-OK"><span class="function-name">OK</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -15351,7 +15140,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>advanceHeight</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>advanceHeight</dt>
 <dd>
 
 <pre class="doc" markdown="0">(int)</pre>
@@ -15450,14 +15239,13 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgTrueTypeData-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="fgTrueTypePoint" href="#fgTrueTypePoint">class <span class="class-name">fgTrueTypePoint</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">TrueType Point representation
 
@@ -15466,7 +15254,6 @@ Constructors:
   fgTrueTypePoint(fgTrueTypePoint) - copy
   fgTrueTypePoint(fgPoint)
   fgTrueTypePoint(bool on, int x, int y)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgTrueTypePoint-__add__" href="#fgTrueTypePoint-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -15610,7 +15397,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>flag</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>flag</dt>
 <dd>
 
 <pre class="doc" markdown="0">(int)</pre>
@@ -15632,7 +15419,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgTrueTypePoint-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -15640,9 +15427,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgTrueTypePoints" href="#fgTrueTypePoints">class <span class="class-name">fgTrueTypePoints</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgTrueTypePoint objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgTrueTypePoints-__add__" href="#fgTrueTypePoints-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -15756,7 +15541,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgTrueTypePoints-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -15764,9 +15549,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgValuesDict" href="#fgValuesDict">class <span class="class-name">fgValuesDict</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">float values dictionary</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgValuesDict-__add__" href="#fgValuesDict-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -15880,7 +15663,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgValuesDict-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -15888,9 +15671,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgVdmxRecord" href="#fgVdmxRecord">class <span class="class-name">fgVdmxRecord</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgVdmxRecord representation</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgVdmxRecord-__add__" href="#fgVdmxRecord-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -15994,14 +15775,14 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>yMax</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>yMax</dt>
 </dl>
 <dl class="descriptor"><dt>yMin</dt>
 </dl>
 <dl class="descriptor"><dt>yPelHeight</dt>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgVdmxRecord-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -16009,9 +15790,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgVdmxRecords" href="#fgVdmxRecords">class <span class="class-name">fgVdmxRecords</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgVdmxRecord objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgVdmxRecords-__add__" href="#fgVdmxRecords-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -16125,14 +15904,13 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgVdmxRecords-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="fgVector" href="#fgVector">class <span class="class-name">fgVector</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Vector representation
 
@@ -16141,7 +15919,6 @@ Constructors:
   fgVector(fgVector) - copy
   fgVector(fgPoint q0[, fgPoint q1]) - from one or two points
   fgVector(fgPoint, float l, float a)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgVector-__cmp__" href="#fgVector-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -16254,7 +16031,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>q0</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>q0</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgPoint)</pre>
@@ -16269,7 +16046,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgVector-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -16277,9 +16054,7 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="fgVectorBool" href="#fgVectorBool">class <span class="class-name">fgVectorBool</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">[char] vector</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgVectorBool-__add__" href="#fgVectorBool-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -16393,7 +16168,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgVectorBool-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -16401,9 +16176,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgVectorChar" href="#fgVectorChar">class <span class="class-name">fgVectorChar</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">[char] vector</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgVectorChar-__add__" href="#fgVectorChar-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -16517,7 +16290,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgVectorChar-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -16525,9 +16298,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgVectorDouble" href="#fgVectorDouble">class <span class="class-name">fgVectorDouble</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">[double] vector</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgVectorDouble-__add__" href="#fgVectorDouble-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -16641,7 +16412,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgVectorDouble-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -16649,9 +16420,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgVectorInt" href="#fgVectorInt">class <span class="class-name">fgVectorInt</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">[int] vector</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgVectorInt-__add__" href="#fgVectorInt-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -16765,7 +16534,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgVectorInt-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -16773,9 +16542,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgVectorPoint" href="#fgVectorPoint">class <span class="class-name">fgVectorPoint</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">[fgPoint] vector</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgVectorPoint-__add__" href="#fgVectorPoint-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -16889,7 +16656,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgVectorPoint-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -16897,9 +16664,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgVectorUInt16" href="#fgVectorUInt16">class <span class="class-name">fgVectorUInt16</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">[uint16_t] vector</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgVectorUInt16-__add__" href="#fgVectorUInt16-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -17013,7 +16778,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgVectorUInt16-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -17021,9 +16786,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgVectorUInt32" href="#fgVectorUInt32">class <span class="class-name">fgVectorUInt32</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">[uint32t] vector</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgVectorUInt32-__add__" href="#fgVectorUInt32-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -17137,7 +16900,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgVectorUInt32-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -17145,13 +16908,11 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="fgZone" href="#fgZone">class <span class="class-name">fgZone</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Zone representation
 
 Constructors:
   fgZone() - default
   fgZone(fgZone) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgZone-__cmp__" href="#fgZone-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -17209,7 +16970,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
 <dd>
 
 <pre class="doc" markdown="0">(string)</pre>
@@ -17245,7 +17006,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgZone-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -17253,9 +17014,7 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="fgZones" href="#fgZones">class <span class="class-name">fgZones</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgZone objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgZones-__add__" href="#fgZones-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -17369,7 +17128,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgZones-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -17377,9 +17136,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="pyfgDataOwnerData" href="#pyfgDataOwnerData">class <span class="class-name">pyfgDataOwnerData</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">pyfgDataOwnerData objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pyfgDataOwnerData-__delattr__" href="#pyfgDataOwnerData-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -17407,7 +17164,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#pyfgDataOwnerData-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 

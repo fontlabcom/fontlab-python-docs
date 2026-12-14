@@ -1,5 +1,6 @@
 # this_file: tests/test_reviewed_source_notices.py
 """Actual default audit inputs: exact upstream notices and public/private controls."""
+
 import hashlib
 import re
 import shutil
@@ -21,19 +22,26 @@ def actual_site(tmp_path):
     (site / "licenses").mkdir(parents=True)
     for name in audit.LICENCES:
         shutil.copyfile(SOURCE / name, site / "licenses" / name)
-    (site / "licenses.html").write_text("".join(
-        f'<a href="licenses/{name}">{name}</a>' for name in audit.LICENCES
-    ))
+    (site / "licenses.html").write_text(
+        "".join(f'<a href="licenses/{name}">{name}</a>' for name in audit.LICENCES)
+    )
     (site / "index.html").write_text("Public documentation")
     return site
 
 
-def test_default_policy_keeps_public_scriptmix_and_rejects_unrelated_private_repository(tmp_path):
+def test_default_policy_keeps_public_scriptmix_and_rejects_unrelated_private_repository(
+    tmp_path,
+):
     workspace = tmp_path / "workspace"
-    for folder, slug in (("public", "fontlab-python-scriptmix"), ("private", "unrelated-fixture-priv")):
+    for folder, slug in (
+        ("public", "fontlab-python-scriptmix"),
+        ("private", "unrelated-fixture-priv"),
+    ):
         config = workspace / folder / ".git/config"
         config.parent.mkdir(parents=True)
-        config.write_text(f'[remote "origin"]\nurl = https://github.com/fontlabcom/{slug}.git\n')
+        config.write_text(
+            f'[remote "origin"]\nurl = https://github.com/fontlabcom/{slug}.git\n'
+        )
     site = actual_site(tmp_path)
     (site / "index.html").write_text(
         '<a href="https://github.com/fontlabcom/fontlab-python-scriptmix">fontlab-python-scriptmix</a>'
@@ -41,7 +49,9 @@ def test_default_policy_keeps_public_scriptmix_and_rejects_unrelated_private_rep
     report = audit.audit(site, workspace=workspace)
     assert report["pass"], report["findings"]
     with (site / "index.html").open("a") as stream:
-        stream.write(' unrelated-fixture-priv https://github.com/fontlabcom/unrelated-fixture-priv')
+        stream.write(
+            " unrelated-fixture-priv https://github.com/fontlabcom/unrelated-fixture-priv"
+        )
     report = audit.audit(site, workspace=workspace)
     assert not report["pass"]
     assert report["findings"]["private-repository-name"]
@@ -51,7 +61,9 @@ def test_default_policy_keeps_public_scriptmix_and_rejects_unrelated_private_rep
 
 @pytest.mark.parametrize("name", REVIEWED)
 @pytest.mark.parametrize("corruption", ["missing", "digest-differs", "not-linked"])
-def test_default_policy_rejects_incomplete_or_altered_reviewed_notice(tmp_path, name, corruption):
+def test_default_policy_rejects_incomplete_or_altered_reviewed_notice(
+    tmp_path, name, corruption
+):
     assert audit.LICENCES[name] == REVIEWED[name]
     assert hashlib.sha256((SOURCE / name).read_bytes()).hexdigest() == REVIEWED[name]
     site = actual_site(tmp_path)
@@ -63,7 +75,9 @@ def test_default_policy_rejects_incomplete_or_altered_reviewed_notice(tmp_path, 
             stream.write(" altered owned control")
     else:
         page = site / "licenses.html"
-        page.write_text(page.read_text().replace(f'<a href="licenses/{name}">{name}</a>', ""))
+        page.write_text(
+            page.read_text().replace(f'<a href="licenses/{name}">{name}</a>', "")
+        )
     report = audit.audit(site, workspace=tmp_path)
     assert not report["pass"]
     assert {"file": name, "problem": corruption} in report["findings"]["licence"]
@@ -75,7 +89,11 @@ def test_every_licence_linked_from_the_source_page_has_a_reviewed_digest():
     page = (SOURCE.parent / "licenses.md").read_text()
     linked = set(re.findall(r"\]\((?:\./)?licenses/([^)#?]+)\)", page))
     assert linked, "licenses.md links no notices"
-    assert linked - set(audit.LICENCES) == set(), "linked notices lack a reviewed digest"
+    assert linked - set(audit.LICENCES) == set(), (
+        "linked notices lack a reviewed digest"
+    )
     for name in linked:
         digest = hashlib.sha256((SOURCE / name).read_bytes()).hexdigest()
-        assert audit.LICENCES[name] == digest, f"{name} differs from its reviewed digest"
+        assert audit.LICENCES[name] == digest, (
+            f"{name} differs from its reviewed digest"
+        )

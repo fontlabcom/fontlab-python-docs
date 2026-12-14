@@ -1,12 +1,8 @@
-
-
 <a name="fontlab.GlyphComponent"></a>
 
 # `GlyphComponent`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.GlyphComponent</span> = <a name="fontlab.GlyphComponent" href="#fontlab.GlyphComponent">class GlyphComponent</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">GlyphComponent representation
 
@@ -16,7 +12,6 @@ Constructors:
   GlyphComponent(uint id)
   GlyphComponent(string name)
   GlyphComponent(uint id, QTransform tx, double w, bool ua)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="GlyphComponent-__delattr__" href="#GlyphComponent-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -44,7 +39,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name_id</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name_id</dt>
 <dd>
 
 <pre class="doc" markdown="0">uint</pre>
@@ -73,18 +68,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.GlyphComponent-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.GlyphComponent.name_id"></a>
 
 ## `name_id`
-
 
 <dl class="descriptor"><dt>fontlab.GlyphComponent.name_id</dt>
 <dd>
@@ -94,12 +87,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.GlyphComponent.transform"></a>
 
 ## `transform`
-
 
 <dl class="descriptor"><dt>fontlab.GlyphComponent.transform</dt>
 <dd>
@@ -109,12 +99,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.GlyphComponent.use_anchors"></a>
 
 ## `use_anchors`
-
 
 <dl class="descriptor"><dt>fontlab.GlyphComponent.use_anchors</dt>
 <dd>
@@ -124,12 +111,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.GlyphComponent.width_scale"></a>
 
 ## `width_scale`
-
 
 <dl class="descriptor"><dt>fontlab.GlyphComponent.width_scale</dt>
 <dd>
@@ -138,4 +122,3 @@ Constructors:
 
 </dd>
 </dl>
-

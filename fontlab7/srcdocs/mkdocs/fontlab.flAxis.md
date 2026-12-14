@@ -1,12 +1,8 @@
-
-
 <a name="fontlab.flAxis"></a>
 
 # `flAxis`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flAxis</span> = <a name="fontlab.flAxis" href="#fontlab.flAxis">class flAxis</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flAxis representation
 
@@ -14,7 +10,6 @@ Constructors:
   flAxis() - default
   flAxis(string name)
   flAxis(string name, string tag, string short_name)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flAxis-__delattr__" href="#flAxis-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -117,7 +112,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flAxis-isWeight" href="#flAxis-isWeight"><span class="function-name">isWeight</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flAxis-isWeight" href="#flAxis-isWeight"><span class="function-name">isWeight</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">bool <a href="#fontlab.flAxis-isWeight">isWeight</a>(string s)</pre>
 
@@ -143,7 +138,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>default</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>default</dt>
 <dd>
 
 <pre class="doc" markdown="0">double</pre>
@@ -228,18 +223,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flAxis-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.flAxis.checkValue"></a>
 
 ## `checkValue`
-
 
 <dl class="function"><dt><a name="-fontlab.flAxis.checkValue" href="#-fontlab.flAxis.checkValue"><span class="function-name">fontlab.flAxis.checkValue</span></a> = checkValue<span class="argspec">(...)</span></dt><dd>
 
@@ -247,12 +240,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAxis.default"></a>
 
 ## `default`
-
 
 <dl class="descriptor"><dt>fontlab.flAxis.default</dt>
 <dd>
@@ -262,12 +252,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAxis.designDef"></a>
 
 ## `designDef`
-
 
 <dl class="descriptor"><dt>fontlab.flAxis.designDef</dt>
 <dd>
@@ -277,12 +264,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAxis.designMax"></a>
 
 ## `designMax`
-
 
 <dl class="descriptor"><dt>fontlab.flAxis.designMax</dt>
 <dd>
@@ -292,12 +276,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAxis.designMin"></a>
 
 ## `designMin`
-
 
 <dl class="descriptor"><dt>fontlab.flAxis.designMin</dt>
 <dd>
@@ -307,12 +288,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAxis.getRange"></a>
 
 ## `getRange`
-
 
 <dl class="function"><dt><a name="-fontlab.flAxis.getRange" href="#-fontlab.flAxis.getRange"><span class="function-name">fontlab.flAxis.getRange</span></a> = getRange<span class="argspec">(...)</span></dt><dd>
 
@@ -320,12 +298,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAxis.hidden"></a>
 
 ## `hidden`
-
 
 <dl class="descriptor"><dt>fontlab.flAxis.hidden</dt>
 <dd>
@@ -335,12 +310,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAxis.instanceIndex"></a>
 
 ## `instanceIndex`
-
 
 <dl class="function"><dt><a name="-fontlab.flAxis.instanceIndex" href="#-fontlab.flAxis.instanceIndex"><span class="function-name">fontlab.flAxis.instanceIndex</span></a> = instanceIndex<span class="argspec">(...)</span></dt><dd>
 
@@ -348,12 +320,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAxis.instances2map"></a>
 
 ## `instances2map`
-
 
 <dl class="function"><dt><a name="-fontlab.flAxis.instances2map" href="#-fontlab.flAxis.instances2map"><span class="function-name">fontlab.flAxis.instances2map</span></a> = instances2map<span class="argspec">(...)</span></dt><dd>
 
@@ -361,12 +330,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAxis.instances2string"></a>
 
 ## `instances2string`
-
 
 <dl class="function"><dt><a name="-fontlab.flAxis.instances2string" href="#-fontlab.flAxis.instances2string"><span class="function-name">fontlab.flAxis.instances2string</span></a> = instances2string<span class="argspec">(...)</span></dt><dd>
 
@@ -374,12 +340,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAxis.isWeight"></a>
 
 ## `isWeight`
-
 
 <dl class="function"><dt><a name="-fontlab.flAxis.isWeight" href="#-fontlab.flAxis.isWeight"><span class="function-name">fontlab.flAxis.isWeight</span></a> = isWeight<span class="argspec">(...)</span></dt><dd>
 
@@ -387,12 +350,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAxis.isWidth"></a>
 
 ## `isWidth`
-
 
 <dl class="function"><dt><a name="-fontlab.flAxis.isWidth" href="#-fontlab.flAxis.isWidth"><span class="function-name">fontlab.flAxis.isWidth</span></a> = isWidth<span class="argspec">(...)</span></dt><dd>
 
@@ -400,12 +360,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAxis.locationName"></a>
 
 ## `locationName`
-
 
 <dl class="function"><dt><a name="-fontlab.flAxis.locationName" href="#-fontlab.flAxis.locationName"><span class="function-name">fontlab.flAxis.locationName</span></a> = locationName<span class="argspec">(...)</span></dt><dd>
 
@@ -413,12 +370,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAxis.map"></a>
 
 ## `map`
-
 
 <dl class="descriptor"><dt>fontlab.flAxis.map</dt>
 <dd>
@@ -428,12 +382,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAxis.map2instances"></a>
 
 ## `map2instances`
-
 
 <dl class="function"><dt><a name="-fontlab.flAxis.map2instances" href="#-fontlab.flAxis.map2instances"><span class="function-name">fontlab.flAxis.map2instances</span></a> = map2instances<span class="argspec">(...)</span></dt><dd>
 
@@ -441,12 +392,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAxis.mappedValue"></a>
 
 ## `mappedValue`
-
 
 <dl class="function"><dt><a name="-fontlab.flAxis.mappedValue" href="#-fontlab.flAxis.mappedValue"><span class="function-name">fontlab.flAxis.mappedValue</span></a> = mappedValue<span class="argspec">(...)</span></dt><dd>
 
@@ -454,12 +402,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAxis.maximum"></a>
 
 ## `maximum`
-
 
 <dl class="descriptor"><dt>fontlab.flAxis.maximum</dt>
 <dd>
@@ -469,12 +414,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAxis.minimal"></a>
 
 ## `minimal`
-
 
 <dl class="descriptor"><dt>fontlab.flAxis.minimal</dt>
 <dd>
@@ -484,12 +426,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAxis.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontlab.flAxis.name</dt>
 <dd>
@@ -499,12 +438,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAxis.normalize"></a>
 
 ## `normalize`
-
 
 <dl class="function"><dt><a name="-fontlab.flAxis.normalize" href="#-fontlab.flAxis.normalize"><span class="function-name">fontlab.flAxis.normalize</span></a> = normalize<span class="argspec">(...)</span></dt><dd>
 
@@ -512,12 +448,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAxis.onEdge"></a>
 
 ## `onEdge`
-
 
 <dl class="function"><dt><a name="-fontlab.flAxis.onEdge" href="#-fontlab.flAxis.onEdge"><span class="function-name">fontlab.flAxis.onEdge</span></a> = onEdge<span class="argspec">(...)</span></dt><dd>
 
@@ -525,12 +458,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAxis.playRange"></a>
 
 ## `playRange`
-
 
 <dl class="descriptor"><dt>fontlab.flAxis.playRange</dt>
 <dd>
@@ -540,12 +470,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAxis.shortName"></a>
 
 ## `shortName`
-
 
 <dl class="descriptor"><dt>fontlab.flAxis.shortName</dt>
 <dd>
@@ -555,12 +482,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAxis.string2instances"></a>
 
 ## `string2instances`
-
 
 <dl class="function"><dt><a name="-fontlab.flAxis.string2instances" href="#-fontlab.flAxis.string2instances"><span class="function-name">fontlab.flAxis.string2instances</span></a> = string2instances<span class="argspec">(...)</span></dt><dd>
 
@@ -568,12 +492,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAxis.styleName"></a>
 
 ## `styleName`
-
 
 <dl class="function"><dt><a name="-fontlab.flAxis.styleName" href="#-fontlab.flAxis.styleName"><span class="function-name">fontlab.flAxis.styleName</span></a> = styleName<span class="argspec">(...)</span></dt><dd>
 
@@ -581,12 +502,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAxis.styleValue"></a>
 
 ## `styleValue`
-
 
 <dl class="function"><dt><a name="-fontlab.flAxis.styleValue" href="#-fontlab.flAxis.styleValue"><span class="function-name">fontlab.flAxis.styleValue</span></a> = styleValue<span class="argspec">(...)</span></dt><dd>
 
@@ -594,12 +512,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAxis.tag"></a>
 
 ## `tag`
-
 
 <dl class="descriptor"><dt>fontlab.flAxis.tag</dt>
 <dd>
@@ -609,12 +524,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAxis.updateInstances"></a>
 
 ## `updateInstances`
-
 
 <dl class="function"><dt><a name="-fontlab.flAxis.updateInstances" href="#-fontlab.flAxis.updateInstances"><span class="function-name">fontlab.flAxis.updateInstances</span></a> = updateInstances<span class="argspec">(...)</span></dt><dd>
 
@@ -622,12 +534,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAxis.updateShortName"></a>
 
 ## `updateShortName`
-
 
 <dl class="function"><dt><a name="-fontlab.flAxis.updateShortName" href="#-fontlab.flAxis.updateShortName"><span class="function-name">fontlab.flAxis.updateShortName</span></a> = updateShortName<span class="argspec">(...)</span></dt><dd>
 
@@ -635,12 +544,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAxis.updateTag"></a>
 
 ## `updateTag`
-
 
 <dl class="function"><dt><a name="-fontlab.flAxis.updateTag" href="#-fontlab.flAxis.updateTag"><span class="function-name">fontlab.flAxis.updateTag</span></a> = updateTag<span class="argspec">(...)</span></dt><dd>
 
@@ -648,12 +554,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAxis.valueWeight"></a>
 
 ## `valueWeight`
-
 
 <dl class="function"><dt><a name="-fontlab.flAxis.valueWeight" href="#-fontlab.flAxis.valueWeight"><span class="function-name">fontlab.flAxis.valueWeight</span></a> = valueWeight<span class="argspec">(...)</span></dt><dd>
 
@@ -661,16 +564,12 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAxis.valueWidth"></a>
 
 ## `valueWidth`
-
 
 <dl class="function"><dt><a name="-fontlab.flAxis.valueWidth" href="#-fontlab.flAxis.valueWidth"><span class="function-name">fontlab.flAxis.valueWidth</span></a> = valueWidth<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">double valueWidth(flLocation location, double value)</pre>
 
 </dd></dl>
-

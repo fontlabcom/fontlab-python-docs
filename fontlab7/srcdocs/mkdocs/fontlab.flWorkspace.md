@@ -1,12 +1,8 @@
-
-
 <a name="fontlab.flWorkspace"></a>
 
 # `flWorkspace`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flWorkspace</span> = <a name="fontlab.flWorkspace" href="#fontlab.flWorkspace">class flWorkspace</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flWorkspace representation
 
@@ -16,7 +12,6 @@ Constructors:
   flWorkspace(flObject)
   flWorkspace(objId id)
   flWorkspace(QString title)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flWorkspace-__delattr__" href="#flWorkspace-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -569,7 +564,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flWorkspace-cloneObject" href="#flWorkspace-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flWorkspace-cloneObject" href="#flWorkspace-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">flObject <a href="#fontlab.flWorkspace-cloneObject">cloneObject</a>(const flObject&);</pre>
 
@@ -595,7 +590,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>activeFontPanel</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>activeFontPanel</dt>
 <dd>
 
 <pre class="doc" markdown="0">QWidget*</pre>
@@ -778,7 +773,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">RenderMode</span> = {'RenderIfActive': 0, 'RenderIfMaximized': 1}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">RenderMode</span> = {'RenderIfActive': 0, 'RenderIfMaximized': 1}</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flWorkspace-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
@@ -787,11 +782,9 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 
-
 <a name="fontlab.flWorkspace.activateEditor"></a>
 
 ## `activateEditor`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.activateEditor" href="#-fontlab.flWorkspace.activateEditor"><span class="function-name">fontlab.flWorkspace.activateEditor</span></a> = activateEditor<span class="argspec">(...)</span></dt><dd>
 
@@ -799,12 +792,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.activateNext"></a>
 
 ## `activateNext`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.activateNext" href="#-fontlab.flWorkspace.activateNext"><span class="function-name">fontlab.flWorkspace.activateNext</span></a> = activateNext<span class="argspec">(...)</span></dt><dd>
 
@@ -812,12 +802,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.activatePrev"></a>
 
 ## `activatePrev`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.activatePrev" href="#-fontlab.flWorkspace.activatePrev"><span class="function-name">fontlab.flWorkspace.activatePrev</span></a> = activatePrev<span class="argspec">(...)</span></dt><dd>
 
@@ -825,12 +812,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.activeFontPanel"></a>
 
 ## `activeFontPanel`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.activeFontPanel</dt>
 <dd>
@@ -840,12 +824,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.activeTextMode"></a>
 
 ## `activeTextMode`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.activeTextMode</dt>
 <dd>
@@ -855,12 +836,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.addFamilyMembers"></a>
 
 ## `addFamilyMembers`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.addFamilyMembers" href="#-fontlab.flWorkspace.addFamilyMembers"><span class="function-name">fontlab.flWorkspace.addFamilyMembers</span></a> = addFamilyMembers<span class="argspec">(...)</span></dt><dd>
 
@@ -868,12 +846,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.addPackage"></a>
 
 ## `addPackage`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.addPackage" href="#-fontlab.flWorkspace.addPackage"><span class="function-name">fontlab.flWorkspace.addPackage</span></a> = addPackage<span class="argspec">(...)</span></dt><dd>
 
@@ -881,12 +856,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.attachCanvas"></a>
 
 ## `attachCanvas`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.attachCanvas" href="#-fontlab.flWorkspace.attachCanvas"><span class="function-name">fontlab.flWorkspace.attachCanvas</span></a> = attachCanvas<span class="argspec">(...)</span></dt><dd>
 
@@ -894,12 +866,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.blockUpdate"></a>
 
 ## `blockUpdate`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.blockUpdate" href="#-fontlab.flWorkspace.blockUpdate"><span class="function-name">fontlab.flWorkspace.blockUpdate</span></a> = blockUpdate<span class="argspec">(...)</span></dt><dd>
 
@@ -907,12 +876,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.canvases"></a>
 
 ## `canvases`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.canvases" href="#-fontlab.flWorkspace.canvases"><span class="function-name">fontlab.flWorkspace.canvases</span></a> = canvases<span class="argspec">(...)</span></dt><dd>
 
@@ -920,12 +886,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.changed"></a>
 
 ## `changed`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.changed" href="#-fontlab.flWorkspace.changed"><span class="function-name">fontlab.flWorkspace.changed</span></a> = changed<span class="argspec">(...)</span></dt><dd>
 
@@ -933,12 +896,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.checkInitHistoryState"></a>
 
 ## `checkInitHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.checkInitHistoryState" href="#-fontlab.flWorkspace.checkInitHistoryState"><span class="function-name">fontlab.flWorkspace.checkInitHistoryState</span></a> = checkInitHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -946,12 +906,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.clearAboveHistory"></a>
 
 ## `clearAboveHistory`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.clearAboveHistory" href="#-fontlab.flWorkspace.clearAboveHistory"><span class="function-name">fontlab.flWorkspace.clearAboveHistory</span></a> = clearAboveHistory<span class="argspec">(...)</span></dt><dd>
 
@@ -959,12 +916,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.clearFlag"></a>
 
 ## `clearFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.clearFlag" href="#-fontlab.flWorkspace.clearFlag"><span class="function-name">fontlab.flWorkspace.clearFlag</span></a> = clearFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -972,12 +926,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.clearFlags"></a>
 
 ## `clearFlags`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.clearFlags" href="#-fontlab.flWorkspace.clearFlags"><span class="function-name">fontlab.flWorkspace.clearFlags</span></a> = clearFlags<span class="argspec">(...)</span></dt><dd>
 
@@ -985,12 +936,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.clone"></a>
 
 ## `clone`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.clone" href="#-fontlab.flWorkspace.clone"><span class="function-name">fontlab.flWorkspace.clone</span></a> = clone<span class="argspec">(...)</span></dt><dd>
 
@@ -998,12 +946,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.cloneObject"></a>
 
 ## `cloneObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.cloneObject" href="#-fontlab.flWorkspace.cloneObject"><span class="function-name">fontlab.flWorkspace.cloneObject</span></a> = cloneObject<span class="argspec">(...)</span></dt><dd>
 
@@ -1011,12 +956,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.closePackage"></a>
 
 ## `closePackage`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.closePackage" href="#-fontlab.flWorkspace.closePackage"><span class="function-name">fontlab.flWorkspace.closePackage</span></a> = closePackage<span class="argspec">(...)</span></dt><dd>
 
@@ -1024,12 +966,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.closeProject"></a>
 
 ## `closeProject`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.closeProject" href="#-fontlab.flWorkspace.closeProject"><span class="function-name">fontlab.flWorkspace.closeProject</span></a> = closeProject<span class="argspec">(...)</span></dt><dd>
 
@@ -1037,12 +976,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.convertMouseEvent"></a>
 
 ## `convertMouseEvent`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.convertMouseEvent" href="#-fontlab.flWorkspace.convertMouseEvent"><span class="function-name">fontlab.flWorkspace.convertMouseEvent</span></a> = convertMouseEvent<span class="argspec">(...)</span></dt><dd>
 
@@ -1050,12 +986,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.createHistoryState"></a>
 
 ## `createHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.createHistoryState" href="#-fontlab.flWorkspace.createHistoryState"><span class="function-name">fontlab.flWorkspace.createHistoryState</span></a> = createHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1063,12 +996,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.createNewProject"></a>
 
 ## `createNewProject`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.createNewProject" href="#-fontlab.flWorkspace.createNewProject"><span class="function-name">fontlab.flWorkspace.createNewProject</span></a> = createNewProject<span class="argspec">(...)</span></dt><dd>
 
@@ -1076,12 +1006,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.createObject"></a>
 
 ## `createObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.createObject" href="#-fontlab.flWorkspace.createObject"><span class="function-name">fontlab.flWorkspace.createObject</span></a> = createObject<span class="argspec">(...)</span></dt><dd>
 
@@ -1089,12 +1016,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.currentFontPanel"></a>
 
 ## `currentFontPanel`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.currentFontPanel</dt>
 <dd>
@@ -1104,12 +1028,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.currentGlyph"></a>
 
 ## `currentGlyph`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.currentGlyph</dt>
 <dd>
@@ -1119,12 +1040,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.currentHistoryState"></a>
 
 ## `currentHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.currentHistoryState" href="#-fontlab.flWorkspace.currentHistoryState"><span class="function-name">fontlab.flWorkspace.currentHistoryState</span></a> = currentHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1132,12 +1050,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.currentPackage"></a>
 
 ## `currentPackage`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.currentPackage</dt>
 <dd>
@@ -1147,12 +1062,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.cursorId"></a>
 
 ## `cursorId`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.cursorId</dt>
 <dd>
@@ -1162,12 +1074,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.deactivateEditor"></a>
 
 ## `deactivateEditor`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.deactivateEditor" href="#-fontlab.flWorkspace.deactivateEditor"><span class="function-name">fontlab.flWorkspace.deactivateEditor</span></a> = deactivateEditor<span class="argspec">(...)</span></dt><dd>
 
@@ -1175,12 +1084,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.defaultFontSize"></a>
 
 ## `defaultFontSize`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.defaultFontSize</dt>
 <dd>
@@ -1190,12 +1096,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.destroyCanvas"></a>
 
 ## `destroyCanvas`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.destroyCanvas" href="#-fontlab.flWorkspace.destroyCanvas"><span class="function-name">fontlab.flWorkspace.destroyCanvas</span></a> = destroyCanvas<span class="argspec">(...)</span></dt><dd>
 
@@ -1203,12 +1106,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.doZoomIn"></a>
 
 ## `doZoomIn`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.doZoomIn" href="#-fontlab.flWorkspace.doZoomIn"><span class="function-name">fontlab.flWorkspace.doZoomIn</span></a> = doZoomIn<span class="argspec">(...)</span></dt><dd>
 
@@ -1216,12 +1116,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.doZoomOut"></a>
 
 ## `doZoomOut`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.doZoomOut" href="#-fontlab.flWorkspace.doZoomOut"><span class="function-name">fontlab.flWorkspace.doZoomOut</span></a> = doZoomOut<span class="argspec">(...)</span></dt><dd>
 
@@ -1229,12 +1126,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.exportCurrentFont"></a>
 
 ## `exportCurrentFont`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.exportCurrentFont" href="#-fontlab.flWorkspace.exportCurrentFont"><span class="function-name">fontlab.flWorkspace.exportCurrentFont</span></a> = exportCurrentFont<span class="argspec">(...)</span></dt><dd>
 
@@ -1242,12 +1136,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.exportFont"></a>
 
 ## `exportFont`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.exportFont" href="#-fontlab.flWorkspace.exportFont"><span class="function-name">fontlab.flWorkspace.exportFont</span></a> = exportFont<span class="argspec">(...)</span></dt><dd>
 
@@ -1255,12 +1146,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.exportTo"></a>
 
 ## `exportTo`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.exportTo" href="#-fontlab.flWorkspace.exportTo"><span class="function-name">fontlab.flWorkspace.exportTo</span></a> = exportTo<span class="argspec">(...)</span></dt><dd>
 
@@ -1268,12 +1156,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.findPackageId"></a>
 
 ## `findPackageId`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.findPackageId" href="#-fontlab.flWorkspace.findPackageId"><span class="function-name">fontlab.flWorkspace.findPackageId</span></a> = findPackageId<span class="argspec">(...)</span></dt><dd>
 
@@ -1281,12 +1166,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.flag"></a>
 
 ## `flag`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.flag" href="#-fontlab.flWorkspace.flag"><span class="function-name">fontlab.flWorkspace.flag</span></a> = flag<span class="argspec">(...)</span></dt><dd>
 
@@ -1294,20 +1176,15 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.flObjectFlags"></a>
 
 ## `flObjectFlags`
 
-
 <span class="other-name">fontlab.flWorkspace.flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}
-
 
 <a name="fontlab.flWorkspace.getActiveCanvas"></a>
 
 ## `getActiveCanvas`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.getActiveCanvas" href="#-fontlab.flWorkspace.getActiveCanvas"><span class="function-name">fontlab.flWorkspace.getActiveCanvas</span></a> = getActiveCanvas<span class="argspec">(...)</span></dt><dd>
 
@@ -1315,12 +1192,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.getActiveTextBlock"></a>
 
 ## `getActiveTextBlock`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.getActiveTextBlock" href="#-fontlab.flWorkspace.getActiveTextBlock"><span class="function-name">fontlab.flWorkspace.getActiveTextBlock</span></a> = getActiveTextBlock<span class="argspec">(...)</span></dt><dd>
 
@@ -1328,12 +1202,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.getBoundingRect"></a>
 
 ## `getBoundingRect`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.getBoundingRect" href="#-fontlab.flWorkspace.getBoundingRect"><span class="function-name">fontlab.flWorkspace.getBoundingRect</span></a> = getBoundingRect<span class="argspec">(...)</span></dt><dd>
 
@@ -1341,12 +1212,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.getCanvasForViewport"></a>
 
 ## `getCanvasForViewport`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.getCanvasForViewport" href="#-fontlab.flWorkspace.getCanvasForViewport"><span class="function-name">fontlab.flWorkspace.getCanvasForViewport</span></a> = getCanvasForViewport<span class="argspec">(...)</span></dt><dd>
 
@@ -1354,12 +1222,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.getCanvasUnderCursor"></a>
 
 ## `getCanvasUnderCursor`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.getCanvasUnderCursor" href="#-fontlab.flWorkspace.getCanvasUnderCursor"><span class="function-name">fontlab.flWorkspace.getCanvasUnderCursor</span></a> = getCanvasUnderCursor<span class="argspec">(...)</span></dt><dd>
 
@@ -1367,12 +1232,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.getProperties"></a>
 
 ## `getProperties`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.getProperties" href="#-fontlab.flWorkspace.getProperties"><span class="function-name">fontlab.flWorkspace.getProperties</span></a> = getProperties<span class="argspec">(...)</span></dt><dd>
 
@@ -1380,12 +1242,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.getProperty"></a>
 
 ## `getProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.getProperty" href="#-fontlab.flWorkspace.getProperty"><span class="function-name">fontlab.flWorkspace.getProperty</span></a> = getProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -1393,12 +1252,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.getPropertyFloat"></a>
 
 ## `getPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.getPropertyFloat" href="#-fontlab.flWorkspace.getPropertyFloat"><span class="function-name">fontlab.flWorkspace.getPropertyFloat</span></a> = getPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -1406,12 +1262,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.getPropertyInt"></a>
 
 ## `getPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.getPropertyInt" href="#-fontlab.flWorkspace.getPropertyInt"><span class="function-name">fontlab.flWorkspace.getPropertyInt</span></a> = getPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -1419,12 +1272,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.guidelinesUpdater"></a>
 
 ## `guidelinesUpdater`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.guidelinesUpdater" href="#-fontlab.flWorkspace.guidelinesUpdater"><span class="function-name">fontlab.flWorkspace.guidelinesUpdater</span></a> = guidelinesUpdater<span class="argspec">(...)</span></dt><dd>
 
@@ -1432,12 +1282,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.hasChanges"></a>
 
 ## `hasChanges`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.hasChanges</dt>
 <dd>
@@ -1447,12 +1294,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.hasHistoryState"></a>
 
 ## `hasHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.hasHistoryState" href="#-fontlab.flWorkspace.hasHistoryState"><span class="function-name">fontlab.flWorkspace.hasHistoryState</span></a> = hasHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1460,12 +1304,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.hasHistoryStates"></a>
 
 ## `hasHistoryStates`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.hasHistoryStates</dt>
 <dd>
@@ -1475,12 +1316,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.hasPackage"></a>
 
 ## `hasPackage`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.hasPackage" href="#-fontlab.flWorkspace.hasPackage"><span class="function-name">fontlab.flWorkspace.hasPackage</span></a> = hasPackage<span class="argspec">(...)</span></dt><dd>
 
@@ -1488,12 +1326,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.haveActiveEditor"></a>
 
 ## `haveActiveEditor`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.haveActiveEditor" href="#-fontlab.flWorkspace.haveActiveEditor"><span class="function-name">fontlab.flWorkspace.haveActiveEditor</span></a> = haveActiveEditor<span class="argspec">(...)</span></dt><dd>
 
@@ -1501,12 +1336,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.haveObject"></a>
 
 ## `haveObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.haveObject" href="#-fontlab.flWorkspace.haveObject"><span class="function-name">fontlab.flWorkspace.haveObject</span></a> = haveObject<span class="argspec">(...)</span></dt><dd>
 
@@ -1514,12 +1346,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.historyStates"></a>
 
 ## `historyStates`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.historyStates" href="#-fontlab.flWorkspace.historyStates"><span class="function-name">fontlab.flWorkspace.historyStates</span></a> = historyStates<span class="argspec">(...)</span></dt><dd>
 
@@ -1527,12 +1356,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.id"></a>
 
 ## `id`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.id</dt>
 <dd>
@@ -1542,12 +1368,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.independedAll"></a>
 
 ## `independedAll`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.independedAll" href="#-fontlab.flWorkspace.independedAll"><span class="function-name">fontlab.flWorkspace.independedAll</span></a> = independedAll<span class="argspec">(...)</span></dt><dd>
 
@@ -1555,12 +1378,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.init"></a>
 
 ## `init`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.init" href="#-fontlab.flWorkspace.init"><span class="function-name">fontlab.flWorkspace.init</span></a> = init<span class="argspec">(...)</span></dt><dd>
 
@@ -1568,12 +1388,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.initialHistoryState"></a>
 
 ## `initialHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.initialHistoryState" href="#-fontlab.flWorkspace.initialHistoryState"><span class="function-name">fontlab.flWorkspace.initialHistoryState</span></a> = initialHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1581,12 +1398,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.instance"></a>
 
 ## `instance`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.instance" href="#-fontlab.flWorkspace.instance"><span class="function-name">fontlab.flWorkspace.instance</span></a> = instance<span class="argspec">(...)</span></dt><dd>
 
@@ -1594,12 +1408,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.instanceType"></a>
 
 ## `instanceType`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.instanceType" href="#-fontlab.flWorkspace.instanceType"><span class="function-name">fontlab.flWorkspace.instanceType</span></a> = instanceType<span class="argspec">(...)</span></dt><dd>
 
@@ -1607,12 +1418,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.isActiveCanvas"></a>
 
 ## `isActiveCanvas`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.isActiveCanvas" href="#-fontlab.flWorkspace.isActiveCanvas"><span class="function-name">fontlab.flWorkspace.isActiveCanvas</span></a> = isActiveCanvas<span class="argspec">(...)</span></dt><dd>
 
@@ -1620,12 +1428,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.isChanged"></a>
 
 ## `isChanged`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.isChanged</dt>
 <dd>
@@ -1635,12 +1440,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.isEqual"></a>
 
 ## `isEqual`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.isEqual" href="#-fontlab.flWorkspace.isEqual"><span class="function-name">fontlab.flWorkspace.isEqual</span></a> = isEqual<span class="argspec">(...)</span></dt><dd>
 
@@ -1648,12 +1450,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.isNull"></a>
 
 ## `isNull`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.isNull</dt>
 <dd>
@@ -1663,12 +1462,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.isPresent"></a>
 
 ## `isPresent`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.isPresent</dt>
 <dd>
@@ -1678,12 +1474,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.isReleased"></a>
 
 ## `isReleased`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.isReleased</dt>
 <dd>
@@ -1693,12 +1486,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.isRulersEnabled"></a>
 
 ## `isRulersEnabled`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.isRulersEnabled" href="#-fontlab.flWorkspace.isRulersEnabled"><span class="function-name">fontlab.flWorkspace.isRulersEnabled</span></a> = isRulersEnabled<span class="argspec">(...)</span></dt><dd>
 
@@ -1706,12 +1496,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.isValid"></a>
 
 ## `isValid`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.isValid</dt>
 <dd>
@@ -1721,12 +1508,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.mainWindow"></a>
 
 ## `mainWindow`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.mainWindow</dt>
 <dd>
@@ -1736,12 +1520,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.name</dt>
 <dd>
@@ -1751,12 +1532,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.packages"></a>
 
 ## `packages`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.packages" href="#-fontlab.flWorkspace.packages"><span class="function-name">fontlab.flWorkspace.packages</span></a> = packages<span class="argspec">(...)</span></dt><dd>
 
@@ -1764,12 +1542,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.paintBrush"></a>
 
 ## `paintBrush`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.paintBrush</dt>
 <dd>
@@ -1779,12 +1554,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.paintColor"></a>
 
 ## `paintColor`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.paintColor</dt>
 <dd>
@@ -1794,12 +1566,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.pen"></a>
 
 ## `pen`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.pen</dt>
 <dd>
@@ -1809,12 +1578,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.penColor"></a>
 
 ## `penColor`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.penColor</dt>
 <dd>
@@ -1824,12 +1590,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.previewRender"></a>
 
 ## `previewRender`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.previewRender" href="#-fontlab.flWorkspace.previewRender"><span class="function-name">fontlab.flWorkspace.previewRender</span></a> = previewRender<span class="argspec">(...)</span></dt><dd>
 
@@ -1837,12 +1600,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.readProject"></a>
 
 ## `readProject`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.readProject" href="#-fontlab.flWorkspace.readProject"><span class="function-name">fontlab.flWorkspace.readProject</span></a> = readProject<span class="argspec">(...)</span></dt><dd>
 
@@ -1850,12 +1610,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.refCnt"></a>
 
 ## `refCnt`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.refCnt</dt>
 <dd>
@@ -1865,12 +1622,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.release"></a>
 
 ## `release`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.release" href="#-fontlab.flWorkspace.release"><span class="function-name">fontlab.flWorkspace.release</span></a> = release<span class="argspec">(...)</span></dt><dd>
 
@@ -1878,12 +1632,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.remove" href="#-fontlab.flWorkspace.remove"><span class="function-name">fontlab.flWorkspace.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -1891,12 +1642,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.removeChild"></a>
 
 ## `removeChild`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.removeChild" href="#-fontlab.flWorkspace.removeChild"><span class="function-name">fontlab.flWorkspace.removeChild</span></a> = removeChild<span class="argspec">(...)</span></dt><dd>
 
@@ -1904,12 +1652,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.removeProperty"></a>
 
 ## `removeProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.removeProperty" href="#-fontlab.flWorkspace.removeProperty"><span class="function-name">fontlab.flWorkspace.removeProperty</span></a> = removeProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -1917,20 +1662,15 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.RenderMode"></a>
 
 ## `RenderMode`
 
-
 <span class="other-name">fontlab.flWorkspace.RenderMode</span> = {'RenderIfActive': 0, 'RenderIfMaximized': 1}
-
 
 <a name="fontlab.flWorkspace.resetToolCursor"></a>
 
 ## `resetToolCursor`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.resetToolCursor" href="#-fontlab.flWorkspace.resetToolCursor"><span class="function-name">fontlab.flWorkspace.resetToolCursor</span></a> = resetToolCursor<span class="argspec">(...)</span></dt><dd>
 
@@ -1938,12 +1678,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.restoreHistoryState"></a>
 
 ## `restoreHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.restoreHistoryState" href="#-fontlab.flWorkspace.restoreHistoryState"><span class="function-name">fontlab.flWorkspace.restoreHistoryState</span></a> = restoreHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1951,12 +1688,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.saveProject"></a>
 
 ## `saveProject`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.saveProject" href="#-fontlab.flWorkspace.saveProject"><span class="function-name">fontlab.flWorkspace.saveProject</span></a> = saveProject<span class="argspec">(...)</span></dt><dd>
 
@@ -1964,12 +1698,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setActiveCanvas"></a>
 
 ## `setActiveCanvas`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setActiveCanvas" href="#-fontlab.flWorkspace.setActiveCanvas"><span class="function-name">fontlab.flWorkspace.setActiveCanvas</span></a> = setActiveCanvas<span class="argspec">(...)</span></dt><dd>
 
@@ -1977,12 +1708,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setActiveSketchboard"></a>
 
 ## `setActiveSketchboard`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setActiveSketchboard" href="#-fontlab.flWorkspace.setActiveSketchboard"><span class="function-name">fontlab.flWorkspace.setActiveSketchboard</span></a> = setActiveSketchboard<span class="argspec">(...)</span></dt><dd>
 
@@ -1990,12 +1718,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setAutoMode"></a>
 
 ## `setAutoMode`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setAutoMode" href="#-fontlab.flWorkspace.setAutoMode"><span class="function-name">fontlab.flWorkspace.setAutoMode</span></a> = setAutoMode<span class="argspec">(...)</span></dt><dd>
 
@@ -2003,12 +1728,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setFlag"></a>
 
 ## `setFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setFlag" href="#-fontlab.flWorkspace.setFlag"><span class="function-name">fontlab.flWorkspace.setFlag</span></a> = setFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -2016,12 +1738,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setFocusToCanvas"></a>
 
 ## `setFocusToCanvas`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setFocusToCanvas" href="#-fontlab.flWorkspace.setFocusToCanvas"><span class="function-name">fontlab.flWorkspace.setFocusToCanvas</span></a> = setFocusToCanvas<span class="argspec">(...)</span></dt><dd>
 
@@ -2029,12 +1748,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setPreviewRender"></a>
 
 ## `setPreviewRender`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setPreviewRender" href="#-fontlab.flWorkspace.setPreviewRender"><span class="function-name">fontlab.flWorkspace.setPreviewRender</span></a> = setPreviewRender<span class="argspec">(...)</span></dt><dd>
 
@@ -2042,12 +1758,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setProperty"></a>
 
 ## `setProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setProperty" href="#-fontlab.flWorkspace.setProperty"><span class="function-name">fontlab.flWorkspace.setProperty</span></a> = setProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -2055,12 +1768,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setPropertyFloat"></a>
 
 ## `setPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setPropertyFloat" href="#-fontlab.flWorkspace.setPropertyFloat"><span class="function-name">fontlab.flWorkspace.setPropertyFloat</span></a> = setPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -2068,12 +1778,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setPropertyInt"></a>
 
 ## `setPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setPropertyInt" href="#-fontlab.flWorkspace.setPropertyInt"><span class="function-name">fontlab.flWorkspace.setPropertyInt</span></a> = setPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -2081,12 +1788,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setRenderMode"></a>
 
 ## `setRenderMode`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setRenderMode" href="#-fontlab.flWorkspace.setRenderMode"><span class="function-name">fontlab.flWorkspace.setRenderMode</span></a> = setRenderMode<span class="argspec">(...)</span></dt><dd>
 
@@ -2094,12 +1798,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setRulers"></a>
 
 ## `setRulers`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setRulers" href="#-fontlab.flWorkspace.setRulers"><span class="function-name">fontlab.flWorkspace.setRulers</span></a> = setRulers<span class="argspec">(...)</span></dt><dd>
 
@@ -2107,12 +1808,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolBrush"></a>
 
 ## `setToolBrush`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolBrush" href="#-fontlab.flWorkspace.setToolBrush"><span class="function-name">fontlab.flWorkspace.setToolBrush</span></a> = setToolBrush<span class="argspec">(...)</span></dt><dd>
 
@@ -2120,12 +1818,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolBucket"></a>
 
 ## `setToolBucket`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolBucket" href="#-fontlab.flWorkspace.setToolBucket"><span class="function-name">fontlab.flWorkspace.setToolBucket</span></a> = setToolBucket<span class="argspec">(...)</span></dt><dd>
 
@@ -2133,12 +1828,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolCursor"></a>
 
 ## `setToolCursor`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolCursor" href="#-fontlab.flWorkspace.setToolCursor"><span class="function-name">fontlab.flWorkspace.setToolCursor</span></a> = setToolCursor<span class="argspec">(...)</span></dt><dd>
 
@@ -2146,12 +1838,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolEditor"></a>
 
 ## `setToolEditor`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolEditor" href="#-fontlab.flWorkspace.setToolEditor"><span class="function-name">fontlab.flWorkspace.setToolEditor</span></a> = setToolEditor<span class="argspec">(...)</span></dt><dd>
 
@@ -2159,12 +1848,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolEllipse"></a>
 
 ## `setToolEllipse`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolEllipse" href="#-fontlab.flWorkspace.setToolEllipse"><span class="function-name">fontlab.flWorkspace.setToolEllipse</span></a> = setToolEllipse<span class="argspec">(...)</span></dt><dd>
 
@@ -2172,12 +1858,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolGuidelines"></a>
 
 ## `setToolGuidelines`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolGuidelines" href="#-fontlab.flWorkspace.setToolGuidelines"><span class="function-name">fontlab.flWorkspace.setToolGuidelines</span></a> = setToolGuidelines<span class="argspec">(...)</span></dt><dd>
 
@@ -2185,12 +1868,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolKnife"></a>
 
 ## `setToolKnife`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolKnife" href="#-fontlab.flWorkspace.setToolKnife"><span class="function-name">fontlab.flWorkspace.setToolKnife</span></a> = setToolKnife<span class="argspec">(...)</span></dt><dd>
 
@@ -2198,12 +1878,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolMagnet"></a>
 
 ## `setToolMagnet`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolMagnet" href="#-fontlab.flWorkspace.setToolMagnet"><span class="function-name">fontlab.flWorkspace.setToolMagnet</span></a> = setToolMagnet<span class="argspec">(...)</span></dt><dd>
 
@@ -2211,12 +1888,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolMetrics"></a>
 
 ## `setToolMetrics`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolMetrics" href="#-fontlab.flWorkspace.setToolMetrics"><span class="function-name">fontlab.flWorkspace.setToolMetrics</span></a> = setToolMetrics<span class="argspec">(...)</span></dt><dd>
 
@@ -2224,12 +1898,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolOptimizer"></a>
 
 ## `setToolOptimizer`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolOptimizer" href="#-fontlab.flWorkspace.setToolOptimizer"><span class="function-name">fontlab.flWorkspace.setToolOptimizer</span></a> = setToolOptimizer<span class="argspec">(...)</span></dt><dd>
 
@@ -2237,12 +1908,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolPen"></a>
 
 ## `setToolPen`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolPen" href="#-fontlab.flWorkspace.setToolPen"><span class="function-name">fontlab.flWorkspace.setToolPen</span></a> = setToolPen<span class="argspec">(...)</span></dt><dd>
 
@@ -2250,12 +1918,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolPencil"></a>
 
 ## `setToolPencil`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolPencil" href="#-fontlab.flWorkspace.setToolPencil"><span class="function-name">fontlab.flWorkspace.setToolPencil</span></a> = setToolPencil<span class="argspec">(...)</span></dt><dd>
 
@@ -2263,12 +1928,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolRectangle"></a>
 
 ## `setToolRectangle`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolRectangle" href="#-fontlab.flWorkspace.setToolRectangle"><span class="function-name">fontlab.flWorkspace.setToolRectangle</span></a> = setToolRectangle<span class="argspec">(...)</span></dt><dd>
 
@@ -2276,12 +1938,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolRotate"></a>
 
 ## `setToolRotate`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolRotate" href="#-fontlab.flWorkspace.setToolRotate"><span class="function-name">fontlab.flWorkspace.setToolRotate</span></a> = setToolRotate<span class="argspec">(...)</span></dt><dd>
 
@@ -2289,12 +1948,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolScale"></a>
 
 ## `setToolScale`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolScale" href="#-fontlab.flWorkspace.setToolScale"><span class="function-name">fontlab.flWorkspace.setToolScale</span></a> = setToolScale<span class="argspec">(...)</span></dt><dd>
 
@@ -2302,12 +1958,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolScissors"></a>
 
 ## `setToolScissors`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolScissors" href="#-fontlab.flWorkspace.setToolScissors"><span class="function-name">fontlab.flWorkspace.setToolScissors</span></a> = setToolScissors<span class="argspec">(...)</span></dt><dd>
 
@@ -2315,12 +1968,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolShape"></a>
 
 ## `setToolShape`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolShape" href="#-fontlab.flWorkspace.setToolShape"><span class="function-name">fontlab.flWorkspace.setToolShape</span></a> = setToolShape<span class="argspec">(...)</span></dt><dd>
 
@@ -2328,12 +1978,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolSlant"></a>
 
 ## `setToolSlant`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolSlant" href="#-fontlab.flWorkspace.setToolSlant"><span class="function-name">fontlab.flWorkspace.setToolSlant</span></a> = setToolSlant<span class="argspec">(...)</span></dt><dd>
 
@@ -2341,12 +1988,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolSmartPen"></a>
 
 ## `setToolSmartPen`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolSmartPen" href="#-fontlab.flWorkspace.setToolSmartPen"><span class="function-name">fontlab.flWorkspace.setToolSmartPen</span></a> = setToolSmartPen<span class="argspec">(...)</span></dt><dd>
 
@@ -2354,12 +1998,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolText"></a>
 
 ## `setToolText`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolText" href="#-fontlab.flWorkspace.setToolText"><span class="function-name">fontlab.flWorkspace.setToolText</span></a> = setToolText<span class="argspec">(...)</span></dt><dd>
 
@@ -2367,12 +2008,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.setToolTransform"></a>
 
 ## `setToolTransform`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.setToolTransform" href="#-fontlab.flWorkspace.setToolTransform"><span class="function-name">fontlab.flWorkspace.setToolTransform</span></a> = setToolTransform<span class="argspec">(...)</span></dt><dd>
 
@@ -2380,12 +2018,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.showFocus"></a>
 
 ## `showFocus`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.showFocus" href="#-fontlab.flWorkspace.showFocus"><span class="function-name">fontlab.flWorkspace.showFocus</span></a> = showFocus<span class="argspec">(...)</span></dt><dd>
 
@@ -2393,12 +2028,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.showSmallItems"></a>
 
 ## `showSmallItems`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.showSmallItems" href="#-fontlab.flWorkspace.showSmallItems"><span class="function-name">fontlab.flWorkspace.showSmallItems</span></a> = showSmallItems<span class="argspec">(...)</span></dt><dd>
 
@@ -2406,12 +2038,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.signedObjects"></a>
 
 ## `signedObjects`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.signedObjects</dt>
 <dd>
@@ -2421,12 +2050,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.sketchboard"></a>
 
 ## `sketchboard`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.sketchboard</dt>
 <dd>
@@ -2436,12 +2062,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.tag"></a>
 
 ## `tag`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.tag" href="#-fontlab.flWorkspace.tag"><span class="function-name">fontlab.flWorkspace.tag</span></a> = tag<span class="argspec">(...)</span></dt><dd>
 
@@ -2449,12 +2072,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.turnTextModeOff"></a>
 
 ## `turnTextModeOff`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.turnTextModeOff" href="#-fontlab.flWorkspace.turnTextModeOff"><span class="function-name">fontlab.flWorkspace.turnTextModeOff</span></a> = turnTextModeOff<span class="argspec">(...)</span></dt><dd>
 
@@ -2462,12 +2082,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.type"></a>
 
 ## `type`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.type</dt>
 <dd>
@@ -2477,12 +2094,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.uiState"></a>
 
 ## `uiState`
-
 
 <dl class="descriptor"><dt>fontlab.flWorkspace.uiState</dt>
 <dd>
@@ -2492,12 +2106,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flWorkspace.unblockUpdate"></a>
 
 ## `unblockUpdate`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.unblockUpdate" href="#-fontlab.flWorkspace.unblockUpdate"><span class="function-name">fontlab.flWorkspace.unblockUpdate</span></a> = unblockUpdate<span class="argspec">(...)</span></dt><dd>
 
@@ -2505,12 +2116,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.update"></a>
 
 ## `update`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.update" href="#-fontlab.flWorkspace.update"><span class="function-name">fontlab.flWorkspace.update</span></a> = update<span class="argspec">(...)</span></dt><dd>
 
@@ -2518,12 +2126,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.updateActiveViewport"></a>
 
 ## `updateActiveViewport`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.updateActiveViewport" href="#-fontlab.flWorkspace.updateActiveViewport"><span class="function-name">fontlab.flWorkspace.updateActiveViewport</span></a> = updateActiveViewport<span class="argspec">(...)</span></dt><dd>
 
@@ -2531,12 +2136,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flWorkspace.weAreOnPaper"></a>
 
 ## `weAreOnPaper`
-
 
 <dl class="function"><dt><a name="-fontlab.flWorkspace.weAreOnPaper" href="#-fontlab.flWorkspace.weAreOnPaper"><span class="function-name">fontlab.flWorkspace.weAreOnPaper</span></a> = weAreOnPaper<span class="argspec">(...)</span></dt><dd>
 

@@ -12,12 +12,12 @@ Documentation-first pages use **local MaterialX navigation and local search** wh
 
 ## Configuration and destinations
 
-| Configuration | Role | Destination |
-|---|---|---|
+| Configuration                               | Role                                       | Destination                                                |
+| ------------------------------------------- | ------------------------------------------ | ---------------------------------------------------------- |
 | `src_docs/mkdocs.yml` → `.build/mkdocs.yml` | current captured/enriched source reference | `.build/site` stage → `docs/` locally; deployment separate |
-| `fontlab7/mkdocs.yml` | historical FontLab 7 generator | retained for recovery |
-| `pythonqt/mkdocs.yml` | historical PythonQt generator | retained for recovery |
-| `archive/fontlab7-site.tar.gz` | immutable previous site snapshot | versioned archive and legacy route redirects |
+| `fontlab7/mkdocs.yml`                       | historical FontLab 7 generator             | retained for recovery                                      |
+| `pythonqt/mkdocs.yml`                       | historical PythonQt generator              | retained for recovery                                      |
+| `archive/fontlab7-site.tar.gz`              | immutable previous site snapshot           | versioned archive and legacy route redirects               |
 
 ## Build and publish responsibility
 

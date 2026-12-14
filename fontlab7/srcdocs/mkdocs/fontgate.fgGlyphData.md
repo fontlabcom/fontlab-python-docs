@@ -1,19 +1,14 @@
-
-
 <a name="fontgate.fgGlyphData"></a>
 
 # `fgGlyphData`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgGlyphData</span> = <a name="fontgate.fgGlyphData" href="#fontgate.fgGlyphData">class fgGlyphData</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">GlyphData representation
 
 Constructors:
   fgGlyphData() - default
   fgGlyphData(fgGlyphData) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGlyphData-OK" href="#fgGlyphData-OK"><span class="function-name">OK</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -131,18 +126,16 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgGlyphData-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgGlyphData.bad"></a>
 
 ## `bad`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphData.bad" href="#-fontgate.fgGlyphData.bad"><span class="function-name">fontgate.fgGlyphData.bad</span></a> = bad<span class="argspec">(...)</span></dt><dd>
 
@@ -150,12 +143,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphData.boundingBox"></a>
 
 ## `boundingBox`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphData.boundingBox" href="#-fontgate.fgGlyphData.boundingBox"><span class="function-name">fontgate.fgGlyphData.boundingBox</span></a> = boundingBox<span class="argspec">(...)</span></dt><dd>
 
@@ -163,12 +153,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphData.copy"></a>
 
 ## `copy`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphData.copy" href="#-fontgate.fgGlyphData.copy"><span class="function-name">fontgate.fgGlyphData.copy</span></a> = copy<span class="argspec">(...)</span></dt><dd>
 
@@ -176,12 +163,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphData.countPictures"></a>
 
 ## `countPictures`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphData.countPictures" href="#-fontgate.fgGlyphData.countPictures"><span class="function-name">fontgate.fgGlyphData.countPictures</span></a> = countPictures<span class="argspec">(...)</span></dt><dd>
 
@@ -189,12 +173,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphData.countShapes"></a>
 
 ## `countShapes`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphData.countShapes" href="#-fontgate.fgGlyphData.countShapes"><span class="function-name">fontgate.fgGlyphData.countShapes</span></a> = countShapes<span class="argspec">(...)</span></dt><dd>
 
@@ -202,12 +183,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphData.getFontGateData"></a>
 
 ## `getFontGateData`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphData.getFontGateData" href="#-fontgate.fgGlyphData.getFontGateData"><span class="function-name">fontgate.fgGlyphData.getFontGateData</span></a> = getFontGateData<span class="argspec">(...)</span></dt><dd>
 
@@ -215,12 +193,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphData.getType"></a>
 
 ## `getType`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphData.getType" href="#-fontgate.fgGlyphData.getType"><span class="function-name">fontgate.fgGlyphData.getType</span></a> = getType<span class="argspec">(...)</span></dt><dd>
 
@@ -228,12 +203,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphData.hasBody"></a>
 
 ## `hasBody`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphData.hasBody" href="#-fontgate.fgGlyphData.hasBody"><span class="function-name">fontgate.fgGlyphData.hasBody</span></a> = hasBody<span class="argspec">(...)</span></dt><dd>
 
@@ -241,12 +213,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphData.hasColors"></a>
 
 ## `hasColors`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphData.hasColors" href="#-fontgate.fgGlyphData.hasColors"><span class="function-name">fontgate.fgGlyphData.hasColors</span></a> = hasColors<span class="argspec">(...)</span></dt><dd>
 
@@ -254,12 +223,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphData.hasHints"></a>
 
 ## `hasHints`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphData.hasHints" href="#-fontgate.fgGlyphData.hasHints"><span class="function-name">fontgate.fgGlyphData.hasHints</span></a> = hasHints<span class="argspec">(...)</span></dt><dd>
 
@@ -267,12 +233,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphData.hasPictures"></a>
 
 ## `hasPictures`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphData.hasPictures" href="#-fontgate.fgGlyphData.hasPictures"><span class="function-name">fontgate.fgGlyphData.hasPictures</span></a> = hasPictures<span class="argspec">(...)</span></dt><dd>
 
@@ -280,12 +243,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphData.modified"></a>
 
 ## `modified`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphData.modified" href="#-fontgate.fgGlyphData.modified"><span class="function-name">fontgate.fgGlyphData.modified</span></a> = modified<span class="argspec">(...)</span></dt><dd>
 
@@ -293,12 +253,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphData.OK"></a>
 
 ## `OK`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphData.OK" href="#-fontgate.fgGlyphData.OK"><span class="function-name">fontgate.fgGlyphData.OK</span></a> = OK<span class="argspec">(...)</span></dt><dd>
 
@@ -306,12 +263,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphData.setParent"></a>
 
 ## `setParent`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphData.setParent" href="#-fontgate.fgGlyphData.setParent"><span class="function-name">fontgate.fgGlyphData.setParent</span></a> = setParent<span class="argspec">(...)</span></dt><dd>
 
@@ -319,12 +273,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphData.status"></a>
 
 ## `status`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphData.status" href="#-fontgate.fgGlyphData.status"><span class="function-name">fontgate.fgGlyphData.status</span></a> = status<span class="argspec">(...)</span></dt><dd>
 
@@ -332,12 +283,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphData.transform"></a>
 
 ## `transform`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphData.transform" href="#-fontgate.fgGlyphData.transform"><span class="function-name">fontgate.fgGlyphData.transform</span></a> = transform<span class="argspec">(...)</span></dt><dd>
 
@@ -345,16 +293,12 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphData.updated"></a>
 
 ## `updated`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphData.updated" href="#-fontgate.fgGlyphData.updated"><span class="function-name">fontgate.fgGlyphData.updated</span></a> = updated<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">updated() - mark data as changed, reset internal caches</pre>
 
 </dd></dl>
-

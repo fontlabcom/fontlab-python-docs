@@ -1,6 +1,7 @@
 ---
 this_file: src_docs/md/guide/install.md
 ---
+
 # Install and connect
 
 Use the reviewed wheel or source distribution from each package's GitHub release.
@@ -74,12 +75,12 @@ it is not loaded into FontLab's PythonQt runtime.
 ## Connect from another process
 
 !!! warning "FontLab 9.1.9813 bridge defect"
-    The native MCP bridge can crash in `BridgeConnection::updateTimeout` on this
-    build ([fontlab/fl#8657](https://github.com/Fontlab/fl/issues/8657)). Remopy
-    setup/tools/run and Instamix `--remote` can time out. A submitted operation's
-    outcome is unknown until its receipt is checked. Do not retry automatically.
-    Until a fixed bridge ships, run an owned `.vfpy` directly through FontLab's
-    File > Open and have it write a result file; submission alone proves no work.
+The native MCP bridge can crash in `BridgeConnection::updateTimeout` on this
+build ([fontlab/fl#8657](https://github.com/Fontlab/fl/issues/8657)). Remopy
+setup/tools/run and Instamix `--remote` can time out. A submitted operation's
+outcome is unknown until its receipt is checked. Do not retry automatically.
+Until a fixed bridge ships, run an owned `.vfpy` directly through FontLab's
+File > Open and have it write a result file; submission alone proves no work.
 
 On a build with a working MCP bridge, enable FontLab's MCP server, then connect:
 

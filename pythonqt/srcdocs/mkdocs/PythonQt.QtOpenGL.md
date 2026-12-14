@@ -1,9 +1,6 @@
-
-
 <a name="PythonQt.QtOpenGL"></a>
 
 # `PythonQt.QtOpenGL`
-
 
 <h2><a href="./PythonQt.html">PythonQt</a>.QtOpenGL</h2> <div class="module">  <div class="docstring">
 
@@ -11,9 +8,7 @@
 
 </div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name">PythonQt.PythonQtInstanceWrapper</span>(<span class="bases">__builtin__.object</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./PythonQt.QtOpenGL.html#QGLBuffer">QGLBuffer</a></span></li><li><span class="class-name"><a href="./PythonQt.QtOpenGL.html#QGLColormap">QGLColormap</a></span></li><li><span class="class-name"><a href="./PythonQt.QtOpenGL.html#QGLContext">QGLContext</a></span></li><li><span class="class-name"><a href="./PythonQt.QtOpenGL.html#QGLFormat">QGLFormat</a></span></li><li><span class="class-name"><a href="./PythonQt.QtOpenGL.html#QGLFramebufferObject">QGLFramebufferObject</a></span></li><li><span class="class-name"><a href="./PythonQt.QtOpenGL.html#QGLFramebufferObjectFormat">QGLFramebufferObjectFormat</a></span></li><li><span class="class-name"><a href="./PythonQt.QtOpenGL.html#QGLFunctions">QGLFunctions</a></span></li><li><span class="class-name"><a href="./PythonQt.QtOpenGL.html#QGLPixelBuffer">QGLPixelBuffer</a></span></li><li><span class="class-name"><a href="./PythonQt.QtOpenGL.html#QGLShader">QGLShader</a></span></li><li><span class="class-name"><a href="./PythonQt.QtOpenGL.html#QGLShaderProgram">QGLShaderProgram</a></span></li><li><span class="class-name"><a href="./PythonQt.QtOpenGL.html#QGLWidget">QGLWidget</a></span></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="QGLBuffer" href="#QGLBuffer">class <span class="class-name">QGLBuffer</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLBuffer">QGLBuffer</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLBuffer-__init__" href="#QGLBuffer-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -21,7 +16,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -36,7 +31,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Access</span> = &lt;class 'PythonQt.QtOpenGL.Access'&gt;</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Access</span> = &lt;class 'PythonQt.QtOpenGL.Access'&gt;</dt></dl>
 <dl><dt><span class="other-name">DynamicCopy</span> = 35050</dt></dl>
 <dl><dt><span class="other-name">DynamicDraw</span> = 35048</dt></dl>
 <dl><dt><span class="other-name">DynamicRead</span> = 35049</dt></dl>
@@ -156,7 +151,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLBuffer-__delattr__" href="#QGLBuffer-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLBuffer-__delattr__" href="#QGLBuffer-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QGLBuffer-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -222,7 +217,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QGLBuffer-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -230,9 +225,7 @@
 </dd>
 <dt class="class"><h2><a name="QGLColormap" href="#QGLColormap">class <span class="class-name">QGLColormap</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLColormap">QGLColormap</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLColormap-__init__" href="#QGLColormap-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -240,7 +233,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -255,7 +248,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">Return the classname of the object</pre>
 
@@ -321,7 +314,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLColormap-__delattr__" href="#QGLColormap-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLColormap-__delattr__" href="#QGLColormap-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QGLColormap-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -387,7 +380,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QGLColormap-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -395,9 +388,7 @@
 </dd>
 <dt class="class"><h2><a name="QGLContext" href="#QGLContext">class <span class="class-name">QGLContext</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLContext">QGLContext</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLContext-__init__" href="#QGLContext-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -405,7 +396,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -420,7 +411,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">BindOption</span> = &lt;class 'PythonQt.QtOpenGL.BindOption'&gt;</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">BindOption</span> = &lt;class 'PythonQt.QtOpenGL.BindOption'&gt;</dt></dl>
 <dl><dt><span class="other-name">BindOptions</span> = &lt;class 'PythonQt.QtOpenGL.BindOptions'&gt;</dt></dl>
 <dl><dt><span class="other-name">CanFlipNativePixmapBindOption</span> = 32</dt></dl>
 <dl><dt><span class="other-name">DefaultBindOption</span> = 11</dt></dl>
@@ -608,7 +599,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLContext-__delattr__" href="#QGLContext-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLContext-__delattr__" href="#QGLContext-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QGLContext-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -674,7 +665,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QGLContext-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -682,9 +673,7 @@
 </dd>
 <dt class="class"><h2><a name="QGLFormat" href="#QGLFormat">class <span class="class-name">QGLFormat</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLFormat">QGLFormat</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLFormat-__eq__" href="#QGLFormat-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -697,7 +686,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -712,7 +701,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">CompatibilityProfile</span> = 2</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">CompatibilityProfile</span> = 2</dt></dl>
 <dl><dt><span class="other-name">CoreProfile</span> = 1</dt></dl>
 <dl><dt><span class="other-name">NoProfile</span> = 0</dt></dl>
 <dl><dt><span class="other-name">OpenGLContextProfile</span> = &lt;class 'PythonQt.QtOpenGL.OpenGLContextProfile'&gt;</dt></dl>
@@ -1040,7 +1029,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLFormat-__delattr__" href="#QGLFormat-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLFormat-__delattr__" href="#QGLFormat-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QGLFormat-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -1101,7 +1090,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QGLFormat-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -1109,9 +1098,7 @@
 </dd>
 <dt class="class"><h2><a name="QGLFramebufferObject" href="#QGLFramebufferObject">class <span class="class-name">QGLFramebufferObject</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLFramebufferObject">QGLFramebufferObject</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLFramebufferObject-__init__" href="#QGLFramebufferObject-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1119,7 +1106,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1134,7 +1121,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Attachment</span> = &lt;class 'PythonQt.QtOpenGL.Attachment'&gt;</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Attachment</span> = &lt;class 'PythonQt.QtOpenGL.Attachment'&gt;</dt></dl>
 <dl><dt><span class="other-name">CombinedDepthStencil</span> = 1</dt></dl>
 <dl><dt><span class="other-name">Depth</span> = 2</dt></dl>
 <dl><dt><span class="other-name">NoAttachment</span> = 0</dt></dl>
@@ -1347,7 +1334,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLFramebufferObject-__delattr__" href="#QGLFramebufferObject-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLFramebufferObject-__delattr__" href="#QGLFramebufferObject-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QGLFramebufferObject-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -1413,7 +1400,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QGLFramebufferObject-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -1421,9 +1408,7 @@
 </dd>
 <dt class="class"><h2><a name="QGLFramebufferObjectFormat" href="#QGLFramebufferObjectFormat">class <span class="class-name">QGLFramebufferObjectFormat</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLFramebufferObjectFormat">QGLFramebufferObjectFormat</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLFramebufferObjectFormat-__eq__" href="#QGLFramebufferObjectFormat-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1441,7 +1426,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1456,7 +1441,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">attachment</span> = &lt;unbound qt slot attachment of QGLFramebufferObjectFormat type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">attachment</span> = &lt;unbound qt slot attachment of QGLFramebufferObjectFormat type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#QGLFramebufferObjectFormat-attachment">attachment</a>(a)</pre>
 
@@ -1532,7 +1517,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLFramebufferObjectFormat-__delattr__" href="#QGLFramebufferObjectFormat-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLFramebufferObjectFormat-__delattr__" href="#QGLFramebufferObjectFormat-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QGLFramebufferObjectFormat-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -1588,7 +1573,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QGLFramebufferObjectFormat-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -1596,9 +1581,7 @@
 </dd>
 <dt class="class"><h2><a name="QGLFunctions" href="#QGLFunctions">class <span class="class-name">QGLFunctions</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLFunctions">QGLFunctions</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLFunctions-__init__" href="#QGLFunctions-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1606,7 +1589,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1621,7 +1604,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">BlendColor</span> = 16</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">BlendColor</span> = 16</dt></dl>
 <dl><dt><span class="other-name">BlendEquation</span> = 32</dt></dl>
 <dl><dt><span class="other-name">BlendEquationSeparate</span> = 64</dt></dl>
 <dl><dt><span class="other-name">BlendFuncSeparate</span> = 128</dt></dl>
@@ -2147,7 +2130,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLFunctions-__delattr__" href="#QGLFunctions-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLFunctions-__delattr__" href="#QGLFunctions-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QGLFunctions-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -2213,7 +2196,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QGLFunctions-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -2221,9 +2204,7 @@
 </dd>
 <dt class="class"><h2><a name="QGLPixelBuffer" href="#QGLPixelBuffer">class <span class="class-name">QGLPixelBuffer</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLPixelBuffer">QGLPixelBuffer</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLPixelBuffer-__init__" href="#QGLPixelBuffer-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -2231,7 +2212,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -2246,7 +2227,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">PaintDeviceMetric</span> = &lt;class 'PythonQt.QtGui.PaintDeviceMetric'&gt;</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">PaintDeviceMetric</span> = &lt;class 'PythonQt.QtGui.PaintDeviceMetric'&gt;</dt></dl>
 <dl><dt><span class="other-name">PdmDepth</span> = 6</dt></dl>
 <dl><dt><span class="other-name">PdmDevicePixelRatio</span> = 11</dt></dl>
 <dl><dt><span class="other-name">PdmDevicePixelRatioScaled</span> = 12</dt></dl>
@@ -2460,7 +2441,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLPixelBuffer-__delattr__" href="#QGLPixelBuffer-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLPixelBuffer-__delattr__" href="#QGLPixelBuffer-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QGLPixelBuffer-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -2526,7 +2507,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QGLPixelBuffer-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -2534,9 +2515,7 @@
 </dd>
 <dt class="class"><h2><a name="QGLShader" href="#QGLShader">class <span class="class-name">QGLShader</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLShader">QGLShader</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLShader-__init__" href="#QGLShader-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -2544,7 +2523,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -2559,7 +2538,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Fragment</span> = 2</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Fragment</span> = 2</dt></dl>
 <dl><dt><span class="other-name">Geometry</span> = 4</dt></dl>
 <dl><dt><span class="other-name">ShaderType</span> = &lt;class 'PythonQt.QtOpenGL.ShaderType'&gt;</dt></dl>
 <dl><dt><span class="other-name">ShaderTypeBit</span> = &lt;class 'PythonQt.QtOpenGL.ShaderTypeBit'&gt;</dt></dl>
@@ -2798,7 +2777,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLShader-__delattr__" href="#QGLShader-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLShader-__delattr__" href="#QGLShader-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QGLShader-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -2864,7 +2843,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QGLShader-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -2872,9 +2851,7 @@
 </dd>
 <dt class="class"><h2><a name="QGLShaderProgram" href="#QGLShaderProgram">class <span class="class-name">QGLShaderProgram</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLShaderProgram">QGLShaderProgram</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLShaderProgram-__init__" href="#QGLShaderProgram-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -2882,7 +2859,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -2897,7 +2874,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">addShader</span> = &lt;unbound qt slot addShader of QGLShaderProgram type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">addShader</span> = &lt;unbound qt slot addShader of QGLShaderProgram type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#QGLShaderProgram-addShader">addShader</a>(a, b) -> bool</pre>
 
@@ -3241,7 +3218,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLShaderProgram-__delattr__" href="#QGLShaderProgram-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLShaderProgram-__delattr__" href="#QGLShaderProgram-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QGLShaderProgram-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -3307,7 +3284,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QGLShaderProgram-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -3315,9 +3292,7 @@
 </dd>
 <dt class="class"><h2><a name="QGLWidget" href="#QGLWidget">class <span class="class-name">QGLWidget</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLWidget">QGLWidget</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLWidget-__init__" href="#QGLWidget-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -3325,7 +3300,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -3340,7 +3315,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
 <dl><dt><span class="other-name">DrawWindowBackground</span> = 1</dt></dl>
 <dl><dt><span class="other-name">IgnoreMask</span> = 4</dt></dl>
 <dl><dt><span class="other-name">PaintDeviceMetric</span> = &lt;class 'PythonQt.QtGui.PaintDeviceMetric'&gt;</dt></dl>
@@ -4825,7 +4800,7 @@
 <dl><dt><span class="other-name">x</span> = None</dt></dl>
 <dl><dt><span class="other-name">y</span> = None</dt></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLWidget-__delattr__" href="#QGLWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLWidget-__delattr__" href="#QGLWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QGLWidget-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -4891,24 +4866,20 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QGLWidget-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd></dl></div></div>
 
-
 <a name="PythonQt.QtOpenGL.QGLBuffer"></a>
 
 ## `QGLBuffer`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtOpenGL.QGLBuffer</span> = <a name="PythonQt.QtOpenGL.QGLBuffer" href="#PythonQt.QtOpenGL.QGLBuffer">class QGLBuffer</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLBuffer">QGLBuffer</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLBuffer-__init__" href="#QGLBuffer-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -4916,7 +4887,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -4931,7 +4902,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Access</span> = &lt;class 'PythonQt.QtOpenGL.Access'&gt;</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Access</span> = &lt;class 'PythonQt.QtOpenGL.Access'&gt;</dt></dl>
 <dl><dt><span class="other-name">DynamicCopy</span> = 35050</dt></dl>
 <dl><dt><span class="other-name">DynamicDraw</span> = 35048</dt></dl>
 <dl><dt><span class="other-name">DynamicRead</span> = 35049</dt></dl>
@@ -5051,7 +5022,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLBuffer-__delattr__" href="#QGLBuffer-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLBuffer-__delattr__" href="#QGLBuffer-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtOpenGL.QGLBuffer-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -5117,42 +5088,34 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtOpenGL.QGLBuffer-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtOpenGL.QGLBuffer.allocate"></a>
 
 ### `allocate`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.allocate</span> = &lt;unbound qt slot allocate of QGLBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.allocate</span> = \<unbound qt slot allocate of QGLBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLBuffer.bind"></a>
 
 ### `bind`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.bind</span> = &lt;unbound qt slot bind of QGLBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.bind</span> = \<unbound qt slot bind of QGLBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLBuffer.bufferId"></a>
 
 ### `bufferId`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.bufferId</span> = &lt;unbound qt slot bufferId of QGLBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.bufferId</span> = \<unbound qt slot bufferId of QGLBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLBuffer.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLBuffer.className" href="#-PythonQt.QtOpenGL.QGLBuffer.className"><span class="function-name">PythonQt.QtOpenGL.QGLBuffer.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -5160,20 +5123,15 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLBuffer.create"></a>
 
 ### `create`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.create</span> = &lt;unbound qt slot create of QGLBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.create</span> = \<unbound qt slot create of QGLBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLBuffer.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLBuffer.delete" href="#-PythonQt.QtOpenGL.QGLBuffer.delete"><span class="function-name">PythonQt.QtOpenGL.QGLBuffer.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -5181,20 +5139,15 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLBuffer.destroy"></a>
 
 ### `destroy`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.destroy</span> = &lt;unbound qt slot destroy of QGLBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.destroy</span> = \<unbound qt slot destroy of QGLBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLBuffer.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLBuffer.help" href="#-PythonQt.QtOpenGL.QGLBuffer.help"><span class="function-name">PythonQt.QtOpenGL.QGLBuffer.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -5202,12 +5155,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLBuffer.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLBuffer.inherits" href="#-PythonQt.QtOpenGL.QGLBuffer.inherits"><span class="function-name">PythonQt.QtOpenGL.QGLBuffer.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -5215,106 +5165,79 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLBuffer.isCreated"></a>
 
 ### `isCreated`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.isCreated</span> = &lt;unbound qt slot isCreated of QGLBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.isCreated</span> = \<unbound qt slot isCreated of QGLBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLBuffer.map"></a>
 
 ### `map`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.map</span> = &lt;unbound qt slot map of QGLBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.map</span> = \<unbound qt slot map of QGLBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLBuffer.operator_assign"></a>
 
 ### `operator_assign`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.operator_assign</span> = &lt;unbound qt slot operator_assign of QGLBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.operator_assign</span> = \<unbound qt slot operator_assign of QGLBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLBuffer.read"></a>
 
 ### `read`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.read</span> = &lt;unbound qt slot read of QGLBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.read</span> = \<unbound qt slot read of QGLBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLBuffer.release"></a>
 
 ### `release`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.release</span> = &lt;unbound qt slot release of QGLBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.release</span> = \<unbound qt slot release of QGLBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLBuffer.setUsagePattern"></a>
 
 ### `setUsagePattern`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.setUsagePattern</span> = &lt;unbound qt slot setUsagePattern of QGLBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.setUsagePattern</span> = \<unbound qt slot setUsagePattern of QGLBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLBuffer.size"></a>
 
 ### `size`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.size</span> = &lt;unbound qt slot size of QGLBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.size</span> = \<unbound qt slot size of QGLBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLBuffer.type"></a>
 
 ### `type`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.type</span> = &lt;unbound qt slot type of QGLBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.type</span> = \<unbound qt slot type of QGLBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLBuffer.unmap"></a>
 
 ### `unmap`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.unmap</span> = &lt;unbound qt slot unmap of QGLBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.unmap</span> = \<unbound qt slot unmap of QGLBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLBuffer.usagePattern"></a>
 
 ### `usagePattern`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.usagePattern</span> = &lt;unbound qt slot usagePattern of QGLBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.usagePattern</span> = \<unbound qt slot usagePattern of QGLBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLBuffer.write"></a>
 
 ### `write`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.write</span> = &lt;unbound qt slot write of QGLBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLBuffer.write</span> = \<unbound qt slot write of QGLBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLColormap"></a>
 
 ## `QGLColormap`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtOpenGL.QGLColormap</span> = <a name="PythonQt.QtOpenGL.QGLColormap" href="#PythonQt.QtOpenGL.QGLColormap">class QGLColormap</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLColormap">QGLColormap</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLColormap-__init__" href="#QGLColormap-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -5322,7 +5245,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -5337,7 +5260,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">className</span> = &lt;built-in method className of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">Return the classname of the object</pre>
 
@@ -5403,7 +5326,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLColormap-__delattr__" href="#QGLColormap-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLColormap-__delattr__" href="#QGLColormap-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtOpenGL.QGLColormap-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -5469,18 +5392,16 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtOpenGL.QGLColormap-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtOpenGL.QGLColormap.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLColormap.className" href="#-PythonQt.QtOpenGL.QGLColormap.className"><span class="function-name">PythonQt.QtOpenGL.QGLColormap.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -5488,12 +5409,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLColormap.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLColormap.delete" href="#-PythonQt.QtOpenGL.QGLColormap.delete"><span class="function-name">PythonQt.QtOpenGL.QGLColormap.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -5501,52 +5419,39 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLColormap.entryColor"></a>
 
 ### `entryColor`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLColormap.entryColor</span> = &lt;unbound qt slot entryColor of QGLColormap type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLColormap.entryColor</span> = \<unbound qt slot entryColor of QGLColormap type>
 
 <a name="PythonQt.QtOpenGL.QGLColormap.entryRgb"></a>
 
 ### `entryRgb`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLColormap.entryRgb</span> = &lt;unbound qt slot entryRgb of QGLColormap type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLColormap.entryRgb</span> = \<unbound qt slot entryRgb of QGLColormap type>
 
 <a name="PythonQt.QtOpenGL.QGLColormap.find"></a>
 
 ### `find`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLColormap.find</span> = &lt;unbound qt slot find of QGLColormap type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLColormap.find</span> = \<unbound qt slot find of QGLColormap type>
 
 <a name="PythonQt.QtOpenGL.QGLColormap.findNearest"></a>
 
 ### `findNearest`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLColormap.findNearest</span> = &lt;unbound qt slot findNearest of QGLColormap type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLColormap.findNearest</span> = \<unbound qt slot findNearest of QGLColormap type>
 
 <a name="PythonQt.QtOpenGL.QGLColormap.handle"></a>
 
 ### `handle`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLColormap.handle</span> = &lt;unbound qt slot handle of QGLColormap type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLColormap.handle</span> = \<unbound qt slot handle of QGLColormap type>
 
 <a name="PythonQt.QtOpenGL.QGLColormap.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLColormap.help" href="#-PythonQt.QtOpenGL.QGLColormap.help"><span class="function-name">PythonQt.QtOpenGL.QGLColormap.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -5554,12 +5459,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLColormap.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLColormap.inherits" href="#-PythonQt.QtOpenGL.QGLColormap.inherits"><span class="function-name">PythonQt.QtOpenGL.QGLColormap.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -5567,50 +5469,37 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLColormap.isEmpty"></a>
 
 ### `isEmpty`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLColormap.isEmpty</span> = &lt;unbound qt slot isEmpty of QGLColormap type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLColormap.isEmpty</span> = \<unbound qt slot isEmpty of QGLColormap type>
 
 <a name="PythonQt.QtOpenGL.QGLColormap.setEntry"></a>
 
 ### `setEntry`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLColormap.setEntry</span> = &lt;unbound qt slot setEntry of QGLColormap type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLColormap.setEntry</span> = \<unbound qt slot setEntry of QGLColormap type>
 
 <a name="PythonQt.QtOpenGL.QGLColormap.setHandle"></a>
 
 ### `setHandle`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLColormap.setHandle</span> = &lt;unbound qt slot setHandle of QGLColormap type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLColormap.setHandle</span> = \<unbound qt slot setHandle of QGLColormap type>
 
 <a name="PythonQt.QtOpenGL.QGLColormap.size"></a>
 
 ### `size`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLColormap.size</span> = &lt;unbound qt slot size of QGLColormap type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLColormap.size</span> = \<unbound qt slot size of QGLColormap type>
 
 <a name="PythonQt.QtOpenGL.QGLContext"></a>
 
 ## `QGLContext`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtOpenGL.QGLContext</span> = <a name="PythonQt.QtOpenGL.QGLContext" href="#PythonQt.QtOpenGL.QGLContext">class QGLContext</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLContext">QGLContext</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLContext-__init__" href="#QGLContext-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -5618,7 +5507,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -5633,7 +5522,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">BindOption</span> = &lt;class 'PythonQt.QtOpenGL.BindOption'&gt;</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">BindOption</span> = &lt;class 'PythonQt.QtOpenGL.BindOption'&gt;</dt></dl>
 <dl><dt><span class="other-name">BindOptions</span> = &lt;class 'PythonQt.QtOpenGL.BindOptions'&gt;</dt></dl>
 <dl><dt><span class="other-name">CanFlipNativePixmapBindOption</span> = 32</dt></dl>
 <dl><dt><span class="other-name">DefaultBindOption</span> = 11</dt></dl>
@@ -5821,7 +5710,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLContext-__delattr__" href="#QGLContext-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLContext-__delattr__" href="#QGLContext-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtOpenGL.QGLContext-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -5887,42 +5776,34 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtOpenGL.QGLContext-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtOpenGL.QGLContext.areSharing"></a>
 
 ### `areSharing`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.areSharing</span> = &lt;unbound qt slot static_QGLContext_areSharing of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.areSharing</span> = \<unbound qt slot static_QGLContext_areSharing of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.bindTexture"></a>
 
 ### `bindTexture`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.bindTexture</span> = &lt;unbound qt slot bindTexture of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.bindTexture</span> = \<unbound qt slot bindTexture of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.chooseContext"></a>
 
 ### `chooseContext`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.chooseContext</span> = &lt;unbound qt slot py_q_chooseContext of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.chooseContext</span> = \<unbound qt slot py_q_chooseContext of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLContext.className" href="#-PythonQt.QtOpenGL.QGLContext.className"><span class="function-name">PythonQt.QtOpenGL.QGLContext.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -5930,44 +5811,33 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLContext.colorIndex"></a>
 
 ### `colorIndex`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.colorIndex</span> = &lt;unbound qt slot colorIndex of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.colorIndex</span> = \<unbound qt slot colorIndex of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.contextHandle"></a>
 
 ### `contextHandle`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.contextHandle</span> = &lt;unbound qt slot contextHandle of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.contextHandle</span> = \<unbound qt slot contextHandle of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.create"></a>
 
 ### `create`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.create</span> = &lt;unbound qt slot py_q_create of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.create</span> = \<unbound qt slot py_q_create of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.currentContext"></a>
 
 ### `currentContext`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.currentContext</span> = &lt;unbound qt slot static_QGLContext_currentContext of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.currentContext</span> = \<unbound qt slot static_QGLContext_currentContext of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLContext.delete" href="#-PythonQt.QtOpenGL.QGLContext.delete"><span class="function-name">PythonQt.QtOpenGL.QGLContext.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -5975,76 +5845,57 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLContext.deleteTexture"></a>
 
 ### `deleteTexture`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.deleteTexture</span> = &lt;unbound qt slot deleteTexture of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.deleteTexture</span> = \<unbound qt slot deleteTexture of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.device"></a>
 
 ### `device`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.device</span> = &lt;unbound qt slot device of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.device</span> = \<unbound qt slot device of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.deviceIsPixmap"></a>
 
 ### `deviceIsPixmap`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.deviceIsPixmap</span> = &lt;unbound qt slot deviceIsPixmap of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.deviceIsPixmap</span> = \<unbound qt slot deviceIsPixmap of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.doneCurrent"></a>
 
 ### `doneCurrent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.doneCurrent</span> = &lt;unbound qt slot py_q_doneCurrent of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.doneCurrent</span> = \<unbound qt slot py_q_doneCurrent of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.drawTexture"></a>
 
 ### `drawTexture`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.drawTexture</span> = &lt;unbound qt slot drawTexture of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.drawTexture</span> = \<unbound qt slot drawTexture of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.format"></a>
 
 ### `format`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.format</span> = &lt;unbound qt slot format of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.format</span> = \<unbound qt slot format of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.fromOpenGLContext"></a>
 
 ### `fromOpenGLContext`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.fromOpenGLContext</span> = &lt;unbound qt slot static_QGLContext_fromOpenGLContext of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.fromOpenGLContext</span> = \<unbound qt slot static_QGLContext_fromOpenGLContext of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.functions"></a>
 
 ### `functions`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.functions</span> = &lt;unbound qt slot functions of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.functions</span> = \<unbound qt slot functions of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLContext.help" href="#-PythonQt.QtOpenGL.QGLContext.help"><span class="function-name">PythonQt.QtOpenGL.QGLContext.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -6052,12 +5903,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLContext.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLContext.inherits" href="#-PythonQt.QtOpenGL.QGLContext.inherits"><span class="function-name">PythonQt.QtOpenGL.QGLContext.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -6065,146 +5913,109 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLContext.initialized"></a>
 
 ### `initialized`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.initialized</span> = &lt;unbound qt slot initialized of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.initialized</span> = \<unbound qt slot initialized of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.isSharing"></a>
 
 ### `isSharing`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.isSharing</span> = &lt;unbound qt slot isSharing of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.isSharing</span> = \<unbound qt slot isSharing of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.isValid"></a>
 
 ### `isValid`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.isValid</span> = &lt;unbound qt slot isValid of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.isValid</span> = \<unbound qt slot isValid of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.makeCurrent"></a>
 
 ### `makeCurrent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.makeCurrent</span> = &lt;unbound qt slot py_q_makeCurrent of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.makeCurrent</span> = \<unbound qt slot py_q_makeCurrent of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.moveToThread</span> = &lt;unbound qt slot moveToThread of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.moveToThread</span> = \<unbound qt slot moveToThread of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.overlayTransparentColor"></a>
 
 ### `overlayTransparentColor`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.overlayTransparentColor</span> = &lt;unbound qt slot overlayTransparentColor of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.overlayTransparentColor</span> = \<unbound qt slot overlayTransparentColor of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.requestedFormat"></a>
 
 ### `requestedFormat`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.requestedFormat</span> = &lt;unbound qt slot requestedFormat of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.requestedFormat</span> = \<unbound qt slot requestedFormat of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.reset"></a>
 
 ### `reset`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.reset</span> = &lt;unbound qt slot reset of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.reset</span> = \<unbound qt slot reset of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.setFormat"></a>
 
 ### `setFormat`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.setFormat</span> = &lt;unbound qt slot setFormat of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.setFormat</span> = \<unbound qt slot setFormat of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.setInitialized"></a>
 
 ### `setInitialized`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.setInitialized</span> = &lt;unbound qt slot setInitialized of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.setInitialized</span> = \<unbound qt slot setInitialized of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.setTextureCacheLimit"></a>
 
 ### `setTextureCacheLimit`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.setTextureCacheLimit</span> = &lt;unbound qt slot static_QGLContext_setTextureCacheLimit of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.setTextureCacheLimit</span> = \<unbound qt slot static_QGLContext_setTextureCacheLimit of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.setValid"></a>
 
 ### `setValid`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.setValid</span> = &lt;unbound qt slot setValid of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.setValid</span> = \<unbound qt slot setValid of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.setWindowCreated"></a>
 
 ### `setWindowCreated`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.setWindowCreated</span> = &lt;unbound qt slot setWindowCreated of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.setWindowCreated</span> = \<unbound qt slot setWindowCreated of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.swapBuffers"></a>
 
 ### `swapBuffers`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.swapBuffers</span> = &lt;unbound qt slot py_q_swapBuffers of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.swapBuffers</span> = \<unbound qt slot py_q_swapBuffers of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.textureCacheLimit"></a>
 
 ### `textureCacheLimit`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.textureCacheLimit</span> = &lt;unbound qt slot static_QGLContext_textureCacheLimit of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.textureCacheLimit</span> = \<unbound qt slot static_QGLContext_textureCacheLimit of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLContext.windowCreated"></a>
 
 ### `windowCreated`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLContext.windowCreated</span> = &lt;unbound qt slot windowCreated of QGLContext type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLContext.windowCreated</span> = \<unbound qt slot windowCreated of QGLContext type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat"></a>
 
 ## `QGLFormat`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtOpenGL.QGLFormat</span> = <a name="PythonQt.QtOpenGL.QGLFormat" href="#PythonQt.QtOpenGL.QGLFormat">class QGLFormat</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLFormat">QGLFormat</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLFormat-__eq__" href="#QGLFormat-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -6217,7 +6028,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -6232,7 +6043,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">CompatibilityProfile</span> = 2</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">CompatibilityProfile</span> = 2</dt></dl>
 <dl><dt><span class="other-name">CoreProfile</span> = 1</dt></dl>
 <dl><dt><span class="other-name">NoProfile</span> = 0</dt></dl>
 <dl><dt><span class="other-name">OpenGLContextProfile</span> = &lt;class 'PythonQt.QtOpenGL.OpenGLContextProfile'&gt;</dt></dl>
@@ -6560,7 +6371,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLFormat-__delattr__" href="#QGLFormat-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLFormat-__delattr__" href="#QGLFormat-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtOpenGL.QGLFormat-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -6621,58 +6432,46 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtOpenGL.QGLFormat-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtOpenGL.QGLFormat.accum"></a>
 
 ### `accum`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.accum</span> = &lt;unbound qt slot accum of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.accum</span> = \<unbound qt slot accum of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.accumBufferSize"></a>
 
 ### `accumBufferSize`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.accumBufferSize</span> = &lt;unbound qt slot accumBufferSize of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.accumBufferSize</span> = \<unbound qt slot accumBufferSize of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.alpha"></a>
 
 ### `alpha`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.alpha</span> = &lt;unbound qt slot alpha of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.alpha</span> = \<unbound qt slot alpha of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.alphaBufferSize"></a>
 
 ### `alphaBufferSize`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.alphaBufferSize</span> = &lt;unbound qt slot alphaBufferSize of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.alphaBufferSize</span> = \<unbound qt slot alphaBufferSize of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.blueBufferSize"></a>
 
 ### `blueBufferSize`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.blueBufferSize</span> = &lt;unbound qt slot blueBufferSize of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.blueBufferSize</span> = \<unbound qt slot blueBufferSize of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLFormat.className" href="#-PythonQt.QtOpenGL.QGLFormat.className"><span class="function-name">PythonQt.QtOpenGL.QGLFormat.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -6680,28 +6479,21 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLFormat.defaultFormat"></a>
 
 ### `defaultFormat`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.defaultFormat</span> = &lt;unbound qt slot static_QGLFormat_defaultFormat of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.defaultFormat</span> = \<unbound qt slot static_QGLFormat_defaultFormat of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.defaultOverlayFormat"></a>
 
 ### `defaultOverlayFormat`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.defaultOverlayFormat</span> = &lt;unbound qt slot static_QGLFormat_defaultOverlayFormat of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.defaultOverlayFormat</span> = \<unbound qt slot static_QGLFormat_defaultOverlayFormat of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLFormat.delete" href="#-PythonQt.QtOpenGL.QGLFormat.delete"><span class="function-name">PythonQt.QtOpenGL.QGLFormat.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -6709,84 +6501,63 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLFormat.depth"></a>
 
 ### `depth`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.depth</span> = &lt;unbound qt slot depth of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.depth</span> = \<unbound qt slot depth of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.depthBufferSize"></a>
 
 ### `depthBufferSize`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.depthBufferSize</span> = &lt;unbound qt slot depthBufferSize of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.depthBufferSize</span> = \<unbound qt slot depthBufferSize of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.directRendering"></a>
 
 ### `directRendering`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.directRendering</span> = &lt;unbound qt slot directRendering of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.directRendering</span> = \<unbound qt slot directRendering of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.doubleBuffer"></a>
 
 ### `doubleBuffer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.doubleBuffer</span> = &lt;unbound qt slot doubleBuffer of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.doubleBuffer</span> = \<unbound qt slot doubleBuffer of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.fromSurfaceFormat"></a>
 
 ### `fromSurfaceFormat`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.fromSurfaceFormat</span> = &lt;unbound qt slot static_QGLFormat_fromSurfaceFormat of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.fromSurfaceFormat</span> = \<unbound qt slot static_QGLFormat_fromSurfaceFormat of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.greenBufferSize"></a>
 
 ### `greenBufferSize`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.greenBufferSize</span> = &lt;unbound qt slot greenBufferSize of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.greenBufferSize</span> = \<unbound qt slot greenBufferSize of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.hasOpenGL"></a>
 
 ### `hasOpenGL`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.hasOpenGL</span> = &lt;unbound qt slot static_QGLFormat_hasOpenGL of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.hasOpenGL</span> = \<unbound qt slot static_QGLFormat_hasOpenGL of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.hasOpenGLOverlays"></a>
 
 ### `hasOpenGLOverlays`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.hasOpenGLOverlays</span> = &lt;unbound qt slot static_QGLFormat_hasOpenGLOverlays of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.hasOpenGLOverlays</span> = \<unbound qt slot static_QGLFormat_hasOpenGLOverlays of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.hasOverlay"></a>
 
 ### `hasOverlay`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.hasOverlay</span> = &lt;unbound qt slot hasOverlay of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.hasOverlay</span> = \<unbound qt slot hasOverlay of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLFormat.help" href="#-PythonQt.QtOpenGL.QGLFormat.help"><span class="function-name">PythonQt.QtOpenGL.QGLFormat.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -6794,12 +6565,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLFormat.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLFormat.inherits" href="#-PythonQt.QtOpenGL.QGLFormat.inherits"><span class="function-name">PythonQt.QtOpenGL.QGLFormat.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -6807,338 +6575,253 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLFormat.majorVersion"></a>
 
 ### `majorVersion`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.majorVersion</span> = &lt;unbound qt slot majorVersion of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.majorVersion</span> = \<unbound qt slot majorVersion of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.minorVersion"></a>
 
 ### `minorVersion`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.minorVersion</span> = &lt;unbound qt slot minorVersion of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.minorVersion</span> = \<unbound qt slot minorVersion of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.openGLVersionFlags"></a>
 
 ### `openGLVersionFlags`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.openGLVersionFlags</span> = &lt;unbound qt slot static_QGLFormat_openGLVersionFlags of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.openGLVersionFlags</span> = \<unbound qt slot static_QGLFormat_openGLVersionFlags of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.plane"></a>
 
 ### `plane`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.plane</span> = &lt;unbound qt slot plane of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.plane</span> = \<unbound qt slot plane of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.profile"></a>
 
 ### `profile`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.profile</span> = &lt;unbound qt slot profile of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.profile</span> = \<unbound qt slot profile of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.redBufferSize"></a>
 
 ### `redBufferSize`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.redBufferSize</span> = &lt;unbound qt slot redBufferSize of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.redBufferSize</span> = \<unbound qt slot redBufferSize of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.rgba"></a>
 
 ### `rgba`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.rgba</span> = &lt;unbound qt slot rgba of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.rgba</span> = \<unbound qt slot rgba of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.sampleBuffers"></a>
 
 ### `sampleBuffers`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.sampleBuffers</span> = &lt;unbound qt slot sampleBuffers of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.sampleBuffers</span> = \<unbound qt slot sampleBuffers of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.samples"></a>
 
 ### `samples`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.samples</span> = &lt;unbound qt slot samples of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.samples</span> = \<unbound qt slot samples of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setAccum"></a>
 
 ### `setAccum`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setAccum</span> = &lt;unbound qt slot setAccum of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setAccum</span> = \<unbound qt slot setAccum of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setAccumBufferSize"></a>
 
 ### `setAccumBufferSize`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setAccumBufferSize</span> = &lt;unbound qt slot setAccumBufferSize of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setAccumBufferSize</span> = \<unbound qt slot setAccumBufferSize of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setAlpha"></a>
 
 ### `setAlpha`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setAlpha</span> = &lt;unbound qt slot setAlpha of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setAlpha</span> = \<unbound qt slot setAlpha of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setAlphaBufferSize"></a>
 
 ### `setAlphaBufferSize`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setAlphaBufferSize</span> = &lt;unbound qt slot setAlphaBufferSize of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setAlphaBufferSize</span> = \<unbound qt slot setAlphaBufferSize of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setBlueBufferSize"></a>
 
 ### `setBlueBufferSize`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setBlueBufferSize</span> = &lt;unbound qt slot setBlueBufferSize of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setBlueBufferSize</span> = \<unbound qt slot setBlueBufferSize of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setDefaultFormat"></a>
 
 ### `setDefaultFormat`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setDefaultFormat</span> = &lt;unbound qt slot static_QGLFormat_setDefaultFormat of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setDefaultFormat</span> = \<unbound qt slot static_QGLFormat_setDefaultFormat of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setDefaultOverlayFormat"></a>
 
 ### `setDefaultOverlayFormat`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setDefaultOverlayFormat</span> = &lt;unbound qt slot static_QGLFormat_setDefaultOverlayFormat of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setDefaultOverlayFormat</span> = \<unbound qt slot static_QGLFormat_setDefaultOverlayFormat of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setDepth"></a>
 
 ### `setDepth`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setDepth</span> = &lt;unbound qt slot setDepth of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setDepth</span> = \<unbound qt slot setDepth of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setDepthBufferSize"></a>
 
 ### `setDepthBufferSize`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setDepthBufferSize</span> = &lt;unbound qt slot setDepthBufferSize of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setDepthBufferSize</span> = \<unbound qt slot setDepthBufferSize of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setDirectRendering"></a>
 
 ### `setDirectRendering`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setDirectRendering</span> = &lt;unbound qt slot setDirectRendering of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setDirectRendering</span> = \<unbound qt slot setDirectRendering of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setDoubleBuffer"></a>
 
 ### `setDoubleBuffer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setDoubleBuffer</span> = &lt;unbound qt slot setDoubleBuffer of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setDoubleBuffer</span> = \<unbound qt slot setDoubleBuffer of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setGreenBufferSize"></a>
 
 ### `setGreenBufferSize`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setGreenBufferSize</span> = &lt;unbound qt slot setGreenBufferSize of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setGreenBufferSize</span> = \<unbound qt slot setGreenBufferSize of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setOption"></a>
 
 ### `setOption`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setOption</span> = &lt;unbound qt slot setOption of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setOption</span> = \<unbound qt slot setOption of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setOverlay"></a>
 
 ### `setOverlay`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setOverlay</span> = &lt;unbound qt slot setOverlay of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setOverlay</span> = \<unbound qt slot setOverlay of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setPlane"></a>
 
 ### `setPlane`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setPlane</span> = &lt;unbound qt slot setPlane of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setPlane</span> = \<unbound qt slot setPlane of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setProfile"></a>
 
 ### `setProfile`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setProfile</span> = &lt;unbound qt slot setProfile of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setProfile</span> = \<unbound qt slot setProfile of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setRedBufferSize"></a>
 
 ### `setRedBufferSize`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setRedBufferSize</span> = &lt;unbound qt slot setRedBufferSize of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setRedBufferSize</span> = \<unbound qt slot setRedBufferSize of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setRgba"></a>
 
 ### `setRgba`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setRgba</span> = &lt;unbound qt slot setRgba of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setRgba</span> = \<unbound qt slot setRgba of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setSampleBuffers"></a>
 
 ### `setSampleBuffers`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setSampleBuffers</span> = &lt;unbound qt slot setSampleBuffers of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setSampleBuffers</span> = \<unbound qt slot setSampleBuffers of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setSamples"></a>
 
 ### `setSamples`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setSamples</span> = &lt;unbound qt slot setSamples of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setSamples</span> = \<unbound qt slot setSamples of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setStencil"></a>
 
 ### `setStencil`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setStencil</span> = &lt;unbound qt slot setStencil of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setStencil</span> = \<unbound qt slot setStencil of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setStencilBufferSize"></a>
 
 ### `setStencilBufferSize`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setStencilBufferSize</span> = &lt;unbound qt slot setStencilBufferSize of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setStencilBufferSize</span> = \<unbound qt slot setStencilBufferSize of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setStereo"></a>
 
 ### `setStereo`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setStereo</span> = &lt;unbound qt slot setStereo of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setStereo</span> = \<unbound qt slot setStereo of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setSwapInterval"></a>
 
 ### `setSwapInterval`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setSwapInterval</span> = &lt;unbound qt slot setSwapInterval of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setSwapInterval</span> = \<unbound qt slot setSwapInterval of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.setVersion"></a>
 
 ### `setVersion`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setVersion</span> = &lt;unbound qt slot setVersion of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.setVersion</span> = \<unbound qt slot setVersion of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.stencil"></a>
 
 ### `stencil`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.stencil</span> = &lt;unbound qt slot stencil of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.stencil</span> = \<unbound qt slot stencil of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.stencilBufferSize"></a>
 
 ### `stencilBufferSize`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.stencilBufferSize</span> = &lt;unbound qt slot stencilBufferSize of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.stencilBufferSize</span> = \<unbound qt slot stencilBufferSize of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.stereo"></a>
 
 ### `stereo`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.stereo</span> = &lt;unbound qt slot stereo of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.stereo</span> = \<unbound qt slot stereo of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.swapInterval"></a>
 
 ### `swapInterval`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.swapInterval</span> = &lt;unbound qt slot swapInterval of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.swapInterval</span> = \<unbound qt slot swapInterval of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.testOption"></a>
 
 ### `testOption`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.testOption</span> = &lt;unbound qt slot testOption of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.testOption</span> = \<unbound qt slot testOption of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFormat.toSurfaceFormat"></a>
 
 ### `toSurfaceFormat`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFormat.toSurfaceFormat</span> = &lt;unbound qt slot static_QGLFormat_toSurfaceFormat of QGLFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFormat.toSurfaceFormat</span> = \<unbound qt slot static_QGLFormat_toSurfaceFormat of QGLFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject"></a>
 
 ## `QGLFramebufferObject`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtOpenGL.QGLFramebufferObject</span> = <a name="PythonQt.QtOpenGL.QGLFramebufferObject" href="#PythonQt.QtOpenGL.QGLFramebufferObject">class QGLFramebufferObject</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLFramebufferObject">QGLFramebufferObject</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLFramebufferObject-__init__" href="#QGLFramebufferObject-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -7146,7 +6829,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -7161,7 +6844,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Attachment</span> = &lt;class 'PythonQt.QtOpenGL.Attachment'&gt;</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Attachment</span> = &lt;class 'PythonQt.QtOpenGL.Attachment'&gt;</dt></dl>
 <dl><dt><span class="other-name">CombinedDepthStencil</span> = 1</dt></dl>
 <dl><dt><span class="other-name">Depth</span> = 2</dt></dl>
 <dl><dt><span class="other-name">NoAttachment</span> = 0</dt></dl>
@@ -7374,7 +7057,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLFramebufferObject-__delattr__" href="#QGLFramebufferObject-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLFramebufferObject-__delattr__" href="#QGLFramebufferObject-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtOpenGL.QGLFramebufferObject-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -7440,50 +7123,40 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtOpenGL.QGLFramebufferObject-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.attachment"></a>
 
 ### `attachment`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.attachment</span> = &lt;unbound qt slot attachment of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.attachment</span> = \<unbound qt slot attachment of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.bind"></a>
 
 ### `bind`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.bind</span> = &lt;unbound qt slot bind of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.bind</span> = \<unbound qt slot bind of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.bindDefault"></a>
 
 ### `bindDefault`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.bindDefault</span> = &lt;unbound qt slot static_QGLFramebufferObject_bindDefault of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.bindDefault</span> = \<unbound qt slot static_QGLFramebufferObject_bindDefault of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.blitFramebuffer"></a>
 
 ### `blitFramebuffer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.blitFramebuffer</span> = &lt;unbound qt slot static_QGLFramebufferObject_blitFramebuffer of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.blitFramebuffer</span> = \<unbound qt slot static_QGLFramebufferObject_blitFramebuffer of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLFramebufferObject.className" href="#-PythonQt.QtOpenGL.QGLFramebufferObject.className"><span class="function-name">PythonQt.QtOpenGL.QGLFramebufferObject.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -7491,20 +7164,15 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.colorCount"></a>
 
 ### `colorCount`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.colorCount</span> = &lt;unbound qt slot colorCount of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.colorCount</span> = \<unbound qt slot colorCount of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLFramebufferObject.delete" href="#-PythonQt.QtOpenGL.QGLFramebufferObject.delete"><span class="function-name">PythonQt.QtOpenGL.QGLFramebufferObject.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -7512,108 +7180,81 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.depth"></a>
 
 ### `depth`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.depth</span> = &lt;unbound qt slot depth of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.depth</span> = \<unbound qt slot depth of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.devicePixelRatio"></a>
 
 ### `devicePixelRatio`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.devicePixelRatio</span> = &lt;unbound qt slot devicePixelRatio of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.devicePixelRatio</span> = \<unbound qt slot devicePixelRatio of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.devicePixelRatioF"></a>
 
 ### `devicePixelRatioF`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.devicePixelRatioF</span> = &lt;unbound qt slot devicePixelRatioF of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.devicePixelRatioF</span> = \<unbound qt slot devicePixelRatioF of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.devicePixelRatioFScale"></a>
 
 ### `devicePixelRatioFScale`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.devicePixelRatioFScale</span> = &lt;unbound qt slot static_QPaintDevice_devicePixelRatioFScale of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.devicePixelRatioFScale</span> = \<unbound qt slot static_QPaintDevice_devicePixelRatioFScale of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.devType"></a>
 
 ### `devType`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.devType</span> = &lt;unbound qt slot py_q_devType of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.devType</span> = \<unbound qt slot py_q_devType of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.drawTexture"></a>
 
 ### `drawTexture`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.drawTexture</span> = &lt;unbound qt slot drawTexture of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.drawTexture</span> = \<unbound qt slot drawTexture of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.format"></a>
 
 ### `format`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.format</span> = &lt;unbound qt slot format of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.format</span> = \<unbound qt slot format of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.handle"></a>
 
 ### `handle`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.handle</span> = &lt;unbound qt slot handle of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.handle</span> = \<unbound qt slot handle of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.hasOpenGLFramebufferBlit"></a>
 
 ### `hasOpenGLFramebufferBlit`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.hasOpenGLFramebufferBlit</span> = &lt;unbound qt slot static_QGLFramebufferObject_hasOpenGLFramebufferBlit of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.hasOpenGLFramebufferBlit</span> = \<unbound qt slot static_QGLFramebufferObject_hasOpenGLFramebufferBlit of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.hasOpenGLFramebufferObjects"></a>
 
 ### `hasOpenGLFramebufferObjects`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.hasOpenGLFramebufferObjects</span> = &lt;unbound qt slot static_QGLFramebufferObject_has...LFramebufferObjects of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.hasOpenGLFramebufferObjects</span> = \<unbound qt slot static_QGLFramebufferObject_has...LFramebufferObjects of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.height"></a>
 
 ### `height`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.height</span> = &lt;unbound qt slot height of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.height</span> = \<unbound qt slot height of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.heightMM"></a>
 
 ### `heightMM`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.heightMM</span> = &lt;unbound qt slot heightMM of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.heightMM</span> = \<unbound qt slot heightMM of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLFramebufferObject.help" href="#-PythonQt.QtOpenGL.QGLFramebufferObject.help"><span class="function-name">PythonQt.QtOpenGL.QGLFramebufferObject.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -7621,12 +7262,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLFramebufferObject.inherits" href="#-PythonQt.QtOpenGL.QGLFramebufferObject.inherits"><span class="function-name">PythonQt.QtOpenGL.QGLFramebufferObject.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -7634,162 +7272,121 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.initPainter"></a>
 
 ### `initPainter`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.initPainter</span> = &lt;unbound qt slot py_q_initPainter of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.initPainter</span> = \<unbound qt slot py_q_initPainter of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.isBound"></a>
 
 ### `isBound`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.isBound</span> = &lt;unbound qt slot isBound of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.isBound</span> = \<unbound qt slot isBound of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.isValid"></a>
 
 ### `isValid`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.isValid</span> = &lt;unbound qt slot isValid of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.isValid</span> = \<unbound qt slot isValid of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.logicalDpiX"></a>
 
 ### `logicalDpiX`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.logicalDpiX</span> = &lt;unbound qt slot logicalDpiX of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.logicalDpiX</span> = \<unbound qt slot logicalDpiX of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.logicalDpiY"></a>
 
 ### `logicalDpiY`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.logicalDpiY</span> = &lt;unbound qt slot logicalDpiY of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.logicalDpiY</span> = \<unbound qt slot logicalDpiY of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.metric"></a>
 
 ### `metric`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.metric</span> = &lt;unbound qt slot py_q_metric of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.metric</span> = \<unbound qt slot py_q_metric of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.paintEngine"></a>
 
 ### `paintEngine`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.paintEngine</span> = &lt;unbound qt slot py_q_paintEngine of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.paintEngine</span> = \<unbound qt slot py_q_paintEngine of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.paintingActive"></a>
 
 ### `paintingActive`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.paintingActive</span> = &lt;unbound qt slot paintingActive of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.paintingActive</span> = \<unbound qt slot paintingActive of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.physicalDpiX"></a>
 
 ### `physicalDpiX`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.physicalDpiX</span> = &lt;unbound qt slot physicalDpiX of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.physicalDpiX</span> = \<unbound qt slot physicalDpiX of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.physicalDpiY"></a>
 
 ### `physicalDpiY`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.physicalDpiY</span> = &lt;unbound qt slot physicalDpiY of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.physicalDpiY</span> = \<unbound qt slot physicalDpiY of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.redirected"></a>
 
 ### `redirected`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.redirected</span> = &lt;unbound qt slot py_q_redirected of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.redirected</span> = \<unbound qt slot py_q_redirected of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.release"></a>
 
 ### `release`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.release</span> = &lt;unbound qt slot release of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.release</span> = \<unbound qt slot release of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.sharedPainter"></a>
 
 ### `sharedPainter`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.sharedPainter</span> = &lt;unbound qt slot py_q_sharedPainter of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.sharedPainter</span> = \<unbound qt slot py_q_sharedPainter of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.size"></a>
 
 ### `size`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.size</span> = &lt;unbound qt slot size of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.size</span> = \<unbound qt slot size of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.texture"></a>
 
 ### `texture`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.texture</span> = &lt;unbound qt slot texture of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.texture</span> = \<unbound qt slot texture of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.toImage"></a>
 
 ### `toImage`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.toImage</span> = &lt;unbound qt slot toImage of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.toImage</span> = \<unbound qt slot toImage of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.width"></a>
 
 ### `width`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.width</span> = &lt;unbound qt slot width of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.width</span> = \<unbound qt slot width of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObject.widthMM"></a>
 
 ### `widthMM`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.widthMM</span> = &lt;unbound qt slot widthMM of QGLFramebufferObject type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObject.widthMM</span> = \<unbound qt slot widthMM of QGLFramebufferObject type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObjectFormat"></a>
 
 ## `QGLFramebufferObjectFormat`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat</span> = <a name="PythonQt.QtOpenGL.QGLFramebufferObjectFormat" href="#PythonQt.QtOpenGL.QGLFramebufferObjectFormat">class QGLFramebufferObjectFormat</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLFramebufferObjectFormat">QGLFramebufferObjectFormat</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLFramebufferObjectFormat-__eq__" href="#QGLFramebufferObjectFormat-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -7807,7 +7404,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -7822,7 +7419,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">attachment</span> = &lt;unbound qt slot attachment of QGLFramebufferObjectFormat type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">attachment</span> = &lt;unbound qt slot attachment of QGLFramebufferObjectFormat type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#PythonQt.QtOpenGL.QGLFramebufferObjectFormat-attachment">attachment</a>(a)</pre>
 
@@ -7898,7 +7495,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLFramebufferObjectFormat-__delattr__" href="#QGLFramebufferObjectFormat-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLFramebufferObjectFormat-__delattr__" href="#QGLFramebufferObjectFormat-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtOpenGL.QGLFramebufferObjectFormat-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -7954,26 +7551,22 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtOpenGL.QGLFramebufferObjectFormat-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtOpenGL.QGLFramebufferObjectFormat.attachment"></a>
 
 ### `attachment`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.attachment</span> = &lt;unbound qt slot attachment of QGLFramebufferObjectFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.attachment</span> = \<unbound qt slot attachment of QGLFramebufferObjectFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObjectFormat.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLFramebufferObjectFormat.className" href="#-PythonQt.QtOpenGL.QGLFramebufferObjectFormat.className"><span class="function-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -7981,12 +7574,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLFramebufferObjectFormat.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLFramebufferObjectFormat.delete" href="#-PythonQt.QtOpenGL.QGLFramebufferObjectFormat.delete"><span class="function-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -7994,12 +7584,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLFramebufferObjectFormat.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLFramebufferObjectFormat.help" href="#-PythonQt.QtOpenGL.QGLFramebufferObjectFormat.help"><span class="function-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -8007,12 +7594,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLFramebufferObjectFormat.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLFramebufferObjectFormat.inherits" href="#-PythonQt.QtOpenGL.QGLFramebufferObjectFormat.inherits"><span class="function-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -8020,98 +7604,73 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLFramebufferObjectFormat.internalTextureFormat"></a>
 
 ### `internalTextureFormat`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.internalTextureFormat</span> = &lt;unbound qt slot internalTextureFormat of QGLFramebufferObjectFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.internalTextureFormat</span> = \<unbound qt slot internalTextureFormat of QGLFramebufferObjectFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObjectFormat.mipmap"></a>
 
 ### `mipmap`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.mipmap</span> = &lt;unbound qt slot mipmap of QGLFramebufferObjectFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.mipmap</span> = \<unbound qt slot mipmap of QGLFramebufferObjectFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObjectFormat.operator_assign"></a>
 
 ### `operator_assign`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.operator_assign</span> = &lt;unbound qt slot operator_assign of QGLFramebufferObjectFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.operator_assign</span> = \<unbound qt slot operator_assign of QGLFramebufferObjectFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObjectFormat.samples"></a>
 
 ### `samples`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.samples</span> = &lt;unbound qt slot samples of QGLFramebufferObjectFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.samples</span> = \<unbound qt slot samples of QGLFramebufferObjectFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObjectFormat.setAttachment"></a>
 
 ### `setAttachment`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.setAttachment</span> = &lt;unbound qt slot setAttachment of QGLFramebufferObjectFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.setAttachment</span> = \<unbound qt slot setAttachment of QGLFramebufferObjectFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObjectFormat.setInternalTextureFormat"></a>
 
 ### `setInternalTextureFormat`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.setInternalTextureFormat</span> = &lt;unbound qt slot setInternalTextureFormat of QGLFramebufferObjectFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.setInternalTextureFormat</span> = \<unbound qt slot setInternalTextureFormat of QGLFramebufferObjectFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObjectFormat.setMipmap"></a>
 
 ### `setMipmap`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.setMipmap</span> = &lt;unbound qt slot setMipmap of QGLFramebufferObjectFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.setMipmap</span> = \<unbound qt slot setMipmap of QGLFramebufferObjectFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObjectFormat.setSamples"></a>
 
 ### `setSamples`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.setSamples</span> = &lt;unbound qt slot setSamples of QGLFramebufferObjectFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.setSamples</span> = \<unbound qt slot setSamples of QGLFramebufferObjectFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObjectFormat.setTextureTarget"></a>
 
 ### `setTextureTarget`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.setTextureTarget</span> = &lt;unbound qt slot setTextureTarget of QGLFramebufferObjectFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.setTextureTarget</span> = \<unbound qt slot setTextureTarget of QGLFramebufferObjectFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFramebufferObjectFormat.textureTarget"></a>
 
 ### `textureTarget`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.textureTarget</span> = &lt;unbound qt slot textureTarget of QGLFramebufferObjectFormat type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFramebufferObjectFormat.textureTarget</span> = \<unbound qt slot textureTarget of QGLFramebufferObjectFormat type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions"></a>
 
 ## `QGLFunctions`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtOpenGL.QGLFunctions</span> = <a name="PythonQt.QtOpenGL.QGLFunctions" href="#PythonQt.QtOpenGL.QGLFunctions">class QGLFunctions</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLFunctions">QGLFunctions</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLFunctions-__init__" href="#QGLFunctions-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -8119,7 +7678,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -8134,7 +7693,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">BlendColor</span> = 16</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">BlendColor</span> = 16</dt></dl>
 <dl><dt><span class="other-name">BlendEquation</span> = 32</dt></dl>
 <dl><dt><span class="other-name">BlendEquationSeparate</span> = 64</dt></dl>
 <dl><dt><span class="other-name">BlendFuncSeparate</span> = 128</dt></dl>
@@ -8660,7 +8219,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLFunctions-__delattr__" href="#QGLFunctions-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLFunctions-__delattr__" href="#QGLFunctions-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtOpenGL.QGLFunctions-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -8726,18 +8285,16 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtOpenGL.QGLFunctions-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtOpenGL.QGLFunctions.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLFunctions.className" href="#-PythonQt.QtOpenGL.QGLFunctions.className"><span class="function-name">PythonQt.QtOpenGL.QGLFunctions.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -8745,12 +8302,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLFunctions.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLFunctions.delete" href="#-PythonQt.QtOpenGL.QGLFunctions.delete"><span class="function-name">PythonQt.QtOpenGL.QGLFunctions.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -8758,780 +8312,585 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLFunctions.glActiveTexture"></a>
 
 ### `glActiveTexture`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glActiveTexture</span> = &lt;unbound qt slot glActiveTexture of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glActiveTexture</span> = \<unbound qt slot glActiveTexture of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glAttachShader"></a>
 
 ### `glAttachShader`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glAttachShader</span> = &lt;unbound qt slot glAttachShader of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glAttachShader</span> = \<unbound qt slot glAttachShader of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glBindAttribLocation"></a>
 
 ### `glBindAttribLocation`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glBindAttribLocation</span> = &lt;unbound qt slot glBindAttribLocation of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glBindAttribLocation</span> = \<unbound qt slot glBindAttribLocation of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glBindBuffer"></a>
 
 ### `glBindBuffer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glBindBuffer</span> = &lt;unbound qt slot glBindBuffer of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glBindBuffer</span> = \<unbound qt slot glBindBuffer of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glBindFramebuffer"></a>
 
 ### `glBindFramebuffer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glBindFramebuffer</span> = &lt;unbound qt slot glBindFramebuffer of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glBindFramebuffer</span> = \<unbound qt slot glBindFramebuffer of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glBindRenderbuffer"></a>
 
 ### `glBindRenderbuffer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glBindRenderbuffer</span> = &lt;unbound qt slot glBindRenderbuffer of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glBindRenderbuffer</span> = \<unbound qt slot glBindRenderbuffer of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glBlendColor"></a>
 
 ### `glBlendColor`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glBlendColor</span> = &lt;unbound qt slot glBlendColor of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glBlendColor</span> = \<unbound qt slot glBlendColor of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glBlendEquation"></a>
 
 ### `glBlendEquation`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glBlendEquation</span> = &lt;unbound qt slot glBlendEquation of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glBlendEquation</span> = \<unbound qt slot glBlendEquation of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glBlendEquationSeparate"></a>
 
 ### `glBlendEquationSeparate`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glBlendEquationSeparate</span> = &lt;unbound qt slot glBlendEquationSeparate of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glBlendEquationSeparate</span> = \<unbound qt slot glBlendEquationSeparate of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glBlendFuncSeparate"></a>
 
 ### `glBlendFuncSeparate`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glBlendFuncSeparate</span> = &lt;unbound qt slot glBlendFuncSeparate of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glBlendFuncSeparate</span> = \<unbound qt slot glBlendFuncSeparate of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glCheckFramebufferStatus"></a>
 
 ### `glCheckFramebufferStatus`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glCheckFramebufferStatus</span> = &lt;unbound qt slot glCheckFramebufferStatus of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glCheckFramebufferStatus</span> = \<unbound qt slot glCheckFramebufferStatus of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glClearDepthf"></a>
 
 ### `glClearDepthf`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glClearDepthf</span> = &lt;unbound qt slot glClearDepthf of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glClearDepthf</span> = \<unbound qt slot glClearDepthf of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glCompileShader"></a>
 
 ### `glCompileShader`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glCompileShader</span> = &lt;unbound qt slot glCompileShader of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glCompileShader</span> = \<unbound qt slot glCompileShader of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glCompressedTexImage2D"></a>
 
 ### `glCompressedTexImage2D`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glCompressedTexImage2D</span> = &lt;unbound qt slot glCompressedTexImage2D of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glCompressedTexImage2D</span> = \<unbound qt slot glCompressedTexImage2D of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glCompressedTexSubImage2D"></a>
 
 ### `glCompressedTexSubImage2D`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glCompressedTexSubImage2D</span> = &lt;unbound qt slot glCompressedTexSubImage2D of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glCompressedTexSubImage2D</span> = \<unbound qt slot glCompressedTexSubImage2D of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glCreateProgram"></a>
 
 ### `glCreateProgram`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glCreateProgram</span> = &lt;unbound qt slot glCreateProgram of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glCreateProgram</span> = \<unbound qt slot glCreateProgram of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glCreateShader"></a>
 
 ### `glCreateShader`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glCreateShader</span> = &lt;unbound qt slot glCreateShader of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glCreateShader</span> = \<unbound qt slot glCreateShader of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glDeleteBuffers"></a>
 
 ### `glDeleteBuffers`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glDeleteBuffers</span> = &lt;unbound qt slot glDeleteBuffers of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glDeleteBuffers</span> = \<unbound qt slot glDeleteBuffers of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glDeleteFramebuffers"></a>
 
 ### `glDeleteFramebuffers`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glDeleteFramebuffers</span> = &lt;unbound qt slot glDeleteFramebuffers of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glDeleteFramebuffers</span> = \<unbound qt slot glDeleteFramebuffers of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glDeleteProgram"></a>
 
 ### `glDeleteProgram`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glDeleteProgram</span> = &lt;unbound qt slot glDeleteProgram of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glDeleteProgram</span> = \<unbound qt slot glDeleteProgram of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glDeleteRenderbuffers"></a>
 
 ### `glDeleteRenderbuffers`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glDeleteRenderbuffers</span> = &lt;unbound qt slot glDeleteRenderbuffers of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glDeleteRenderbuffers</span> = \<unbound qt slot glDeleteRenderbuffers of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glDeleteShader"></a>
 
 ### `glDeleteShader`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glDeleteShader</span> = &lt;unbound qt slot glDeleteShader of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glDeleteShader</span> = \<unbound qt slot glDeleteShader of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glDepthRangef"></a>
 
 ### `glDepthRangef`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glDepthRangef</span> = &lt;unbound qt slot glDepthRangef of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glDepthRangef</span> = \<unbound qt slot glDepthRangef of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glDetachShader"></a>
 
 ### `glDetachShader`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glDetachShader</span> = &lt;unbound qt slot glDetachShader of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glDetachShader</span> = \<unbound qt slot glDetachShader of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glDisableVertexAttribArray"></a>
 
 ### `glDisableVertexAttribArray`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glDisableVertexAttribArray</span> = &lt;unbound qt slot glDisableVertexAttribArray of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glDisableVertexAttribArray</span> = \<unbound qt slot glDisableVertexAttribArray of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glEnableVertexAttribArray"></a>
 
 ### `glEnableVertexAttribArray`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glEnableVertexAttribArray</span> = &lt;unbound qt slot glEnableVertexAttribArray of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glEnableVertexAttribArray</span> = \<unbound qt slot glEnableVertexAttribArray of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glFramebufferRenderbuffer"></a>
 
 ### `glFramebufferRenderbuffer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glFramebufferRenderbuffer</span> = &lt;unbound qt slot glFramebufferRenderbuffer of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glFramebufferRenderbuffer</span> = \<unbound qt slot glFramebufferRenderbuffer of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glFramebufferTexture2D"></a>
 
 ### `glFramebufferTexture2D`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glFramebufferTexture2D</span> = &lt;unbound qt slot glFramebufferTexture2D of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glFramebufferTexture2D</span> = \<unbound qt slot glFramebufferTexture2D of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGenBuffers"></a>
 
 ### `glGenBuffers`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGenBuffers</span> = &lt;unbound qt slot glGenBuffers of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGenBuffers</span> = \<unbound qt slot glGenBuffers of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGenerateMipmap"></a>
 
 ### `glGenerateMipmap`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGenerateMipmap</span> = &lt;unbound qt slot glGenerateMipmap of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGenerateMipmap</span> = \<unbound qt slot glGenerateMipmap of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGenFramebuffers"></a>
 
 ### `glGenFramebuffers`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGenFramebuffers</span> = &lt;unbound qt slot glGenFramebuffers of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGenFramebuffers</span> = \<unbound qt slot glGenFramebuffers of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGenRenderbuffers"></a>
 
 ### `glGenRenderbuffers`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGenRenderbuffers</span> = &lt;unbound qt slot glGenRenderbuffers of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGenRenderbuffers</span> = \<unbound qt slot glGenRenderbuffers of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGetActiveAttrib"></a>
 
 ### `glGetActiveAttrib`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetActiveAttrib</span> = &lt;unbound qt slot glGetActiveAttrib of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetActiveAttrib</span> = \<unbound qt slot glGetActiveAttrib of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGetActiveUniform"></a>
 
 ### `glGetActiveUniform`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetActiveUniform</span> = &lt;unbound qt slot glGetActiveUniform of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetActiveUniform</span> = \<unbound qt slot glGetActiveUniform of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGetAttachedShaders"></a>
 
 ### `glGetAttachedShaders`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetAttachedShaders</span> = &lt;unbound qt slot glGetAttachedShaders of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetAttachedShaders</span> = \<unbound qt slot glGetAttachedShaders of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGetAttribLocation"></a>
 
 ### `glGetAttribLocation`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetAttribLocation</span> = &lt;unbound qt slot glGetAttribLocation of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetAttribLocation</span> = \<unbound qt slot glGetAttribLocation of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGetBufferParameteriv"></a>
 
 ### `glGetBufferParameteriv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetBufferParameteriv</span> = &lt;unbound qt slot glGetBufferParameteriv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetBufferParameteriv</span> = \<unbound qt slot glGetBufferParameteriv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGetFramebufferAttachmentParameteriv"></a>
 
 ### `glGetFramebufferAttachmentParameteriv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetFramebufferAttachmentParameteriv</span> = &lt;unbound qt slot glGetFramebufferAttachmentParameteriv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetFramebufferAttachmentParameteriv</span> = \<unbound qt slot glGetFramebufferAttachmentParameteriv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGetProgramInfoLog"></a>
 
 ### `glGetProgramInfoLog`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetProgramInfoLog</span> = &lt;unbound qt slot glGetProgramInfoLog of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetProgramInfoLog</span> = \<unbound qt slot glGetProgramInfoLog of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGetProgramiv"></a>
 
 ### `glGetProgramiv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetProgramiv</span> = &lt;unbound qt slot glGetProgramiv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetProgramiv</span> = \<unbound qt slot glGetProgramiv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGetRenderbufferParameteriv"></a>
 
 ### `glGetRenderbufferParameteriv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetRenderbufferParameteriv</span> = &lt;unbound qt slot glGetRenderbufferParameteriv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetRenderbufferParameteriv</span> = \<unbound qt slot glGetRenderbufferParameteriv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGetShaderInfoLog"></a>
 
 ### `glGetShaderInfoLog`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetShaderInfoLog</span> = &lt;unbound qt slot glGetShaderInfoLog of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetShaderInfoLog</span> = \<unbound qt slot glGetShaderInfoLog of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGetShaderiv"></a>
 
 ### `glGetShaderiv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetShaderiv</span> = &lt;unbound qt slot glGetShaderiv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetShaderiv</span> = \<unbound qt slot glGetShaderiv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGetShaderPrecisionFormat"></a>
 
 ### `glGetShaderPrecisionFormat`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetShaderPrecisionFormat</span> = &lt;unbound qt slot glGetShaderPrecisionFormat of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetShaderPrecisionFormat</span> = \<unbound qt slot glGetShaderPrecisionFormat of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGetShaderSource"></a>
 
 ### `glGetShaderSource`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetShaderSource</span> = &lt;unbound qt slot glGetShaderSource of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetShaderSource</span> = \<unbound qt slot glGetShaderSource of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGetUniformfv"></a>
 
 ### `glGetUniformfv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetUniformfv</span> = &lt;unbound qt slot glGetUniformfv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetUniformfv</span> = \<unbound qt slot glGetUniformfv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGetUniformiv"></a>
 
 ### `glGetUniformiv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetUniformiv</span> = &lt;unbound qt slot glGetUniformiv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetUniformiv</span> = \<unbound qt slot glGetUniformiv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGetUniformLocation"></a>
 
 ### `glGetUniformLocation`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetUniformLocation</span> = &lt;unbound qt slot glGetUniformLocation of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetUniformLocation</span> = \<unbound qt slot glGetUniformLocation of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGetVertexAttribfv"></a>
 
 ### `glGetVertexAttribfv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetVertexAttribfv</span> = &lt;unbound qt slot glGetVertexAttribfv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetVertexAttribfv</span> = \<unbound qt slot glGetVertexAttribfv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGetVertexAttribiv"></a>
 
 ### `glGetVertexAttribiv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetVertexAttribiv</span> = &lt;unbound qt slot glGetVertexAttribiv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetVertexAttribiv</span> = \<unbound qt slot glGetVertexAttribiv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glGetVertexAttribPointerv"></a>
 
 ### `glGetVertexAttribPointerv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetVertexAttribPointerv</span> = &lt;unbound qt slot glGetVertexAttribPointerv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glGetVertexAttribPointerv</span> = \<unbound qt slot glGetVertexAttribPointerv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glIsBuffer"></a>
 
 ### `glIsBuffer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glIsBuffer</span> = &lt;unbound qt slot glIsBuffer of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glIsBuffer</span> = \<unbound qt slot glIsBuffer of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glIsFramebuffer"></a>
 
 ### `glIsFramebuffer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glIsFramebuffer</span> = &lt;unbound qt slot glIsFramebuffer of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glIsFramebuffer</span> = \<unbound qt slot glIsFramebuffer of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glIsProgram"></a>
 
 ### `glIsProgram`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glIsProgram</span> = &lt;unbound qt slot glIsProgram of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glIsProgram</span> = \<unbound qt slot glIsProgram of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glIsRenderbuffer"></a>
 
 ### `glIsRenderbuffer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glIsRenderbuffer</span> = &lt;unbound qt slot glIsRenderbuffer of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glIsRenderbuffer</span> = \<unbound qt slot glIsRenderbuffer of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glIsShader"></a>
 
 ### `glIsShader`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glIsShader</span> = &lt;unbound qt slot glIsShader of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glIsShader</span> = \<unbound qt slot glIsShader of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glLinkProgram"></a>
 
 ### `glLinkProgram`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glLinkProgram</span> = &lt;unbound qt slot glLinkProgram of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glLinkProgram</span> = \<unbound qt slot glLinkProgram of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glReleaseShaderCompiler"></a>
 
 ### `glReleaseShaderCompiler`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glReleaseShaderCompiler</span> = &lt;unbound qt slot glReleaseShaderCompiler of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glReleaseShaderCompiler</span> = \<unbound qt slot glReleaseShaderCompiler of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glRenderbufferStorage"></a>
 
 ### `glRenderbufferStorage`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glRenderbufferStorage</span> = &lt;unbound qt slot glRenderbufferStorage of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glRenderbufferStorage</span> = \<unbound qt slot glRenderbufferStorage of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glSampleCoverage"></a>
 
 ### `glSampleCoverage`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glSampleCoverage</span> = &lt;unbound qt slot glSampleCoverage of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glSampleCoverage</span> = \<unbound qt slot glSampleCoverage of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glShaderBinary"></a>
 
 ### `glShaderBinary`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glShaderBinary</span> = &lt;unbound qt slot glShaderBinary of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glShaderBinary</span> = \<unbound qt slot glShaderBinary of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glShaderSource"></a>
 
 ### `glShaderSource`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glShaderSource</span> = &lt;unbound qt slot glShaderSource of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glShaderSource</span> = \<unbound qt slot glShaderSource of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glStencilFuncSeparate"></a>
 
 ### `glStencilFuncSeparate`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glStencilFuncSeparate</span> = &lt;unbound qt slot glStencilFuncSeparate of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glStencilFuncSeparate</span> = \<unbound qt slot glStencilFuncSeparate of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glStencilMaskSeparate"></a>
 
 ### `glStencilMaskSeparate`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glStencilMaskSeparate</span> = &lt;unbound qt slot glStencilMaskSeparate of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glStencilMaskSeparate</span> = \<unbound qt slot glStencilMaskSeparate of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glStencilOpSeparate"></a>
 
 ### `glStencilOpSeparate`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glStencilOpSeparate</span> = &lt;unbound qt slot glStencilOpSeparate of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glStencilOpSeparate</span> = \<unbound qt slot glStencilOpSeparate of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glUniform1f"></a>
 
 ### `glUniform1f`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform1f</span> = &lt;unbound qt slot glUniform1f of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform1f</span> = \<unbound qt slot glUniform1f of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glUniform1fv"></a>
 
 ### `glUniform1fv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform1fv</span> = &lt;unbound qt slot glUniform1fv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform1fv</span> = \<unbound qt slot glUniform1fv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glUniform1i"></a>
 
 ### `glUniform1i`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform1i</span> = &lt;unbound qt slot glUniform1i of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform1i</span> = \<unbound qt slot glUniform1i of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glUniform1iv"></a>
 
 ### `glUniform1iv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform1iv</span> = &lt;unbound qt slot glUniform1iv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform1iv</span> = \<unbound qt slot glUniform1iv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glUniform2f"></a>
 
 ### `glUniform2f`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform2f</span> = &lt;unbound qt slot glUniform2f of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform2f</span> = \<unbound qt slot glUniform2f of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glUniform2fv"></a>
 
 ### `glUniform2fv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform2fv</span> = &lt;unbound qt slot glUniform2fv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform2fv</span> = \<unbound qt slot glUniform2fv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glUniform2i"></a>
 
 ### `glUniform2i`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform2i</span> = &lt;unbound qt slot glUniform2i of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform2i</span> = \<unbound qt slot glUniform2i of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glUniform2iv"></a>
 
 ### `glUniform2iv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform2iv</span> = &lt;unbound qt slot glUniform2iv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform2iv</span> = \<unbound qt slot glUniform2iv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glUniform3f"></a>
 
 ### `glUniform3f`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform3f</span> = &lt;unbound qt slot glUniform3f of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform3f</span> = \<unbound qt slot glUniform3f of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glUniform3fv"></a>
 
 ### `glUniform3fv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform3fv</span> = &lt;unbound qt slot glUniform3fv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform3fv</span> = \<unbound qt slot glUniform3fv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glUniform3i"></a>
 
 ### `glUniform3i`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform3i</span> = &lt;unbound qt slot glUniform3i of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform3i</span> = \<unbound qt slot glUniform3i of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glUniform3iv"></a>
 
 ### `glUniform3iv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform3iv</span> = &lt;unbound qt slot glUniform3iv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform3iv</span> = \<unbound qt slot glUniform3iv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glUniform4f"></a>
 
 ### `glUniform4f`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform4f</span> = &lt;unbound qt slot glUniform4f of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform4f</span> = \<unbound qt slot glUniform4f of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glUniform4fv"></a>
 
 ### `glUniform4fv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform4fv</span> = &lt;unbound qt slot glUniform4fv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform4fv</span> = \<unbound qt slot glUniform4fv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glUniform4i"></a>
 
 ### `glUniform4i`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform4i</span> = &lt;unbound qt slot glUniform4i of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform4i</span> = \<unbound qt slot glUniform4i of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glUniform4iv"></a>
 
 ### `glUniform4iv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform4iv</span> = &lt;unbound qt slot glUniform4iv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniform4iv</span> = \<unbound qt slot glUniform4iv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glUniformMatrix2fv"></a>
 
 ### `glUniformMatrix2fv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniformMatrix2fv</span> = &lt;unbound qt slot glUniformMatrix2fv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniformMatrix2fv</span> = \<unbound qt slot glUniformMatrix2fv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glUniformMatrix3fv"></a>
 
 ### `glUniformMatrix3fv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniformMatrix3fv</span> = &lt;unbound qt slot glUniformMatrix3fv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniformMatrix3fv</span> = \<unbound qt slot glUniformMatrix3fv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glUniformMatrix4fv"></a>
 
 ### `glUniformMatrix4fv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniformMatrix4fv</span> = &lt;unbound qt slot glUniformMatrix4fv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUniformMatrix4fv</span> = \<unbound qt slot glUniformMatrix4fv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glUseProgram"></a>
 
 ### `glUseProgram`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUseProgram</span> = &lt;unbound qt slot glUseProgram of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glUseProgram</span> = \<unbound qt slot glUseProgram of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glValidateProgram"></a>
 
 ### `glValidateProgram`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glValidateProgram</span> = &lt;unbound qt slot glValidateProgram of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glValidateProgram</span> = \<unbound qt slot glValidateProgram of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib1f"></a>
 
 ### `glVertexAttrib1f`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib1f</span> = &lt;unbound qt slot glVertexAttrib1f of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib1f</span> = \<unbound qt slot glVertexAttrib1f of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib1fv"></a>
 
 ### `glVertexAttrib1fv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib1fv</span> = &lt;unbound qt slot glVertexAttrib1fv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib1fv</span> = \<unbound qt slot glVertexAttrib1fv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib2f"></a>
 
 ### `glVertexAttrib2f`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib2f</span> = &lt;unbound qt slot glVertexAttrib2f of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib2f</span> = \<unbound qt slot glVertexAttrib2f of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib2fv"></a>
 
 ### `glVertexAttrib2fv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib2fv</span> = &lt;unbound qt slot glVertexAttrib2fv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib2fv</span> = \<unbound qt slot glVertexAttrib2fv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib3f"></a>
 
 ### `glVertexAttrib3f`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib3f</span> = &lt;unbound qt slot glVertexAttrib3f of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib3f</span> = \<unbound qt slot glVertexAttrib3f of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib3fv"></a>
 
 ### `glVertexAttrib3fv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib3fv</span> = &lt;unbound qt slot glVertexAttrib3fv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib3fv</span> = \<unbound qt slot glVertexAttrib3fv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib4f"></a>
 
 ### `glVertexAttrib4f`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib4f</span> = &lt;unbound qt slot glVertexAttrib4f of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib4f</span> = \<unbound qt slot glVertexAttrib4f of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib4fv"></a>
 
 ### `glVertexAttrib4fv`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib4fv</span> = &lt;unbound qt slot glVertexAttrib4fv of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glVertexAttrib4fv</span> = \<unbound qt slot glVertexAttrib4fv of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.glVertexAttribPointer"></a>
 
 ### `glVertexAttribPointer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glVertexAttribPointer</span> = &lt;unbound qt slot glVertexAttribPointer of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.glVertexAttribPointer</span> = \<unbound qt slot glVertexAttribPointer of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.hasOpenGLFeature"></a>
 
 ### `hasOpenGLFeature`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.hasOpenGLFeature</span> = &lt;unbound qt slot hasOpenGLFeature of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.hasOpenGLFeature</span> = \<unbound qt slot hasOpenGLFeature of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLFunctions.help" href="#-PythonQt.QtOpenGL.QGLFunctions.help"><span class="function-name">PythonQt.QtOpenGL.QGLFunctions.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -9539,12 +8898,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLFunctions.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLFunctions.inherits" href="#-PythonQt.QtOpenGL.QGLFunctions.inherits"><span class="function-name">PythonQt.QtOpenGL.QGLFunctions.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -9552,34 +8908,25 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLFunctions.initializeGLFunctions"></a>
 
 ### `initializeGLFunctions`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.initializeGLFunctions</span> = &lt;unbound qt slot initializeGLFunctions of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.initializeGLFunctions</span> = \<unbound qt slot initializeGLFunctions of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLFunctions.openGLFeatures"></a>
 
 ### `openGLFeatures`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.openGLFeatures</span> = &lt;unbound qt slot openGLFeatures of QGLFunctions type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLFunctions.openGLFeatures</span> = \<unbound qt slot openGLFeatures of QGLFunctions type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer"></a>
 
 ## `QGLPixelBuffer`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtOpenGL.QGLPixelBuffer</span> = <a name="PythonQt.QtOpenGL.QGLPixelBuffer" href="#PythonQt.QtOpenGL.QGLPixelBuffer">class QGLPixelBuffer</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLPixelBuffer">QGLPixelBuffer</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLPixelBuffer-__init__" href="#QGLPixelBuffer-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -9587,7 +8934,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -9602,7 +8949,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">PaintDeviceMetric</span> = &lt;class 'PythonQt.QtGui.PaintDeviceMetric'&gt;</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">PaintDeviceMetric</span> = &lt;class 'PythonQt.QtGui.PaintDeviceMetric'&gt;</dt></dl>
 <dl><dt><span class="other-name">PdmDepth</span> = 6</dt></dl>
 <dl><dt><span class="other-name">PdmDevicePixelRatio</span> = 11</dt></dl>
 <dl><dt><span class="other-name">PdmDevicePixelRatioScaled</span> = 12</dt></dl>
@@ -9816,7 +9163,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLPixelBuffer-__delattr__" href="#QGLPixelBuffer-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLPixelBuffer-__delattr__" href="#QGLPixelBuffer-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtOpenGL.QGLPixelBuffer-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -9882,34 +9229,28 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtOpenGL.QGLPixelBuffer-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.bindTexture"></a>
 
 ### `bindTexture`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.bindTexture</span> = &lt;unbound qt slot bindTexture of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.bindTexture</span> = \<unbound qt slot bindTexture of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.bindToDynamicTexture"></a>
 
 ### `bindToDynamicTexture`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.bindToDynamicTexture</span> = &lt;unbound qt slot bindToDynamicTexture of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.bindToDynamicTexture</span> = \<unbound qt slot bindToDynamicTexture of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLPixelBuffer.className" href="#-PythonQt.QtOpenGL.QGLPixelBuffer.className"><span class="function-name">PythonQt.QtOpenGL.QGLPixelBuffer.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -9917,28 +9258,21 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.colorCount"></a>
 
 ### `colorCount`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.colorCount</span> = &lt;unbound qt slot colorCount of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.colorCount</span> = \<unbound qt slot colorCount of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.context"></a>
 
 ### `context`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.context</span> = &lt;unbound qt slot context of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.context</span> = \<unbound qt slot context of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLPixelBuffer.delete" href="#-PythonQt.QtOpenGL.QGLPixelBuffer.delete"><span class="function-name">PythonQt.QtOpenGL.QGLPixelBuffer.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -9946,124 +9280,93 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.deleteTexture"></a>
 
 ### `deleteTexture`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.deleteTexture</span> = &lt;unbound qt slot deleteTexture of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.deleteTexture</span> = \<unbound qt slot deleteTexture of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.depth"></a>
 
 ### `depth`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.depth</span> = &lt;unbound qt slot depth of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.depth</span> = \<unbound qt slot depth of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.devicePixelRatio"></a>
 
 ### `devicePixelRatio`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.devicePixelRatio</span> = &lt;unbound qt slot devicePixelRatio of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.devicePixelRatio</span> = \<unbound qt slot devicePixelRatio of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.devicePixelRatioF"></a>
 
 ### `devicePixelRatioF`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.devicePixelRatioF</span> = &lt;unbound qt slot devicePixelRatioF of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.devicePixelRatioF</span> = \<unbound qt slot devicePixelRatioF of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.devicePixelRatioFScale"></a>
 
 ### `devicePixelRatioFScale`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.devicePixelRatioFScale</span> = &lt;unbound qt slot static_QPaintDevice_devicePixelRatioFScale of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.devicePixelRatioFScale</span> = \<unbound qt slot static_QPaintDevice_devicePixelRatioFScale of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.devType"></a>
 
 ### `devType`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.devType</span> = &lt;unbound qt slot py_q_devType of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.devType</span> = \<unbound qt slot py_q_devType of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.doneCurrent"></a>
 
 ### `doneCurrent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.doneCurrent</span> = &lt;unbound qt slot doneCurrent of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.doneCurrent</span> = \<unbound qt slot doneCurrent of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.drawTexture"></a>
 
 ### `drawTexture`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.drawTexture</span> = &lt;unbound qt slot drawTexture of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.drawTexture</span> = \<unbound qt slot drawTexture of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.format"></a>
 
 ### `format`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.format</span> = &lt;unbound qt slot format of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.format</span> = \<unbound qt slot format of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.generateDynamicTexture"></a>
 
 ### `generateDynamicTexture`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.generateDynamicTexture</span> = &lt;unbound qt slot generateDynamicTexture of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.generateDynamicTexture</span> = \<unbound qt slot generateDynamicTexture of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.handle"></a>
 
 ### `handle`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.handle</span> = &lt;unbound qt slot handle of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.handle</span> = \<unbound qt slot handle of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.hasOpenGLPbuffers"></a>
 
 ### `hasOpenGLPbuffers`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.hasOpenGLPbuffers</span> = &lt;unbound qt slot static_QGLPixelBuffer_hasOpenGLPbuffers of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.hasOpenGLPbuffers</span> = \<unbound qt slot static_QGLPixelBuffer_hasOpenGLPbuffers of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.height"></a>
 
 ### `height`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.height</span> = &lt;unbound qt slot height of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.height</span> = \<unbound qt slot height of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.heightMM"></a>
 
 ### `heightMM`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.heightMM</span> = &lt;unbound qt slot heightMM of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.heightMM</span> = \<unbound qt slot heightMM of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLPixelBuffer.help" href="#-PythonQt.QtOpenGL.QGLPixelBuffer.help"><span class="function-name">PythonQt.QtOpenGL.QGLPixelBuffer.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -10071,12 +9374,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLPixelBuffer.inherits" href="#-PythonQt.QtOpenGL.QGLPixelBuffer.inherits"><span class="function-name">PythonQt.QtOpenGL.QGLPixelBuffer.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -10084,162 +9384,121 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.initPainter"></a>
 
 ### `initPainter`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.initPainter</span> = &lt;unbound qt slot py_q_initPainter of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.initPainter</span> = \<unbound qt slot py_q_initPainter of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.isValid"></a>
 
 ### `isValid`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.isValid</span> = &lt;unbound qt slot isValid of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.isValid</span> = \<unbound qt slot isValid of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.logicalDpiX"></a>
 
 ### `logicalDpiX`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.logicalDpiX</span> = &lt;unbound qt slot logicalDpiX of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.logicalDpiX</span> = \<unbound qt slot logicalDpiX of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.logicalDpiY"></a>
 
 ### `logicalDpiY`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.logicalDpiY</span> = &lt;unbound qt slot logicalDpiY of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.logicalDpiY</span> = \<unbound qt slot logicalDpiY of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.makeCurrent"></a>
 
 ### `makeCurrent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.makeCurrent</span> = &lt;unbound qt slot makeCurrent of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.makeCurrent</span> = \<unbound qt slot makeCurrent of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.metric"></a>
 
 ### `metric`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.metric</span> = &lt;unbound qt slot py_q_metric of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.metric</span> = \<unbound qt slot py_q_metric of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.paintEngine"></a>
 
 ### `paintEngine`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.paintEngine</span> = &lt;unbound qt slot py_q_paintEngine of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.paintEngine</span> = \<unbound qt slot py_q_paintEngine of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.paintingActive"></a>
 
 ### `paintingActive`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.paintingActive</span> = &lt;unbound qt slot paintingActive of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.paintingActive</span> = \<unbound qt slot paintingActive of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.physicalDpiX"></a>
 
 ### `physicalDpiX`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.physicalDpiX</span> = &lt;unbound qt slot physicalDpiX of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.physicalDpiX</span> = \<unbound qt slot physicalDpiX of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.physicalDpiY"></a>
 
 ### `physicalDpiY`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.physicalDpiY</span> = &lt;unbound qt slot physicalDpiY of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.physicalDpiY</span> = \<unbound qt slot physicalDpiY of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.redirected"></a>
 
 ### `redirected`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.redirected</span> = &lt;unbound qt slot py_q_redirected of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.redirected</span> = \<unbound qt slot py_q_redirected of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.releaseFromDynamicTexture"></a>
 
 ### `releaseFromDynamicTexture`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.releaseFromDynamicTexture</span> = &lt;unbound qt slot releaseFromDynamicTexture of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.releaseFromDynamicTexture</span> = \<unbound qt slot releaseFromDynamicTexture of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.sharedPainter"></a>
 
 ### `sharedPainter`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.sharedPainter</span> = &lt;unbound qt slot py_q_sharedPainter of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.sharedPainter</span> = \<unbound qt slot py_q_sharedPainter of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.size"></a>
 
 ### `size`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.size</span> = &lt;unbound qt slot size of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.size</span> = \<unbound qt slot size of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.toImage"></a>
 
 ### `toImage`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.toImage</span> = &lt;unbound qt slot toImage of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.toImage</span> = \<unbound qt slot toImage of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.updateDynamicTexture"></a>
 
 ### `updateDynamicTexture`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.updateDynamicTexture</span> = &lt;unbound qt slot updateDynamicTexture of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.updateDynamicTexture</span> = \<unbound qt slot updateDynamicTexture of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.width"></a>
 
 ### `width`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.width</span> = &lt;unbound qt slot width of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.width</span> = \<unbound qt slot width of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLPixelBuffer.widthMM"></a>
 
 ### `widthMM`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.widthMM</span> = &lt;unbound qt slot widthMM of QGLPixelBuffer type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLPixelBuffer.widthMM</span> = \<unbound qt slot widthMM of QGLPixelBuffer type>
 
 <a name="PythonQt.QtOpenGL.QGLShader"></a>
 
 ## `QGLShader`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtOpenGL.QGLShader</span> = <a name="PythonQt.QtOpenGL.QGLShader" href="#PythonQt.QtOpenGL.QGLShader">class QGLShader</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLShader">QGLShader</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLShader-__init__" href="#QGLShader-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -10247,7 +9506,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -10262,7 +9521,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Fragment</span> = 2</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Fragment</span> = 2</dt></dl>
 <dl><dt><span class="other-name">Geometry</span> = 4</dt></dl>
 <dl><dt><span class="other-name">ShaderType</span> = &lt;class 'PythonQt.QtOpenGL.ShaderType'&gt;</dt></dl>
 <dl><dt><span class="other-name">ShaderTypeBit</span> = &lt;class 'PythonQt.QtOpenGL.ShaderTypeBit'&gt;</dt></dl>
@@ -10501,7 +9760,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLShader-__delattr__" href="#QGLShader-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLShader-__delattr__" href="#QGLShader-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtOpenGL.QGLShader-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -10567,42 +9826,34 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtOpenGL.QGLShader-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtOpenGL.QGLShader.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.blockSignals</span> = &lt;unbound qt slot blockSignals of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.blockSignals</span> = \<unbound qt slot blockSignals of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.childEvent</span> = &lt;unbound qt slot py_q_childEvent of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.childEvent</span> = \<unbound qt slot py_q_childEvent of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.children"></a>
 
 ### `children`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.children</span> = &lt;unbound qt slot children of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.children</span> = \<unbound qt slot children of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLShader.className" href="#-PythonQt.QtOpenGL.QGLShader.className"><span class="function-name">PythonQt.QtOpenGL.QGLShader.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -10610,44 +9861,33 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLShader.compileSourceCode"></a>
 
 ### `compileSourceCode`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.compileSourceCode</span> = &lt;unbound qt slot compileSourceCode of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.compileSourceCode</span> = \<unbound qt slot compileSourceCode of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.compileSourceFile"></a>
 
 ### `compileSourceFile`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.compileSourceFile</span> = &lt;unbound qt slot compileSourceFile of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.compileSourceFile</span> = \<unbound qt slot compileSourceFile of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.connect</span> = &lt;unbound qt slot connect of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.connect</span> = \<unbound qt slot connect of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.customEvent</span> = &lt;unbound qt slot py_q_customEvent of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.customEvent</span> = \<unbound qt slot py_q_customEvent of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLShader.delete" href="#-PythonQt.QtOpenGL.QGLShader.delete"><span class="function-name">PythonQt.QtOpenGL.QGLShader.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -10655,92 +9895,69 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLShader.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.deleteLater</span> = &lt;unbound qt slot deleteLater of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.deleteLater</span> = \<unbound qt slot deleteLater of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.disconnect</span> = &lt;unbound qt slot disconnect of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.disconnect</span> = \<unbound qt slot disconnect of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.event"></a>
 
 ### `event`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.event</span> = &lt;unbound qt slot py_q_event of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.event</span> = \<unbound qt slot py_q_event of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.eventFilter</span> = \<unbound qt slot py_q_eventFilter of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.findChild</span> = &lt;unbound qt slot findChild of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.findChild</span> = \<unbound qt slot findChild of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.findChildren</span> = &lt;unbound qt slot findChildren of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.findChildren</span> = \<unbound qt slot findChildren of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.hasOpenGLShaders"></a>
 
 ### `hasOpenGLShaders`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.hasOpenGLShaders</span> = &lt;unbound qt slot static_QGLShader_hasOpenGLShaders of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.hasOpenGLShaders</span> = \<unbound qt slot static_QGLShader_hasOpenGLShaders of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLShader.help" href="#-PythonQt.QtOpenGL.QGLShader.help"><span class="function-name">PythonQt.QtOpenGL.QGLShader.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -10748,12 +9965,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLShader.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLShader.inherits" href="#-PythonQt.QtOpenGL.QGLShader.inherits"><span class="function-name">PythonQt.QtOpenGL.QGLShader.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -10761,218 +9975,163 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLShader.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.installEventFilter</span> = &lt;unbound qt slot installEventFilter of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.installEventFilter</span> = \<unbound qt slot installEventFilter of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.isCompiled"></a>
 
 ### `isCompiled`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.isCompiled</span> = &lt;unbound qt slot isCompiled of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.isCompiled</span> = \<unbound qt slot isCompiled of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.isSignalConnected</span> = \<unbound qt slot isSignalConnected of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.isWidgetType</span> = &lt;unbound qt slot isWidgetType of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.isWidgetType</span> = \<unbound qt slot isWidgetType of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.isWindowType</span> = &lt;unbound qt slot isWindowType of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.isWindowType</span> = \<unbound qt slot isWindowType of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.killTimer</span> = &lt;unbound qt slot killTimer of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.killTimer</span> = \<unbound qt slot killTimer of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.log"></a>
 
 ### `log`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.log</span> = &lt;unbound qt slot log of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.log</span> = \<unbound qt slot log of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.metaObject</span> = &lt;unbound qt slot metaObject of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.metaObject</span> = \<unbound qt slot metaObject of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.moveToThread</span> = &lt;unbound qt slot moveToThread of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.moveToThread</span> = \<unbound qt slot moveToThread of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.parent"></a>
 
 ### `parent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.parent</span> = &lt;unbound qt slot parent of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.parent</span> = \<unbound qt slot parent of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.property"></a>
 
 ### `property`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.property</span> = &lt;unbound qt slot property of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.property</span> = \<unbound qt slot property of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.removeEventFilter</span> = \<unbound qt slot removeEventFilter of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.sender</span> = &lt;unbound qt slot sender of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.sender</span> = \<unbound qt slot sender of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.setObjectName</span> = &lt;unbound qt slot setObjectName of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.setObjectName</span> = \<unbound qt slot setObjectName of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.setParent</span> = &lt;unbound qt slot setParent of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.setParent</span> = \<unbound qt slot setParent of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.setProperty</span> = &lt;unbound qt slot setProperty of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.setProperty</span> = \<unbound qt slot setProperty of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.shaderId"></a>
 
 ### `shaderId`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.shaderId</span> = &lt;unbound qt slot shaderId of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.shaderId</span> = \<unbound qt slot shaderId of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.shaderType"></a>
 
 ### `shaderType`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.shaderType</span> = &lt;unbound qt slot shaderType of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.shaderType</span> = \<unbound qt slot shaderType of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.signalsBlocked</span> = \<unbound qt slot signalsBlocked of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.sourceCode"></a>
 
 ### `sourceCode`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.sourceCode</span> = &lt;unbound qt slot sourceCode of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.sourceCode</span> = \<unbound qt slot sourceCode of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.startTimer</span> = &lt;unbound qt slot startTimer of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.startTimer</span> = \<unbound qt slot startTimer of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.thread</span> = &lt;unbound qt slot thread of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.thread</span> = \<unbound qt slot thread of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.timerEvent</span> = \<unbound qt slot py_q_timerEvent of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShader.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShader.tr</span> = &lt;unbound qt slot tr of QGLShader type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShader.tr</span> = \<unbound qt slot tr of QGLShader type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram"></a>
 
 ## `QGLShaderProgram`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtOpenGL.QGLShaderProgram</span> = <a name="PythonQt.QtOpenGL.QGLShaderProgram" href="#PythonQt.QtOpenGL.QGLShaderProgram">class QGLShaderProgram</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLShaderProgram">QGLShaderProgram</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLShaderProgram-__init__" href="#QGLShaderProgram-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -10980,7 +10139,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -10995,7 +10154,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">addShader</span> = &lt;unbound qt slot addShader of QGLShaderProgram type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">addShader</span> = &lt;unbound qt slot addShader of QGLShaderProgram type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#PythonQt.QtOpenGL.QGLShaderProgram-addShader">addShader</a>(a, b) -> bool</pre>
 
@@ -11339,7 +10498,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLShaderProgram-__delattr__" href="#QGLShaderProgram-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLShaderProgram-__delattr__" href="#QGLShaderProgram-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtOpenGL.QGLShaderProgram-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -11405,90 +10564,70 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtOpenGL.QGLShaderProgram-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.addShader"></a>
 
 ### `addShader`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.addShader</span> = &lt;unbound qt slot addShader of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.addShader</span> = \<unbound qt slot addShader of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.addShaderFromSourceCode"></a>
 
 ### `addShaderFromSourceCode`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.addShaderFromSourceCode</span> = &lt;unbound qt slot addShaderFromSourceCode of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.addShaderFromSourceCode</span> = \<unbound qt slot addShaderFromSourceCode of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.addShaderFromSourceFile"></a>
 
 ### `addShaderFromSourceFile`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.addShaderFromSourceFile</span> = &lt;unbound qt slot addShaderFromSourceFile of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.addShaderFromSourceFile</span> = \<unbound qt slot addShaderFromSourceFile of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.attributeLocation"></a>
 
 ### `attributeLocation`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.attributeLocation</span> = &lt;unbound qt slot attributeLocation of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.attributeLocation</span> = \<unbound qt slot attributeLocation of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.bind"></a>
 
 ### `bind`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.bind</span> = &lt;unbound qt slot bind of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.bind</span> = \<unbound qt slot bind of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.bindAttributeLocation"></a>
 
 ### `bindAttributeLocation`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.bindAttributeLocation</span> = &lt;unbound qt slot bindAttributeLocation of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.bindAttributeLocation</span> = \<unbound qt slot bindAttributeLocation of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.blockSignals</span> = &lt;unbound qt slot blockSignals of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.blockSignals</span> = \<unbound qt slot blockSignals of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.childEvent</span> = &lt;unbound qt slot py_q_childEvent of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.childEvent</span> = \<unbound qt slot py_q_childEvent of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.children"></a>
 
 ### `children`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.children</span> = &lt;unbound qt slot children of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.children</span> = \<unbound qt slot children of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLShaderProgram.className" href="#-PythonQt.QtOpenGL.QGLShaderProgram.className"><span class="function-name">PythonQt.QtOpenGL.QGLShaderProgram.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -11496,28 +10635,21 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.connect</span> = &lt;unbound qt slot connect of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.connect</span> = \<unbound qt slot connect of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.customEvent</span> = &lt;unbound qt slot py_q_customEvent of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.customEvent</span> = \<unbound qt slot py_q_customEvent of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLShaderProgram.delete" href="#-PythonQt.QtOpenGL.QGLShaderProgram.delete"><span class="function-name">PythonQt.QtOpenGL.QGLShaderProgram.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -11525,132 +10657,99 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.deleteLater</span> = &lt;unbound qt slot deleteLater of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.deleteLater</span> = \<unbound qt slot deleteLater of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.disableAttributeArray"></a>
 
 ### `disableAttributeArray`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.disableAttributeArray</span> = &lt;unbound qt slot disableAttributeArray of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.disableAttributeArray</span> = \<unbound qt slot disableAttributeArray of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.disconnect</span> = &lt;unbound qt slot disconnect of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.disconnect</span> = \<unbound qt slot disconnect of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.enableAttributeArray"></a>
 
 ### `enableAttributeArray`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.enableAttributeArray</span> = &lt;unbound qt slot enableAttributeArray of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.enableAttributeArray</span> = \<unbound qt slot enableAttributeArray of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.event"></a>
 
 ### `event`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.event</span> = &lt;unbound qt slot py_q_event of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.event</span> = \<unbound qt slot py_q_event of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.eventFilter</span> = \<unbound qt slot py_q_eventFilter of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.findChild</span> = &lt;unbound qt slot findChild of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.findChild</span> = \<unbound qt slot findChild of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.findChildren</span> = &lt;unbound qt slot findChildren of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.findChildren</span> = \<unbound qt slot findChildren of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.geometryInputType"></a>
 
 ### `geometryInputType`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.geometryInputType</span> = &lt;unbound qt slot geometryInputType of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.geometryInputType</span> = \<unbound qt slot geometryInputType of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.geometryOutputType"></a>
 
 ### `geometryOutputType`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.geometryOutputType</span> = &lt;unbound qt slot geometryOutputType of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.geometryOutputType</span> = \<unbound qt slot geometryOutputType of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.geometryOutputVertexCount"></a>
 
 ### `geometryOutputVertexCount`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.geometryOutputVertexCount</span> = &lt;unbound qt slot geometryOutputVertexCount of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.geometryOutputVertexCount</span> = \<unbound qt slot geometryOutputVertexCount of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.hasOpenGLShaderPrograms"></a>
 
 ### `hasOpenGLShaderPrograms`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.hasOpenGLShaderPrograms</span> = &lt;unbound qt slot static_QGLShaderProgram_hasOpenGLShaderPrograms of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.hasOpenGLShaderPrograms</span> = \<unbound qt slot static_QGLShaderProgram_hasOpenGLShaderPrograms of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLShaderProgram.help" href="#-PythonQt.QtOpenGL.QGLShaderProgram.help"><span class="function-name">PythonQt.QtOpenGL.QGLShaderProgram.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -11658,12 +10757,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLShaderProgram.inherits" href="#-PythonQt.QtOpenGL.QGLShaderProgram.inherits"><span class="function-name">PythonQt.QtOpenGL.QGLShaderProgram.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -11671,322 +10767,241 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.installEventFilter</span> = &lt;unbound qt slot installEventFilter of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.installEventFilter</span> = \<unbound qt slot installEventFilter of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.isLinked"></a>
 
 ### `isLinked`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.isLinked</span> = &lt;unbound qt slot isLinked of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.isLinked</span> = \<unbound qt slot isLinked of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.isSignalConnected</span> = \<unbound qt slot isSignalConnected of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.isWidgetType</span> = &lt;unbound qt slot isWidgetType of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.isWidgetType</span> = \<unbound qt slot isWidgetType of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.isWindowType</span> = &lt;unbound qt slot isWindowType of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.isWindowType</span> = \<unbound qt slot isWindowType of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.killTimer</span> = &lt;unbound qt slot killTimer of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.killTimer</span> = \<unbound qt slot killTimer of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.link"></a>
 
 ### `link`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.link</span> = &lt;unbound qt slot py_q_link of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.link</span> = \<unbound qt slot py_q_link of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.log"></a>
 
 ### `log`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.log</span> = &lt;unbound qt slot log of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.log</span> = \<unbound qt slot log of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.maxGeometryOutputVertices"></a>
 
 ### `maxGeometryOutputVertices`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.maxGeometryOutputVertices</span> = &lt;unbound qt slot maxGeometryOutputVertices of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.maxGeometryOutputVertices</span> = \<unbound qt slot maxGeometryOutputVertices of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.metaObject</span> = &lt;unbound qt slot metaObject of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.metaObject</span> = \<unbound qt slot metaObject of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.moveToThread</span> = &lt;unbound qt slot moveToThread of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.moveToThread</span> = \<unbound qt slot moveToThread of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.parent"></a>
 
 ### `parent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.parent</span> = &lt;unbound qt slot parent of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.parent</span> = \<unbound qt slot parent of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.programId"></a>
 
 ### `programId`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.programId</span> = &lt;unbound qt slot programId of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.programId</span> = \<unbound qt slot programId of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.property"></a>
 
 ### `property`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.property</span> = &lt;unbound qt slot property of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.property</span> = \<unbound qt slot property of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.release"></a>
 
 ### `release`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.release</span> = &lt;unbound qt slot release of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.release</span> = \<unbound qt slot release of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.removeAllShaders"></a>
 
 ### `removeAllShaders`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.removeAllShaders</span> = &lt;unbound qt slot removeAllShaders of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.removeAllShaders</span> = \<unbound qt slot removeAllShaders of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.removeEventFilter</span> = \<unbound qt slot removeEventFilter of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.removeShader"></a>
 
 ### `removeShader`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.removeShader</span> = &lt;unbound qt slot removeShader of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.removeShader</span> = \<unbound qt slot removeShader of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.sender</span> = &lt;unbound qt slot sender of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.sender</span> = \<unbound qt slot sender of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.setAttributeArray"></a>
 
 ### `setAttributeArray`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setAttributeArray</span> = &lt;unbound qt slot setAttributeArray of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setAttributeArray</span> = \<unbound qt slot setAttributeArray of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.setAttributeBuffer"></a>
 
 ### `setAttributeBuffer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setAttributeBuffer</span> = &lt;unbound qt slot setAttributeBuffer of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setAttributeBuffer</span> = \<unbound qt slot setAttributeBuffer of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.setAttributeValue"></a>
 
 ### `setAttributeValue`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setAttributeValue</span> = &lt;unbound qt slot setAttributeValue of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setAttributeValue</span> = \<unbound qt slot setAttributeValue of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.setGeometryInputType"></a>
 
 ### `setGeometryInputType`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setGeometryInputType</span> = &lt;unbound qt slot setGeometryInputType of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setGeometryInputType</span> = \<unbound qt slot setGeometryInputType of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.setGeometryOutputType"></a>
 
 ### `setGeometryOutputType`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setGeometryOutputType</span> = &lt;unbound qt slot setGeometryOutputType of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setGeometryOutputType</span> = \<unbound qt slot setGeometryOutputType of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.setGeometryOutputVertexCount"></a>
 
 ### `setGeometryOutputVertexCount`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setGeometryOutputVertexCount</span> = &lt;unbound qt slot setGeometryOutputVertexCount of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setGeometryOutputVertexCount</span> = \<unbound qt slot setGeometryOutputVertexCount of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setObjectName</span> = &lt;unbound qt slot setObjectName of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setObjectName</span> = \<unbound qt slot setObjectName of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setParent</span> = &lt;unbound qt slot setParent of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setParent</span> = \<unbound qt slot setParent of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setProperty</span> = &lt;unbound qt slot setProperty of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setProperty</span> = \<unbound qt slot setProperty of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.setUniformValue"></a>
 
 ### `setUniformValue`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setUniformValue</span> = &lt;unbound qt slot setUniformValue of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setUniformValue</span> = \<unbound qt slot setUniformValue of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.setUniformValueArray"></a>
 
 ### `setUniformValueArray`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setUniformValueArray</span> = &lt;unbound qt slot setUniformValueArray of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.setUniformValueArray</span> = \<unbound qt slot setUniformValueArray of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.shaders"></a>
 
 ### `shaders`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.shaders</span> = &lt;unbound qt slot shaders of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.shaders</span> = \<unbound qt slot shaders of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.signalsBlocked</span> = \<unbound qt slot signalsBlocked of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.startTimer</span> = &lt;unbound qt slot startTimer of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.startTimer</span> = \<unbound qt slot startTimer of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.thread</span> = &lt;unbound qt slot thread of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.thread</span> = \<unbound qt slot thread of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.timerEvent</span> = \<unbound qt slot py_q_timerEvent of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.tr</span> = &lt;unbound qt slot tr of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.tr</span> = \<unbound qt slot tr of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLShaderProgram.uniformLocation"></a>
 
 ### `uniformLocation`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.uniformLocation</span> = &lt;unbound qt slot uniformLocation of QGLShaderProgram type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLShaderProgram.uniformLocation</span> = \<unbound qt slot uniformLocation of QGLShaderProgram type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget"></a>
 
 ## `QGLWidget`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtOpenGL.QGLWidget</span> = <a name="PythonQt.QtOpenGL.QGLWidget" href="#PythonQt.QtOpenGL.QGLWidget">class QGLWidget</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtOpenGL.html#QGLWidget">QGLWidget</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGLWidget-__init__" href="#QGLWidget-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -11994,7 +11009,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -12009,7 +11024,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
 <dl><dt><span class="other-name">DrawWindowBackground</span> = 1</dt></dl>
 <dl><dt><span class="other-name">IgnoreMask</span> = 4</dt></dl>
 <dl><dt><span class="other-name">PaintDeviceMetric</span> = &lt;class 'PythonQt.QtGui.PaintDeviceMetric'&gt;</dt></dl>
@@ -13494,7 +12509,7 @@
 <dl><dt><span class="other-name">x</span> = None</dt></dl>
 <dl><dt><span class="other-name">y</span> = None</dt></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLWidget-__delattr__" href="#QGLWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGLWidget-__delattr__" href="#QGLWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtOpenGL.QGLWidget-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -13560,138 +12575,106 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtOpenGL.QGLWidget-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtOpenGL.QGLWidget.actionEvent"></a>
 
 ### `actionEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.actionEvent</span> = &lt;unbound qt slot py_q_actionEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.actionEvent</span> = \<unbound qt slot py_q_actionEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.actions"></a>
 
 ### `actions`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.actions</span> = &lt;unbound qt slot actions of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.actions</span> = \<unbound qt slot actions of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.activateWindow"></a>
 
 ### `activateWindow`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.activateWindow</span> = &lt;unbound qt slot activateWindow of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.activateWindow</span> = \<unbound qt slot activateWindow of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.addAction"></a>
 
 ### `addAction`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.addAction</span> = &lt;unbound qt slot addAction of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.addAction</span> = \<unbound qt slot addAction of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.addActions"></a>
 
 ### `addActions`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.addActions</span> = &lt;unbound qt slot addActions of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.addActions</span> = \<unbound qt slot addActions of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.adjustSize"></a>
 
 ### `adjustSize`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.adjustSize</span> = &lt;unbound qt slot adjustSize of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.adjustSize</span> = \<unbound qt slot adjustSize of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.autoBufferSwap"></a>
 
 ### `autoBufferSwap`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.autoBufferSwap</span> = &lt;unbound qt slot autoBufferSwap of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.autoBufferSwap</span> = \<unbound qt slot autoBufferSwap of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.backgroundRole"></a>
 
 ### `backgroundRole`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.backgroundRole</span> = &lt;unbound qt slot backgroundRole of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.backgroundRole</span> = \<unbound qt slot backgroundRole of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.backingStore"></a>
 
 ### `backingStore`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.backingStore</span> = &lt;unbound qt slot backingStore of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.backingStore</span> = \<unbound qt slot backingStore of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.bindTexture"></a>
 
 ### `bindTexture`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.bindTexture</span> = &lt;unbound qt slot bindTexture of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.bindTexture</span> = \<unbound qt slot bindTexture of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.blockSignals</span> = &lt;unbound qt slot blockSignals of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.blockSignals</span> = \<unbound qt slot blockSignals of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.changeEvent"></a>
 
 ### `changeEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.changeEvent</span> = &lt;unbound qt slot py_q_changeEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.changeEvent</span> = \<unbound qt slot py_q_changeEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.childAt"></a>
 
 ### `childAt`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.childAt</span> = &lt;unbound qt slot childAt of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.childAt</span> = \<unbound qt slot childAt of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.childEvent</span> = &lt;unbound qt slot py_q_childEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.childEvent</span> = \<unbound qt slot py_q_childEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.children"></a>
 
 ### `children`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.children</span> = &lt;unbound qt slot children of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.children</span> = \<unbound qt slot children of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLWidget.className" href="#-PythonQt.QtOpenGL.QGLWidget.className"><span class="function-name">PythonQt.QtOpenGL.QGLWidget.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -13699,132 +12682,99 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLWidget.clearFocus"></a>
 
 ### `clearFocus`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.clearFocus</span> = &lt;unbound qt slot clearFocus of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.clearFocus</span> = \<unbound qt slot clearFocus of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.clearMask"></a>
 
 ### `clearMask`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.clearMask</span> = &lt;unbound qt slot clearMask of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.clearMask</span> = \<unbound qt slot clearMask of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.close"></a>
 
 ### `close`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.close</span> = &lt;unbound qt slot close of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.close</span> = \<unbound qt slot close of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.closeEvent"></a>
 
 ### `closeEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.closeEvent</span> = &lt;unbound qt slot py_q_closeEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.closeEvent</span> = \<unbound qt slot py_q_closeEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.colorCount"></a>
 
 ### `colorCount`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.colorCount</span> = &lt;unbound qt slot colorCount of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.colorCount</span> = \<unbound qt slot colorCount of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.colormap"></a>
 
 ### `colormap`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.colormap</span> = &lt;unbound qt slot colormap of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.colormap</span> = \<unbound qt slot colormap of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.connect</span> = &lt;unbound qt slot connect of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.connect</span> = \<unbound qt slot connect of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.contentsMargins"></a>
 
 ### `contentsMargins`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.contentsMargins</span> = &lt;unbound qt slot contentsMargins of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.contentsMargins</span> = \<unbound qt slot contentsMargins of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.contentsRect"></a>
 
 ### `contentsRect`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.contentsRect</span> = &lt;unbound qt slot contentsRect of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.contentsRect</span> = \<unbound qt slot contentsRect of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.context"></a>
 
 ### `context`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.context</span> = &lt;unbound qt slot context of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.context</span> = \<unbound qt slot context of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.contextMenuEvent"></a>
 
 ### `contextMenuEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.contextMenuEvent</span> = &lt;unbound qt slot py_q_contextMenuEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.contextMenuEvent</span> = \<unbound qt slot py_q_contextMenuEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.convertToGLFormat"></a>
 
 ### `convertToGLFormat`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.convertToGLFormat</span> = &lt;unbound qt slot static_QGLWidget_convertToGLFormat of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.convertToGLFormat</span> = \<unbound qt slot static_QGLWidget_convertToGLFormat of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.createWindowContainer"></a>
 
 ### `createWindowContainer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.createWindowContainer</span> = &lt;unbound qt slot static_QWidget_createWindowContainer of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.createWindowContainer</span> = \<unbound qt slot static_QWidget_createWindowContainer of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.createWinId"></a>
 
 ### `createWinId`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.createWinId</span> = &lt;unbound qt slot createWinId of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.createWinId</span> = \<unbound qt slot createWinId of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.customEvent</span> = &lt;unbound qt slot py_q_customEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.customEvent</span> = \<unbound qt slot py_q_customEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLWidget.delete" href="#-PythonQt.QtOpenGL.QGLWidget.delete"><span class="function-name">PythonQt.QtOpenGL.QGLWidget.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -13832,412 +12782,309 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLWidget.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.deleteLater</span> = &lt;unbound qt slot deleteLater of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.deleteLater</span> = \<unbound qt slot deleteLater of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.deleteTexture"></a>
 
 ### `deleteTexture`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.deleteTexture</span> = &lt;unbound qt slot deleteTexture of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.deleteTexture</span> = \<unbound qt slot deleteTexture of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.depth"></a>
 
 ### `depth`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.depth</span> = &lt;unbound qt slot depth of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.depth</span> = \<unbound qt slot depth of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.destroy"></a>
 
 ### `destroy`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.destroy</span> = &lt;unbound qt slot destroy of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.destroy</span> = \<unbound qt slot destroy of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.devicePixelRatio"></a>
 
 ### `devicePixelRatio`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.devicePixelRatio</span> = &lt;unbound qt slot devicePixelRatio of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.devicePixelRatio</span> = \<unbound qt slot devicePixelRatio of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.devicePixelRatioF"></a>
 
 ### `devicePixelRatioF`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.devicePixelRatioF</span> = &lt;unbound qt slot devicePixelRatioF of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.devicePixelRatioF</span> = \<unbound qt slot devicePixelRatioF of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.devicePixelRatioFScale"></a>
 
 ### `devicePixelRatioFScale`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.devicePixelRatioFScale</span> = &lt;unbound qt slot static_QPaintDevice_devicePixelRatioFScale of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.devicePixelRatioFScale</span> = \<unbound qt slot static_QPaintDevice_devicePixelRatioFScale of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.devType"></a>
 
 ### `devType`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.devType</span> = &lt;unbound qt slot py_q_devType of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.devType</span> = \<unbound qt slot py_q_devType of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.disconnect</span> = &lt;unbound qt slot disconnect of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.disconnect</span> = \<unbound qt slot disconnect of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.doneCurrent"></a>
 
 ### `doneCurrent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.doneCurrent</span> = &lt;unbound qt slot doneCurrent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.doneCurrent</span> = \<unbound qt slot doneCurrent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.doubleBuffer"></a>
 
 ### `doubleBuffer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.doubleBuffer</span> = &lt;unbound qt slot doubleBuffer of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.doubleBuffer</span> = \<unbound qt slot doubleBuffer of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.dragEnterEvent"></a>
 
 ### `dragEnterEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.dragEnterEvent</span> = &lt;unbound qt slot py_q_dragEnterEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.dragEnterEvent</span> = \<unbound qt slot py_q_dragEnterEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.dragLeaveEvent"></a>
 
 ### `dragLeaveEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.dragLeaveEvent</span> = &lt;unbound qt slot py_q_dragLeaveEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.dragLeaveEvent</span> = \<unbound qt slot py_q_dragLeaveEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.dragMoveEvent"></a>
 
 ### `dragMoveEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.dragMoveEvent</span> = &lt;unbound qt slot py_q_dragMoveEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.dragMoveEvent</span> = \<unbound qt slot py_q_dragMoveEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.drawTexture"></a>
 
 ### `drawTexture`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.drawTexture</span> = &lt;unbound qt slot drawTexture of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.drawTexture</span> = \<unbound qt slot drawTexture of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.dropEvent"></a>
 
 ### `dropEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.dropEvent</span> = &lt;unbound qt slot py_q_dropEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.dropEvent</span> = \<unbound qt slot py_q_dropEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.effectiveWinId"></a>
 
 ### `effectiveWinId`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.effectiveWinId</span> = &lt;unbound qt slot effectiveWinId of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.effectiveWinId</span> = \<unbound qt slot effectiveWinId of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.ensurePolished"></a>
 
 ### `ensurePolished`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.ensurePolished</span> = &lt;unbound qt slot ensurePolished of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.ensurePolished</span> = \<unbound qt slot ensurePolished of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.enterEvent"></a>
 
 ### `enterEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.enterEvent</span> = &lt;unbound qt slot py_q_enterEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.enterEvent</span> = \<unbound qt slot py_q_enterEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.event"></a>
 
 ### `event`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.event</span> = &lt;unbound qt slot py_q_event of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.event</span> = \<unbound qt slot py_q_event of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.eventFilter</span> = \<unbound qt slot py_q_eventFilter of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.findChild</span> = &lt;unbound qt slot findChild of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.findChild</span> = \<unbound qt slot findChild of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.findChildren</span> = &lt;unbound qt slot findChildren of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.findChildren</span> = \<unbound qt slot findChildren of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.focusInEvent"></a>
 
 ### `focusInEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.focusInEvent</span> = &lt;unbound qt slot py_q_focusInEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.focusInEvent</span> = \<unbound qt slot py_q_focusInEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.focusNextChild"></a>
 
 ### `focusNextChild`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.focusNextChild</span> = &lt;unbound qt slot focusNextChild of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.focusNextChild</span> = \<unbound qt slot focusNextChild of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.focusNextPrevChild"></a>
 
 ### `focusNextPrevChild`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.focusNextPrevChild</span> = &lt;unbound qt slot py_q_focusNextPrevChild of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.focusNextPrevChild</span> = \<unbound qt slot py_q_focusNextPrevChild of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.focusOutEvent"></a>
 
 ### `focusOutEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.focusOutEvent</span> = &lt;unbound qt slot py_q_focusOutEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.focusOutEvent</span> = \<unbound qt slot py_q_focusOutEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.focusPreviousChild"></a>
 
 ### `focusPreviousChild`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.focusPreviousChild</span> = &lt;unbound qt slot focusPreviousChild of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.focusPreviousChild</span> = \<unbound qt slot focusPreviousChild of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.focusProxy"></a>
 
 ### `focusProxy`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.focusProxy</span> = &lt;unbound qt slot focusProxy of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.focusProxy</span> = \<unbound qt slot focusProxy of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.focusWidget"></a>
 
 ### `focusWidget`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.focusWidget</span> = &lt;unbound qt slot focusWidget of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.focusWidget</span> = \<unbound qt slot focusWidget of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.foregroundRole"></a>
 
 ### `foregroundRole`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.foregroundRole</span> = &lt;unbound qt slot foregroundRole of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.foregroundRole</span> = \<unbound qt slot foregroundRole of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.format"></a>
 
 ### `format`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.format</span> = &lt;unbound qt slot format of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.format</span> = \<unbound qt slot format of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.glDraw"></a>
 
 ### `glDraw`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.glDraw</span> = &lt;unbound qt slot py_q_glDraw of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.glDraw</span> = \<unbound qt slot py_q_glDraw of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.glInit"></a>
 
 ### `glInit`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.glInit</span> = &lt;unbound qt slot py_q_glInit of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.glInit</span> = \<unbound qt slot py_q_glInit of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.grab"></a>
 
 ### `grab`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.grab</span> = &lt;unbound qt slot grab of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.grab</span> = \<unbound qt slot grab of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.grabFrameBuffer"></a>
 
 ### `grabFrameBuffer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.grabFrameBuffer</span> = &lt;unbound qt slot grabFrameBuffer of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.grabFrameBuffer</span> = \<unbound qt slot grabFrameBuffer of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.grabGesture"></a>
 
 ### `grabGesture`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.grabGesture</span> = &lt;unbound qt slot grabGesture of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.grabGesture</span> = \<unbound qt slot grabGesture of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.grabKeyboard"></a>
 
 ### `grabKeyboard`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.grabKeyboard</span> = &lt;unbound qt slot grabKeyboard of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.grabKeyboard</span> = \<unbound qt slot grabKeyboard of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.grabMouse"></a>
 
 ### `grabMouse`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.grabMouse</span> = &lt;unbound qt slot grabMouse of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.grabMouse</span> = \<unbound qt slot grabMouse of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.grabShortcut"></a>
 
 ### `grabShortcut`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.grabShortcut</span> = &lt;unbound qt slot grabShortcut of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.grabShortcut</span> = \<unbound qt slot grabShortcut of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.graphicsEffect"></a>
 
 ### `graphicsEffect`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.graphicsEffect</span> = &lt;unbound qt slot graphicsEffect of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.graphicsEffect</span> = \<unbound qt slot graphicsEffect of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.graphicsProxyWidget"></a>
 
 ### `graphicsProxyWidget`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.graphicsProxyWidget</span> = &lt;unbound qt slot graphicsProxyWidget of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.graphicsProxyWidget</span> = \<unbound qt slot graphicsProxyWidget of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.hasFocus"></a>
 
 ### `hasFocus`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.hasFocus</span> = &lt;unbound qt slot hasFocus of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.hasFocus</span> = \<unbound qt slot hasFocus of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.hasHeightForWidth"></a>
 
 ### `hasHeightForWidth`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.hasHeightForWidth</span> = &lt;unbound qt slot py_q_hasHeightForWidth of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.hasHeightForWidth</span> = \<unbound qt slot py_q_hasHeightForWidth of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.hasMouseTracking"></a>
 
 ### `hasMouseTracking`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.hasMouseTracking</span> = &lt;unbound qt slot hasMouseTracking of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.hasMouseTracking</span> = \<unbound qt slot hasMouseTracking of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.heightForWidth"></a>
 
 ### `heightForWidth`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.heightForWidth</span> = &lt;unbound qt slot py_q_heightForWidth of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.heightForWidth</span> = \<unbound qt slot py_q_heightForWidth of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.heightMM"></a>
 
 ### `heightMM`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.heightMM</span> = &lt;unbound qt slot heightMM of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.heightMM</span> = \<unbound qt slot heightMM of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLWidget.help" href="#-PythonQt.QtOpenGL.QGLWidget.help"><span class="function-name">PythonQt.QtOpenGL.QGLWidget.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -14245,28 +13092,21 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLWidget.hide"></a>
 
 ### `hide`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.hide</span> = &lt;unbound qt slot hide of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.hide</span> = \<unbound qt slot hide of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.hideEvent"></a>
 
 ### `hideEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.hideEvent</span> = &lt;unbound qt slot py_q_hideEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.hideEvent</span> = \<unbound qt slot py_q_hideEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtOpenGL.QGLWidget.inherits" href="#-PythonQt.QtOpenGL.QGLWidget.inherits"><span class="function-name">PythonQt.QtOpenGL.QGLWidget.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -14274,1555 +13114,1166 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtOpenGL.QGLWidget.initializeGL"></a>
 
 ### `initializeGL`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.initializeGL</span> = &lt;unbound qt slot py_q_initializeGL of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.initializeGL</span> = \<unbound qt slot py_q_initializeGL of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.initializeOverlayGL"></a>
 
 ### `initializeOverlayGL`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.initializeOverlayGL</span> = &lt;unbound qt slot py_q_initializeOverlayGL of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.initializeOverlayGL</span> = \<unbound qt slot py_q_initializeOverlayGL of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.initPainter"></a>
 
 ### `initPainter`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.initPainter</span> = &lt;unbound qt slot py_q_initPainter of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.initPainter</span> = \<unbound qt slot py_q_initPainter of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.inputMethodEvent"></a>
 
 ### `inputMethodEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.inputMethodEvent</span> = &lt;unbound qt slot py_q_inputMethodEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.inputMethodEvent</span> = \<unbound qt slot py_q_inputMethodEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.inputMethodQuery"></a>
 
 ### `inputMethodQuery`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.inputMethodQuery</span> = &lt;unbound qt slot py_q_inputMethodQuery of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.inputMethodQuery</span> = \<unbound qt slot py_q_inputMethodQuery of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.insertAction"></a>
 
 ### `insertAction`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.insertAction</span> = &lt;unbound qt slot insertAction of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.insertAction</span> = \<unbound qt slot insertAction of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.insertActions"></a>
 
 ### `insertActions`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.insertActions</span> = &lt;unbound qt slot insertActions of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.insertActions</span> = \<unbound qt slot insertActions of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.installEventFilter</span> = &lt;unbound qt slot installEventFilter of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.installEventFilter</span> = \<unbound qt slot installEventFilter of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.isAncestorOf"></a>
 
 ### `isAncestorOf`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isAncestorOf</span> = &lt;unbound qt slot isAncestorOf of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isAncestorOf</span> = \<unbound qt slot isAncestorOf of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.isEnabled"></a>
 
 ### `isEnabled`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isEnabled</span> = &lt;unbound qt slot isEnabled of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isEnabled</span> = \<unbound qt slot isEnabled of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.isEnabledTo"></a>
 
 ### `isEnabledTo`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isEnabledTo</span> = &lt;unbound qt slot isEnabledTo of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isEnabledTo</span> = \<unbound qt slot isEnabledTo of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.isFullScreen"></a>
 
 ### `isFullScreen`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isFullScreen</span> = &lt;unbound qt slot isFullScreen of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isFullScreen</span> = \<unbound qt slot isFullScreen of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.isHidden"></a>
 
 ### `isHidden`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isHidden</span> = &lt;unbound qt slot isHidden of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isHidden</span> = \<unbound qt slot isHidden of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.isLeftToRight"></a>
 
 ### `isLeftToRight`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isLeftToRight</span> = &lt;unbound qt slot isLeftToRight of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isLeftToRight</span> = \<unbound qt slot isLeftToRight of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.isMaximized"></a>
 
 ### `isMaximized`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isMaximized</span> = &lt;unbound qt slot isMaximized of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isMaximized</span> = \<unbound qt slot isMaximized of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.isMinimized"></a>
 
 ### `isMinimized`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isMinimized</span> = &lt;unbound qt slot isMinimized of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isMinimized</span> = \<unbound qt slot isMinimized of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.isModal"></a>
 
 ### `isModal`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isModal</span> = &lt;unbound qt slot isModal of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isModal</span> = \<unbound qt slot isModal of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.isRightToLeft"></a>
 
 ### `isRightToLeft`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isRightToLeft</span> = &lt;unbound qt slot isRightToLeft of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isRightToLeft</span> = \<unbound qt slot isRightToLeft of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.isSharing"></a>
 
 ### `isSharing`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isSharing</span> = &lt;unbound qt slot isSharing of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isSharing</span> = \<unbound qt slot isSharing of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isSignalConnected</span> = \<unbound qt slot isSignalConnected of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.isValid"></a>
 
 ### `isValid`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isValid</span> = &lt;unbound qt slot isValid of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isValid</span> = \<unbound qt slot isValid of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.isVisible"></a>
 
 ### `isVisible`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isVisible</span> = &lt;unbound qt slot isVisible of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isVisible</span> = \<unbound qt slot isVisible of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.isVisibleTo"></a>
 
 ### `isVisibleTo`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isVisibleTo</span> = &lt;unbound qt slot isVisibleTo of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isVisibleTo</span> = \<unbound qt slot isVisibleTo of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isWidgetType</span> = &lt;unbound qt slot isWidgetType of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isWidgetType</span> = \<unbound qt slot isWidgetType of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.isWindow"></a>
 
 ### `isWindow`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isWindow</span> = &lt;unbound qt slot isWindow of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isWindow</span> = \<unbound qt slot isWindow of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.isWindowModified"></a>
 
 ### `isWindowModified`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isWindowModified</span> = &lt;unbound qt slot isWindowModified of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isWindowModified</span> = \<unbound qt slot isWindowModified of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isWindowType</span> = &lt;unbound qt slot isWindowType of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.isWindowType</span> = \<unbound qt slot isWindowType of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.keyboardGrabber"></a>
 
 ### `keyboardGrabber`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.keyboardGrabber</span> = &lt;unbound qt slot static_QWidget_keyboardGrabber of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.keyboardGrabber</span> = \<unbound qt slot static_QWidget_keyboardGrabber of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.keyPressEvent"></a>
 
 ### `keyPressEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.keyPressEvent</span> = &lt;unbound qt slot py_q_keyPressEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.keyPressEvent</span> = \<unbound qt slot py_q_keyPressEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.keyReleaseEvent"></a>
 
 ### `keyReleaseEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.keyReleaseEvent</span> = &lt;unbound qt slot py_q_keyReleaseEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.keyReleaseEvent</span> = \<unbound qt slot py_q_keyReleaseEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.killTimer</span> = &lt;unbound qt slot killTimer of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.killTimer</span> = \<unbound qt slot killTimer of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.layout"></a>
 
 ### `layout`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.layout</span> = &lt;unbound qt slot layout of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.layout</span> = \<unbound qt slot layout of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.leaveEvent"></a>
 
 ### `leaveEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.leaveEvent</span> = &lt;unbound qt slot py_q_leaveEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.leaveEvent</span> = \<unbound qt slot py_q_leaveEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.logicalDpiX"></a>
 
 ### `logicalDpiX`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.logicalDpiX</span> = &lt;unbound qt slot logicalDpiX of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.logicalDpiX</span> = \<unbound qt slot logicalDpiX of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.logicalDpiY"></a>
 
 ### `logicalDpiY`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.logicalDpiY</span> = &lt;unbound qt slot logicalDpiY of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.logicalDpiY</span> = \<unbound qt slot logicalDpiY of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.lower"></a>
 
 ### `lower`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.lower</span> = &lt;unbound qt slot lower of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.lower</span> = \<unbound qt slot lower of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.makeCurrent"></a>
 
 ### `makeCurrent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.makeCurrent</span> = &lt;unbound qt slot makeCurrent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.makeCurrent</span> = \<unbound qt slot makeCurrent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.makeOverlayCurrent"></a>
 
 ### `makeOverlayCurrent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.makeOverlayCurrent</span> = &lt;unbound qt slot makeOverlayCurrent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.makeOverlayCurrent</span> = \<unbound qt slot makeOverlayCurrent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.mapFrom"></a>
 
 ### `mapFrom`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mapFrom</span> = &lt;unbound qt slot mapFrom of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mapFrom</span> = \<unbound qt slot mapFrom of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.mapFromGlobal"></a>
 
 ### `mapFromGlobal`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mapFromGlobal</span> = &lt;unbound qt slot mapFromGlobal of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mapFromGlobal</span> = \<unbound qt slot mapFromGlobal of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.mapFromParent"></a>
 
 ### `mapFromParent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mapFromParent</span> = &lt;unbound qt slot mapFromParent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mapFromParent</span> = \<unbound qt slot mapFromParent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.mapTo"></a>
 
 ### `mapTo`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mapTo</span> = &lt;unbound qt slot mapTo of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mapTo</span> = \<unbound qt slot mapTo of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.mapToGlobal"></a>
 
 ### `mapToGlobal`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mapToGlobal</span> = &lt;unbound qt slot mapToGlobal of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mapToGlobal</span> = \<unbound qt slot mapToGlobal of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.mapToParent"></a>
 
 ### `mapToParent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mapToParent</span> = &lt;unbound qt slot mapToParent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mapToParent</span> = \<unbound qt slot mapToParent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.mask"></a>
 
 ### `mask`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mask</span> = &lt;unbound qt slot mask of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mask</span> = \<unbound qt slot mask of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.metaObject</span> = &lt;unbound qt slot metaObject of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.metaObject</span> = \<unbound qt slot metaObject of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.metric"></a>
 
 ### `metric`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.metric</span> = &lt;unbound qt slot py_q_metric of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.metric</span> = \<unbound qt slot py_q_metric of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.mouseDoubleClickEvent"></a>
 
 ### `mouseDoubleClickEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mouseDoubleClickEvent</span> = &lt;unbound qt slot py_q_mouseDoubleClickEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mouseDoubleClickEvent</span> = \<unbound qt slot py_q_mouseDoubleClickEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.mouseGrabber"></a>
 
 ### `mouseGrabber`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mouseGrabber</span> = &lt;unbound qt slot static_QWidget_mouseGrabber of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mouseGrabber</span> = \<unbound qt slot static_QWidget_mouseGrabber of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.mouseMoveEvent"></a>
 
 ### `mouseMoveEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mouseMoveEvent</span> = &lt;unbound qt slot py_q_mouseMoveEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mouseMoveEvent</span> = \<unbound qt slot py_q_mouseMoveEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.mousePressEvent"></a>
 
 ### `mousePressEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mousePressEvent</span> = &lt;unbound qt slot py_q_mousePressEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mousePressEvent</span> = \<unbound qt slot py_q_mousePressEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.mouseReleaseEvent"></a>
 
 ### `mouseReleaseEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mouseReleaseEvent</span> = &lt;unbound qt slot py_q_mouseReleaseEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.mouseReleaseEvent</span> = \<unbound qt slot py_q_mouseReleaseEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.move"></a>
 
 ### `move`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.move</span> = &lt;unbound qt slot move of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.move</span> = \<unbound qt slot move of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.moveEvent"></a>
 
 ### `moveEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.moveEvent</span> = &lt;unbound qt slot py_q_moveEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.moveEvent</span> = \<unbound qt slot py_q_moveEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.moveToThread</span> = &lt;unbound qt slot moveToThread of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.moveToThread</span> = \<unbound qt slot moveToThread of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.nativeEvent"></a>
 
 ### `nativeEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.nativeEvent</span> = &lt;unbound qt slot py_q_nativeEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.nativeEvent</span> = \<unbound qt slot py_q_nativeEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.nativeParentWidget"></a>
 
 ### `nativeParentWidget`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.nativeParentWidget</span> = &lt;unbound qt slot nativeParentWidget of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.nativeParentWidget</span> = \<unbound qt slot nativeParentWidget of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.nextInFocusChain"></a>
 
 ### `nextInFocusChain`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.nextInFocusChain</span> = &lt;unbound qt slot nextInFocusChain of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.nextInFocusChain</span> = \<unbound qt slot nextInFocusChain of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.overlayContext"></a>
 
 ### `overlayContext`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.overlayContext</span> = &lt;unbound qt slot overlayContext of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.overlayContext</span> = \<unbound qt slot overlayContext of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.overrideWindowFlags"></a>
 
 ### `overrideWindowFlags`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.overrideWindowFlags</span> = &lt;unbound qt slot overrideWindowFlags of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.overrideWindowFlags</span> = \<unbound qt slot overrideWindowFlags of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.overrideWindowState"></a>
 
 ### `overrideWindowState`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.overrideWindowState</span> = &lt;unbound qt slot overrideWindowState of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.overrideWindowState</span> = \<unbound qt slot overrideWindowState of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.paintEngine"></a>
 
 ### `paintEngine`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.paintEngine</span> = &lt;unbound qt slot py_q_paintEngine of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.paintEngine</span> = \<unbound qt slot py_q_paintEngine of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.paintEvent"></a>
 
 ### `paintEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.paintEvent</span> = &lt;unbound qt slot py_q_paintEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.paintEvent</span> = \<unbound qt slot py_q_paintEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.paintGL"></a>
 
 ### `paintGL`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.paintGL</span> = &lt;unbound qt slot py_q_paintGL of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.paintGL</span> = \<unbound qt slot py_q_paintGL of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.paintingActive"></a>
 
 ### `paintingActive`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.paintingActive</span> = &lt;unbound qt slot paintingActive of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.paintingActive</span> = \<unbound qt slot paintingActive of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.paintOverlayGL"></a>
 
 ### `paintOverlayGL`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.paintOverlayGL</span> = &lt;unbound qt slot py_q_paintOverlayGL of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.paintOverlayGL</span> = \<unbound qt slot py_q_paintOverlayGL of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.parent"></a>
 
 ### `parent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.parent</span> = &lt;unbound qt slot parent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.parent</span> = \<unbound qt slot parent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.parentWidget"></a>
 
 ### `parentWidget`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.parentWidget</span> = &lt;unbound qt slot parentWidget of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.parentWidget</span> = \<unbound qt slot parentWidget of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.physicalDpiX"></a>
 
 ### `physicalDpiX`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.physicalDpiX</span> = &lt;unbound qt slot physicalDpiX of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.physicalDpiX</span> = \<unbound qt slot physicalDpiX of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.physicalDpiY"></a>
 
 ### `physicalDpiY`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.physicalDpiY</span> = &lt;unbound qt slot physicalDpiY of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.physicalDpiY</span> = \<unbound qt slot physicalDpiY of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.previousInFocusChain"></a>
 
 ### `previousInFocusChain`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.previousInFocusChain</span> = &lt;unbound qt slot previousInFocusChain of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.previousInFocusChain</span> = \<unbound qt slot previousInFocusChain of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.property"></a>
 
 ### `property`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.property</span> = &lt;unbound qt slot property of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.property</span> = \<unbound qt slot property of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.qglClearColor"></a>
 
 ### `qglClearColor`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.qglClearColor</span> = &lt;unbound qt slot qglClearColor of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.qglClearColor</span> = \<unbound qt slot qglClearColor of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.qglColor"></a>
 
 ### `qglColor`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.qglColor</span> = &lt;unbound qt slot qglColor of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.qglColor</span> = \<unbound qt slot qglColor of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.raise"></a>
 
 ### `raise`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.raise</span> = &lt;unbound qt slot raise of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.raise</span> = \<unbound qt slot raise of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.redirected"></a>
 
 ### `redirected`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.redirected</span> = &lt;unbound qt slot py_q_redirected of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.redirected</span> = \<unbound qt slot py_q_redirected of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.releaseKeyboard"></a>
 
 ### `releaseKeyboard`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.releaseKeyboard</span> = &lt;unbound qt slot releaseKeyboard of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.releaseKeyboard</span> = \<unbound qt slot releaseKeyboard of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.releaseMouse"></a>
 
 ### `releaseMouse`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.releaseMouse</span> = &lt;unbound qt slot releaseMouse of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.releaseMouse</span> = \<unbound qt slot releaseMouse of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.releaseShortcut"></a>
 
 ### `releaseShortcut`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.releaseShortcut</span> = &lt;unbound qt slot releaseShortcut of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.releaseShortcut</span> = \<unbound qt slot releaseShortcut of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.removeAction"></a>
 
 ### `removeAction`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.removeAction</span> = &lt;unbound qt slot removeAction of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.removeAction</span> = \<unbound qt slot removeAction of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.removeEventFilter</span> = \<unbound qt slot removeEventFilter of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.render"></a>
 
 ### `render`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.render</span> = &lt;unbound qt slot render of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.render</span> = \<unbound qt slot render of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.renderPixmap"></a>
 
 ### `renderPixmap`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.renderPixmap</span> = &lt;unbound qt slot renderPixmap of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.renderPixmap</span> = \<unbound qt slot renderPixmap of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.renderText"></a>
 
 ### `renderText`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.renderText</span> = &lt;unbound qt slot renderText of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.renderText</span> = \<unbound qt slot renderText of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.repaint"></a>
 
 ### `repaint`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.repaint</span> = &lt;unbound qt slot repaint of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.repaint</span> = \<unbound qt slot repaint of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.resize"></a>
 
 ### `resize`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.resize</span> = &lt;unbound qt slot resize of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.resize</span> = \<unbound qt slot resize of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.resizeEvent"></a>
 
 ### `resizeEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.resizeEvent</span> = &lt;unbound qt slot py_q_resizeEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.resizeEvent</span> = \<unbound qt slot py_q_resizeEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.resizeGL"></a>
 
 ### `resizeGL`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.resizeGL</span> = &lt;unbound qt slot py_q_resizeGL of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.resizeGL</span> = \<unbound qt slot py_q_resizeGL of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.resizeOverlayGL"></a>
 
 ### `resizeOverlayGL`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.resizeOverlayGL</span> = &lt;unbound qt slot py_q_resizeOverlayGL of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.resizeOverlayGL</span> = \<unbound qt slot py_q_resizeOverlayGL of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.restoreGeometry"></a>
 
 ### `restoreGeometry`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.restoreGeometry</span> = &lt;unbound qt slot restoreGeometry of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.restoreGeometry</span> = \<unbound qt slot restoreGeometry of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.saveGeometry"></a>
 
 ### `saveGeometry`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.saveGeometry</span> = &lt;unbound qt slot saveGeometry of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.saveGeometry</span> = \<unbound qt slot saveGeometry of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.scroll"></a>
 
 ### `scroll`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.scroll</span> = &lt;unbound qt slot scroll of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.scroll</span> = \<unbound qt slot scroll of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.sender</span> = &lt;unbound qt slot sender of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.sender</span> = \<unbound qt slot sender of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setAcceptDrops"></a>
 
 ### `setAcceptDrops`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setAcceptDrops</span> = &lt;unbound qt slot setAcceptDrops of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setAcceptDrops</span> = \<unbound qt slot setAcceptDrops of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setAccessibleDescription"></a>
 
 ### `setAccessibleDescription`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setAccessibleDescription</span> = &lt;unbound qt slot setAccessibleDescription of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setAccessibleDescription</span> = \<unbound qt slot setAccessibleDescription of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setAccessibleName"></a>
 
 ### `setAccessibleName`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setAccessibleName</span> = &lt;unbound qt slot setAccessibleName of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setAccessibleName</span> = \<unbound qt slot setAccessibleName of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setAttribute"></a>
 
 ### `setAttribute`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setAttribute</span> = &lt;unbound qt slot setAttribute of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setAttribute</span> = \<unbound qt slot setAttribute of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setAutoBufferSwap"></a>
 
 ### `setAutoBufferSwap`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setAutoBufferSwap</span> = &lt;unbound qt slot setAutoBufferSwap of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setAutoBufferSwap</span> = \<unbound qt slot setAutoBufferSwap of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setAutoFillBackground"></a>
 
 ### `setAutoFillBackground`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setAutoFillBackground</span> = &lt;unbound qt slot setAutoFillBackground of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setAutoFillBackground</span> = \<unbound qt slot setAutoFillBackground of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setBackgroundRole"></a>
 
 ### `setBackgroundRole`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setBackgroundRole</span> = &lt;unbound qt slot setBackgroundRole of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setBackgroundRole</span> = \<unbound qt slot setBackgroundRole of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setBaseSize"></a>
 
 ### `setBaseSize`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setBaseSize</span> = &lt;unbound qt slot setBaseSize of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setBaseSize</span> = \<unbound qt slot setBaseSize of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setColormap"></a>
 
 ### `setColormap`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setColormap</span> = &lt;unbound qt slot setColormap of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setColormap</span> = \<unbound qt slot setColormap of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setContentsMargins"></a>
 
 ### `setContentsMargins`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setContentsMargins</span> = &lt;unbound qt slot setContentsMargins of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setContentsMargins</span> = \<unbound qt slot setContentsMargins of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setContextMenuPolicy"></a>
 
 ### `setContextMenuPolicy`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setContextMenuPolicy</span> = &lt;unbound qt slot setContextMenuPolicy of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setContextMenuPolicy</span> = \<unbound qt slot setContextMenuPolicy of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setCursor"></a>
 
 ### `setCursor`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setCursor</span> = &lt;unbound qt slot setCursor of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setCursor</span> = \<unbound qt slot setCursor of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setDisabled"></a>
 
 ### `setDisabled`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setDisabled</span> = &lt;unbound qt slot setDisabled of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setDisabled</span> = \<unbound qt slot setDisabled of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setEnabled"></a>
 
 ### `setEnabled`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setEnabled</span> = &lt;unbound qt slot setEnabled of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setEnabled</span> = \<unbound qt slot setEnabled of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setFixedHeight"></a>
 
 ### `setFixedHeight`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setFixedHeight</span> = &lt;unbound qt slot setFixedHeight of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setFixedHeight</span> = \<unbound qt slot setFixedHeight of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setFixedSize"></a>
 
 ### `setFixedSize`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setFixedSize</span> = &lt;unbound qt slot setFixedSize of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setFixedSize</span> = \<unbound qt slot setFixedSize of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setFixedWidth"></a>
 
 ### `setFixedWidth`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setFixedWidth</span> = &lt;unbound qt slot setFixedWidth of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setFixedWidth</span> = \<unbound qt slot setFixedWidth of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setFocus"></a>
 
 ### `setFocus`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setFocus</span> = &lt;unbound qt slot setFocus of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setFocus</span> = \<unbound qt slot setFocus of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setFocusPolicy"></a>
 
 ### `setFocusPolicy`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setFocusPolicy</span> = &lt;unbound qt slot setFocusPolicy of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setFocusPolicy</span> = \<unbound qt slot setFocusPolicy of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setFocusProxy"></a>
 
 ### `setFocusProxy`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setFocusProxy</span> = &lt;unbound qt slot setFocusProxy of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setFocusProxy</span> = \<unbound qt slot setFocusProxy of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setFont"></a>
 
 ### `setFont`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setFont</span> = &lt;unbound qt slot setFont of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setFont</span> = \<unbound qt slot setFont of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setForegroundRole"></a>
 
 ### `setForegroundRole`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setForegroundRole</span> = &lt;unbound qt slot setForegroundRole of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setForegroundRole</span> = \<unbound qt slot setForegroundRole of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setGeometry"></a>
 
 ### `setGeometry`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setGeometry</span> = &lt;unbound qt slot setGeometry of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setGeometry</span> = \<unbound qt slot setGeometry of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setGraphicsEffect"></a>
 
 ### `setGraphicsEffect`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setGraphicsEffect</span> = &lt;unbound qt slot setGraphicsEffect of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setGraphicsEffect</span> = \<unbound qt slot setGraphicsEffect of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setHidden"></a>
 
 ### `setHidden`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setHidden</span> = &lt;unbound qt slot setHidden of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setHidden</span> = \<unbound qt slot setHidden of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setInputMethodHints"></a>
 
 ### `setInputMethodHints`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setInputMethodHints</span> = &lt;unbound qt slot setInputMethodHints of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setInputMethodHints</span> = \<unbound qt slot setInputMethodHints of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setLayout"></a>
 
 ### `setLayout`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setLayout</span> = &lt;unbound qt slot setLayout of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setLayout</span> = \<unbound qt slot setLayout of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setLayoutDirection"></a>
 
 ### `setLayoutDirection`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setLayoutDirection</span> = &lt;unbound qt slot setLayoutDirection of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setLayoutDirection</span> = \<unbound qt slot setLayoutDirection of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setLocale"></a>
 
 ### `setLocale`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setLocale</span> = &lt;unbound qt slot setLocale of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setLocale</span> = \<unbound qt slot setLocale of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setMask"></a>
 
 ### `setMask`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setMask</span> = &lt;unbound qt slot setMask of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setMask</span> = \<unbound qt slot setMask of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setMaximumHeight"></a>
 
 ### `setMaximumHeight`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setMaximumHeight</span> = &lt;unbound qt slot setMaximumHeight of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setMaximumHeight</span> = \<unbound qt slot setMaximumHeight of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setMaximumSize"></a>
 
 ### `setMaximumSize`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setMaximumSize</span> = &lt;unbound qt slot setMaximumSize of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setMaximumSize</span> = \<unbound qt slot setMaximumSize of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setMaximumWidth"></a>
 
 ### `setMaximumWidth`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setMaximumWidth</span> = &lt;unbound qt slot setMaximumWidth of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setMaximumWidth</span> = \<unbound qt slot setMaximumWidth of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setMinimumHeight"></a>
 
 ### `setMinimumHeight`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setMinimumHeight</span> = &lt;unbound qt slot setMinimumHeight of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setMinimumHeight</span> = \<unbound qt slot setMinimumHeight of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setMinimumSize"></a>
 
 ### `setMinimumSize`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setMinimumSize</span> = &lt;unbound qt slot setMinimumSize of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setMinimumSize</span> = \<unbound qt slot setMinimumSize of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setMinimumWidth"></a>
 
 ### `setMinimumWidth`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setMinimumWidth</span> = &lt;unbound qt slot setMinimumWidth of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setMinimumWidth</span> = \<unbound qt slot setMinimumWidth of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setMouseTracking"></a>
 
 ### `setMouseTracking`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setMouseTracking</span> = &lt;unbound qt slot setMouseTracking of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setMouseTracking</span> = \<unbound qt slot setMouseTracking of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setObjectName</span> = &lt;unbound qt slot setObjectName of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setObjectName</span> = \<unbound qt slot setObjectName of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setPalette"></a>
 
 ### `setPalette`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setPalette</span> = &lt;unbound qt slot setPalette of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setPalette</span> = \<unbound qt slot setPalette of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setParent</span> = &lt;unbound qt slot setParent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setParent</span> = \<unbound qt slot setParent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setProperty</span> = &lt;unbound qt slot setProperty of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setProperty</span> = \<unbound qt slot setProperty of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setShortcutAutoRepeat"></a>
 
 ### `setShortcutAutoRepeat`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setShortcutAutoRepeat</span> = &lt;unbound qt slot setShortcutAutoRepeat of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setShortcutAutoRepeat</span> = \<unbound qt slot setShortcutAutoRepeat of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setShortcutEnabled"></a>
 
 ### `setShortcutEnabled`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setShortcutEnabled</span> = &lt;unbound qt slot setShortcutEnabled of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setShortcutEnabled</span> = \<unbound qt slot setShortcutEnabled of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setSizeIncrement"></a>
 
 ### `setSizeIncrement`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setSizeIncrement</span> = &lt;unbound qt slot setSizeIncrement of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setSizeIncrement</span> = \<unbound qt slot setSizeIncrement of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setSizePolicy"></a>
 
 ### `setSizePolicy`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setSizePolicy</span> = &lt;unbound qt slot setSizePolicy of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setSizePolicy</span> = \<unbound qt slot setSizePolicy of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setStatusTip"></a>
 
 ### `setStatusTip`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setStatusTip</span> = &lt;unbound qt slot setStatusTip of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setStatusTip</span> = \<unbound qt slot setStatusTip of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setStyle"></a>
 
 ### `setStyle`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setStyle</span> = &lt;unbound qt slot setStyle of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setStyle</span> = \<unbound qt slot setStyle of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setStyleSheet"></a>
 
 ### `setStyleSheet`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setStyleSheet</span> = &lt;unbound qt slot setStyleSheet of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setStyleSheet</span> = \<unbound qt slot setStyleSheet of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setTabOrder"></a>
 
 ### `setTabOrder`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setTabOrder</span> = &lt;unbound qt slot static_QWidget_setTabOrder of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setTabOrder</span> = \<unbound qt slot static_QWidget_setTabOrder of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setToolTip"></a>
 
 ### `setToolTip`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setToolTip</span> = &lt;unbound qt slot setToolTip of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setToolTip</span> = \<unbound qt slot setToolTip of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setToolTipDuration"></a>
 
 ### `setToolTipDuration`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setToolTipDuration</span> = &lt;unbound qt slot setToolTipDuration of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setToolTipDuration</span> = \<unbound qt slot setToolTipDuration of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setUpdatesEnabled"></a>
 
 ### `setUpdatesEnabled`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setUpdatesEnabled</span> = &lt;unbound qt slot setUpdatesEnabled of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setUpdatesEnabled</span> = \<unbound qt slot setUpdatesEnabled of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setVisible"></a>
 
 ### `setVisible`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setVisible</span> = &lt;unbound qt slot py_q_setVisible of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setVisible</span> = \<unbound qt slot py_q_setVisible of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setWhatsThis"></a>
 
 ### `setWhatsThis`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWhatsThis</span> = &lt;unbound qt slot setWhatsThis of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWhatsThis</span> = \<unbound qt slot setWhatsThis of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setWindowFilePath"></a>
 
 ### `setWindowFilePath`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWindowFilePath</span> = &lt;unbound qt slot setWindowFilePath of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWindowFilePath</span> = \<unbound qt slot setWindowFilePath of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setWindowFlags"></a>
 
 ### `setWindowFlags`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWindowFlags</span> = &lt;unbound qt slot setWindowFlags of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWindowFlags</span> = \<unbound qt slot setWindowFlags of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setWindowIcon"></a>
 
 ### `setWindowIcon`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWindowIcon</span> = &lt;unbound qt slot setWindowIcon of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWindowIcon</span> = \<unbound qt slot setWindowIcon of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setWindowIconText"></a>
 
 ### `setWindowIconText`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWindowIconText</span> = &lt;unbound qt slot setWindowIconText of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWindowIconText</span> = \<unbound qt slot setWindowIconText of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setWindowModality"></a>
 
 ### `setWindowModality`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWindowModality</span> = &lt;unbound qt slot setWindowModality of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWindowModality</span> = \<unbound qt slot setWindowModality of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setWindowModified"></a>
 
 ### `setWindowModified`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWindowModified</span> = &lt;unbound qt slot setWindowModified of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWindowModified</span> = \<unbound qt slot setWindowModified of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setWindowOpacity"></a>
 
 ### `setWindowOpacity`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWindowOpacity</span> = &lt;unbound qt slot setWindowOpacity of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWindowOpacity</span> = \<unbound qt slot setWindowOpacity of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setWindowRole"></a>
 
 ### `setWindowRole`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWindowRole</span> = &lt;unbound qt slot setWindowRole of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWindowRole</span> = \<unbound qt slot setWindowRole of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setWindowState"></a>
 
 ### `setWindowState`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWindowState</span> = &lt;unbound qt slot setWindowState of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWindowState</span> = \<unbound qt slot setWindowState of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.setWindowTitle"></a>
 
 ### `setWindowTitle`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWindowTitle</span> = &lt;unbound qt slot setWindowTitle of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.setWindowTitle</span> = \<unbound qt slot setWindowTitle of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.sharedPainter"></a>
 
 ### `sharedPainter`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.sharedPainter</span> = &lt;unbound qt slot py_q_sharedPainter of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.sharedPainter</span> = \<unbound qt slot py_q_sharedPainter of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.show"></a>
 
 ### `show`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.show</span> = &lt;unbound qt slot show of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.show</span> = \<unbound qt slot show of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.showEvent"></a>
 
 ### `showEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.showEvent</span> = &lt;unbound qt slot py_q_showEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.showEvent</span> = \<unbound qt slot py_q_showEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.showFullScreen"></a>
 
 ### `showFullScreen`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.showFullScreen</span> = &lt;unbound qt slot showFullScreen of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.showFullScreen</span> = \<unbound qt slot showFullScreen of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.showMaximized"></a>
 
 ### `showMaximized`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.showMaximized</span> = &lt;unbound qt slot showMaximized of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.showMaximized</span> = \<unbound qt slot showMaximized of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.showMinimized"></a>
 
 ### `showMinimized`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.showMinimized</span> = &lt;unbound qt slot showMinimized of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.showMinimized</span> = \<unbound qt slot showMinimized of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.showNormal"></a>
 
 ### `showNormal`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.showNormal</span> = &lt;unbound qt slot showNormal of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.showNormal</span> = \<unbound qt slot showNormal of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.signalsBlocked</span> = \<unbound qt slot signalsBlocked of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.stackUnder"></a>
 
 ### `stackUnder`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.stackUnder</span> = &lt;unbound qt slot stackUnder of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.stackUnder</span> = \<unbound qt slot stackUnder of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.startTimer</span> = &lt;unbound qt slot startTimer of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.startTimer</span> = \<unbound qt slot startTimer of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.style"></a>
 
 ### `style`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.style</span> = &lt;unbound qt slot style of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.style</span> = \<unbound qt slot style of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.swapBuffers"></a>
 
 ### `swapBuffers`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.swapBuffers</span> = &lt;unbound qt slot swapBuffers of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.swapBuffers</span> = \<unbound qt slot swapBuffers of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.tabletEvent"></a>
 
 ### `tabletEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.tabletEvent</span> = &lt;unbound qt slot py_q_tabletEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.tabletEvent</span> = \<unbound qt slot py_q_tabletEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.testAttribute"></a>
 
 ### `testAttribute`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.testAttribute</span> = &lt;unbound qt slot testAttribute of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.testAttribute</span> = \<unbound qt slot testAttribute of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.thread</span> = &lt;unbound qt slot thread of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.thread</span> = \<unbound qt slot thread of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.timerEvent</span> = \<unbound qt slot py_q_timerEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.tr</span> = &lt;unbound qt slot tr of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.tr</span> = \<unbound qt slot tr of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.underMouse"></a>
 
 ### `underMouse`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.underMouse</span> = &lt;unbound qt slot underMouse of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.underMouse</span> = \<unbound qt slot underMouse of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.ungrabGesture"></a>
 
 ### `ungrabGesture`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.ungrabGesture</span> = &lt;unbound qt slot ungrabGesture of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.ungrabGesture</span> = \<unbound qt slot ungrabGesture of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.unsetCursor"></a>
 
 ### `unsetCursor`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.unsetCursor</span> = &lt;unbound qt slot unsetCursor of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.unsetCursor</span> = \<unbound qt slot unsetCursor of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.unsetLayoutDirection"></a>
 
 ### `unsetLayoutDirection`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.unsetLayoutDirection</span> = &lt;unbound qt slot unsetLayoutDirection of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.unsetLayoutDirection</span> = \<unbound qt slot unsetLayoutDirection of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.unsetLocale"></a>
 
 ### `unsetLocale`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.unsetLocale</span> = &lt;unbound qt slot unsetLocale of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.unsetLocale</span> = \<unbound qt slot unsetLocale of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.update"></a>
 
 ### `update`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.update</span> = &lt;unbound qt slot update of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.update</span> = \<unbound qt slot update of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.updateGeometry"></a>
 
 ### `updateGeometry`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.updateGeometry</span> = &lt;unbound qt slot updateGeometry of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.updateGeometry</span> = \<unbound qt slot updateGeometry of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.updateGL"></a>
 
 ### `updateGL`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.updateGL</span> = &lt;unbound qt slot py_q_updateGL of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.updateGL</span> = \<unbound qt slot py_q_updateGL of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.updateOverlayGL"></a>
 
 ### `updateOverlayGL`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.updateOverlayGL</span> = &lt;unbound qt slot py_q_updateOverlayGL of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.updateOverlayGL</span> = \<unbound qt slot py_q_updateOverlayGL of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.visibleRegion"></a>
 
 ### `visibleRegion`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.visibleRegion</span> = &lt;unbound qt slot visibleRegion of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.visibleRegion</span> = \<unbound qt slot visibleRegion of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.wheelEvent"></a>
 
 ### `wheelEvent`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.wheelEvent</span> = &lt;unbound qt slot py_q_wheelEvent of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.wheelEvent</span> = \<unbound qt slot py_q_wheelEvent of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.widthMM"></a>
 
 ### `widthMM`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.widthMM</span> = &lt;unbound qt slot widthMM of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.widthMM</span> = \<unbound qt slot widthMM of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.window"></a>
 
 ### `window`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.window</span> = &lt;unbound qt slot window of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.window</span> = \<unbound qt slot window of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.windowFlags"></a>
 
 ### `windowFlags`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.windowFlags</span> = &lt;unbound qt slot windowFlags of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.windowFlags</span> = \<unbound qt slot windowFlags of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.windowHandle"></a>
 
 ### `windowHandle`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.windowHandle</span> = &lt;unbound qt slot windowHandle of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.windowHandle</span> = \<unbound qt slot windowHandle of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.windowRole"></a>
 
 ### `windowRole`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.windowRole</span> = &lt;unbound qt slot windowRole of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.windowRole</span> = \<unbound qt slot windowRole of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.windowState"></a>
 
 ### `windowState`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.windowState</span> = &lt;unbound qt slot windowState of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.windowState</span> = \<unbound qt slot windowState of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.windowType"></a>
 
 ### `windowType`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.windowType</span> = &lt;unbound qt slot windowType of QGLWidget type&gt;
-
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.windowType</span> = \<unbound qt slot windowType of QGLWidget type>
 
 <a name="PythonQt.QtOpenGL.QGLWidget.winId"></a>
 
 ### `winId`
 
-
-<span class="other-name">PythonQt.QtOpenGL.QGLWidget.winId</span> = &lt;unbound qt slot winId of QGLWidget type&gt;
+<span class="other-name">PythonQt.QtOpenGL.QGLWidget.winId</span> = \<unbound qt slot winId of QGLWidget type>

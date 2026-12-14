@@ -1,9 +1,6 @@
-
-
 <a name="typerig.core.objects.array"></a>
 
 # `typerig.core.objects.array`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.core.html">core</a>.<a href="./typerig.core.objects.html">objects</a>.array (<span class="info">version 0.26.5)</h2> <div class="module">  <div class="docstring">
 
@@ -16,10 +13,8 @@
 
 </div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name"><a href="./typerig.core.objects.collection.html#CustomList">typerig.core.objects.collection.CustomList</a></span>(<span class="bases">_abcoll.MutableSequence</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.core.objects.array.html#PointArray">PointArray</a></span></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="PointArray" href="#PointArray">class <span class="class-name">PointArray</span></a>(<a href="./typerig.core.objects.collection.html#CustomList">typerig.core.objects.collection.CustomList</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"># - Classes -----------------------------
 # -- Point Collections ------------------</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.array.html#PointArray">PointArray</a></dd><dd><a href="./typerig.core.objects.collection.html#CustomList">typerig.core.objects.collection.CustomList</a></dd><dd><a href="./_abcoll.html#MutableSequence">_abcoll.MutableSequence</a></dd><dd><a href="./_abcoll.html#Sequence">_abcoll.Sequence</a></dd><dd><a href="./_abcoll.html#Sized">_abcoll.Sized</a></dd><dd><a href="./_abcoll.html#Iterable">_abcoll.Iterable</a></dd><dd><a href="./_abcoll.html#Container">_abcoll.Container</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="PointArray-__add__" href="#PointArray-__add__"><span class="function-name">__add__</span></a><span class="argspec">(self, other)</span></dt><dd>
 
@@ -77,7 +72,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angles</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angles</dt>
 </dl>
 <dl class="descriptor"><dt>bounds</dt>
 </dl>
@@ -100,13 +95,13 @@
 <dl class="descriptor"><dt>y_tuple</dt>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
 <dl><dt><span class="other-name">__iadd__</span> = None</dt></dl>
 <dl><dt><span class="other-name">__idiv__</span> = None</dt></dl>
 <dl><dt><span class="other-name">__imul__</span> = None</dt></dl>
 <dl><dt><span class="other-name">__isub__</span> = None</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.collection.html#CustomList">typerig.core.objects.collection.CustomList</a></h4><dl class="function"><dt><a name="PointArray-__cmp__" href="#PointArray-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(self, other)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.collection.html#CustomList">typerig.core.objects.collection.CustomList</a></h4><dl class="function"><dt><a name="PointArray-__cmp__" href="#PointArray-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(self, other)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -212,9 +207,9 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.collection.html#CustomList">typerig.core.objects.collection.CustomList</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.collection.html#CustomList">typerig.core.objects.collection.CustomList</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./_abcoll.html#Sequence">_abcoll.Sequence</a></h4><dl class="function"><dt><a name="PointArray-__iter__" href="#PointArray-__iter__"><span class="function-name">__iter__</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./_abcoll.html#Sequence">_abcoll.Sequence</a></h4><dl class="function"><dt><a name="PointArray-__iter__" href="#PointArray-__iter__"><span class="function-name">__iter__</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -225,13 +220,13 @@
 
 </dd></dl>
 
-  <h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="PointArray-__subclasshook__" href="#PointArray-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
+<h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="PointArray-__subclasshook__" href="#PointArray-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -246,7 +241,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
 
 <pre class="doc" markdown="0">Metaclass for defining Abstract Base Classes (ABCs).
 

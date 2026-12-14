@@ -20,6 +20,6 @@
  * IN THE SOFTWARE.
  */
 
-export * from "./_"
-export * from "./segment"
-export * from "./transform"
+export * from "./_";
+export * from "./segment";
+export * from "./transform";

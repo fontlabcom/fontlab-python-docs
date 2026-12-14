@@ -1,6 +1,7 @@
 ---
 this_file: src_docs/md/guide/glyport-descriptions.md
 ---
+
 # Read the description on the selected record
 
 `GSGlyphInfo.desc` is stored metadata. It can be `None`, empty text or an actual
@@ -37,6 +38,7 @@ The exact record supplies the same description when reached through its alias
 or a synthesized Unicode spelling. The string is not derived from that spelling.
 
 <!-- example: glyport-description-stored -->
+
 ```python
 with owned_glyphs(described_letters()) as exports:
     app = exports.Glyphs
@@ -52,6 +54,7 @@ A known parsed record without the attribute has nil description. Explicit empty
 text remains empty; neither case is replaced with a Unicode character name.
 
 <!-- example: glyport-description-nil-empty -->
+
 ```python
 for value in (None, ""):
     rows = described_letters()
@@ -69,6 +72,7 @@ The Unicode route returns the selected raw record. Reading `desc` does not
 perform the separate ordinary-name production fill.
 
 <!-- example: glyport-description-unicode-read -->
+
 ```python
 with owned_glyphs(described_letters()) as exports:
     info = exports.Glyphs.glyphInfoForUnicode("0042")
@@ -84,6 +88,7 @@ descriptions from its components. A suffix wrapper can retain a nested compound.
 Exact whole-name hits and Indic donor replacement can select another seed.
 
 <!-- example: glyport-description-selected-seed -->
+
 ```python
 with owned_glyphs(described_letters()) as exports:
     app = exports.Glyphs
@@ -99,6 +104,7 @@ The copy retains stored text. The property has no assignment operation; editing 
 glyph or its exported font is a different contract.
 
 <!-- example: glyport-description-copy -->
+
 ```python
 from copy import copy
 from fontlab_glyport.errors import UnsupportedCapability
@@ -124,6 +130,7 @@ the [attached-glyph example](glyport-managers.md#follow-document-ownership-and-r
 exercises that implemented entry path. A detached glyph's property refuses.
 
 <!-- example: glyport-description-model-snapshot -->
+
 ```python
 with owned_glyphs(described_letters()) as exports:
     glyph = exports.GSGlyph("A")
@@ -137,6 +144,7 @@ An arbitrary external object with no description contract is different from a
 known parsed record with a nil description. Do not turn that uncertainty into nil.
 
 <!-- example: glyport-description-unknown-source -->
+
 ```python
 from types import SimpleNamespace
 from fontlab_glyport.errors import UnsupportedCapability

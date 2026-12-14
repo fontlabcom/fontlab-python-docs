@@ -1,9 +1,6 @@
-
-
 <a name="typerig.core.base"></a>
 
 # `typerig.core.base`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.core.html">core</a>.base</h2> <div class="module">  <div class="docstring">
 

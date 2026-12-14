@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgVector"></a>
 
 # `fgVector`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgVector</span> = <a name="fontgate.fgVector" href="#fontgate.fgVector">class fgVector</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Vector representation
 
@@ -15,7 +11,6 @@ Constructors:
   fgVector(fgVector) - copy
   fgVector(fgPoint q0[, fgPoint q1]) - from one or two points
   fgVector(fgPoint, float l, float a)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgVector-__cmp__" href="#fgVector-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -128,7 +123,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>q0</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>q0</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgPoint)</pre>
@@ -143,18 +138,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgVector-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgVector.angle"></a>
 
 ## `angle`
-
 
 <dl class="function"><dt><a name="-fontgate.fgVector.angle" href="#-fontgate.fgVector.angle"><span class="function-name">fontgate.fgVector.angle</span></a> = angle<span class="argspec">(...)</span></dt><dd>
 
@@ -162,12 +155,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgVector.angleTo"></a>
 
 ## `angleTo`
-
 
 <dl class="function"><dt><a name="-fontgate.fgVector.angleTo" href="#-fontgate.fgVector.angleTo"><span class="function-name">fontgate.fgVector.angleTo</span></a> = angleTo<span class="argspec">(...)</span></dt><dd>
 
@@ -175,12 +165,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgVector.asDict"></a>
 
 ## `asDict`
-
 
 <dl class="function"><dt><a name="-fontgate.fgVector.asDict" href="#-fontgate.fgVector.asDict"><span class="function-name">fontgate.fgVector.asDict</span></a> = asDict<span class="argspec">(...)</span></dt><dd>
 
@@ -188,12 +175,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgVector.asTuple"></a>
 
 ## `asTuple`
-
 
 <dl class="function"><dt><a name="-fontgate.fgVector.asTuple" href="#-fontgate.fgVector.asTuple"><span class="function-name">fontgate.fgVector.asTuple</span></a> = asTuple<span class="argspec">(...)</span></dt><dd>
 
@@ -201,12 +185,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgVector.bbox"></a>
 
 ## `bbox`
-
 
 <dl class="function"><dt><a name="-fontgate.fgVector.bbox" href="#-fontgate.fgVector.bbox"><span class="function-name">fontgate.fgVector.bbox</span></a> = bbox<span class="argspec">(...)</span></dt><dd>
 
@@ -214,12 +195,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgVector.center"></a>
 
 ## `center`
-
 
 <dl class="function"><dt><a name="-fontgate.fgVector.center" href="#-fontgate.fgVector.center"><span class="function-name">fontgate.fgVector.center</span></a> = center<span class="argspec">(...)</span></dt><dd>
 
@@ -227,12 +205,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgVector.delta"></a>
 
 ## `delta`
-
 
 <dl class="function"><dt><a name="-fontgate.fgVector.delta" href="#-fontgate.fgVector.delta"><span class="function-name">fontgate.fgVector.delta</span></a> = delta<span class="argspec">(...)</span></dt><dd>
 
@@ -240,12 +215,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgVector.direction"></a>
 
 ## `direction`
-
 
 <dl class="function"><dt><a name="-fontgate.fgVector.direction" href="#-fontgate.fgVector.direction"><span class="function-name">fontgate.fgVector.direction</span></a> = direction<span class="argspec">(...)</span></dt><dd>
 
@@ -253,12 +225,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgVector.equivalent"></a>
 
 ## `equivalent`
-
 
 <dl class="function"><dt><a name="-fontgate.fgVector.equivalent" href="#-fontgate.fgVector.equivalent"><span class="function-name">fontgate.fgVector.equivalent</span></a> = equivalent<span class="argspec">(...)</span></dt><dd>
 
@@ -266,12 +235,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgVector.intersect"></a>
 
 ## `intersect`
-
 
 <dl class="function"><dt><a name="-fontgate.fgVector.intersect" href="#-fontgate.fgVector.intersect"><span class="function-name">fontgate.fgVector.intersect</span></a> = intersect<span class="argspec">(...)</span></dt><dd>
 
@@ -279,12 +245,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgVector.intersectY"></a>
 
 ## `intersectY`
-
 
 <dl class="function"><dt><a name="-fontgate.fgVector.intersectY" href="#-fontgate.fgVector.intersectY"><span class="function-name">fontgate.fgVector.intersectY</span></a> = intersectY<span class="argspec">(...)</span></dt><dd>
 
@@ -292,12 +255,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgVector.len"></a>
 
 ## `len`
-
 
 <dl class="function"><dt><a name="-fontgate.fgVector.len" href="#-fontgate.fgVector.len"><span class="function-name">fontgate.fgVector.len</span></a> = len<span class="argspec">(...)</span></dt><dd>
 
@@ -305,12 +265,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgVector.parallel"></a>
 
 ## `parallel`
-
 
 <dl class="function"><dt><a name="-fontgate.fgVector.parallel" href="#-fontgate.fgVector.parallel"><span class="function-name">fontgate.fgVector.parallel</span></a> = parallel<span class="argspec">(...)</span></dt><dd>
 
@@ -318,12 +275,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgVector.point"></a>
 
 ## `point`
-
 
 <dl class="function"><dt><a name="-fontgate.fgVector.point" href="#-fontgate.fgVector.point"><span class="function-name">fontgate.fgVector.point</span></a> = point<span class="argspec">(...)</span></dt><dd>
 
@@ -331,12 +285,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgVector.q0"></a>
 
 ## `q0`
-
 
 <dl class="descriptor"><dt>fontgate.fgVector.q0</dt>
 <dd>
@@ -346,12 +297,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgVector.q1"></a>
 
 ## `q1`
-
 
 <dl class="descriptor"><dt>fontgate.fgVector.q1</dt>
 <dd>
@@ -361,16 +309,12 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgVector.time"></a>
 
 ## `time`
-
 
 <dl class="function"><dt><a name="-fontgate.fgVector.time" href="#-fontgate.fgVector.time"><span class="function-name">fontgate.fgVector.time</span></a> = time<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">float time(fgPoint)</pre>
 
 </dd></dl>
-

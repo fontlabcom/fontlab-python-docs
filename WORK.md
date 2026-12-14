@@ -15,7 +15,6 @@ HTTP 200, 7143 bytes, SHA256
 5e7b64584ddfef9e276add3d465343c641b91c29840db34967735d4d00ab643e.
 This is HTTP-byte acceptance, not installer execution or API-site publication.
 
-
 ## 2026-11-17 — Instamix installation guide source update
 
 Added an Instamix package guide and navigation entry; updated installation,

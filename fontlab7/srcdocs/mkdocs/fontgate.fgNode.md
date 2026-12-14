@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgNode"></a>
 
 # `fgNode`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgNode</span> = <a name="fontgate.fgNode" href="#fontgate.fgNode">class fgNode</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Node representation
 
@@ -20,7 +16,6 @@ Math operation:
   fgNode + fgNode
   fgNode - fgNode
   fgNode * float</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgNode-__add__" href="#fgNode-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -138,7 +133,7 @@ Math operation:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>flags</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>flags</dt>
 <dd>
 
 <pre class="doc" markdown="0">(int)</pre>
@@ -174,18 +169,16 @@ Math operation:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgNode-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgNode.flags"></a>
 
 ## `flags`
-
 
 <dl class="descriptor"><dt>fontgate.fgNode.flags</dt>
 <dd>
@@ -195,12 +188,9 @@ Math operation:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgNode.isG2"></a>
 
 ## `isG2`
-
 
 <dl class="function"><dt><a name="-fontgate.fgNode.isG2" href="#-fontgate.fgNode.isG2"><span class="function-name">fontgate.fgNode.isG2</span></a> = isG2<span class="argspec">(...)</span></dt><dd>
 
@@ -208,12 +198,9 @@ Math operation:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgNode.isInterpolatedX"></a>
 
 ## `isInterpolatedX`
-
 
 <dl class="function"><dt><a name="-fontgate.fgNode.isInterpolatedX" href="#-fontgate.fgNode.isInterpolatedX"><span class="function-name">fontgate.fgNode.isInterpolatedX</span></a> = isInterpolatedX<span class="argspec">(...)</span></dt><dd>
 
@@ -221,12 +208,9 @@ Math operation:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgNode.isInterpolatedY"></a>
 
 ## `isInterpolatedY`
-
 
 <dl class="function"><dt><a name="-fontgate.fgNode.isInterpolatedY" href="#-fontgate.fgNode.isInterpolatedY"><span class="function-name">fontgate.fgNode.isInterpolatedY</span></a> = isInterpolatedY<span class="argspec">(...)</span></dt><dd>
 
@@ -234,12 +218,9 @@ Math operation:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgNode.isOff"></a>
 
 ## `isOff`
-
 
 <dl class="function"><dt><a name="-fontgate.fgNode.isOff" href="#-fontgate.fgNode.isOff"><span class="function-name">fontgate.fgNode.isOff</span></a> = isOff<span class="argspec">(...)</span></dt><dd>
 
@@ -247,12 +228,9 @@ Math operation:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgNode.isOn"></a>
 
 ## `isOn`
-
 
 <dl class="function"><dt><a name="-fontgate.fgNode.isOn" href="#-fontgate.fgNode.isOn"><span class="function-name">fontgate.fgNode.isOn</span></a> = isOn<span class="argspec">(...)</span></dt><dd>
 
@@ -260,12 +238,9 @@ Math operation:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgNode.isSelected"></a>
 
 ## `isSelected`
-
 
 <dl class="function"><dt><a name="-fontgate.fgNode.isSelected" href="#-fontgate.fgNode.isSelected"><span class="function-name">fontgate.fgNode.isSelected</span></a> = isSelected<span class="argspec">(...)</span></dt><dd>
 
@@ -273,12 +248,9 @@ Math operation:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgNode.kind"></a>
 
 ## `kind`
-
 
 <dl class="descriptor"><dt>fontgate.fgNode.kind</dt>
 <dd>
@@ -288,12 +260,9 @@ Math operation:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgNode.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontgate.fgNode.name</dt>
 <dd>
@@ -303,12 +272,9 @@ Math operation:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgNode.point"></a>
 
 ## `point`
-
 
 <dl class="descriptor"><dt>fontgate.fgNode.point</dt>
 <dd>
@@ -318,12 +284,9 @@ Math operation:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgNode.setG2"></a>
 
 ## `setG2`
-
 
 <dl class="function"><dt><a name="-fontgate.fgNode.setG2" href="#-fontgate.fgNode.setG2"><span class="function-name">fontgate.fgNode.setG2</span></a> = setG2<span class="argspec">(...)</span></dt><dd>
 
@@ -331,12 +294,9 @@ Math operation:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgNode.setInterpolatedX"></a>
 
 ## `setInterpolatedX`
-
 
 <dl class="function"><dt><a name="-fontgate.fgNode.setInterpolatedX" href="#-fontgate.fgNode.setInterpolatedX"><span class="function-name">fontgate.fgNode.setInterpolatedX</span></a> = setInterpolatedX<span class="argspec">(...)</span></dt><dd>
 
@@ -344,12 +304,9 @@ Math operation:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgNode.setInterpolatedY"></a>
 
 ## `setInterpolatedY`
-
 
 <dl class="function"><dt><a name="-fontgate.fgNode.setInterpolatedY" href="#-fontgate.fgNode.setInterpolatedY"><span class="function-name">fontgate.fgNode.setInterpolatedY</span></a> = setInterpolatedY<span class="argspec">(...)</span></dt><dd>
 
@@ -357,12 +314,9 @@ Math operation:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgNode.setSelected"></a>
 
 ## `setSelected`
-
 
 <dl class="function"><dt><a name="-fontgate.fgNode.setSelected" href="#-fontgate.fgNode.setSelected"><span class="function-name">fontgate.fgNode.setSelected</span></a> = setSelected<span class="argspec">(...)</span></dt><dd>
 
@@ -370,12 +324,9 @@ Math operation:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgNode.smooth"></a>
 
 ## `smooth`
-
 
 <dl class="descriptor"><dt>fontgate.fgNode.smooth</dt>
 <dd>
@@ -385,16 +336,12 @@ Math operation:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgNode.transform"></a>
 
 ## `transform`
-
 
 <dl class="function"><dt><a name="-fontgate.fgNode.transform" href="#-fontgate.fgNode.transform"><span class="function-name">fontgate.fgNode.transform</span></a> = transform<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">transform(fgMatrix)</pre>
 
 </dd></dl>
-

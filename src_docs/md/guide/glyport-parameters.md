@@ -4,7 +4,6 @@ this_file: src_docs/md/guide/glyport-parameters.md
 
 # Ordered parameters and Arabic presentation forms
 
-
 The numerical ordinary-artifact results below identify their retained predecessor
 checkpoint. The [current manager/profile guide](glyport-managers.md) documents
 the H source changes. Earlier source assumptions are corrected below; original
@@ -30,22 +29,23 @@ matters when several dirty builds share that label.
 
 The same collection supports two different questions:
 
-| Operation | Meaning |
-| --- | --- |
-| `parameters["Name"]` | Value of the first **active** matching parameter, or `None` |
-| `"Name" in parameters` | A matching object exists, including an inactive one |
-| `parameters[index]` | The actual ordered parameter object |
-| `parameters["Name"] = value` | Change the first matching object, retaining its active flag; append if absent |
-| `parameters["Name"] = None` | Remove the first matching object |
-| `del parameters["Name"]` | Remove the first match; missing or empty names are a no-op |
+| Operation                      | Meaning                                                                                 |
+| ------------------------------ | --------------------------------------------------------------------------------------- |
+| `parameters["Name"]`           | Value of the first **active** matching parameter, or `None`                             |
+| `"Name" in parameters`         | A matching object exists, including an inactive one                                     |
+| `parameters[index]`            | The actual ordered parameter object                                                     |
+| `parameters["Name"] = value`   | Change the first matching object, retaining its active flag; append if absent           |
+| `parameters["Name"] = None`    | Remove the first matching object                                                        |
+| `del parameters["Name"]`       | Remove the first match; missing or empty names are a no-op                              |
 | `parameters.remove(parameter)` | Remove that parameter object (by identity); `ValueError` if it is not in the collection |
-| Indexed replacement/deletion | Replace/remove that position and detach the old object |
+| Indexed replacement/deletion   | Replace/remove that position and detach the old object                                  |
 
 Do not treat name lookup as an ordinary dictionary when duplicates or inactive
 entries matter. A name assignment can change an inactive object while a later
 active duplicate still supplies the effective value.
 
 <!-- example: glyport-ordered-parameters -->
+
 ```python
 from fontlab_glyport.model import GSCustomParameter, Model
 from fontlab_glyport.model.fake_backend import FakeBackend
@@ -79,6 +79,7 @@ large positive or negative index. A negative index adds the current length once;
 removing an object detaches it, while the supplied replacement becomes live.
 
 <!-- example: glyport-parameter-indexes -->
+
 ```python
 from fontlab_glyport.model import GSCustomParameter, Model
 from fontlab_glyport.model.fake_backend import FakeBackend
@@ -123,6 +124,7 @@ data changes. The presentation setting is read from the glyph's parent **font**;
 a master parameter does not enable the font setting.
 
 <!-- example: glyport-parameter-master-isolation -->
+
 ```python
 from fontlab_glyport.model import GSCustomParameter, Model
 from fontlab_glyport.model.fake_backend import FakeBackend
@@ -152,6 +154,7 @@ This storage diagnostic reconstructs a Python model over the same owned backend.
 It is not a native font save/reopen test:
 
 <!-- example: glyport-parameter-legacy-storage -->
+
 ```python
 from fontlab_glyport.model import GSCustomParameter, Model
 from fontlab_glyport.model.fake_backend import FakeBackend
@@ -184,6 +187,7 @@ an explicit Boolean for a setting; raw Python truthiness does not describe the
 upstream string-conversion rules.
 
 <!-- example: glyport-arabic-presentation -->
+
 ```python
 from fontlab_glyport.model import GSCustomParameter, GSGlyph, Model
 from fontlab_glyport.model.fake_backend import FakeBackend
@@ -238,6 +242,7 @@ record; the overlay runs later. Conversely, storing Arabic script on a Latin
 resolved record does not make it an Arabic presentation candidate.
 
 <!-- example: glyport-arabic-stored-overlay -->
+
 ```python
 from fontlab_glyport.model import GSGlyph, Model
 from fontlab_glyport.model.fake_backend import FakeBackend
@@ -261,6 +266,7 @@ name-collision adjustment is a separate open route: it can clear encodings even
 with `changeName=False`. The no-conflict examples do not prove that route.
 
 <!-- example: glyport-arabic-reset-and-refresh -->
+
 ```python
 from fontlab_glyport.model import GSGlyph, Model
 from fontlab_glyport.model.fake_backend import FakeBackend
@@ -288,15 +294,15 @@ parsing, then float32. Other strings use NSString.integerValue. The default
 formatter is process-cached; an explicit locale below owns a temporary formatter
 and changes no global preferences.
 
-| Input and route | Result | Enables presentation? |
-| --- | --- | --- |
-| Numeric `0.5` | Retained `0.5` | Yes |
-| Numeric `1e-46` | Retained double precision | Yes |
-| String `"YES"` or `"true"` | Integer `0` | No |
-| String `"1e-3"` without the decimal separator | Leading integer `1` | Yes |
-| String `"1.0e-46"`, dot-decimal locale | Float32 `0.0` | No |
-| String `"0,5"`, comma-decimal locale | Float32 `0.5` | Yes |
-| Malformed decimal `"0.5junk"`, dot-decimal locale | Nonzero float `2**63` sentinel | Yes |
+| Input and route                                   | Result                         | Enables presentation? |
+| ------------------------------------------------- | ------------------------------ | --------------------- |
+| Numeric `0.5`                                     | Retained `0.5`                 | Yes                   |
+| Numeric `1e-46`                                   | Retained double precision      | Yes                   |
+| String `"YES"` or `"true"`                        | Integer `0`                    | No                    |
+| String `"1e-3"` without the decimal separator     | Leading integer `1`            | Yes                   |
+| String `"1.0e-46"`, dot-decimal locale            | Float32 `0.0`                  | No                    |
+| String `"0,5"`, comma-decimal locale              | Float32 `0.5`                  | Yes                   |
+| Malformed decimal `"0.5junk"`, dot-decimal locale | Nonzero float `2**63` sentinel | Yes                   |
 
 The failed-parse sentinel is an upstream quirk established by retained machine
 code and independent Foundation observations. It is not a recommendation to use
@@ -304,6 +310,7 @@ malformed input. Guessing `bool(text)` or treating every parse failure as zero
 would change the setting's behaviour.
 
 <!-- example: glyport-parameter-numeric-macos -->
+
 ```python
 from fontlab_glyport.model import GSCustomParameter, Model
 from fontlab_glyport.model.fake_backend import FakeBackend

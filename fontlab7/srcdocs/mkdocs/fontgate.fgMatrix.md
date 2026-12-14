@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgMatrix"></a>
 
 # `fgMatrix`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgMatrix</span> = <a name="fontgate.fgMatrix" href="#fontgate.fgMatrix">class fgMatrix</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Transformation matrix representation
 
@@ -17,7 +13,6 @@ Constructors:
 
 Math operation:
   fgMatrix * fgMatrix</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgMatrix-__add__" href="#fgMatrix-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -201,7 +196,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>dx</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>dx</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -244,18 +239,16 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgMatrix-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgMatrix.asDict"></a>
 
 ## `asDict`
-
 
 <dl class="function"><dt><a name="-fontgate.fgMatrix.asDict" href="#-fontgate.fgMatrix.asDict"><span class="function-name">fontgate.fgMatrix.asDict</span></a> = asDict<span class="argspec">(...)</span></dt><dd>
 
@@ -263,12 +256,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgMatrix.assign"></a>
 
 ## `assign`
-
 
 <dl class="function"><dt><a name="-fontgate.fgMatrix.assign" href="#-fontgate.fgMatrix.assign"><span class="function-name">fontgate.fgMatrix.assign</span></a> = assign<span class="argspec">(...)</span></dt><dd>
 
@@ -276,12 +266,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgMatrix.asTuple"></a>
 
 ## `asTuple`
-
 
 <dl class="function"><dt><a name="-fontgate.fgMatrix.asTuple" href="#-fontgate.fgMatrix.asTuple"><span class="function-name">fontgate.fgMatrix.asTuple</span></a> = asTuple<span class="argspec">(...)</span></dt><dd>
 
@@ -289,12 +276,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgMatrix.determinant"></a>
 
 ## `determinant`
-
 
 <dl class="function"><dt><a name="-fontgate.fgMatrix.determinant" href="#-fontgate.fgMatrix.determinant"><span class="function-name">fontgate.fgMatrix.determinant</span></a> = determinant<span class="argspec">(...)</span></dt><dd>
 
@@ -302,12 +286,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgMatrix.invert"></a>
 
 ## `invert`
-
 
 <dl class="function"><dt><a name="-fontgate.fgMatrix.invert" href="#-fontgate.fgMatrix.invert"><span class="function-name">fontgate.fgMatrix.invert</span></a> = invert<span class="argspec">(...)</span></dt><dd>
 
@@ -315,12 +296,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgMatrix.inverted"></a>
 
 ## `inverted`
-
 
 <dl class="function"><dt><a name="-fontgate.fgMatrix.inverted" href="#-fontgate.fgMatrix.inverted"><span class="function-name">fontgate.fgMatrix.inverted</span></a> = inverted<span class="argspec">(...)</span></dt><dd>
 
@@ -328,12 +306,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgMatrix.invertible"></a>
 
 ## `invertible`
-
 
 <dl class="function"><dt><a name="-fontgate.fgMatrix.invertible" href="#-fontgate.fgMatrix.invertible"><span class="function-name">fontgate.fgMatrix.invertible</span></a> = invertible<span class="argspec">(...)</span></dt><dd>
 
@@ -341,12 +316,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgMatrix.noMove"></a>
 
 ## `noMove`
-
 
 <dl class="function"><dt><a name="-fontgate.fgMatrix.noMove" href="#-fontgate.fgMatrix.noMove"><span class="function-name">fontgate.fgMatrix.noMove</span></a> = noMove<span class="argspec">(...)</span></dt><dd>
 
@@ -354,12 +326,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgMatrix.noRotate"></a>
 
 ## `noRotate`
-
 
 <dl class="function"><dt><a name="-fontgate.fgMatrix.noRotate" href="#-fontgate.fgMatrix.noRotate"><span class="function-name">fontgate.fgMatrix.noRotate</span></a> = noRotate<span class="argspec">(...)</span></dt><dd>
 
@@ -367,12 +336,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgMatrix.noScale"></a>
 
 ## `noScale`
-
 
 <dl class="function"><dt><a name="-fontgate.fgMatrix.noScale" href="#-fontgate.fgMatrix.noScale"><span class="function-name">fontgate.fgMatrix.noScale</span></a> = noScale<span class="argspec">(...)</span></dt><dd>
 
@@ -380,12 +346,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgMatrix.scale"></a>
 
 ## `scale`
-
 
 <dl class="function"><dt><a name="-fontgate.fgMatrix.scale" href="#-fontgate.fgMatrix.scale"><span class="function-name">fontgate.fgMatrix.scale</span></a> = scale<span class="argspec">(...)</span></dt><dd>
 
@@ -393,12 +356,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgMatrix.slant"></a>
 
 ## `slant`
-
 
 <dl class="function"><dt><a name="-fontgate.fgMatrix.slant" href="#-fontgate.fgMatrix.slant"><span class="function-name">fontgate.fgMatrix.slant</span></a> = slant<span class="argspec">(...)</span></dt><dd>
 
@@ -406,16 +366,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgMatrix.standard"></a>
 
 ## `standard`
-
 
 <dl class="function"><dt><a name="-fontgate.fgMatrix.standard" href="#-fontgate.fgMatrix.standard"><span class="function-name">fontgate.fgMatrix.standard</span></a> = standard<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">bool standard()</pre>
 
 </dd></dl>
-

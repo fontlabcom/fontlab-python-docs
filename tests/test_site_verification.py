@@ -127,9 +127,9 @@ def _package_page(site, name, body):
     page.write_text(f"<html><body><article>{body}</article></body></html>")
 
 
-
-
-def test_package_content_when_every_package_renders_members_and_docs_then_no_problem(tmp_path):
+def test_package_content_when_every_package_renders_members_and_docs_then_no_problem(
+    tmp_path,
+):
     from scripts.verify_site import package_content_problems
 
     _package_page(tmp_path, "glyport", MEMBER)
@@ -141,16 +141,23 @@ def test_package_content_when_every_package_renders_members_and_docs_then_no_pro
     [
         (None, "missing page"),
         ("<p>Overview only.</p>", "no rendered members"),
-        ('<h2 class="doc doc-heading"><code>f()</code></h2><div class="doc doc-contents "></div>', "no docstrings"),
+        (
+            '<h2 class="doc doc-heading"><code>f()</code></h2><div class="doc doc-contents "></div>',
+            "no docstrings",
+        ),
     ],
 )
-def test_package_content_when_package_page_is_empty_or_stubless_then_reported(tmp_path, body, problem):
+def test_package_content_when_package_page_is_empty_or_stubless_then_reported(
+    tmp_path, body, problem
+):
     """Owner (issue 106): a package that only imports inside FontLab must never render empty."""
     from scripts.verify_site import package_content_problems
 
     if body is not None:
         _package_page(tmp_path, "fontport", body)
-    assert package_content_problems(tmp_path, ["fontport"]) == [{"package": "fontport", "problem": problem}]
+    assert package_content_problems(tmp_path, ["fontport"]) == [
+        {"package": "fontport", "problem": problem}
+    ]
 
 
 # Portable-codec (fflate level 9) size of fixture_site's search index, measured once.
@@ -169,7 +176,4 @@ def test_search_gzip_bytes_when_monolithic_index_then_uses_portable_codec(
 
     monkeypatch.setattr(gzip, "compress", forbidden)
     report = verify_site(site, coverage, legacy_root=tmp_path)
-    assert (
-        report["search_gzip_bytes"]
-        == MONOLITHIC_GOLDEN
-    )
+    assert report["search_gzip_bytes"] == MONOLITHIC_GOLDEN

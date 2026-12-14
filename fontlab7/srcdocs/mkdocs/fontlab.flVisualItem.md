@@ -1,12 +1,8 @@
-
-
 <a name="fontlab.flVisualItem"></a>
 
 # `flVisualItem`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flVisualItem</span> = <a name="fontlab.flVisualItem" href="#fontlab.flVisualItem">class flVisualItem</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flVisualItem representation
 
@@ -15,7 +11,6 @@ Constructors:
   flVisualItem(flVisualItem)
   flVisualItem(flObject)
   flVisualItem(objId id)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flVisualItem-__delattr__" href="#flVisualItem-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -393,7 +388,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flVisualItem-cloneObject" href="#flVisualItem-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flVisualItem-cloneObject" href="#flVisualItem-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">flObject <a href="#fontlab.flVisualItem-cloneObject">cloneObject</a>(const flObject&);</pre>
 
@@ -419,7 +414,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -546,7 +541,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Listeners</span> = {'ClickListener': 8, 'DragListener': 4, 'HoverListener': 1, 'MoveListener': 2}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Listeners</span> = {'ClickListener': 8, 'DragListener': 4, 'HoverListener': 1, 'MoveListener': 2}</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flVisualItem-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
@@ -555,11 +550,9 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 
-
 <a name="fontlab.flVisualItem.acceptEvents"></a>
 
 ## `acceptEvents`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.acceptEvents" href="#-fontlab.flVisualItem.acceptEvents"><span class="function-name">fontlab.flVisualItem.acceptEvents</span></a> = acceptEvents<span class="argspec">(...)</span></dt><dd>
 
@@ -567,12 +560,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.activateEditor"></a>
 
 ## `activateEditor`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.activateEditor" href="#-fontlab.flVisualItem.activateEditor"><span class="function-name">fontlab.flVisualItem.activateEditor</span></a> = activateEditor<span class="argspec">(...)</span></dt><dd>
 
@@ -580,12 +570,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.addedToCanvas"></a>
 
 ## `addedToCanvas`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.addedToCanvas" href="#-fontlab.flVisualItem.addedToCanvas"><span class="function-name">fontlab.flVisualItem.addedToCanvas</span></a> = addedToCanvas<span class="argspec">(...)</span></dt><dd>
 
@@ -593,12 +580,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.adjustCanvasPosition"></a>
 
 ## `adjustCanvasPosition`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.adjustCanvasPosition" href="#-fontlab.flVisualItem.adjustCanvasPosition"><span class="function-name">fontlab.flVisualItem.adjustCanvasPosition</span></a> = adjustCanvasPosition<span class="argspec">(...)</span></dt><dd>
 
@@ -606,12 +590,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.adjustPosition"></a>
 
 ## `adjustPosition`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.adjustPosition" href="#-fontlab.flVisualItem.adjustPosition"><span class="function-name">fontlab.flVisualItem.adjustPosition</span></a> = adjustPosition<span class="argspec">(...)</span></dt><dd>
 
@@ -619,12 +600,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.appendDecorator"></a>
 
 ## `appendDecorator`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.appendDecorator" href="#-fontlab.flVisualItem.appendDecorator"><span class="function-name">fontlab.flVisualItem.appendDecorator</span></a> = appendDecorator<span class="argspec">(...)</span></dt><dd>
 
@@ -632,12 +610,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.boundingRectOnCanvas"></a>
 
 ## `boundingRectOnCanvas`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.boundingRectOnCanvas" href="#-fontlab.flVisualItem.boundingRectOnCanvas"><span class="function-name">fontlab.flVisualItem.boundingRectOnCanvas</span></a> = boundingRectOnCanvas<span class="argspec">(...)</span></dt><dd>
 
@@ -645,12 +620,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.canvas"></a>
 
 ## `canvas`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.canvas" href="#-fontlab.flVisualItem.canvas"><span class="function-name">fontlab.flVisualItem.canvas</span></a> = canvas<span class="argspec">(...)</span></dt><dd>
 
@@ -658,12 +630,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.changed"></a>
 
 ## `changed`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.changed" href="#-fontlab.flVisualItem.changed"><span class="function-name">fontlab.flVisualItem.changed</span></a> = changed<span class="argspec">(...)</span></dt><dd>
 
@@ -671,12 +640,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.checkInitHistoryState"></a>
 
 ## `checkInitHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.checkInitHistoryState" href="#-fontlab.flVisualItem.checkInitHistoryState"><span class="function-name">fontlab.flVisualItem.checkInitHistoryState</span></a> = checkInitHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -684,12 +650,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.clearAboveHistory"></a>
 
 ## `clearAboveHistory`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.clearAboveHistory" href="#-fontlab.flVisualItem.clearAboveHistory"><span class="function-name">fontlab.flVisualItem.clearAboveHistory</span></a> = clearAboveHistory<span class="argspec">(...)</span></dt><dd>
 
@@ -697,12 +660,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.clearDecorators"></a>
 
 ## `clearDecorators`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.clearDecorators" href="#-fontlab.flVisualItem.clearDecorators"><span class="function-name">fontlab.flVisualItem.clearDecorators</span></a> = clearDecorators<span class="argspec">(...)</span></dt><dd>
 
@@ -710,12 +670,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.clearFlag"></a>
 
 ## `clearFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.clearFlag" href="#-fontlab.flVisualItem.clearFlag"><span class="function-name">fontlab.flVisualItem.clearFlag</span></a> = clearFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -723,12 +680,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.clearFlags"></a>
 
 ## `clearFlags`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.clearFlags" href="#-fontlab.flVisualItem.clearFlags"><span class="function-name">fontlab.flVisualItem.clearFlags</span></a> = clearFlags<span class="argspec">(...)</span></dt><dd>
 
@@ -736,12 +690,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.clearItems"></a>
 
 ## `clearItems`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.clearItems" href="#-fontlab.flVisualItem.clearItems"><span class="function-name">fontlab.flVisualItem.clearItems</span></a> = clearItems<span class="argspec">(...)</span></dt><dd>
 
@@ -749,12 +700,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.clone"></a>
 
 ## `clone`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.clone" href="#-fontlab.flVisualItem.clone"><span class="function-name">fontlab.flVisualItem.clone</span></a> = clone<span class="argspec">(...)</span></dt><dd>
 
@@ -762,12 +710,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.cloneObject"></a>
 
 ## `cloneObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.cloneObject" href="#-fontlab.flVisualItem.cloneObject"><span class="function-name">fontlab.flVisualItem.cloneObject</span></a> = cloneObject<span class="argspec">(...)</span></dt><dd>
 
@@ -775,12 +720,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.contain"></a>
 
 ## `contain`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.contain" href="#-fontlab.flVisualItem.contain"><span class="function-name">fontlab.flVisualItem.contain</span></a> = contain<span class="argspec">(...)</span></dt><dd>
 
@@ -788,12 +730,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.containsItem"></a>
 
 ## `containsItem`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.containsItem" href="#-fontlab.flVisualItem.containsItem"><span class="function-name">fontlab.flVisualItem.containsItem</span></a> = containsItem<span class="argspec">(...)</span></dt><dd>
 
@@ -801,12 +740,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.createHistoryState"></a>
 
 ## `createHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.createHistoryState" href="#-fontlab.flVisualItem.createHistoryState"><span class="function-name">fontlab.flVisualItem.createHistoryState</span></a> = createHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -814,12 +750,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.createObject"></a>
 
 ## `createObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.createObject" href="#-fontlab.flVisualItem.createObject"><span class="function-name">fontlab.flVisualItem.createObject</span></a> = createObject<span class="argspec">(...)</span></dt><dd>
 
@@ -827,12 +760,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.currentHistoryState"></a>
 
 ## `currentHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.currentHistoryState" href="#-fontlab.flVisualItem.currentHistoryState"><span class="function-name">fontlab.flVisualItem.currentHistoryState</span></a> = currentHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -840,12 +770,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.deactivateEditor"></a>
 
 ## `deactivateEditor`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.deactivateEditor" href="#-fontlab.flVisualItem.deactivateEditor"><span class="function-name">fontlab.flVisualItem.deactivateEditor</span></a> = deactivateEditor<span class="argspec">(...)</span></dt><dd>
 
@@ -853,12 +780,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.distanceTo"></a>
 
 ## `distanceTo`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.distanceTo" href="#-fontlab.flVisualItem.distanceTo"><span class="function-name">fontlab.flVisualItem.distanceTo</span></a> = distanceTo<span class="argspec">(...)</span></dt><dd>
 
@@ -866,12 +790,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.flag"></a>
 
 ## `flag`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.flag" href="#-fontlab.flVisualItem.flag"><span class="function-name">fontlab.flVisualItem.flag</span></a> = flag<span class="argspec">(...)</span></dt><dd>
 
@@ -879,20 +800,15 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.flObjectFlags"></a>
 
 ## `flObjectFlags`
 
-
 <span class="other-name">fontlab.flVisualItem.flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}
-
 
 <a name="fontlab.flVisualItem.getProperties"></a>
 
 ## `getProperties`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.getProperties" href="#-fontlab.flVisualItem.getProperties"><span class="function-name">fontlab.flVisualItem.getProperties</span></a> = getProperties<span class="argspec">(...)</span></dt><dd>
 
@@ -900,12 +816,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.getProperty"></a>
 
 ## `getProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.getProperty" href="#-fontlab.flVisualItem.getProperty"><span class="function-name">fontlab.flVisualItem.getProperty</span></a> = getProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -913,12 +826,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.getPropertyFloat"></a>
 
 ## `getPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.getPropertyFloat" href="#-fontlab.flVisualItem.getPropertyFloat"><span class="function-name">fontlab.flVisualItem.getPropertyFloat</span></a> = getPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -926,12 +836,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.getPropertyInt"></a>
 
 ## `getPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.getPropertyInt" href="#-fontlab.flVisualItem.getPropertyInt"><span class="function-name">fontlab.flVisualItem.getPropertyInt</span></a> = getPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -939,12 +846,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.hasChanges"></a>
 
 ## `hasChanges`
-
 
 <dl class="descriptor"><dt>fontlab.flVisualItem.hasChanges</dt>
 <dd>
@@ -954,12 +858,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flVisualItem.hasHistoryState"></a>
 
 ## `hasHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.hasHistoryState" href="#-fontlab.flVisualItem.hasHistoryState"><span class="function-name">fontlab.flVisualItem.hasHistoryState</span></a> = hasHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -967,12 +868,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.hasHistoryStates"></a>
 
 ## `hasHistoryStates`
-
 
 <dl class="descriptor"><dt>fontlab.flVisualItem.hasHistoryStates</dt>
 <dd>
@@ -982,12 +880,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flVisualItem.haveCanvas"></a>
 
 ## `haveCanvas`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.haveCanvas" href="#-fontlab.flVisualItem.haveCanvas"><span class="function-name">fontlab.flVisualItem.haveCanvas</span></a> = haveCanvas<span class="argspec">(...)</span></dt><dd>
 
@@ -995,12 +890,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.haveEditor"></a>
 
 ## `haveEditor`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.haveEditor" href="#-fontlab.flVisualItem.haveEditor"><span class="function-name">fontlab.flVisualItem.haveEditor</span></a> = haveEditor<span class="argspec">(...)</span></dt><dd>
 
@@ -1008,12 +900,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.haveObject"></a>
 
 ## `haveObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.haveObject" href="#-fontlab.flVisualItem.haveObject"><span class="function-name">fontlab.flVisualItem.haveObject</span></a> = haveObject<span class="argspec">(...)</span></dt><dd>
 
@@ -1021,12 +910,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.hide"></a>
 
 ## `hide`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.hide" href="#-fontlab.flVisualItem.hide"><span class="function-name">fontlab.flVisualItem.hide</span></a> = hide<span class="argspec">(...)</span></dt><dd>
 
@@ -1034,12 +920,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.historyStates"></a>
 
 ## `historyStates`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.historyStates" href="#-fontlab.flVisualItem.historyStates"><span class="function-name">fontlab.flVisualItem.historyStates</span></a> = historyStates<span class="argspec">(...)</span></dt><dd>
 
@@ -1047,12 +930,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.hovered"></a>
 
 ## `hovered`
-
 
 <dl class="descriptor"><dt>fontlab.flVisualItem.hovered</dt>
 <dd>
@@ -1062,12 +942,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flVisualItem.id"></a>
 
 ## `id`
-
 
 <dl class="descriptor"><dt>fontlab.flVisualItem.id</dt>
 <dd>
@@ -1077,12 +954,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flVisualItem.independedAll"></a>
 
 ## `independedAll`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.independedAll" href="#-fontlab.flVisualItem.independedAll"><span class="function-name">fontlab.flVisualItem.independedAll</span></a> = independedAll<span class="argspec">(...)</span></dt><dd>
 
@@ -1090,12 +964,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.initialHistoryState"></a>
 
 ## `initialHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.initialHistoryState" href="#-fontlab.flVisualItem.initialHistoryState"><span class="function-name">fontlab.flVisualItem.initialHistoryState</span></a> = initialHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1103,12 +974,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.instanceAcceptEvents"></a>
 
 ## `instanceAcceptEvents`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.instanceAcceptEvents" href="#-fontlab.flVisualItem.instanceAcceptEvents"><span class="function-name">fontlab.flVisualItem.instanceAcceptEvents</span></a> = instanceAcceptEvents<span class="argspec">(...)</span></dt><dd>
 
@@ -1116,12 +984,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.instanceType"></a>
 
 ## `instanceType`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.instanceType" href="#-fontlab.flVisualItem.instanceType"><span class="function-name">fontlab.flVisualItem.instanceType</span></a> = instanceType<span class="argspec">(...)</span></dt><dd>
 
@@ -1129,12 +994,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.invselect"></a>
 
 ## `invselect`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.invselect" href="#-fontlab.flVisualItem.invselect"><span class="function-name">fontlab.flVisualItem.invselect</span></a> = invselect<span class="argspec">(...)</span></dt><dd>
 
@@ -1142,12 +1004,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.isChanged"></a>
 
 ## `isChanged`
-
 
 <dl class="descriptor"><dt>fontlab.flVisualItem.isChanged</dt>
 <dd>
@@ -1157,12 +1016,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flVisualItem.isEqual"></a>
 
 ## `isEqual`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.isEqual" href="#-fontlab.flVisualItem.isEqual"><span class="function-name">fontlab.flVisualItem.isEqual</span></a> = isEqual<span class="argspec">(...)</span></dt><dd>
 
@@ -1170,12 +1026,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.isNull"></a>
 
 ## `isNull`
-
 
 <dl class="descriptor"><dt>fontlab.flVisualItem.isNull</dt>
 <dd>
@@ -1185,12 +1038,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flVisualItem.isPresent"></a>
 
 ## `isPresent`
-
 
 <dl class="descriptor"><dt>fontlab.flVisualItem.isPresent</dt>
 <dd>
@@ -1200,12 +1050,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flVisualItem.isReleased"></a>
 
 ## `isReleased`
-
 
 <dl class="descriptor"><dt>fontlab.flVisualItem.isReleased</dt>
 <dd>
@@ -1215,12 +1062,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flVisualItem.isSelectable"></a>
 
 ## `isSelectable`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.isSelectable" href="#-fontlab.flVisualItem.isSelectable"><span class="function-name">fontlab.flVisualItem.isSelectable</span></a> = isSelectable<span class="argspec">(...)</span></dt><dd>
 
@@ -1228,12 +1072,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.isStableSelect"></a>
 
 ## `isStableSelect`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.isStableSelect" href="#-fontlab.flVisualItem.isStableSelect"><span class="function-name">fontlab.flVisualItem.isStableSelect</span></a> = isStableSelect<span class="argspec">(...)</span></dt><dd>
 
@@ -1241,12 +1082,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.isValid"></a>
 
 ## `isValid`
-
 
 <dl class="descriptor"><dt>fontlab.flVisualItem.isValid</dt>
 <dd>
@@ -1256,12 +1094,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flVisualItem.itemScale"></a>
 
 ## `itemScale`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.itemScale" href="#-fontlab.flVisualItem.itemScale"><span class="function-name">fontlab.flVisualItem.itemScale</span></a> = itemScale<span class="argspec">(...)</span></dt><dd>
 
@@ -1269,20 +1104,15 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.Listeners"></a>
 
 ## `Listeners`
 
-
 <span class="other-name">fontlab.flVisualItem.Listeners</span> = {'ClickListener': 8, 'DragListener': 4, 'HoverListener': 1, 'MoveListener': 2}
-
 
 <a name="fontlab.flVisualItem.locked"></a>
 
 ## `locked`
-
 
 <dl class="descriptor"><dt>fontlab.flVisualItem.locked</dt>
 <dd>
@@ -1292,12 +1122,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flVisualItem.mapCanvasDistanceToItem"></a>
 
 ## `mapCanvasDistanceToItem`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.mapCanvasDistanceToItem" href="#-fontlab.flVisualItem.mapCanvasDistanceToItem"><span class="function-name">fontlab.flVisualItem.mapCanvasDistanceToItem</span></a> = mapCanvasDistanceToItem<span class="argspec">(...)</span></dt><dd>
 
@@ -1305,12 +1132,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.mapCanvasToItem"></a>
 
 ## `mapCanvasToItem`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.mapCanvasToItem" href="#-fontlab.flVisualItem.mapCanvasToItem"><span class="function-name">fontlab.flVisualItem.mapCanvasToItem</span></a> = mapCanvasToItem<span class="argspec">(...)</span></dt><dd>
 
@@ -1318,12 +1142,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.mapItemToCanvas"></a>
 
 ## `mapItemToCanvas`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.mapItemToCanvas" href="#-fontlab.flVisualItem.mapItemToCanvas"><span class="function-name">fontlab.flVisualItem.mapItemToCanvas</span></a> = mapItemToCanvas<span class="argspec">(...)</span></dt><dd>
 
@@ -1331,12 +1152,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.metricStep"></a>
 
 ## `metricStep`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.metricStep" href="#-fontlab.flVisualItem.metricStep"><span class="function-name">fontlab.flVisualItem.metricStep</span></a> = metricStep<span class="argspec">(...)</span></dt><dd>
 
@@ -1344,12 +1162,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.move"></a>
 
 ## `move`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.move" href="#-fontlab.flVisualItem.move"><span class="function-name">fontlab.flVisualItem.move</span></a> = move<span class="argspec">(...)</span></dt><dd>
 
@@ -1357,12 +1172,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontlab.flVisualItem.name</dt>
 <dd>
@@ -1372,12 +1184,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flVisualItem.opacity"></a>
 
 ## `opacity`
-
 
 <dl class="descriptor"><dt>fontlab.flVisualItem.opacity</dt>
 <dd>
@@ -1387,12 +1196,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flVisualItem.owner"></a>
 
 ## `owner`
-
 
 <dl class="descriptor"><dt>fontlab.flVisualItem.owner</dt>
 <dd>
@@ -1402,12 +1208,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flVisualItem.paint"></a>
 
 ## `paint`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.paint" href="#-fontlab.flVisualItem.paint"><span class="function-name">fontlab.flVisualItem.paint</span></a> = paint<span class="argspec">(...)</span></dt><dd>
 
@@ -1415,12 +1218,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.preview"></a>
 
 ## `preview`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.preview" href="#-fontlab.flVisualItem.preview"><span class="function-name">fontlab.flVisualItem.preview</span></a> = preview<span class="argspec">(...)</span></dt><dd>
 
@@ -1428,12 +1228,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.refCnt"></a>
 
 ## `refCnt`
-
 
 <dl class="descriptor"><dt>fontlab.flVisualItem.refCnt</dt>
 <dd>
@@ -1443,12 +1240,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flVisualItem.referencePoint"></a>
 
 ## `referencePoint`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.referencePoint" href="#-fontlab.flVisualItem.referencePoint"><span class="function-name">fontlab.flVisualItem.referencePoint</span></a> = referencePoint<span class="argspec">(...)</span></dt><dd>
 
@@ -1456,12 +1250,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.release"></a>
 
 ## `release`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.release" href="#-fontlab.flVisualItem.release"><span class="function-name">fontlab.flVisualItem.release</span></a> = release<span class="argspec">(...)</span></dt><dd>
 
@@ -1469,12 +1260,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.remove" href="#-fontlab.flVisualItem.remove"><span class="function-name">fontlab.flVisualItem.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -1482,12 +1270,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.removeChild"></a>
 
 ## `removeChild`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.removeChild" href="#-fontlab.flVisualItem.removeChild"><span class="function-name">fontlab.flVisualItem.removeChild</span></a> = removeChild<span class="argspec">(...)</span></dt><dd>
 
@@ -1495,12 +1280,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.removeDecorator"></a>
 
 ## `removeDecorator`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.removeDecorator" href="#-fontlab.flVisualItem.removeDecorator"><span class="function-name">fontlab.flVisualItem.removeDecorator</span></a> = removeDecorator<span class="argspec">(...)</span></dt><dd>
 
@@ -1508,12 +1290,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.removedFromCanvas"></a>
 
 ## `removedFromCanvas`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.removedFromCanvas" href="#-fontlab.flVisualItem.removedFromCanvas"><span class="function-name">fontlab.flVisualItem.removedFromCanvas</span></a> = removedFromCanvas<span class="argspec">(...)</span></dt><dd>
 
@@ -1521,12 +1300,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.removeItem"></a>
 
 ## `removeItem`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.removeItem" href="#-fontlab.flVisualItem.removeItem"><span class="function-name">fontlab.flVisualItem.removeItem</span></a> = removeItem<span class="argspec">(...)</span></dt><dd>
 
@@ -1534,12 +1310,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.removeProperty"></a>
 
 ## `removeProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.removeProperty" href="#-fontlab.flVisualItem.removeProperty"><span class="function-name">fontlab.flVisualItem.removeProperty</span></a> = removeProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -1547,12 +1320,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.restoreHistoryState"></a>
 
 ## `restoreHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.restoreHistoryState" href="#-fontlab.flVisualItem.restoreHistoryState"><span class="function-name">fontlab.flVisualItem.restoreHistoryState</span></a> = restoreHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1560,12 +1330,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.select"></a>
 
 ## `select`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.select" href="#-fontlab.flVisualItem.select"><span class="function-name">fontlab.flVisualItem.select</span></a> = select<span class="argspec">(...)</span></dt><dd>
 
@@ -1573,12 +1340,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.selected"></a>
 
 ## `selected`
-
 
 <dl class="descriptor"><dt>fontlab.flVisualItem.selected</dt>
 <dd>
@@ -1588,12 +1352,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flVisualItem.setFlag"></a>
 
 ## `setFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.setFlag" href="#-fontlab.flVisualItem.setFlag"><span class="function-name">fontlab.flVisualItem.setFlag</span></a> = setFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -1601,12 +1362,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.setProperty"></a>
 
 ## `setProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.setProperty" href="#-fontlab.flVisualItem.setProperty"><span class="function-name">fontlab.flVisualItem.setProperty</span></a> = setProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -1614,12 +1372,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.setPropertyFloat"></a>
 
 ## `setPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.setPropertyFloat" href="#-fontlab.flVisualItem.setPropertyFloat"><span class="function-name">fontlab.flVisualItem.setPropertyFloat</span></a> = setPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -1627,12 +1382,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.setPropertyInt"></a>
 
 ## `setPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.setPropertyInt" href="#-fontlab.flVisualItem.setPropertyInt"><span class="function-name">fontlab.flVisualItem.setPropertyInt</span></a> = setPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -1640,12 +1392,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.show"></a>
 
 ## `show`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.show" href="#-fontlab.flVisualItem.show"><span class="function-name">fontlab.flVisualItem.show</span></a> = show<span class="argspec">(...)</span></dt><dd>
 
@@ -1653,12 +1402,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.tag"></a>
 
 ## `tag`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.tag" href="#-fontlab.flVisualItem.tag"><span class="function-name">fontlab.flVisualItem.tag</span></a> = tag<span class="argspec">(...)</span></dt><dd>
 
@@ -1666,12 +1412,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.transform"></a>
 
 ## `transform`
-
 
 <dl class="descriptor"><dt>fontlab.flVisualItem.transform</dt>
 <dd>
@@ -1681,12 +1424,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flVisualItem.type"></a>
 
 ## `type`
-
 
 <dl class="descriptor"><dt>fontlab.flVisualItem.type</dt>
 <dd>
@@ -1696,12 +1436,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flVisualItem.unselect"></a>
 
 ## `unselect`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.unselect" href="#-fontlab.flVisualItem.unselect"><span class="function-name">fontlab.flVisualItem.unselect</span></a> = unselect<span class="argspec">(...)</span></dt><dd>
 
@@ -1709,12 +1446,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.update"></a>
 
 ## `update`
-
 
 <dl class="function"><dt><a name="-fontlab.flVisualItem.update" href="#-fontlab.flVisualItem.update"><span class="function-name">fontlab.flVisualItem.update</span></a> = update<span class="argspec">(...)</span></dt><dd>
 
@@ -1722,12 +1456,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flVisualItem.visible"></a>
 
 ## `visible`
-
 
 <dl class="descriptor"><dt>fontlab.flVisualItem.visible</dt>
 <dd>
@@ -1736,4 +1467,3 @@ Constructors:
 
 </dd>
 </dl>
-

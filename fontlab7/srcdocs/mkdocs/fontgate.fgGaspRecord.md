@@ -1,19 +1,14 @@
-
-
 <a name="fontgate.fgGaspRecord"></a>
 
 # `fgGaspRecord`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgGaspRecord</span> = <a name="fontgate.fgGaspRecord" href="#fontgate.fgGaspRecord">class fgGaspRecord</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">GaspRecord representation
 
 Constructors:  fgGaspRecord() - default
   fgGaspRecord(fgGaspRecord) - copy
   fgGaspRecord(int rangeMaxPPEM, int rangeGaspBehavior) - parametric</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGaspRecord-__cmp__" href="#fgGaspRecord-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -66,7 +61,7 @@ Constructors:  fgGaspRecord() - default
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>DOGRAY</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>DOGRAY</dt>
 <dd>
 
 <pre class="doc" markdown="0">(bool)</pre>
@@ -102,18 +97,16 @@ Constructors:  fgGaspRecord() - default
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgGaspRecord-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgGaspRecord.DOGRAY"></a>
 
 ## `DOGRAY`
-
 
 <dl class="descriptor"><dt>fontgate.fgGaspRecord.DOGRAY</dt>
 <dd>
@@ -123,12 +116,9 @@ Constructors:  fgGaspRecord() - default
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGaspRecord.GRIDFIT"></a>
 
 ## `GRIDFIT`
-
 
 <dl class="descriptor"><dt>fontgate.fgGaspRecord.GRIDFIT</dt>
 <dd>
@@ -138,12 +128,9 @@ Constructors:  fgGaspRecord() - default
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGaspRecord.rangeMaxpPPEM"></a>
 
 ## `rangeMaxpPPEM`
-
 
 <dl class="descriptor"><dt>fontgate.fgGaspRecord.rangeMaxpPPEM</dt>
 <dd>
@@ -153,12 +140,9 @@ Constructors:  fgGaspRecord() - default
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGaspRecord.SYMMETRIC_GRIDFIT"></a>
 
 ## `SYMMETRIC_GRIDFIT`
-
 
 <dl class="descriptor"><dt>fontgate.fgGaspRecord.SYMMETRIC_GRIDFIT</dt>
 <dd>
@@ -168,12 +152,9 @@ Constructors:  fgGaspRecord() - default
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGaspRecord.SYMMETRIC_SMOOTHING"></a>
 
 ## `SYMMETRIC_SMOOTHING`
-
 
 <dl class="descriptor"><dt>fontgate.fgGaspRecord.SYMMETRIC_SMOOTHING</dt>
 <dd>
@@ -182,4 +163,3 @@ Constructors:  fgGaspRecord() - default
 
 </dd>
 </dl>
-

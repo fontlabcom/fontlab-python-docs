@@ -1,6 +1,7 @@
 ---
 this_file: src_docs/md/packages/scriptmix.md
 ---
+
 # Scriptmix
 
 Scriptmix (`fontlab-python-scriptmix`) is a menu collection of practical tools for
@@ -17,10 +18,10 @@ into FontLab; its `pyproject.toml` only configures documentation tools.
 1. Install matching `fontlab-fly`, `fontlab-fontlabapp` and `fontlab-fontport` into
    FontLab's Python folder; see [Install into FontLab](index.md#install-into-fontlab).
    Some tools also need `fontTools`, and Glyphs-specific tools use Glyport.
-2. Open FontLab's Scripts folder from the application.
-3. Copy the category folders from the repository's `Scripts/` folder into it. Keep
+1. Open FontLab's Scripts folder from the application.
+1. Copy the category folders from the repository's `Scripts/` folder into it. Keep
    the layout `Scripts/<Category>/<Tool>.py`; FontLab accepts one category level.
-4. Open a copy of a font, select the glyphs and master, and choose the tool from
+1. Open a copy of a font, select the glyphs and master, and choose the tool from
    the Script menu. Each tool's docstring states its controls, scopes and refusals.
 
 ## Categories

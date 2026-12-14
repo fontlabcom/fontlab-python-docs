@@ -4,7 +4,6 @@ this_file: src_docs/md/guide/glyport-production.md
 
 # Stored production names in Glyph Info
 
-
 The numerical ordinary-artifact results below identify their retained predecessor
 checkpoint. The [current manager/profile guide](glyport-managers.md) documents
 the H source changes. Earlier source assumptions are corrected below; original
@@ -21,14 +20,14 @@ The field is separate from `GSGlyph.production`, glyph storage flags and
 `Glyphs.productionGlyphName`. A Glyph Info read does not qualify those glyph
 write/export or application conversion workflows.
 
-| Access | Production result |
-| --- | --- |
-| Direct Unicode record | Read its stored value without filling it |
-| Exact represented name or accepted alias | Fill a known nil value, then read it |
-| Explicit empty value | Preserve it; exact-name access does not fill it |
-| Copied record | Retain the value present when the copy was made |
-| Generic derived suffix | Compute the derived output from its base and exact suffix tokens |
-| Metadata with no established production source | Raise an explicit unsupported-capability error |
+| Access                                         | Production result                                                |
+| ---------------------------------------------- | ---------------------------------------------------------------- |
+| Direct Unicode record                          | Read its stored value without filling it                         |
+| Exact represented name or accepted alias       | Fill a known nil value, then read it                             |
+| Explicit empty value                           | Preserve it; exact-name access does not fill it                  |
+| Copied record                                  | Retain the value present when the copy was made                  |
+| Generic derived suffix                         | Compute the derived output from its base and exact suffix tokens |
+| Metadata with no established production source | Raise an explicit unsupported-capability error                   |
 
 All examples below use owned data and actual exported classes outside FontLab.
 They exercise source behavior through `ExecutionContext` and `FontLabSession`,
@@ -97,6 +96,7 @@ exact-name reads. The raw nil example uses a fresh dataset: an earlier name
 query can already have filled that shared record.
 
 <!-- example: glyport-production-stored-values -->
+
 ```python
 rows = [
     {"name": "nil", "unicode": "0041", "category": "Letter"},
@@ -125,6 +125,7 @@ production values from the time they were copied; neither is a live view of the
 later shared fill.
 
 <!-- example: glyport-production-shared-copy -->
+
 ```python
 from copy import copy, deepcopy
 
@@ -152,6 +153,7 @@ name. The name-factory fallback for a rejected scalar is a different route with
 a known nil value; these results do not qualify general complex-name synthesis.
 
 <!-- example: glyport-production-unicode-copy -->
+
 ```python
 with owned_glyphs([{
     "name": "ownedLetter", "unicode": "0041", "category": "Letter",
@@ -188,6 +190,7 @@ Derived suffix results expose the distinction. UTF16 units matter: a
 supplementary character occupies two units, unlike Python's scalar count.
 
 <!-- example: glyport-production-helper-output -->
+
 ```python
 with owned_glyphs([
     {"name": "owned-ar", "unicode": "0627", "production": "uniFFFF",
@@ -220,6 +223,7 @@ name has been shadowed in the name index. Lowercase `uni` exclusion applies to
 a production alias alone; it does not remove an exact stored primary name.
 
 <!-- example: glyport-production-alias-order -->
+
 ```python
 with owned_glyphs([
     {"name": "earlier", "unicode": "0041", "category": "Letter"},
@@ -246,6 +250,7 @@ are not invented. Global lookup can fill the chosen shared base. The special
 `case`/`cap` context copies before its fill, preserving the earlier raw record.
 
 <!-- example: glyport-production-generic-suffix -->
+
 ```python
 with owned_glyphs([
     {"name": "A", "unicode": "0041", "category": "Letter"},
@@ -267,6 +272,7 @@ canonical record. With tokens remaining, the helper computes their derived
 output. The canonical record's explicit raw value remains unchanged.
 
 <!-- example: glyport-production-canonical-suffix -->
+
 ```python
 with owned_glyphs([
     {"name": "A", "unicode": "0041", "category": "Letter"},
@@ -289,6 +295,7 @@ equal to the resolved value. The example uses an owned fake font backend;
 it does not qualify an actual FontLab edit, history step or saved font.
 
 <!-- example: glyport-production-model-stored-copy -->
+
 ```python
 from fontlab_glyport.model import Model
 from fontlab_glyport.model.fake_backend import FakeBackend
@@ -314,6 +321,7 @@ raw. Copying can occur even if an encoding is already present. None of these
 metadata fixtures establish glyph production storage or export behavior.
 
 <!-- example: glyport-production-model-private-copy -->
+
 ```python
 from fontlab_glyport.model import GSGlyph, Model
 from fontlab_glyport.model.fake_backend import FakeBackend
@@ -331,6 +339,7 @@ with owned_glyphs([{
 ```
 
 <!-- example: glyport-production-model-arabic-copy -->
+
 ```python
 from fontlab_glyport.model import GSGlyph, Model
 from fontlab_glyport.model.fake_backend import FakeBackend
@@ -371,6 +380,7 @@ production value. The latter getter raises
 read-only: attempts to assign its production name refuse separately.
 
 <!-- example: glyport-production-unknown-source -->
+
 ```python
 from types import SimpleNamespace
 from fontlab_glyport.errors import UnsupportedCapability

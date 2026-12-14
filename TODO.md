@@ -25,8 +25,11 @@ this_file: TODO.md
 - [ ] Independently review the complete frozen-input light-theme/CI candidate, then qualify actual main X/Y Actions, Pages main:/docs, live search/browser behavior, code-only and unchanged-output runs without conflating current-provider or native acceptance.
 
 - [ ] Reconcile Issue 207 provider/source-lock and generated documentation with current App/Plugmix APIs. The D46 snapshot refresh is done (CHANGELOG 2026-11-12); remaining are the Aidus provider rename (row above) and TypeRig, whose frozen wheel snapshot stays until the owner allows a refresh.
+
 - [ ] Qualify strict rendering, every provider, complete search, archive routes, browser accessibility and licences; owner installation, native capture and publication need their own evidence.
+
 - [ ] Run the exact repository checks on the integrated source, obtain independent review, commit/push the scoped milestone and verify its remote head.
+
 - [ ] After qualified main integration, inventory obsolete branches/files, preserve unique work and remove only proven stale items with recovery evidence.
 
 - [ ] Native-qualify the owned-window guide's windows/lifetime/four-font/history and D29rendering/publication; verified source/ordinary work moved to CHANGELOG.md.
@@ -42,6 +45,7 @@ this_file: TODO.md
 - [ ] Carry legacy Unicode/ROS guidance through reviewed source-lock, generated build, archive/routes, browser/accessibility and publication gates after D29 permits them; retain D30 and separate full native workflow qualification.
 
 - [ ] Review the actual range from the accepted documentation baseline to the chosen current source/artifact tuple. Reconcile the completed dated X4 review of df35182..HEAD, D14 Fontport reference, fly.fp exception removal d2ed4c1, lunr #503 and final-10 lock6395a8f with current inputs. Preserve these historical identities; do not reset current inputs to an old lock.
+
 - [ ] Short rebuild after the glyport release candidate and echopy's final shim refresh: all 16 gates exit 0; commit the reviewed lock.
 
 - [ ] Verify authored Echopy native identity examples in FontLab and the rendered guide (including signature-reading and owned descriptor examples) after the D29 gates permit rebuilding.

@@ -1,15 +1,10 @@
-
-
 <a name="fontgate.fgGuides"></a>
 
 # `fgGuides`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgGuides</span> = <a name="fontgate.fgGuides" href="#fontgate.fgGuides">class fgGuides</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgGuide objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGuides-__add__" href="#fgGuides-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -133,18 +128,16 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgGuides-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgGuides.append"></a>
 
 ## `append`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGuides.append" href="#-fontgate.fgGuides.append"><span class="function-name">fontgate.fgGuides.append</span></a> = append<span class="argspec">(...)</span></dt><dd>
 
@@ -152,12 +145,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGuides.asList"></a>
 
 ## `asList`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGuides.asList" href="#-fontgate.fgGuides.asList"><span class="function-name">fontgate.fgGuides.asList</span></a> = asList<span class="argspec">(...)</span></dt><dd>
 
@@ -165,12 +155,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGuides.clean"></a>
 
 ## `clean`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGuides.clean" href="#-fontgate.fgGuides.clean"><span class="function-name">fontgate.fgGuides.clean</span></a> = clean<span class="argspec">(...)</span></dt><dd>
 
@@ -178,12 +165,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGuides.del"></a>
 
 ## `del`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGuides.del" href="#-fontgate.fgGuides.del"><span class="function-name">fontgate.fgGuides.del</span></a> = del<span class="argspec">(...)</span></dt><dd>
 
@@ -191,12 +175,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGuides.insert"></a>
 
 ## `insert`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGuides.insert" href="#-fontgate.fgGuides.insert"><span class="function-name">fontgate.fgGuides.insert</span></a> = insert<span class="argspec">(...)</span></dt><dd>
 
@@ -204,12 +185,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGuides.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGuides.remove" href="#-fontgate.fgGuides.remove"><span class="function-name">fontgate.fgGuides.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -217,16 +195,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGuides.removeHV"></a>
 
 ## `removeHV`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGuides.removeHV" href="#-fontgate.fgGuides.removeHV"><span class="function-name">fontgate.fgGuides.removeHV</span></a> = removeHV<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">removeHV(float position, bool horizontal)</pre>
 
 </dd></dl>
-

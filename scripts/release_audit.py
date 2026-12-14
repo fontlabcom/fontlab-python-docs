@@ -50,10 +50,16 @@ PRIVATE = {
     ),
     "private-key": re.compile(rb"-----BEGIN [A-Z ]*PRIVATE KEY-----"),
 }
-EMAIL = re.compile(rb"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}")
+EMAIL = re.compile(
+    rb"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}"
+)
 SOURCE_MAP_URL = re.compile(rb"sourceMappingURL=([^\s*]+)")
-INLINE_MAP = re.compile(rb"data:application/json;(?:charset=[^;,]+;)?base64,([A-Za-z0-9+/=]+)")
-REPOSITORY_URL = re.compile(rb"github\.com[/:](fontlabcom|fontlaborg)/([A-Za-z0-9_-]+(?:\.(?!git\b)[A-Za-z0-9_-]+)*)")
+INLINE_MAP = re.compile(
+    rb"data:application/json;(?:charset=[^;,]+;)?base64,([A-Za-z0-9+/=]+)"
+)
+REPOSITORY_URL = re.compile(
+    rb"github\.com[/:](fontlabcom|fontlaborg)/([A-Za-z0-9_-]+(?:\.(?!git\b)[A-Za-z0-9_-]+)*)"
+)
 # Reviewed public repositories that the site may link (visibility checked with gh api).
 PUBLIC_REPOSITORIES = {
     "fontlabcom/extend-fontlab",
@@ -66,18 +72,31 @@ PUBLIC_REPOSITORIES = {
     "fontlabcom/typerig-lib",
 }
 # Addresses that are part of upstream licence texts or public project contacts.
-EMAIL_ALLOWLIST = re.compile(rb"@(?:fsf\.org|gnu\.org|qt\.io|qt-project\.org|digia\.com|nokia\.com)$")
+EMAIL_ALLOWLIST = re.compile(
+    rb"@(?:fsf\.org|gnu\.org|qt\.io|qt-project\.org|digia\.com|nokia\.com)$"
+)
 _QT = ("reference/PythonQt/", "search/complete/")
 _THEME = ("archive/fontlab7/", "assets/javascripts/")
 # Reviewed public values: exact upstream examples and attributions in scope.
 REVIEWED = {
     **{
         path.encode(): ("Qt reference examples", _QT)
-        for path in ("/home/user/", "/home/bob/", "/home/petra/", "/home/mary/", "/home/jana/")
+        for path in (
+            "/home/user/",
+            "/home/bob/",
+            "/home/petra/",
+            "/home/mary/",
+            "/home/jana/",
+        )
     },
     **{
         value: ("Qt reference examples", _QT)
-        for value in (b"C:\\Users\\Bob", b"C:\\Users\\User", b"C:\\\\Users\\\\Bob", b"C:\\\\Users\\\\User")
+        for value in (
+            b"C:\\Users\\Bob",
+            b"C:\\Users\\User",
+            b"C:\\\\Users\\\\Bob",
+            b"C:\\\\Users\\\\User",
+        )
     },
     **{
         url.encode(): ("Qt reference URL-scheme examples", _QT)
@@ -100,7 +119,10 @@ REVIEWED = {
     },
     b"my@content.id": ("Qt QHttpPart example", _QT),
     b"user@foo.com": ("Qt QDesktopServices example", _QT),
-    b"martin.donath@squidfunk.com": ("MaterialX MIT attribution in source maps", _THEME),
+    b"martin.donath@squidfunk.com": (
+        "MaterialX MIT attribution in source maps",
+        _THEME,
+    ),
     b"taku@chasen.org": ("TinySegmenter attribution bundled by MaterialX", _THEME),
 }
 # Reviewed full licence texts published under licenses/ (sha256 of each file).
@@ -141,7 +163,10 @@ def private_repository_names(workspace: Path, documented: set[str]) -> set[bytes
             match = REPOSITORY_URL.search(url.encode())
             if match:
                 slug = (match[1] + b"/" + match[2]).decode().lower()
-                if slug not in PUBLIC_REPOSITORIES and match[2].decode() not in documented:
+                if (
+                    slug not in PUBLIC_REPOSITORIES
+                    and match[2].decode() not in documented
+                ):
                     names.add(match[2])
     return names
 
@@ -222,7 +247,9 @@ def json_strings(value: object) -> list[str]:
         elif isinstance(item, (dict, list)):
             if depth >= MAX_NESTING:
                 raise DecodeLimit("json-nesting")
-            pairs = item.items() if isinstance(item, dict) else ((None, v) for v in item)
+            pairs = (
+                item.items() if isinstance(item, dict) else ((None, v) for v in item)
+            )
             for key, child in pairs:
                 if key is not None:
                     strings.append(key)
@@ -282,7 +309,9 @@ def _source_map_problems(source_map: dict) -> list[str]:
     return [s for s in sources if s and (s.startswith("/") or "://" in s)]
 
 
-def audit(site: Path, *, licences: dict[str, str] = LICENCES, workspace: Path | None = None) -> dict:
+def audit(
+    site: Path, *, licences: dict[str, str] = LICENCES, workspace: Path | None = None
+) -> dict:
     if str(ROOT) not in sys.path:  # Also runnable as a plain script.
         sys.path.insert(0, str(ROOT))
     from scripts.build_reference import PACKAGES
@@ -290,7 +319,9 @@ def audit(site: Path, *, licences: dict[str, str] = LICENCES, workspace: Path | 
     workspace = ROOT.parent if workspace is None else workspace
     private_names = private_repository_names(workspace, set(PACKAGES))
     private_name = (
-        re.compile(rb"\b(?:" + b"|".join(re.escape(n) for n in sorted(private_names)) + rb")\b")
+        re.compile(
+            rb"\b(?:" + b"|".join(re.escape(n) for n in sorted(private_names)) + rb")\b"
+        )
         if private_names
         else None
     )
@@ -304,7 +335,10 @@ def audit(site: Path, *, licences: dict[str, str] = LICENCES, workspace: Path | 
             return
         seen.add((category, relative, match))
         # Full detail stays in memory; receipt() redacts before anything is written.
-        findings[category].append({"file": relative, "match": match.decode(errors="replace")})
+        findings[category].append(
+            {"file": relative, "match": match.decode(errors="replace")}
+        )
+
     files = 0
     for path in sorted(p for p in site.rglob("*") if p.is_file()):
         relative = path.relative_to(site).as_posix()
@@ -325,7 +359,9 @@ def audit(site: Path, *, licences: dict[str, str] = LICENCES, workspace: Path | 
                 limits.append("json-nesting")
                 continue
             if bad:
-                findings["absolute-source-map-source"].append({"file": relative, "sources": bad})
+                findings["absolute-source-map-source"].append(
+                    {"file": relative, "sources": bad}
+                )
         for reason in sorted(set(limits)):
             record("decode-limit", relative, reason.encode())
         per_form: list[defaultdict] = []
@@ -362,14 +398,24 @@ def audit(site: Path, *, licences: dict[str, str] = LICENCES, workspace: Path | 
             if target.startswith("data:"):
                 continue  # Decoded and checked above.
             if not (site / Path(relative).parent / target).exists():
-                findings["dangling-source-map"].append({"file": relative, "target": target})
+                findings["dangling-source-map"].append(
+                    {"file": relative, "target": target}
+                )
             maps.setdefault(relative, []).append(target)
         if path.suffix == ".html":
-            external.update(m.decode() for m in re.findall(rb'(?:src|href)="(https?://[^/"]+)', raw))
+            external.update(
+                m.decode() for m in re.findall(rb'(?:src|href)="(https?://[^/"]+)', raw)
+            )
     if emails:
-        findings["email-address"] = [{"address": a, "files": f[:5]} for a, f in sorted(emails.items())]
+        findings["email-address"] = [
+            {"address": a, "files": f[:5]} for a, f in sorted(emails.items())
+        ]
     page = site / "licenses.html"
-    linked = set(re.findall(r'href="(?:\./)?licenses/([^"#?]+)"', page.read_text())) if page.exists() else set()
+    linked = (
+        set(re.findall(r'href="(?:\./)?licenses/([^"#?]+)"', page.read_text()))
+        if page.exists()
+        else set()
+    )
     for name, digest in sorted(licences.items()):
         text = site / "licenses" / name
         if not text.exists():
@@ -419,7 +465,10 @@ def receipt(report: dict) -> dict:
 
     findings = {
         category: [
-            {key: clean(value) if key in SENSITIVE_FIELDS else value for key, value in row.items()}
+            {
+                key: clean(value) if key in SENSITIVE_FIELDS else value
+                for key, value in row.items()
+            }
             for row in rows
         ]
         for category, rows in report["findings"].items()
@@ -439,7 +488,9 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--site", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
-    parser.add_argument("--workspace", type=Path, help="Folder of sibling git checkouts")
+    parser.add_argument(
+        "--workspace", type=Path, help="Folder of sibling git checkouts"
+    )
     parser.add_argument(
         "--reveal", action="store_true", help="Print unredacted findings to stderr only"
     )
@@ -448,8 +499,15 @@ def main(argv: list[str] | None = None) -> int:
     args.out.write_text(json.dumps(receipt(report), indent=2, sort_keys=True) + "\n")
     if args.reveal:
         print(json.dumps(report["findings"], indent=2, sort_keys=True), file=sys.stderr)
-    print(json.dumps({"pass": report["pass"], "files": report["files_scanned"],
-                      "findings": {k: len(v) for k, v in report["findings"].items()}}))
+    print(
+        json.dumps(
+            {
+                "pass": report["pass"],
+                "files": report["files_scanned"],
+                "findings": {k: len(v) for k, v in report["findings"].items()},
+            }
+        )
+    )
     return 0 if report["pass"] else 1
 
 

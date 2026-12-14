@@ -9,11 +9,9 @@ show raw container identity, retained rank caches, debug/shared construction,
 observer cleanup and source-derived font/error control flow over visible owned
 primitives. Actual native fonts/defaults/resources remain separately qualified.
 
-
 The [sidebar and document guide](../guide/glyport-sidebar.md) explains dynamic
 tree filtering, defaults, row ownership, list expansion, count publication and
 document-selected local loading with independent executable owned experiments.
-
 
 The numerical ordinary-artifact results below identify their retained predecessor
 checkpoint. The [current manager/profile guide](../guide/glyport-managers.md) documents
@@ -45,6 +43,7 @@ outside FontLab. Glyport never installs packages for you.
 Assess a script without running it:
 
 <!-- example: glyport-inspect -->
+
 ```python
 from fontlab_glyport import inspect_source
 
@@ -87,6 +86,7 @@ plugin.unload()                                # removes every registration
 Adapt Glyphs 2 source into an owned cache, keeping a map back to original lines:
 
 <!-- example: glyport-adapt -->
+
 ```python
 from fontlab_glyport import adapt_source
 
@@ -109,6 +109,7 @@ and an anchor on an owned detached layer. It does not resolve components or
 measure a native layer's bounds.
 
 <!-- example: glyport-detached-transform -->
+
 ```python
 from fontlab_glyport.model import GSAnchor, GSNode, GSPath
 from fontlab_glyport.model.copies import DetachedLayer
@@ -136,6 +137,7 @@ history or geometry mutation. Finite zero and negative scales retain their
 existing behavior; this check does not forbid flattening or reflecting geometry.
 
 <!-- example: glyport-nonfinite-transform -->
+
 ```python
 from fontlab_glyport.model import GSNode, GSPath
 
@@ -156,6 +158,7 @@ calculate all results before entering history or writing. A failure on a later
 point therefore leaves earlier points untouched:
 
 <!-- example: glyport-overflow-transform -->
+
 ```python
 from fontlab_glyport.model import GSNode, GSPath
 
@@ -183,6 +186,7 @@ previous virtual result, so two factors of two give a factor of four. If a later
 occurrence overflows, preflight refuses the operation before the first write.
 
 <!-- example: glyport-repeated-transform -->
+
 ```python
 from fontlab_glyport.model import GSNode, GSPath
 
@@ -206,12 +210,12 @@ look like its master. Use the ID to address a layer, and keep the raw name when
 checking a source script's condition. Converting it with `str()` turns `None`
 into the text `"None"`; `if not layer.name` also matches an empty string.
 
-| Layer | Raw `name` | `isMasterLayer` | Matches `name is None and not isMasterLayer` |
-| --- | --- | --- | --- |
-| Master | Master name | `True` | No |
-| Unnamed auxiliary | `None` | `False` | Yes |
-| Empty-string auxiliary | `""` | `False` | No |
-| Named auxiliary | `"Backup"` | `False` | No |
+| Layer                  | Raw `name`  | `isMasterLayer` | Matches `name is None and not isMasterLayer` |
+| ---------------------- | ----------- | --------------- | -------------------------------------------- |
+| Master                 | Master name | `True`          | No                                           |
+| Unnamed auxiliary      | `None`      | `False`         | Yes                                          |
+| Empty-string auxiliary | `""`        | `False`         | No                                           |
+| Named auxiliary        | `"Backup"`  | `False`         | No                                           |
 
 The following diagnostic fixture runs outside FontLab. `FakeBackend` is a test
 double, not a font importer. It supplies the three auxiliary name values to the
@@ -219,6 +223,7 @@ same proxy model used by Glyport. The example reads every glyph, keeps names
 unmodified and collects matching identities without deleting anything.
 
 <!-- example: glyport-auxiliary-names -->
+
 ```python
 from fontlab_glyport.model import Model
 from fontlab_glyport.model.backend import LayerInfo
@@ -286,6 +291,7 @@ native host or edit an open font. The deliberately incorrect encoding on `A`
 remains untouched after the query.
 
 <!-- example: glyport-global-glyph-info -->
+
 ```python
 from types import SimpleNamespace
 
@@ -347,10 +353,10 @@ attribute error at `info.script`; the later script-only build fails at the first
 
 Tested private archive SHA256 values:
 
-| Archive | SHA256 |
-| --- | --- |
-| Wheel | `f174ab43d51c83dd1115e1509bd5920db5bee77cf771bffe1ca98fca8f8d3679` |
-| sdist | `64793db733288cef3131f14e47ff9b1074425d6f5e82487ceb62bcf353242eb6` |
+| Archive | SHA256                                                             |
+| ------- | ------------------------------------------------------------------ |
+| Wheel   | `f174ab43d51c83dd1115e1509bd5920db5bee77cf771bffe1ca98fca8f8d3679` |
+| sdist   | `64793db733288cef3131f14e47ff9b1074425d6f5e82487ceb62bcf353242eb6` |
 
 The fallback does not load Glyphs’ custom global GlyphData overlays. Name-based
 unknown-name results and full `GSGlyphInfo` records also remain incomplete.
@@ -380,14 +386,14 @@ its sdist SHA256 is
 `e678a77c6178894dfe4f7b363825999e39ae166feec83d95a5af24d85e88ed7d`.
 The exact six-wheel tuple is:
 
-| Package | Version | Wheel SHA256 |
-| --- | --- | --- |
-| fontlab-fly | `0.2.3.dev7+g42d106154` | `191b1daff6ac075c84737a5b377e97aecbc94eb7a7338530e941b1e864ec7eb6` |
-| fontlab-fontlabapp | `0.2.26.dev332+g73011d1ee` | `f31a76c7450a1c75f5412c243c2aa1facfaa9905de3fa2f1c0dd83b29acf5716` |
-| fontlab-fontport | `1.0.3.dev23+gcdf5200cc` | `294d0e66d992db651aaa1d1c00c4d9c849145cc7e7bf368b676e7102005e0c1c` |
-| pythonqtside | `0.2.2.dev2+g52d226291` | `27e49b526266e5a924d463cddeffacfb1bbd7fe690e4ebb230d8daa77dd91c6f` |
-| fontlab-glyport | `1.0.8.dev182+g94d4226dc.d20261101` | `607ed7a0417120dd12f486ee9fc72f0d2ddbb78bbd2a6242ecdf79897a68cc20` |
-| fontlab-echopy | `0.2.4.dev9+gac22b37ea.d20261101` | `8f74fa6ae7d9041103d6516c1360bd66a412e7f12333142153a09bca83342fc7` |
+| Package            | Version                             | Wheel SHA256                                                       |
+| ------------------ | ----------------------------------- | ------------------------------------------------------------------ |
+| fontlab-fly        | `0.2.3.dev7+g42d106154`             | `191b1daff6ac075c84737a5b377e97aecbc94eb7a7338530e941b1e864ec7eb6` |
+| fontlab-fontlabapp | `0.2.26.dev332+g73011d1ee`          | `f31a76c7450a1c75f5412c243c2aa1facfaa9905de3fa2f1c0dd83b29acf5716` |
+| fontlab-fontport   | `1.0.3.dev23+gcdf5200cc`            | `294d0e66d992db651aaa1d1c00c4d9c849145cc7e7bf368b676e7102005e0c1c` |
+| pythonqtside       | `0.2.2.dev2+g52d226291`             | `27e49b526266e5a924d463cddeffacfb1bbd7fe690e4ebb230d8daa77dd91c6f` |
+| fontlab-glyport    | `1.0.8.dev182+g94d4226dc.d20261101` | `607ed7a0417120dd12f486ee9fc72f0d2ddbb78bbd2a6242ecdf79897a68cc20` |
+| fontlab-echopy     | `0.2.4.dev9+gac22b37ea.d20261101`   | `8f74fa6ae7d9041103d6516c1360bd66a412e7f12333142153a09bca83342fc7` |
 
 The other four wheels and 40 third-party pins are unchanged. Independent ordinary
 wheel and complete 144-member-sdist installs each pass 32 isolation checks,
@@ -416,6 +422,7 @@ minor-figure predicate used by kerning scripts, then changes case without editin
 an open font. `FakeBackend` supplies the attachment target; it is not a font file.
 
 <!-- example: glyport-case-lifecycle -->
+
 ```python
 from fontlab_glyport.errors import UnsupportedCapability
 from fontlab_glyport.model import GSGlyph, Model
@@ -464,10 +471,10 @@ native history, saved/reopened metadata or complete kerning-script workflows.
 The lifecycle candidate uses the same private development version as the earlier
 case-field build above. These new archive hashes identify the added behavior:
 
-| Archive | SHA256 |
-| --- | --- |
-| Wheel | `4054cafb86a86559711361314f9ea0f29812e1b05ee8c985cdc56134a6bc2633` |
-| sdist | `8ea0e2ba569df0a662fbc0da17f0a36a48591c333449867891bb931ecce1288e` |
+| Archive | SHA256                                                             |
+| ------- | ------------------------------------------------------------------ |
+| Wheel   | `4054cafb86a86559711361314f9ea0f29812e1b05ee8c985cdc56134a6bc2633` |
+| sdist   | `8ea0e2ba569df0a662fbc0da17f0a36a48591c333449867891bb931ecce1288e` |
 
 ## Preserve a glyph's script override
 
@@ -482,6 +489,7 @@ This owned fixture runs outside FontLab. It exercises the draft-before-append
 pattern used by script builders, followed by a stored override and reset.
 
 <!-- example: glyport-script-lifecycle -->
+
 ```python
 from fontlab_glyport.model import GSGlyph, Model
 from fontlab_glyport.model.fake_backend import FakeBackend
@@ -522,10 +530,10 @@ an owned backend double and does not edit any font file.
 The script-lifecycle candidate retains version `1.0.8.dev58+g753b55548.d20261101`.
 These hashes distinguish it from the earlier case-only artifacts:
 
-| Archive | SHA256 |
-| --- | --- |
-| Wheel | `383ab1378bcea5e60034ba3548348d19d46734efb2e1a64f5a9bef641ccaafdc` |
-| sdist | `9218f4a61318f3cccb895e53b479711c60ce056858eecfba5097e75fe3715580` |
+| Archive | SHA256                                                             |
+| ------- | ------------------------------------------------------------------ |
+| Wheel   | `383ab1378bcea5e60034ba3548348d19d46734efb2e1a64f5a9bef641ccaafdc` |
+| sdist   | `9218f4a61318f3cccb895e53b479711c60ce056858eecfba5097e75fe3715580` |
 
 ### Classification and shared resolver
 
@@ -545,6 +553,7 @@ The `Icon` and `SF-Symbol` categories use the audited keep-name path.
 This owned example exercises the shared resolver without opening FontLab:
 
 <!-- example: glyport-classification-resolver -->
+
 ```python
 from fontlab_glyport.model import Model
 from fontlab_glyport.model.fake_backend import FakeBackend
@@ -571,7 +580,6 @@ the [ordered parameter guide](../guide/glyport-parameters.md). Additional encodi
 audited helper gates; native workflow acceptance remains open. Earlier artifact hashes and examples above identify their
 historical, narrower candidates; they do not identify this source revision.
 
-
 ### Additional encodings during refresh
 
 Refreshing an attached uppercase glyph can add its lowercase encoding when no
@@ -585,6 +593,7 @@ stored metadata overlays. Resetting a storage flag does not write encodings.
 The owned example below runs without FontLab:
 
 <!-- example: glyport-additional-unicode -->
+
 ```python
 from fontlab_glyport.model import GSGlyph, Model
 from fontlab_glyport.model.fake_backend import FakeBackend
@@ -626,7 +635,6 @@ source/artifact-tested Arabic presentation stage is described in the
 [ordered parameter guide](../guide/glyport-parameters.md); it does not establish
 native font-workflow acceptance.
 
-
 ## Ordered parameters and Arabic presentation forms
 
 The current private candidate preserves ordered duplicate parameters and live
@@ -656,7 +664,7 @@ workflow acceptance is implied.
   case and supported component snapshots. Font-local managers, arbitrary bridge
   inputs, remaining
   fields and native workflows retain explicit limits.
-- The `GlyphsApp` module for each run: `Glyphs`, the GS* model classes, callback
+- The `GlyphsApp` module for each run: `Glyphs`, the GS\* model classes, callback
   events and dialogs ([Glyport reference](../reference/fontlab_glyport.md)).
 - The seven Glyphs SDK plugin classes (`GeneralPlugin`, `FilterWithoutDialog`,
   `FilterWithDialog`, `ReporterPlugin`, `PalettePlugin`, `SelectTool`,
@@ -698,15 +706,15 @@ registered its menu, tool or window, ran the hooks the harness could trigger
 without errors, and closed cleanly. Partial means it loaded and ran but a hook
 raised. Fail means it did not load or did not close.
 
-| Kind | Targets | Pass | Partial | Fail |
-| --- | --- | --- | --- | --- |
-| Reporters | 30 | 14 | 9 | 7 |
-| Tools | 7 | 2 | 2 | 3 |
-| Filters | 12 | 11 | 0 | 1 |
-| Palettes | 7 | 5 | 0 | 2 |
-| General plugins | 12 | 4 | 0 | 8 |
-| Scripts | 30 | 19 | 1 | 10 |
-| **Total** | **98** | **55** | **12** | **31** |
+| Kind            | Targets | Pass   | Partial | Fail   |
+| --------------- | ------- | ------ | ------- | ------ |
+| Reporters       | 30      | 14     | 9       | 7      |
+| Tools           | 7       | 2      | 2       | 3      |
+| Filters         | 12      | 11     | 0       | 1      |
+| Palettes        | 7       | 5      | 0       | 2      |
+| General plugins | 12      | 4      | 0       | 8      |
+| Scripts         | 30      | 19     | 1       | 10     |
+| **Total**       | **98**  | **55** | **12**  | **31** |
 
 A pass does not prove a plugin's whole behaviour: buttons, dialogs, filter output
 and outline edits were not exercised, and filters were only installed. Main known
@@ -769,7 +777,6 @@ Matching companion archives and the complete ordinary installed tuple remain
 separate. Complete default/private resources, native local initialization/reload, the original
 HTML tool and native FontLab behavior remain open. Earlier artifact receipts
 above retain their historical scope.
-
 
 ### Complete generation with owned inputs
 

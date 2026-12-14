@@ -13,7 +13,6 @@ show raw container identity, retained rank caches, debug/shared construction,
 observer cleanup and source-derived font/error control flow over visible owned
 primitives. Actual native fonts/defaults/resources remain separately qualified.
 
-
 Work with native font objects, control a running FontLab from another Python
 process, and build interfaces with the application's Qt runtime.
 
@@ -58,19 +57,19 @@ upstream binding and may differ from PythonQt.
 
 ## Find the right surface
 
-| Task | API |
-| --- | --- |
-| Edit fonts and outlines | [fontlab](reference/fontlab.md), [fontgate](reference/fontgate.md) |
-| Use native command helpers | [fontpr](reference/fontpr.md) |
-| Write native Qt interfaces | [PythonQt](reference/PythonQt.md) |
-| Control FontLab remotely | [Remopy](packages/remopy.md) |
-| Access panels and draw | [Fontlabapp](packages/fontlabapp.md), [Grablab](packages/grablab.md) |
-| Run Glyphs scripts and plugins | [Glyport](packages/glyport.md) |
-| Use FontParts, fontTools pens and UFO | [Fontport](packages/fontport.md) |
-| Port PySide2 code | [Pythonqtside](packages/pythonqtside.md) |
-| Short imports | [Fly](packages/fly.md) |
-| Glyph and outline library | [TypeRig](packages/typerig.md) |
-| Chat with an AI agent in FontLab | [Aidus Agentus](packages/aidus-agentus.md) |
+| Task                                  | API                                                                  |
+| ------------------------------------- | -------------------------------------------------------------------- |
+| Edit fonts and outlines               | [fontlab](reference/fontlab.md), [fontgate](reference/fontgate.md)   |
+| Use native command helpers            | [fontpr](reference/fontpr.md)                                        |
+| Write native Qt interfaces            | [PythonQt](reference/PythonQt.md)                                    |
+| Control FontLab remotely              | [Remopy](packages/remopy.md)                                         |
+| Access panels and draw                | [Fontlabapp](packages/fontlabapp.md), [Grablab](packages/grablab.md) |
+| Run Glyphs scripts and plugins        | [Glyport](packages/glyport.md)                                       |
+| Use FontParts, fontTools pens and UFO | [Fontport](packages/fontport.md)                                     |
+| Port PySide2 code                     | [Pythonqtside](packages/pythonqtside.md)                             |
+| Short imports                         | [Fly](packages/fly.md)                                               |
+| Glyph and outline library             | [TypeRig](packages/typerig.md)                                       |
+| Chat with an AI agent in FontLab      | [Aidus Agentus](packages/aidus-agentus.md)                           |
 
 Every package has an [overview, install and quick-start page](packages/index.md).
 Echopy maintainers can check [module values, aliases and value documentation](guide/echopy-values.md)

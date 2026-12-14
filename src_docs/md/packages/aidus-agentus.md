@@ -1,6 +1,7 @@
 ---
 this_file: src_docs/md/packages/aidus-agentus.md
 ---
+
 # Aidus Agentus
 
 Aidus Agentus adds an AI chat dock to FontLab 9. Ask about the current glyph,

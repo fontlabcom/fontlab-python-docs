@@ -27,10 +27,16 @@ def _published_paths(root: Path) -> list[str]:
     return sorted({*accepted["rendered"], "build-provenance.json", ".nojekyll"})
 
 
-def _git(root: Path, *args: str, stdin: str | None = None) -> subprocess.CompletedProcess:
+def _git(
+    root: Path, *args: str, stdin: str | None = None
+) -> subprocess.CompletedProcess:
     # check=False: check-ignore exits 1 when nothing is ignored; callers read the output.
     return subprocess.run(
-        ["git", "-C", str(root), *args], input=stdin, capture_output=True, text=True, check=False
+        ["git", "-C", str(root), *args],
+        input=stdin,
+        capture_output=True,
+        text=True,
+        check=False,
     )
 
 
@@ -49,7 +55,9 @@ def verify_tracked(root: Path = ROOT) -> int:
     expected = {"docs/" + p for p in _published_paths(root)}
     if tracked != expected:
         missing, extra = sorted(expected - tracked), sorted(tracked - expected)
-        raise ValueError(f"git index differs from accepted docs/: missing {missing[:10]}, extra {extra[:10]}")
+        raise ValueError(
+            f"git index differs from accepted docs/: missing {missing[:10]}, extra {extra[:10]}"
+        )
     return len(tracked)
 
 
@@ -58,10 +66,14 @@ def promote(root: Path = ROOT) -> dict:
     try:
         verify_build(root)
     except ValueError as error:
-        raise ValueError(f"Site differs from accepted build; docs/ unchanged ({error})") from error
+        raise ValueError(
+            f"Site differs from accepted build; docs/ unchanged ({error})"
+        ) from error
     ignored = ignored_by_git(root)
     if ignored:
-        raise ValueError(f"Published pages ignored by git, docs/ unchanged: {ignored[:10]}")
+        raise ValueError(
+            f"Published pages ignored by git, docs/ unchanged: {ignored[:10]}"
+        )
     site, docs = root / ".build/site", root / "docs"
     accepted = (root / ".build/accepted-build.json").read_bytes()
     # Copy exactly the accepted manifest: anything else in the site (Finder
@@ -74,10 +86,15 @@ def promote(root: Path = ROOT) -> dict:
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(site / relative, target)
     (docs / ".nojekyll").touch()
-    published = sorted(p.relative_to(docs).as_posix() for p in docs.rglob("*") if p.is_file())
+    published = sorted(
+        p.relative_to(docs).as_posix() for p in docs.rglob("*") if p.is_file()
+    )
     if published != sorted({*wanted, ".nojekyll"}):
         raise ValueError("Promoted docs/ holds files outside the accepted build")
-    if file_manifest(docs, exclude=("build-provenance.json",)) != json.loads(accepted)["rendered"]:
+    if (
+        file_manifest(docs, exclude=("build-provenance.json",))
+        != json.loads(accepted)["rendered"]
+    ):
         raise ValueError("Promoted docs/ differs from accepted build")
     if (docs / "build-provenance.json").read_bytes() != accepted:
         raise ValueError("Promoted docs/ provenance differs from accepted build")
@@ -86,7 +103,9 @@ def promote(root: Path = ROOT) -> dict:
 
 
 def main() -> int:
-    if sys.argv[1:] == ["--verify-tracked"]:  # run after `git add docs`, before committing
+    if sys.argv[1:] == [
+        "--verify-tracked"
+    ]:  # run after `git add docs`, before committing
         print(json.dumps({"tracked": verify_tracked()}))
         return 0
     report = promote()

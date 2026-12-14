@@ -1,19 +1,14 @@
-
-
 <a name="fontgate.fgFontGateData"></a>
 
 # `fgFontGateData`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgFontGateData</span> = <a name="fontgate.fgFontGateData" href="#fontgate.fgFontGateData">class fgFontGateData</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">FontGateData representation
 
 Constructors:
   fgFontGateData() - default
   fgFontGateData(fgFontGateData) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgFontGateData-OK" href="#fgFontGateData-OK"><span class="function-name">OK</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -186,7 +181,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>layers</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>layers</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgLayers) layers list</pre>
@@ -194,18 +189,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgFontGateData-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgFontGateData.activeLayer"></a>
 
 ## `activeLayer`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.activeLayer" href="#-fontgate.fgFontGateData.activeLayer"><span class="function-name">fontgate.fgFontGateData.activeLayer</span></a> = activeLayer<span class="argspec">(...)</span></dt><dd>
 
@@ -213,12 +206,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.addContour"></a>
 
 ## `addContour`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.addContour" href="#-fontgate.fgFontGateData.addContour"><span class="function-name">fontgate.fgFontGateData.addContour</span></a> = addContour<span class="argspec">(...)</span></dt><dd>
 
@@ -226,12 +216,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.addShape"></a>
 
 ## `addShape`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.addShape" href="#-fontgate.fgFontGateData.addShape"><span class="function-name">fontgate.fgFontGateData.addShape</span></a> = addShape<span class="argspec">(...)</span></dt><dd>
 
@@ -239,12 +226,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.bad"></a>
 
 ## `bad`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.bad" href="#-fontgate.fgFontGateData.bad"><span class="function-name">fontgate.fgFontGateData.bad</span></a> = bad<span class="argspec">(...)</span></dt><dd>
 
@@ -252,12 +236,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.bodyLayer"></a>
 
 ## `bodyLayer`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.bodyLayer" href="#-fontgate.fgFontGateData.bodyLayer"><span class="function-name">fontgate.fgFontGateData.bodyLayer</span></a> = bodyLayer<span class="argspec">(...)</span></dt><dd>
 
@@ -265,12 +246,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.bodyLayerStrict"></a>
 
 ## `bodyLayerStrict`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.bodyLayerStrict" href="#-fontgate.fgFontGateData.bodyLayerStrict"><span class="function-name">fontgate.fgFontGateData.bodyLayerStrict</span></a> = bodyLayerStrict<span class="argspec">(...)</span></dt><dd>
 
@@ -278,12 +256,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.boundingBox"></a>
 
 ## `boundingBox`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.boundingBox" href="#-fontgate.fgFontGateData.boundingBox"><span class="function-name">fontgate.fgFontGateData.boundingBox</span></a> = boundingBox<span class="argspec">(...)</span></dt><dd>
 
@@ -291,12 +266,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.checkContours"></a>
 
 ## `checkContours`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.checkContours" href="#-fontgate.fgFontGateData.checkContours"><span class="function-name">fontgate.fgFontGateData.checkContours</span></a> = checkContours<span class="argspec">(...)</span></dt><dd>
 
@@ -304,12 +276,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.copy"></a>
 
 ## `copy`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.copy" href="#-fontgate.fgFontGateData.copy"><span class="function-name">fontgate.fgFontGateData.copy</span></a> = copy<span class="argspec">(...)</span></dt><dd>
 
@@ -317,12 +286,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.countNodesContours"></a>
 
 ## `countNodesContours`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.countNodesContours" href="#-fontgate.fgFontGateData.countNodesContours"><span class="function-name">fontgate.fgFontGateData.countNodesContours</span></a> = countNodesContours<span class="argspec">(...)</span></dt><dd>
 
@@ -330,12 +296,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.countPictures"></a>
 
 ## `countPictures`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.countPictures" href="#-fontgate.fgFontGateData.countPictures"><span class="function-name">fontgate.fgFontGateData.countPictures</span></a> = countPictures<span class="argspec">(...)</span></dt><dd>
 
@@ -343,12 +306,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.countShapes"></a>
 
 ## `countShapes`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.countShapes" href="#-fontgate.fgFontGateData.countShapes"><span class="function-name">fontgate.fgFontGateData.countShapes</span></a> = countShapes<span class="argspec">(...)</span></dt><dd>
 
@@ -356,12 +316,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.findLayer"></a>
 
 ## `findLayer`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.findLayer" href="#-fontgate.fgFontGateData.findLayer"><span class="function-name">fontgate.fgFontGateData.findLayer</span></a> = findLayer<span class="argspec">(...)</span></dt><dd>
 
@@ -369,12 +326,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.getFontGateData"></a>
 
 ## `getFontGateData`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.getFontGateData" href="#-fontgate.fgFontGateData.getFontGateData"><span class="function-name">fontgate.fgFontGateData.getFontGateData</span></a> = getFontGateData<span class="argspec">(...)</span></dt><dd>
 
@@ -382,12 +336,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.getType"></a>
 
 ## `getType`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.getType" href="#-fontgate.fgFontGateData.getType"><span class="function-name">fontgate.fgFontGateData.getType</span></a> = getType<span class="argspec">(...)</span></dt><dd>
 
@@ -395,12 +346,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.hasBody"></a>
 
 ## `hasBody`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.hasBody" href="#-fontgate.fgFontGateData.hasBody"><span class="function-name">fontgate.fgFontGateData.hasBody</span></a> = hasBody<span class="argspec">(...)</span></dt><dd>
 
@@ -408,12 +356,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.hasColors"></a>
 
 ## `hasColors`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.hasColors" href="#-fontgate.fgFontGateData.hasColors"><span class="function-name">fontgate.fgFontGateData.hasColors</span></a> = hasColors<span class="argspec">(...)</span></dt><dd>
 
@@ -421,12 +366,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.hasHints"></a>
 
 ## `hasHints`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.hasHints" href="#-fontgate.fgFontGateData.hasHints"><span class="function-name">fontgate.fgFontGateData.hasHints</span></a> = hasHints<span class="argspec">(...)</span></dt><dd>
 
@@ -434,12 +376,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.hasPictures"></a>
 
 ## `hasPictures`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.hasPictures" href="#-fontgate.fgFontGateData.hasPictures"><span class="function-name">fontgate.fgFontGateData.hasPictures</span></a> = hasPictures<span class="argspec">(...)</span></dt><dd>
 
@@ -447,12 +386,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.layers"></a>
 
 ## `layers`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontGateData.layers</dt>
 <dd>
@@ -462,12 +398,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontGateData.maskLayer"></a>
 
 ## `maskLayer`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.maskLayer" href="#-fontgate.fgFontGateData.maskLayer"><span class="function-name">fontgate.fgFontGateData.maskLayer</span></a> = maskLayer<span class="argspec">(...)</span></dt><dd>
 
@@ -475,12 +408,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.modified"></a>
 
 ## `modified`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.modified" href="#-fontgate.fgFontGateData.modified"><span class="function-name">fontgate.fgFontGateData.modified</span></a> = modified<span class="argspec">(...)</span></dt><dd>
 
@@ -488,12 +418,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.OK"></a>
 
 ## `OK`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.OK" href="#-fontgate.fgFontGateData.OK"><span class="function-name">fontgate.fgFontGateData.OK</span></a> = OK<span class="argspec">(...)</span></dt><dd>
 
@@ -501,12 +428,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.resetBbox"></a>
 
 ## `resetBbox`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.resetBbox" href="#-fontgate.fgFontGateData.resetBbox"><span class="function-name">fontgate.fgFontGateData.resetBbox</span></a> = resetBbox<span class="argspec">(...)</span></dt><dd>
 
@@ -514,12 +438,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.setParent"></a>
 
 ## `setParent`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.setParent" href="#-fontgate.fgFontGateData.setParent"><span class="function-name">fontgate.fgFontGateData.setParent</span></a> = setParent<span class="argspec">(...)</span></dt><dd>
 
@@ -527,12 +448,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.status"></a>
 
 ## `status`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.status" href="#-fontgate.fgFontGateData.status"><span class="function-name">fontgate.fgFontGateData.status</span></a> = status<span class="argspec">(...)</span></dt><dd>
 
@@ -540,12 +458,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.transform"></a>
 
 ## `transform`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.transform" href="#-fontgate.fgFontGateData.transform"><span class="function-name">fontgate.fgFontGateData.transform</span></a> = transform<span class="argspec">(...)</span></dt><dd>
 
@@ -553,16 +468,12 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontGateData.updated"></a>
 
 ## `updated`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontGateData.updated" href="#-fontgate.fgFontGateData.updated"><span class="function-name">fontgate.fgFontGateData.updated</span></a> = updated<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">updated() - mark data as changed, reset internal caches</pre>
 
 </dd></dl>
-

@@ -21,39 +21,39 @@
  */
 
 import {
-  EMPTY,
-  Observable,
-  Subject,
-  animationFrameScheduler,
-  asyncScheduler,
-  auditTime,
-  combineLatest,
-  debounceTime,
-  defer,
-  distinctUntilChanged,
-  filter,
-  finalize,
-  map,
-  merge,
-  of,
-  subscribeOn,
-  tap,
-  throttleTime
-} from "rxjs"
+	EMPTY,
+	Observable,
+	Subject,
+	animationFrameScheduler,
+	asyncScheduler,
+	auditTime,
+	combineLatest,
+	debounceTime,
+	defer,
+	distinctUntilChanged,
+	filter,
+	finalize,
+	map,
+	merge,
+	of,
+	subscribeOn,
+	tap,
+	throttleTime,
+} from "rxjs";
 
 import {
-  ElementOffset,
-  getElement,
-  getElementContainer,
-  getElementOffset,
-  getElementSize,
-  watchElementContentOffset,
-  watchElementFocus,
-  watchElementHover
-} from "~/browser"
-import { renderTooltip } from "~/templates"
+	ElementOffset,
+	getElement,
+	getElementContainer,
+	getElementOffset,
+	getElementSize,
+	watchElementContentOffset,
+	watchElementFocus,
+	watchElementHover,
+} from "~/browser";
+import { renderTooltip } from "~/templates";
 
-import { Component } from "../_"
+import { Component } from "../_";
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -63,8 +63,8 @@ import { Component } from "../_"
  * Tooltip
  */
 export interface Tooltip {
-  active: boolean                      /* Tooltip is active */
-  offset: ElementOffset                /* Tooltip offset */
+	active: boolean /* Tooltip is active */;
+	offset: ElementOffset /* Tooltip offset */;
 }
 
 /* ----------------------------------------------------------------------------
@@ -74,7 +74,7 @@ export interface Tooltip {
 /**
  * Global sequence number for tooltips
  */
-let sequence = 0
+let sequence = 0;
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -92,70 +92,68 @@ let sequence = 0
  * @returns Tooltip observable
  */
 export function watchTooltip(
-  el: HTMLElement, host: HTMLElement
+	el: HTMLElement,
+	host: HTMLElement,
 ): Observable<Tooltip> {
-  document.body.append(el)
+	document.body.append(el);
 
-  /* Compute width and remove tooltip immediately */
-  const { width } = getElementSize(el)
-  el.style.setProperty("--md-tooltip-width", `${width}px`)
-  el.remove()
+	/* Compute width and remove tooltip immediately */
+	const { width } = getElementSize(el);
+	el.style.setProperty("--md-tooltip-width", `${width}px`);
+	el.remove();
 
-  /* Retrieve and watch containing element */
-  const container = getElementContainer(host)
-  const scroll$ =
-    typeof container !== "undefined"
-      ? watchElementContentOffset(container)
-      : of({ x: 0, y: 0 })
+	/* Retrieve and watch containing element */
+	const container = getElementContainer(host);
+	const scroll$ =
+		typeof container !== "undefined"
+			? watchElementContentOffset(container)
+			: of({ x: 0, y: 0 });
 
-  /* Compute tooltip visibility */
-  const active$ = merge(
-    watchElementFocus(host),
-    watchElementHover(host)
-  )
-    .pipe(
-      distinctUntilChanged()
-    )
+	/* Compute tooltip visibility */
+	const active$ = merge(watchElementFocus(host), watchElementHover(host)).pipe(
+		distinctUntilChanged(),
+	);
 
-  /* Compute tooltip offset */
-  return combineLatest([active$, scroll$])
-    .pipe(
-      map(([active, scroll]) => {
-        let { x, y } = getElementOffset(host)
-        const size = getElementSize(host)
+	/* Compute tooltip offset */
+	return combineLatest([active$, scroll$]).pipe(
+		map(([active, scroll]) => {
+			let { x, y } = getElementOffset(host);
+			const size = getElementSize(host);
 
-        /**
-         * Experimental: fix handling of tables - see https://bit.ly/3TQEj5O
-         *
-         * If this proves to be a viable fix, we should refactor tooltip
-         * positioning and somehow streamline the current process. This might
-         * also fix positioning for annotations inside tables, which is another
-         * limitation.
-         */
-        const table = host.closest("table")
-        if (table && host.parentElement) {
-          x += table.offsetLeft + host.parentElement.offsetLeft
-          y += table.offsetTop  + host.parentElement.offsetTop
-        }
-        // Fix horizontal offset of tooltip for repository links
-        const repo = host.querySelector(".md-source__repository") as HTMLElement | null
-        const xCenter = (() => {
-          if (repo) {
-            const rOff = getElementOffset(repo)
-            const rSize = getElementSize(repo)
-            return rOff.x - scroll.x + rSize.width / 2 - width / 2 + 20
-          }
-          return x - scroll.x + size.width / 2 - width / 2 + 3
-        })()
-        return {
-          active,
-          offset: {
-            x: xCenter,
-            y: y - scroll.y + size.height + 8
-          }
-        }
-      })
-    )
+			/**
+			 * Experimental: fix handling of tables - see https://bit.ly/3TQEj5O
+			 *
+			 * If this proves to be a viable fix, we should refactor tooltip
+			 * positioning and somehow streamline the current process. This might
+			 * also fix positioning for annotations inside tables, which is another
+			 * limitation.
+			 */
+			const table = host.closest("table");
+			if (table && host.parentElement) {
+				x += table.offsetLeft + host.parentElement.offsetLeft;
+				y += table.offsetTop + host.parentElement.offsetTop;
+			}
+			// Fix horizontal offset of tooltip for repository links
+			const repo = host.querySelector(
+				".md-source__repository",
+			) as HTMLElement | null;
+			const xCenter = (() => {
+				if (repo) {
+					const rOff = getElementOffset(repo);
+					const rSize = getElementSize(repo);
+					return rOff.x - scroll.x + rSize.width / 2 - width / 2 + 20;
+				}
+				return x - scroll.x + size.width / 2 - width / 2 + 3;
+			})();
+			return {
+				active,
+				offset: {
+					x: xCenter,
+					y: y - scroll.y + size.height + 8,
+				},
+			};
+		}),
+	);
 }
 
 /**
@@ -165,110 +163,99 @@ export function watchTooltip(
  *
  * @returns Tooltip component observable
  */
-export function mountTooltip(
-  el: HTMLElement
-): Observable<Component<Tooltip>> {
-  const title = el.title
-  if (!title.length)
-    return EMPTY
+export function mountTooltip(el: HTMLElement): Observable<Component<Tooltip>> {
+	const title = el.title;
+	if (!title.length) return EMPTY;
 
-  /* Render tooltip and set title from host element */
-  const id = `__tooltip_${sequence++}`
-  const tooltip = renderTooltip(id, "inline")
-  const typeset = getElement(".md-typeset", tooltip)
-  typeset.innerHTML = title
+	/* Render tooltip and set title from host element */
+	const id = `__tooltip_${sequence++}`;
+	const tooltip = renderTooltip(id, "inline");
+	const typeset = getElement(".md-typeset", tooltip);
+	typeset.innerHTML = title;
 
-  /* Mount component on subscription */
-  return defer(() => {
-    const push$ = new Subject<Tooltip>()
-    push$.subscribe({
+	/* Mount component on subscription */
+	return defer(() => {
+		const push$ = new Subject<Tooltip>();
+		push$.subscribe({
+			/* Handle emission */
+			next({ offset }) {
+				tooltip.style.setProperty("--md-tooltip-x", `${offset.x}px`);
+				tooltip.style.setProperty("--md-tooltip-y", `${offset.y}px`);
+			},
 
-      /* Handle emission */
-      next({ offset }) {
-        tooltip.style.setProperty("--md-tooltip-x", `${offset.x}px`)
-        tooltip.style.setProperty("--md-tooltip-y", `${offset.y}px`)
-      },
+			/* Handle complete */
+			complete() {
+				tooltip.style.removeProperty("--md-tooltip-x");
+				tooltip.style.removeProperty("--md-tooltip-y");
+			},
+		});
 
-      /* Handle complete */
-      complete() {
-        tooltip.style.removeProperty("--md-tooltip-x")
-        tooltip.style.removeProperty("--md-tooltip-y")
-      }
-    })
+		/* Toggle tooltip presence to mitigate empty lines when copying */
+		merge(
+			push$.pipe(filter(({ active }) => active)),
+			push$.pipe(
+				debounceTime(250),
+				filter(({ active }) => !active),
+			),
+		).subscribe({
+			/* Handle emission */
+			next({ active }) {
+				if (active) {
+					el.insertAdjacentElement("afterend", tooltip);
+					el.setAttribute("aria-describedby", id);
+					el.removeAttribute("title");
+				} else {
+					tooltip.remove();
+					el.removeAttribute("aria-describedby");
+					el.setAttribute("title", title);
+				}
+			},
 
-    /* Toggle tooltip presence to mitigate empty lines when copying */
-    merge(
-      push$.pipe(filter(({ active }) => active)),
-      push$.pipe(debounceTime(250), filter(({ active }) => !active))
-    )
-      .subscribe({
+			/* Handle complete */
+			complete() {
+				tooltip.remove();
+				el.removeAttribute("aria-describedby");
+				el.setAttribute("title", title);
+			},
+		});
 
-        /* Handle emission */
-        next({ active }) {
-          if (active) {
-            el.insertAdjacentElement("afterend", tooltip)
-            el.setAttribute("aria-describedby", id)
-            el.removeAttribute("title")
-          } else {
-            tooltip.remove()
-            el.removeAttribute("aria-describedby")
-            el.setAttribute("title", title)
-          }
-        },
+		/* Toggle tooltip visibility */
+		push$
+			.pipe(auditTime(16, animationFrameScheduler))
+			.subscribe(({ active }) => {
+				tooltip.classList.toggle("md-tooltip--active", active);
+			});
 
-        /* Handle complete */
-        complete() {
-          tooltip.remove()
-          el.removeAttribute("aria-describedby")
-          el.setAttribute("title", title)
-        }
-      })
+		// @todo - refactor positioning together with annotations – there are
+		// several things that overlap and are identical in handling
 
-    /* Toggle tooltip visibility */
-    push$
-      .pipe(
-        auditTime(16, animationFrameScheduler)
-      )
-        .subscribe(({ active }) => {
-          tooltip.classList.toggle("md-tooltip--active", active)
-        })
+		/* Track relative origin of tooltip */
+		push$
+			.pipe(
+				throttleTime(125, animationFrameScheduler),
+				filter(() => !!el.offsetParent),
+				map(() => el.offsetParent!.getBoundingClientRect()),
+				map(({ x }) => x),
+			)
+			.subscribe({
+				/* Handle emission */
+				next(origin) {
+					if (origin)
+						tooltip.style.setProperty("--md-tooltip-0", `${-origin}px`);
+					else tooltip.style.removeProperty("--md-tooltip-0");
+				},
 
-    // @todo - refactor positioning together with annotations – there are
-    // several things that overlap and are identical in handling
+				/* Handle complete */
+				complete() {
+					tooltip.style.removeProperty("--md-tooltip-0");
+				},
+			});
 
-    /* Track relative origin of tooltip */
-    push$
-      .pipe(
-        throttleTime(125, animationFrameScheduler),
-        filter(() => !!el.offsetParent),
-        map(() => el.offsetParent!.getBoundingClientRect()),
-        map(({ x }) => x)
-      )
-      .subscribe({
-
-        /* Handle emission */
-        next(origin) {
-          if (origin)
-            tooltip.style.setProperty("--md-tooltip-0", `${-origin}px`)
-          else
-            tooltip.style.removeProperty("--md-tooltip-0")
-        },
-
-        /* Handle complete */
-        complete() {
-          tooltip.style.removeProperty("--md-tooltip-0")
-        }
-      })
-
-    /* Create and return component */
-    return watchTooltip(tooltip, el)
-      .pipe(
-        tap(state => push$.next(state)),
-        finalize(() => push$.complete()),
-        map(state => ({ ref: el, ...state }))
-      )
-  })
-    .pipe(
-      subscribeOn(asyncScheduler)
-    )
+		/* Create and return component */
+		return watchTooltip(tooltip, el).pipe(
+			tap((state) => push$.next(state)),
+			finalize(() => push$.complete()),
+			map((state) => ({ ref: el, ...state })),
+		);
+	}).pipe(subscribeOn(asyncScheduler));
 }

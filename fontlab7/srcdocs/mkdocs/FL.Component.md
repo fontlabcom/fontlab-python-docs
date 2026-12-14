@@ -1,12 +1,8 @@
-
-
 <a name="FL.Component"></a>
 
 # `Component`
 
-
 <dt class="class"><h2><span class="class-name">FL.Component</span> = <a name="FL.Component" href="#FL.Component">class Component</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">===============================================
   Component - class to represent glyph component
@@ -35,7 +31,6 @@ OPERATIONS:
 METHODS
   Get() | (Font f) - creates a glyph from component applying delta and scale transformations. Font parameter is not needed when component has a parent
   Paste() - appends component to a parent glyph as a set of outlines. Component must have a parent</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Component-Get" href="#Component-Get"><span class="function-name">Get</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -78,7 +73,7 @@ METHODS
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#FL.Component-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 

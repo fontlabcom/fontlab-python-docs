@@ -1,15 +1,10 @@
-
-
 <a name="fontgate.fgHints"></a>
 
 # `fgHints`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgHints</span> = <a name="fontgate.fgHints" href="#fontgate.fgHints">class fgHints</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgHint objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgHints-__add__" href="#fgHints-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -153,18 +148,16 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgHints-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgHints.append"></a>
 
 ## `append`
-
 
 <dl class="function"><dt><a name="-fontgate.fgHints.append" href="#-fontgate.fgHints.append"><span class="function-name">fontgate.fgHints.append</span></a> = append<span class="argspec">(...)</span></dt><dd>
 
@@ -172,12 +165,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgHints.asList"></a>
 
 ## `asList`
-
 
 <dl class="function"><dt><a name="-fontgate.fgHints.asList" href="#-fontgate.fgHints.asList"><span class="function-name">fontgate.fgHints.asList</span></a> = asList<span class="argspec">(...)</span></dt><dd>
 
@@ -185,12 +175,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgHints.clean"></a>
 
 ## `clean`
-
 
 <dl class="function"><dt><a name="-fontgate.fgHints.clean" href="#-fontgate.fgHints.clean"><span class="function-name">fontgate.fgHints.clean</span></a> = clean<span class="argspec">(...)</span></dt><dd>
 
@@ -198,12 +185,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgHints.del"></a>
 
 ## `del`
-
 
 <dl class="function"><dt><a name="-fontgate.fgHints.del" href="#-fontgate.fgHints.del"><span class="function-name">fontgate.fgHints.del</span></a> = del<span class="argspec">(...)</span></dt><dd>
 
@@ -211,12 +195,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgHints.getAsDict"></a>
 
 ## `getAsDict`
-
 
 <dl class="function"><dt><a name="-fontgate.fgHints.getAsDict" href="#-fontgate.fgHints.getAsDict"><span class="function-name">fontgate.fgHints.getAsDict</span></a> = getAsDict<span class="argspec">(...)</span></dt><dd>
 
@@ -224,12 +205,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgHints.insert"></a>
 
 ## `insert`
-
 
 <dl class="function"><dt><a name="-fontgate.fgHints.insert" href="#-fontgate.fgHints.insert"><span class="function-name">fontgate.fgHints.insert</span></a> = insert<span class="argspec">(...)</span></dt><dd>
 
@@ -237,12 +215,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgHints.removeByName"></a>
 
 ## `removeByName`
-
 
 <dl class="function"><dt><a name="-fontgate.fgHints.removeByName" href="#-fontgate.fgHints.removeByName"><span class="function-name">fontgate.fgHints.removeByName</span></a> = removeByName<span class="argspec">(...)</span></dt><dd>
 
@@ -250,12 +225,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgHints.removeHV"></a>
 
 ## `removeHV`
-
 
 <dl class="function"><dt><a name="-fontgate.fgHints.removeHV" href="#-fontgate.fgHints.removeHV"><span class="function-name">fontgate.fgHints.removeHV</span></a> = removeHV<span class="argspec">(...)</span></dt><dd>
 
@@ -263,16 +235,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgHints.setFromDict"></a>
 
 ## `setFromDict`
-
 
 <dl class="function"><dt><a name="-fontgate.fgHints.setFromDict" href="#-fontgate.fgHints.setFromDict"><span class="function-name">fontgate.fgHints.setFromDict</span></a> = setFromDict<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">setFromDict(dict(items))</pre>
 
 </dd></dl>
-

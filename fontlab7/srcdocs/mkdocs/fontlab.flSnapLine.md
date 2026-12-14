@@ -1,12 +1,8 @@
-
-
 <a name="fontlab.flSnapLine"></a>
 
 # `flSnapLine`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flSnapLine</span> = <a name="fontlab.flSnapLine" href="#fontlab.flSnapLine">class flSnapLine</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flSnapLine representation
 
@@ -14,7 +10,6 @@ Constructors:
   flSnapLine()
   flSnapLine(flObject)
   flSnapLine(flSnapLine)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flSnapLine-__delattr__" href="#flSnapLine-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -252,7 +247,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flSnapLine-cloneObject" href="#flSnapLine-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flSnapLine-cloneObject" href="#flSnapLine-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">flObject <a href="#fontlab.flSnapLine-cloneObject">cloneObject</a>(const flObject&);</pre>
 
@@ -278,7 +273,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
 <dd>
 
 <pre class="doc" markdown="0">double</pre>
@@ -552,7 +547,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flSnapLine-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -560,11 +555,9 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 
-
 <a name="fontlab.flSnapLine.angle"></a>
 
 ## `angle`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.angle</dt>
 <dd>
@@ -574,12 +567,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.angleMode"></a>
 
 ## `angleMode`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.angleMode</dt>
 <dd>
@@ -589,12 +579,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.center"></a>
 
 ## `center`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.center</dt>
 <dd>
@@ -604,12 +591,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.centerPoint"></a>
 
 ## `centerPoint`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.centerPoint</dt>
 <dd>
@@ -619,12 +603,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.changed"></a>
 
 ## `changed`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.changed" href="#-fontlab.flSnapLine.changed"><span class="function-name">fontlab.flSnapLine.changed</span></a> = changed<span class="argspec">(...)</span></dt><dd>
 
@@ -632,12 +613,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.checkInitHistoryState"></a>
 
 ## `checkInitHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.checkInitHistoryState" href="#-fontlab.flSnapLine.checkInitHistoryState"><span class="function-name">fontlab.flSnapLine.checkInitHistoryState</span></a> = checkInitHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -645,12 +623,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.clearAboveHistory"></a>
 
 ## `clearAboveHistory`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.clearAboveHistory" href="#-fontlab.flSnapLine.clearAboveHistory"><span class="function-name">fontlab.flSnapLine.clearAboveHistory</span></a> = clearAboveHistory<span class="argspec">(...)</span></dt><dd>
 
@@ -658,12 +633,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.clearFlag"></a>
 
 ## `clearFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.clearFlag" href="#-fontlab.flSnapLine.clearFlag"><span class="function-name">fontlab.flSnapLine.clearFlag</span></a> = clearFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -671,12 +643,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.clearFlags"></a>
 
 ## `clearFlags`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.clearFlags" href="#-fontlab.flSnapLine.clearFlags"><span class="function-name">fontlab.flSnapLine.clearFlags</span></a> = clearFlags<span class="argspec">(...)</span></dt><dd>
 
@@ -684,12 +653,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.clone"></a>
 
 ## `clone`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.clone" href="#-fontlab.flSnapLine.clone"><span class="function-name">fontlab.flSnapLine.clone</span></a> = clone<span class="argspec">(...)</span></dt><dd>
 
@@ -697,12 +663,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.cloneObject"></a>
 
 ## `cloneObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.cloneObject" href="#-fontlab.flSnapLine.cloneObject"><span class="function-name">fontlab.flSnapLine.cloneObject</span></a> = cloneObject<span class="argspec">(...)</span></dt><dd>
 
@@ -710,12 +673,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.color"></a>
 
 ## `color`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.color</dt>
 <dd>
@@ -725,12 +685,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.constraints"></a>
 
 ## `constraints`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.constraints</dt>
 <dd>
@@ -740,12 +697,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.createHistoryState"></a>
 
 ## `createHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.createHistoryState" href="#-fontlab.flSnapLine.createHistoryState"><span class="function-name">fontlab.flSnapLine.createHistoryState</span></a> = createHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -753,12 +707,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.createObject"></a>
 
 ## `createObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.createObject" href="#-fontlab.flSnapLine.createObject"><span class="function-name">fontlab.flSnapLine.createObject</span></a> = createObject<span class="argspec">(...)</span></dt><dd>
 
@@ -766,12 +717,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.currentHistoryState"></a>
 
 ## `currentHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.currentHistoryState" href="#-fontlab.flSnapLine.currentHistoryState"><span class="function-name">fontlab.flSnapLine.currentHistoryState</span></a> = currentHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -779,12 +727,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.distanceTo"></a>
 
 ## `distanceTo`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.distanceTo" href="#-fontlab.flSnapLine.distanceTo"><span class="function-name">fontlab.flSnapLine.distanceTo</span></a> = distanceTo<span class="argspec">(...)</span></dt><dd>
 
@@ -792,12 +737,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.expression"></a>
 
 ## `expression`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.expression</dt>
 <dd>
@@ -807,12 +749,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.extLinef"></a>
 
 ## `extLinef`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.extLinef</dt>
 <dd>
@@ -822,12 +761,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.extPosition"></a>
 
 ## `extPosition`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.extPosition</dt>
 <dd>
@@ -837,12 +773,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.flag"></a>
 
 ## `flag`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.flag" href="#-fontlab.flSnapLine.flag"><span class="function-name">fontlab.flSnapLine.flag</span></a> = flag<span class="argspec">(...)</span></dt><dd>
 
@@ -850,20 +783,15 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.flObjectFlags"></a>
 
 ## `flObjectFlags`
 
-
 <span class="other-name">fontlab.flSnapLine.flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}
-
 
 <a name="fontlab.flSnapLine.getHashCode"></a>
 
 ## `getHashCode`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.getHashCode" href="#-fontlab.flSnapLine.getHashCode"><span class="function-name">fontlab.flSnapLine.getHashCode</span></a> = getHashCode<span class="argspec">(...)</span></dt><dd>
 
@@ -871,12 +799,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.getProperties"></a>
 
 ## `getProperties`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.getProperties" href="#-fontlab.flSnapLine.getProperties"><span class="function-name">fontlab.flSnapLine.getProperties</span></a> = getProperties<span class="argspec">(...)</span></dt><dd>
 
@@ -884,12 +809,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.getProperty"></a>
 
 ## `getProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.getProperty" href="#-fontlab.flSnapLine.getProperty"><span class="function-name">fontlab.flSnapLine.getProperty</span></a> = getProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -897,12 +819,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.getPropertyFloat"></a>
 
 ## `getPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.getPropertyFloat" href="#-fontlab.flSnapLine.getPropertyFloat"><span class="function-name">fontlab.flSnapLine.getPropertyFloat</span></a> = getPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -910,12 +829,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.getPropertyInt"></a>
 
 ## `getPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.getPropertyInt" href="#-fontlab.flSnapLine.getPropertyInt"><span class="function-name">fontlab.flSnapLine.getPropertyInt</span></a> = getPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -923,12 +839,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.hasChanges"></a>
 
 ## `hasChanges`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.hasChanges</dt>
 <dd>
@@ -938,12 +851,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.hasColor"></a>
 
 ## `hasColor`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.hasColor</dt>
 <dd>
@@ -953,12 +863,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.hasExpression"></a>
 
 ## `hasExpression`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.hasExpression</dt>
 <dd>
@@ -968,12 +875,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.hasHistoryState"></a>
 
 ## `hasHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.hasHistoryState" href="#-fontlab.flSnapLine.hasHistoryState"><span class="function-name">fontlab.flSnapLine.hasHistoryState</span></a> = hasHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -981,12 +885,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.hasHistoryStates"></a>
 
 ## `hasHistoryStates`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.hasHistoryStates</dt>
 <dd>
@@ -996,12 +897,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.haveExtLine"></a>
 
 ## `haveExtLine`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.haveExtLine</dt>
 <dd>
@@ -1011,12 +909,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.haveObject"></a>
 
 ## `haveObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.haveObject" href="#-fontlab.flSnapLine.haveObject"><span class="function-name">fontlab.flSnapLine.haveObject</span></a> = haveObject<span class="argspec">(...)</span></dt><dd>
 
@@ -1024,12 +919,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.historyStates"></a>
 
 ## `historyStates`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.historyStates" href="#-fontlab.flSnapLine.historyStates"><span class="function-name">fontlab.flSnapLine.historyStates</span></a> = historyStates<span class="argspec">(...)</span></dt><dd>
 
@@ -1037,12 +929,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.id"></a>
 
 ## `id`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.id</dt>
 <dd>
@@ -1052,12 +941,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.independedAll"></a>
 
 ## `independedAll`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.independedAll" href="#-fontlab.flSnapLine.independedAll"><span class="function-name">fontlab.flSnapLine.independedAll</span></a> = independedAll<span class="argspec">(...)</span></dt><dd>
 
@@ -1065,12 +951,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.initialHistoryState"></a>
 
 ## `initialHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.initialHistoryState" href="#-fontlab.flSnapLine.initialHistoryState"><span class="function-name">fontlab.flSnapLine.initialHistoryState</span></a> = initialHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1078,12 +961,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.instanceType"></a>
 
 ## `instanceType`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.instanceType" href="#-fontlab.flSnapLine.instanceType"><span class="function-name">fontlab.flSnapLine.instanceType</span></a> = instanceType<span class="argspec">(...)</span></dt><dd>
 
@@ -1091,12 +971,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.isAbsoluteMarkerPos"></a>
 
 ## `isAbsoluteMarkerPos`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.isAbsoluteMarkerPos</dt>
 <dd>
@@ -1106,12 +983,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.isChanged"></a>
 
 ## `isChanged`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.isChanged</dt>
 <dd>
@@ -1121,12 +995,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.isEqual"></a>
 
 ## `isEqual`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.isEqual" href="#-fontlab.flSnapLine.isEqual"><span class="function-name">fontlab.flSnapLine.isEqual</span></a> = isEqual<span class="argspec">(...)</span></dt><dd>
 
@@ -1134,12 +1005,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.isExluded"></a>
 
 ## `isExluded`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.isExluded</dt>
 <dd>
@@ -1149,12 +1017,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.isHint"></a>
 
 ## `isHint`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.isHint</dt>
 <dd>
@@ -1164,12 +1029,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.isInUse"></a>
 
 ## `isInUse`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.isInUse</dt>
 <dd>
@@ -1179,12 +1041,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.isMeasurementLine"></a>
 
 ## `isMeasurementLine`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.isMeasurementLine</dt>
 <dd>
@@ -1194,12 +1053,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.isNull"></a>
 
 ## `isNull`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.isNull</dt>
 <dd>
@@ -1209,12 +1065,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.isPassive"></a>
 
 ## `isPassive`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.isPassive</dt>
 <dd>
@@ -1224,12 +1077,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.isPresent"></a>
 
 ## `isPresent`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.isPresent</dt>
 <dd>
@@ -1239,12 +1089,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.isReleased"></a>
 
 ## `isReleased`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.isReleased</dt>
 <dd>
@@ -1254,12 +1101,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.isShortGuideline"></a>
 
 ## `isShortGuideline`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.isShortGuideline</dt>
 <dd>
@@ -1269,12 +1113,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.isSnapLine"></a>
 
 ## `isSnapLine`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.isSnapLine" href="#-fontlab.flSnapLine.isSnapLine"><span class="function-name">fontlab.flSnapLine.isSnapLine</span></a> = isSnapLine<span class="argspec">(...)</span></dt><dd>
 
@@ -1282,12 +1123,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.isValid"></a>
 
 ## `isValid`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.isValid</dt>
 <dd>
@@ -1297,12 +1135,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.isZone"></a>
 
 ## `isZone`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.isZone</dt>
 <dd>
@@ -1312,12 +1147,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.length"></a>
 
 ## `length`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.length</dt>
 <dd>
@@ -1327,12 +1159,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.linef"></a>
 
 ## `linef`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.linef</dt>
 <dd>
@@ -1342,12 +1171,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.markers"></a>
 
 ## `markers`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.markers</dt>
 <dd>
@@ -1357,12 +1183,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.markersStructVersion"></a>
 
 ## `markersStructVersion`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.markersStructVersion</dt>
 <dd>
@@ -1372,12 +1195,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.name</dt>
 <dd>
@@ -1387,12 +1207,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.offsetTo"></a>
 
 ## `offsetTo`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.offsetTo" href="#-fontlab.flSnapLine.offsetTo"><span class="function-name">fontlab.flSnapLine.offsetTo</span></a> = offsetTo<span class="argspec">(...)</span></dt><dd>
 
@@ -1400,12 +1217,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.refCnt"></a>
 
 ## `refCnt`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.refCnt</dt>
 <dd>
@@ -1415,12 +1229,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.release"></a>
 
 ## `release`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.release" href="#-fontlab.flSnapLine.release"><span class="function-name">fontlab.flSnapLine.release</span></a> = release<span class="argspec">(...)</span></dt><dd>
 
@@ -1428,12 +1239,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.remove" href="#-fontlab.flSnapLine.remove"><span class="function-name">fontlab.flSnapLine.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -1441,12 +1249,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.removeChild"></a>
 
 ## `removeChild`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.removeChild" href="#-fontlab.flSnapLine.removeChild"><span class="function-name">fontlab.flSnapLine.removeChild</span></a> = removeChild<span class="argspec">(...)</span></dt><dd>
 
@@ -1454,12 +1259,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.removeProperty"></a>
 
 ## `removeProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.removeProperty" href="#-fontlab.flSnapLine.removeProperty"><span class="function-name">fontlab.flSnapLine.removeProperty</span></a> = removeProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -1467,12 +1269,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.reset"></a>
 
 ## `reset`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.reset" href="#-fontlab.flSnapLine.reset"><span class="function-name">fontlab.flSnapLine.reset</span></a> = reset<span class="argspec">(...)</span></dt><dd>
 
@@ -1480,12 +1279,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.restoreHistoryState"></a>
 
 ## `restoreHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.restoreHistoryState" href="#-fontlab.flSnapLine.restoreHistoryState"><span class="function-name">fontlab.flSnapLine.restoreHistoryState</span></a> = restoreHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1493,12 +1289,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.setFlag"></a>
 
 ## `setFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.setFlag" href="#-fontlab.flSnapLine.setFlag"><span class="function-name">fontlab.flSnapLine.setFlag</span></a> = setFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -1506,12 +1299,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.setProperty"></a>
 
 ## `setProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.setProperty" href="#-fontlab.flSnapLine.setProperty"><span class="function-name">fontlab.flSnapLine.setProperty</span></a> = setProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -1519,12 +1309,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.setPropertyFloat"></a>
 
 ## `setPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.setPropertyFloat" href="#-fontlab.flSnapLine.setPropertyFloat"><span class="function-name">fontlab.flSnapLine.setPropertyFloat</span></a> = setPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -1532,12 +1319,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.setPropertyInt"></a>
 
 ## `setPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.setPropertyInt" href="#-fontlab.flSnapLine.setPropertyInt"><span class="function-name">fontlab.flSnapLine.setPropertyInt</span></a> = setPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -1545,12 +1329,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.setSnapFlag"></a>
 
 ## `setSnapFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.setSnapFlag" href="#-fontlab.flSnapLine.setSnapFlag"><span class="function-name">fontlab.flSnapLine.setSnapFlag</span></a> = setSnapFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -1558,12 +1339,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.setSnapFlagValue"></a>
 
 ## `setSnapFlagValue`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.setSnapFlagValue" href="#-fontlab.flSnapLine.setSnapFlagValue"><span class="function-name">fontlab.flSnapLine.setSnapFlagValue</span></a> = setSnapFlagValue<span class="argspec">(...)</span></dt><dd>
 
@@ -1571,12 +1349,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.snapFlag"></a>
 
 ## `snapFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.snapFlag" href="#-fontlab.flSnapLine.snapFlag"><span class="function-name">fontlab.flSnapLine.snapFlag</span></a> = snapFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -1584,12 +1359,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.snapFlags"></a>
 
 ## `snapFlags`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.snapFlags</dt>
 <dd>
@@ -1599,12 +1371,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.style"></a>
 
 ## `style`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.style</dt>
 <dd>
@@ -1614,12 +1383,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.tag"></a>
 
 ## `tag`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.tag" href="#-fontlab.flSnapLine.tag"><span class="function-name">fontlab.flSnapLine.tag</span></a> = tag<span class="argspec">(...)</span></dt><dd>
 
@@ -1627,12 +1393,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.type"></a>
 
 ## `type`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.type</dt>
 <dd>
@@ -1642,12 +1405,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.update"></a>
 
 ## `update`
-
 
 <dl class="function"><dt><a name="-fontlab.flSnapLine.update" href="#-fontlab.flSnapLine.update"><span class="function-name">fontlab.flSnapLine.update</span></a> = update<span class="argspec">(...)</span></dt><dd>
 
@@ -1655,12 +1415,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSnapLine.vector"></a>
 
 ## `vector`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.vector</dt>
 <dd>
@@ -1670,12 +1427,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSnapLine.vectorPoint"></a>
 
 ## `vectorPoint`
-
 
 <dl class="descriptor"><dt>fontlab.flSnapLine.vectorPoint</dt>
 <dd>
@@ -1684,4 +1438,3 @@ Constructors:
 
 </dd>
 </dl>
-

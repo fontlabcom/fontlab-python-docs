@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgCoding"></a>
 
 # `fgCoding`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgCoding</span> = <a name="fontgate.fgCoding" href="#fontgate.fgCoding">class fgCoding</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Coding data representation
 
@@ -16,7 +12,6 @@ Constructors:
   fgCoding( bool [unicodeRange], bool [codepageRange], fgCMaps cmaps,
          fgEncoding encoding, fgEncoding importedEncoding,
          'encDefault'/'encStandard'/'encCustom')</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgCoding-__cmp__" href="#fgCoding-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -54,7 +49,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>cmaps</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>cmaps</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgCMaps)</pre>
@@ -97,18 +92,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgCoding-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgCoding.cmaps"></a>
 
 ## `cmaps`
-
 
 <dl class="descriptor"><dt>fontgate.fgCoding.cmaps</dt>
 <dd>
@@ -118,12 +111,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgCoding.codepageRange"></a>
 
 ## `codepageRange`
-
 
 <dl class="descriptor"><dt>fontgate.fgCoding.codepageRange</dt>
 <dd>
@@ -133,12 +123,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgCoding.encoding"></a>
 
 ## `encoding`
-
 
 <dl class="descriptor"><dt>fontgate.fgCoding.encoding</dt>
 <dd>
@@ -148,12 +135,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgCoding.encodingType"></a>
 
 ## `encodingType`
-
 
 <dl class="descriptor"><dt>fontgate.fgCoding.encodingType</dt>
 <dd>
@@ -163,12 +147,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgCoding.importedEncoding"></a>
 
 ## `importedEncoding`
-
 
 <dl class="descriptor"><dt>fontgate.fgCoding.importedEncoding</dt>
 <dd>
@@ -178,12 +159,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgCoding.unicodeRange"></a>
 
 ## `unicodeRange`
-
 
 <dl class="descriptor"><dt>fontgate.fgCoding.unicodeRange</dt>
 <dd>
@@ -192,4 +170,3 @@ Constructors:
 
 </dd>
 </dl>
-

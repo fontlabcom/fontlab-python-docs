@@ -1,9 +1,6 @@
-
-
 <a name="typerig.core"></a>
 
 # `typerig.core`
-
 
 <h2><a href="./typerig.html">typerig</a>.core (<span class="info">version 0.26.0)</h2> <div class="module">  <div class="docstring">
 

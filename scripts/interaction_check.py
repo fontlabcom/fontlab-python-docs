@@ -202,7 +202,9 @@ def check_type_link(page: Page, base: str, spec: dict, shot=no_shot) -> dict:
 def open_search(page: Page) -> None:
     """Reveal the single search field (mobile hides it behind its label)."""
     field = page.locator(".md-search__input")
-    shared = page.get_by_role("button", name=re.compile(r"^Open search$", re.IGNORECASE))
+    shared = page.get_by_role(
+        "button", name=re.compile(r"^Open search$", re.IGNORECASE)
+    )
     if shared.count():
         shared.click()
     elif not field.is_visible():

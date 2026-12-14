@@ -1,9 +1,6 @@
-
-
 <a name="typerig.proxy.objects.node"></a>
 
 # `typerig.proxy.objects.node`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.proxy.html">proxy</a>.<a href="./typerig.proxy.objects.html">objects</a>.node (<span class="info">version 0.26.3)</h2> <div class="module">  <div class="docstring">
 
@@ -16,12 +13,10 @@
 
 </div>  <div class="modules"><h3>Modules</h3><ul class="list"><li>fontgate</li><li>fontlab</li><li>math</li><li>PythonQt</li><li>random</li><li>typerig.core.objects</li></ul></div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name"><a href="./__builtin__.html#object">__builtin__.object</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.proxy.objects.node.html#pNode">pNode</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.proxy.objects.node.html#eNode">eNode</a></span></li></ul></li><li><span class="class-name"><a href="./typerig.proxy.objects.node.html#pNodesContainer">pNodesContainer</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.proxy.objects.node.html#eNodesContainer">eNodesContainer</a></span></li></ul></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="eNode" href="#eNode">class <span class="class-name">eNode</span></a>(<a href="./typerig.proxy.objects.node.html#pNode">pNode</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Extended representation of the Proxy Node, adding some advanced functionality
 
 Constructor:
         eNode(flNode)</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.proxy.objects.node.html#eNode">eNode</a></dd><dd><a href="./typerig.proxy.objects.node.html#pNode">pNode</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="eNode-alignTo" href="#eNode-alignTo"><span class="function-name">alignTo</span></a><span class="argspec">(self, entity, align<span class="parameter-default">=(True, True)</span>)</span></dt><dd>
 
@@ -156,7 +151,7 @@ Arguments:
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.proxy.objects.node.html#pNode">pNode</a></h4><dl class="function"><dt><a name="eNode-__init__" href="#eNode-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, node)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.proxy.objects.node.html#pNode">pNode</a></h4><dl class="function"><dt><a name="eNode-__init__" href="#eNode-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, node)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -327,7 +322,7 @@ Arguments:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.proxy.objects.node.html#pNode">pNode</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.proxy.objects.node.html#pNode">pNode</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -344,12 +339,10 @@ Arguments:
 </dd>
 <dt class="class"><h2><a name="eNodesContainer" href="#eNodesContainer">class <span class="class-name">eNodesContainer</span></a>(<a href="./typerig.proxy.objects.node.html#pNodesContainer">pNodesContainer</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Extended representation of Abstract nodes container
 
 Constructor:
         eNodesContainer(list(flNode))</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.proxy.objects.node.html#eNodesContainer">eNodesContainer</a></dd><dd><a href="./typerig.proxy.objects.node.html#pNodesContainer">pNodesContainer</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="eNodesContainer-alignTo" href="#eNodesContainer-alignTo"><span class="function-name">alignTo</span></a><span class="argspec">(self, entity, alignMode<span class="parameter-default">=''</span>, align<span class="parameter-default">=(True, True)</span>)</span></dt><dd>
 
@@ -360,7 +353,7 @@ Arguments:
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.proxy.objects.node.html#pNodesContainer">pNodesContainer</a></h4><dl class="function"><dt><a name="eNodesContainer-__delitem__" href="#eNodesContainer-__delitem__"><span class="function-name">__delitem__</span></a><span class="argspec">(self, index)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.proxy.objects.node.html#pNodesContainer">pNodesContainer</a></h4><dl class="function"><dt><a name="eNodesContainer-__delitem__" href="#eNodesContainer-__delitem__"><span class="function-name">__delitem__</span></a><span class="argspec">(self, index)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -451,7 +444,7 @@ Arguments:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.proxy.objects.node.html#pNodesContainer">pNodesContainer</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.proxy.objects.node.html#pNodesContainer">pNodesContainer</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -468,7 +461,6 @@ Arguments:
 </dd>
 <dt class="class"><h2><a name="pNode" href="#pNode">class <span class="class-name">pNode</span></a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Proxy to flNode object
 
 Constructor:
@@ -478,7 +470,6 @@ Attributes:
         .fl (flNode): Original flNode 
         .parent (flContour): parent contour
         .contour (flContour): parent contour</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pNode-__init__" href="#pNode-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, node)</span></dt><dd>
 
@@ -651,7 +642,7 @@ Attributes:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -668,14 +659,12 @@ Attributes:
 </dd>
 <dt class="class"><h2><a name="pNodesContainer" href="#pNodesContainer">class <span class="class-name">pNodesContainer</span></a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Abstract nodes container
 
 Constructor:
         pNodesContainer(list(flNode))
 
 Attributes:</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pNodesContainer-__delitem__" href="#pNodesContainer-__delitem__"><span class="function-name">__delitem__</span></a><span class="argspec">(self, index)</span></dt><dd>
 
@@ -768,7 +757,7 @@ Attributes:</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -784,14 +773,11 @@ Attributes:</pre>
 </dl>
 </dd></dl></div></div>
 
-
 <a name="typerig.proxy.objects.node.pNode"></a>
 
 ## `pNode`
 
-
 <dt class="class"><h2><span class="class-name">typerig.proxy.objects.node.pNode</span> = <a name="typerig.proxy.objects.node.pNode" href="#typerig.proxy.objects.node.pNode">class pNode</a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Proxy to flNode object
 
@@ -802,7 +788,6 @@ Attributes:
         .fl (flNode): Original flNode 
         .parent (flContour): parent contour
         .contour (flContour): parent contour</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pNode-__init__" href="#pNode-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, node)</span></dt><dd>
 
@@ -975,7 +960,7 @@ Attributes:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -991,11 +976,9 @@ Attributes:
 </dl>
 </dd>
 
-
 <a name="typerig.proxy.objects.node.pNode.reloc"></a>
 
 ### `reloc`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.node.pNode.reloc" href="#-typerig.proxy.objects.node.pNode.reloc"><span class="function-name">typerig.proxy.objects.node.pNode.reloc</span></a> = reloc<span class="argspec">(self, newX, newY)</span><span class="note"> unbound <a href="./typerig.proxy.objects.node.html#pNode">typerig.proxy.objects.node.pNode</a> method</span></dt><dd>
 
@@ -1003,12 +986,9 @@ Attributes:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.node.pNode.shift"></a>
 
 ### `shift`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.node.pNode.shift" href="#-typerig.proxy.objects.node.pNode.shift"><span class="function-name">typerig.proxy.objects.node.pNode.shift</span></a> = shift<span class="argspec">(self, deltaX, deltaY)</span><span class="note"> unbound <a href="./typerig.proxy.objects.node.html#pNode">typerig.proxy.objects.node.pNode</a> method</span></dt><dd>
 
@@ -1016,12 +996,9 @@ Attributes:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.node.pNode.smartReloc"></a>
 
 ### `smartReloc`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.node.pNode.smartReloc" href="#-typerig.proxy.objects.node.pNode.smartReloc"><span class="function-name">typerig.proxy.objects.node.pNode.smartReloc</span></a> = smartReloc<span class="argspec">(self, newX, newY)</span><span class="note"> unbound <a href="./typerig.proxy.objects.node.html#pNode">typerig.proxy.objects.node.pNode</a> method</span></dt><dd>
 
@@ -1029,12 +1006,9 @@ Attributes:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.node.pNode.smartShift"></a>
 
 ### `smartShift`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.node.pNode.smartShift" href="#-typerig.proxy.objects.node.pNode.smartShift"><span class="function-name">typerig.proxy.objects.node.pNode.smartShift</span></a> = smartShift<span class="argspec">(self, deltaX, deltaY)</span><span class="note"> unbound <a href="./typerig.proxy.objects.node.html#pNode">typerig.proxy.objects.node.pNode</a> method</span></dt><dd>
 
@@ -1042,15 +1016,11 @@ Attributes:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.node.pNodesContainer"></a>
 
 ## `pNodesContainer`
 
-
 <dt class="class"><h2><span class="class-name">typerig.proxy.objects.node.pNodesContainer</span> = <a name="typerig.proxy.objects.node.pNodesContainer" href="#typerig.proxy.objects.node.pNodesContainer">class pNodesContainer</a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Abstract nodes container
 
@@ -1058,7 +1028,6 @@ Constructor:
         pNodesContainer(list(flNode))
 
 Attributes:</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pNodesContainer-__delitem__" href="#pNodesContainer-__delitem__"><span class="function-name">__delitem__</span></a><span class="argspec">(self, index)</span></dt><dd>
 
@@ -1151,7 +1120,7 @@ Attributes:</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1167,20 +1136,16 @@ Attributes:</pre>
 </dl>
 </dd>
 
-
 <a name="typerig.proxy.objects.node.eNode"></a>
 
 ## `eNode`
 
-
 <dt class="class"><h2><span class="class-name">typerig.proxy.objects.node.eNode</span> = <a name="typerig.proxy.objects.node.eNode" href="#typerig.proxy.objects.node.eNode">class eNode</a>(<a href="./typerig.proxy.objects.node.html#pNode">pNode</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Extended representation of the Proxy Node, adding some advanced functionality
 
 Constructor:
         eNode(flNode)</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.proxy.objects.node.html#eNode">eNode</a></dd><dd><a href="./typerig.proxy.objects.node.html#pNode">pNode</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="eNode-alignTo" href="#eNode-alignTo"><span class="function-name">alignTo</span></a><span class="argspec">(self, entity, align<span class="parameter-default">=(True, True)</span>)</span></dt><dd>
 
@@ -1315,7 +1280,7 @@ Arguments:
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.proxy.objects.node.html#pNode">pNode</a></h4><dl class="function"><dt><a name="eNode-__init__" href="#eNode-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, node)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.proxy.objects.node.html#pNode">pNode</a></h4><dl class="function"><dt><a name="eNode-__init__" href="#eNode-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, node)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -1486,7 +1451,7 @@ Arguments:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.proxy.objects.node.html#pNode">pNode</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.proxy.objects.node.html#pNode">pNode</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1502,11 +1467,9 @@ Arguments:
 </dl>
 </dd>
 
-
 <a name="typerig.proxy.objects.node.eNode.asCoord"></a>
 
 ### `asCoord`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.node.eNode.asCoord" href="#-typerig.proxy.objects.node.eNode.asCoord"><span class="function-name">typerig.proxy.objects.node.eNode.asCoord</span></a> = asCoord<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.proxy.objects.node.html#eNode">typerig.proxy.objects.node.eNode</a> method</span></dt><dd>
 
@@ -1514,12 +1477,9 @@ Arguments:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.node.eNode.cornerTrap"></a>
 
 ### `cornerTrap`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.node.eNode.cornerTrap" href="#-typerig.proxy.objects.node.eNode.cornerTrap"><span class="function-name">typerig.proxy.objects.node.eNode.cornerTrap</span></a> = cornerTrap<span class="argspec">(self, aperture<span class="parameter-default">=10</span>, depth<span class="parameter-default">=20</span>, trap<span class="parameter-default">=2</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.node.html#eNode">typerig.proxy.objects.node.eNode</a> method</span></dt><dd>
 
@@ -1535,12 +1495,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.node.eNode.cornerTrapInc"></a>
 
 ### `cornerTrapInc`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.node.eNode.cornerTrapInc" href="#-typerig.proxy.objects.node.eNode.cornerTrapInc"><span class="function-name">typerig.proxy.objects.node.eNode.cornerTrapInc</span></a> = cornerTrapInc<span class="argspec">(self, incision<span class="parameter-default">=10</span>, depth<span class="parameter-default">=50</span>, trap<span class="parameter-default">=2</span>, smooth<span class="parameter-default">=True</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.node.html#eNode">typerig.proxy.objects.node.eNode</a> method</span></dt><dd>
 
@@ -1557,12 +1514,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.node.eNode.interpShift"></a>
 
 ### `interpShift`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.node.eNode.interpShift" href="#-typerig.proxy.objects.node.eNode.interpShift"><span class="function-name">typerig.proxy.objects.node.eNode.interpShift</span></a> = interpShift<span class="argspec">(self, shift_x, shift_y)</span><span class="note"> unbound <a href="./typerig.proxy.objects.node.html#eNode">typerig.proxy.objects.node.eNode</a> method</span></dt><dd>
 
@@ -1573,12 +1527,9 @@ Arguments:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.node.eNode.slantShift"></a>
 
 ### `slantShift`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.node.eNode.slantShift" href="#-typerig.proxy.objects.node.eNode.slantShift"><span class="function-name">typerig.proxy.objects.node.eNode.slantShift</span></a> = slantShift<span class="argspec">(self, shift_x, shift_y, angle)</span><span class="note"> unbound <a href="./typerig.proxy.objects.node.html#eNode">typerig.proxy.objects.node.eNode</a> method</span></dt><dd>
 
@@ -1590,12 +1541,9 @@ Arguments:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.node.eNode.alignTo"></a>
 
 ### `alignTo`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.node.eNode.alignTo" href="#-typerig.proxy.objects.node.eNode.alignTo"><span class="function-name">typerig.proxy.objects.node.eNode.alignTo</span></a> = alignTo<span class="argspec">(self, entity, align<span class="parameter-default">=(True, True)</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.node.html#eNode">typerig.proxy.objects.node.eNode</a> method</span></dt><dd>
 
@@ -1606,21 +1554,16 @@ Arguments:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.node.eNodesContainer"></a>
 
 ## `eNodesContainer`
 
-
 <dt class="class"><h2><span class="class-name">typerig.proxy.objects.node.eNodesContainer</span> = <a name="typerig.proxy.objects.node.eNodesContainer" href="#typerig.proxy.objects.node.eNodesContainer">class eNodesContainer</a>(<a href="./typerig.proxy.objects.node.html#pNodesContainer">pNodesContainer</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Extended representation of Abstract nodes container
 
 Constructor:
         eNodesContainer(list(flNode))</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.proxy.objects.node.html#eNodesContainer">eNodesContainer</a></dd><dd><a href="./typerig.proxy.objects.node.html#pNodesContainer">pNodesContainer</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="eNodesContainer-alignTo" href="#eNodesContainer-alignTo"><span class="function-name">alignTo</span></a><span class="argspec">(self, entity, alignMode<span class="parameter-default">=''</span>, align<span class="parameter-default">=(True, True)</span>)</span></dt><dd>
 
@@ -1631,7 +1574,7 @@ Arguments:
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.proxy.objects.node.html#pNodesContainer">pNodesContainer</a></h4><dl class="function"><dt><a name="eNodesContainer-__delitem__" href="#eNodesContainer-__delitem__"><span class="function-name">__delitem__</span></a><span class="argspec">(self, index)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.proxy.objects.node.html#pNodesContainer">pNodesContainer</a></h4><dl class="function"><dt><a name="eNodesContainer-__delitem__" href="#eNodesContainer-__delitem__"><span class="function-name">__delitem__</span></a><span class="argspec">(self, index)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -1722,7 +1665,7 @@ Arguments:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.proxy.objects.node.html#pNodesContainer">pNodesContainer</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.proxy.objects.node.html#pNodesContainer">pNodesContainer</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1738,11 +1681,9 @@ Arguments:
 </dl>
 </dd>
 
-
 <a name="typerig.proxy.objects.node.eNodesContainer.alignTo"></a>
 
 ### `alignTo`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.node.eNodesContainer.alignTo" href="#-typerig.proxy.objects.node.eNodesContainer.alignTo"><span class="function-name">typerig.proxy.objects.node.eNodesContainer.alignTo</span></a> = alignTo<span class="argspec">(self, entity, alignMode<span class="parameter-default">=''</span>, align<span class="parameter-default">=(True, True)</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.node.html#eNodesContainer">typerig.proxy.objects.node.eNodesContainer</a> method</span></dt><dd>
 
@@ -1752,4 +1693,3 @@ Arguments:
         alignMode (String) : L(left), R(right), C(center), T(top), B(bottom), E(vertical center) !ORDER MATTERS</pre>
 
 </dd></dl>
-

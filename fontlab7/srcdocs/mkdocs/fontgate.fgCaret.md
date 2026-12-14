@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgCaret"></a>
 
 # `fgCaret`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgCaret</span> = <a name="fontgate.fgCaret" href="#fontgate.fgCaret">class fgCaret</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Caret representation
 
@@ -14,7 +10,6 @@ Constructors:
 fgCaret() - default
 fgCaret(fgCaret) - copy
 fgCaret((fgOtValue/float/int, 'name')) - by coordinate and name</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgCaret-__cmp__" href="#fgCaret-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -47,7 +42,7 @@ fgCaret((fgOtValue/float/int, 'name')) - by coordinate and name</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
 <dd>
 
 <pre class="doc" markdown="0">(string) name</pre>
@@ -62,18 +57,16 @@ fgCaret((fgOtValue/float/int, 'name')) - by coordinate and name</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgCaret-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgCaret.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontgate.fgCaret.name</dt>
 <dd>
@@ -83,12 +76,9 @@ fgCaret((fgOtValue/float/int, 'name')) - by coordinate and name</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgCaret.v"></a>
 
 ## `v`
-
 
 <dl class="descriptor"><dt>fontgate.fgCaret.v</dt>
 <dd>
@@ -97,4 +87,3 @@ fgCaret((fgOtValue/float/int, 'name')) - by coordinate and name</pre>
 
 </dd>
 </dl>
-

@@ -1,6 +1,7 @@
 ---
 this_file: src_docs/md/guide/pyside.md
 ---
+
 # PySide2 compatibility
 
 FontLab supplies PythonQt and an existing Qt5 application. Pythonqtside provides

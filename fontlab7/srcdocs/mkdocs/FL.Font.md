@@ -1,12 +1,8 @@
-
-
 <a name="FL.Font"></a>
 
 # `Font`
 
-
 <dt class="class"><h2><span class="class-name">FL.Font</span> = <a name="FL.Font" href="#FL.Font">class Font</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">===============================================
   Font - base class to represent font
@@ -116,7 +112,6 @@ METHODS
   MakeKernFeature([WeightVector vector]) - generates 'kern' feature using font kerning and classes
   MergeFonts(Font source[, flags]) - appends all glyphs from the source font. Check mfXXXX constants for options
   SetClassFlags(int class_index, bool left, bool right) - allows to set 'left' and 'right' properties of the kerning class   SetClassFlags(int class_index, bool lsb, bool rsb, bool width) - allows to set 'lsb', 'rsb' and 'width' properties of the metrics class   GetClassLeft(int class_index) - returns the 'left' property of the class  GetClassRight(int class_index) - returns the 'right' property of the class  GetClassMetricsFlags(int class_index) - returns the tuple containing LSB, RSB and Width flags of the metrics class</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Font-DefineAxis" href="#Font-DefineAxis"><span class="function-name">DefineAxis</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -254,7 +249,7 @@ METHODS
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#FL.Font-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 

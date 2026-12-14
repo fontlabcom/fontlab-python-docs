@@ -21,16 +21,16 @@
  */
 
 import {
-  Observable,
-  animationFrameScheduler,
-  auditTime,
-  fromEvent,
-  map,
-  merge,
-  startWith
-} from "rxjs"
+	Observable,
+	animationFrameScheduler,
+	auditTime,
+	fromEvent,
+	map,
+	merge,
+	startWith,
+} from "rxjs";
 
-import { watchElementSize } from "../../size"
+import { watchElementSize } from "../../size";
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -40,8 +40,8 @@ import { watchElementSize } from "../../size"
  * Element offset
  */
 export interface ElementOffset {
-  x: number                            /* Horizontal offset */
-  y: number                            /* Vertical offset */
+	x: number /* Horizontal offset */;
+	y: number /* Vertical offset */;
 }
 
 /* ----------------------------------------------------------------------------
@@ -55,13 +55,11 @@ export interface ElementOffset {
  *
  * @returns Element offset
  */
-export function getElementOffset(
-  el: HTMLElement
-): ElementOffset {
-  return {
-    x: el.offsetLeft,
-    y: el.offsetTop
-  }
+export function getElementOffset(el: HTMLElement): ElementOffset {
+	return {
+		x: el.offsetLeft,
+		y: el.offsetTop,
+	};
 }
 
 /**
@@ -71,14 +69,12 @@ export function getElementOffset(
  *
  * @returns Element offset
  */
-export function getElementOffsetAbsolute(
-  el: HTMLElement
-): ElementOffset {
-  const rect = el.getBoundingClientRect()
-  return {
-    x: rect.x + window.scrollX,
-    y: rect.y + window.scrollY
-  }
+export function getElementOffsetAbsolute(el: HTMLElement): ElementOffset {
+	const rect = el.getBoundingClientRect();
+	return {
+		x: rect.x + window.scrollX,
+		y: rect.y + window.scrollY,
+	};
 }
 
 /* ------------------------------------------------------------------------- */
@@ -90,18 +86,12 @@ export function getElementOffsetAbsolute(
  *
  * @returns Element offset observable
  */
-export function watchElementOffset(
-  el: HTMLElement
-): Observable<ElementOffset> {
-  return merge(
-    fromEvent(window, "load"),
-    fromEvent(window, "resize")
-  )
-    .pipe(
-      auditTime(0, animationFrameScheduler),
-      map(() => getElementOffset(el)),
-      startWith(getElementOffset(el))
-    )
+export function watchElementOffset(el: HTMLElement): Observable<ElementOffset> {
+	return merge(fromEvent(window, "load"), fromEvent(window, "resize")).pipe(
+		auditTime(0, animationFrameScheduler),
+		map(() => getElementOffset(el)),
+		startWith(getElementOffset(el)),
+	);
 }
 
 /**
@@ -112,14 +102,13 @@ export function watchElementOffset(
  * @returns Element offset observable
  */
 export function watchElementOffsetAbsolute(
-  el: HTMLElement
+	el: HTMLElement,
 ): Observable<ElementOffset> {
-  return merge(
-    watchElementOffset(el),
-    watchElementSize(document.body) // @todo find a better way for this
-  )
-    .pipe(
-      map(() => getElementOffsetAbsolute(el)),
-      startWith(getElementOffsetAbsolute(el))
-    )
+	return merge(
+		watchElementOffset(el),
+		watchElementSize(document.body), // @todo find a better way for this
+	).pipe(
+		map(() => getElementOffsetAbsolute(el)),
+		startWith(getElementOffsetAbsolute(el)),
+	);
 }

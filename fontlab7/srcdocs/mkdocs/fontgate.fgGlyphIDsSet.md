@@ -1,19 +1,14 @@
-
-
 <a name="fontgate.fgGlyphIDsSet"></a>
 
 # `fgGlyphIDsSet`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgGlyphIDsSet</span> = <a name="fontgate.fgGlyphIDsSet" href="#fontgate.fgGlyphIDsSet">class fgGlyphIDsSet</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">GlyphIDs set
 
 Constructors:
   fgGlyphIDsSet() - default
   fgGlyphIDsSet(fgGlyphIDsSet) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGlyphIDsSet-__add__" href="#fgGlyphIDsSet-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -122,18 +117,16 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgGlyphIDsSet-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgGlyphIDsSet.asList"></a>
 
 ## `asList`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphIDsSet.asList" href="#-fontgate.fgGlyphIDsSet.asList"><span class="function-name">fontgate.fgGlyphIDsSet.asList</span></a> = asList<span class="argspec">(...)</span></dt><dd>
 
@@ -141,12 +134,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphIDsSet.clean"></a>
 
 ## `clean`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphIDsSet.clean" href="#-fontgate.fgGlyphIDsSet.clean"><span class="function-name">fontgate.fgGlyphIDsSet.clean</span></a> = clean<span class="argspec">(...)</span></dt><dd>
 
@@ -154,12 +144,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphIDsSet.contains"></a>
 
 ## `contains`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphIDsSet.contains" href="#-fontgate.fgGlyphIDsSet.contains"><span class="function-name">fontgate.fgGlyphIDsSet.contains</span></a> = contains<span class="argspec">(...)</span></dt><dd>
 
@@ -167,16 +154,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphIDsSet.del"></a>
 
 ## `del`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphIDsSet.del" href="#-fontgate.fgGlyphIDsSet.del"><span class="function-name">fontgate.fgGlyphIDsSet.del</span></a> = del<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">del(int id) - remove id from set</pre>
 
 </dd></dl>
-

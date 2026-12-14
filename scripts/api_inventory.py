@@ -231,6 +231,9 @@ def _occurrence(row: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+GENERATED_VERSION_FILES = frozenset({"__version__.py", "_version.py"})
+
+
 def inventory_sources(sources: list[tuple[Path, str]]) -> dict[str, Any]:
     """Index every public declaration; prefer authoritative adjacent stubs.
 
@@ -251,6 +254,8 @@ def inventory_sources(sources: list[tuple[Path, str]]) -> dict[str, Any]:
                 path
                 for path in package_root.rglob("*")
                 if path.suffix in {".py", ".pyi"}
+                # hatch-vcs writes these at build time; they are ignored, not source.
+                and path.name not in GENERATED_VERSION_FILES
                 and not any(
                     part in {"tests", "__pycache__", ".venv"}
                     for part in path.relative_to(package_root).parts
@@ -404,9 +409,7 @@ def plan_pages(inventory: dict[str, Any], *, chunk_size: int = 40) -> dict[str, 
         if alias.partition(".")[0] == target.partition(".")[0]:
             public_names.setdefault(target, []).append(alias)
     for identifier, row in symbols.items():
-        if identifier.startswith(
-            ("fontlab.", "fontgate.", "fontpr.", "PythonQt.")
-        ):
+        if identifier.startswith(("fontlab.", "fontgate.", "fontpr.", "PythonQt.")):
             continue
         if row["kind"] != "module" and any(
             part.startswith("_") for part in identifier.split(".")[:-1]

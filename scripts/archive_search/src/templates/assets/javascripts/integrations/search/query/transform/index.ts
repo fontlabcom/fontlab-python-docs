@@ -32,9 +32,7 @@
  *
  * @returns String term(s)
  */
-type VisitorFn = (
-  value: string
-) => string | string[]
+type VisitorFn = (value: string) => string | string[];
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -70,38 +68,42 @@ type VisitorFn = (
  * @returns Transformed query value
  */
 export function transform(
-  query: string, fn: VisitorFn = term => term, onComplete?: (term: string) => void
+	query: string,
+	fn: VisitorFn = (term) => term,
+	onComplete?: (term: string) => void,
 ): string {
-  let incompleteQuote = false
-  return query
+	let incompleteQuote = false;
+	return (
+		query
 
-    /* => 1 */
-    .trim()
+			/* => 1 */
+			.trim()
 
-    /* => 2 */
-    .split(/"([^"]+)"/g)
-      .map((parts, index) => {
-        if (!(index & 1) && parts.includes('"')) incompleteQuote = true
-        return index & 1
-          ? parts.replace(/^\b|^(?![^\x00-\x7F]|$)|\s+/g, " +")
-          : parts
-      })
-      .join("")
+			/* => 2 */
+			.split(/"([^"]+)"/g)
+			.map((parts, index) => {
+				if (!(index & 1) && parts.includes('"')) incompleteQuote = true;
+				return index & 1
+					? parts.replace(/^\b|^(?![^\x00-\x7F]|$)|\s+/g, " +")
+					: parts;
+			})
+			.join("")
 
-    /* => 3 */
-    .replace(/"|(?:^|\s+)[*+\-:^~]+(?=\s+|$)/g, "")
+			/* => 3 */
+			.replace(/"|(?:^|\s+)[*+\-:^~]+(?=\s+|$)/g, "")
 
-    /* => 4 */
-    .split(/\s+/g)
-      .reduce((prev, term) => {
-        const next = fn(term)
-        return [...prev, ...Array.isArray(next) ? next : [next]]
-      }, [] as string[])
-      .map(term => /([~^]$)/.test(term) ? `${term}1` : term)
-      .map(term => {
-        if (/(^[+-]|[~^]\d+$)/.test(term)) return term
-        if (!incompleteQuote) onComplete?.(term)
-        return `${term}*`
-      })
-      .join(" ")
+			/* => 4 */
+			.split(/\s+/g)
+			.reduce((prev, term) => {
+				const next = fn(term);
+				return [...prev, ...(Array.isArray(next) ? next : [next])];
+			}, [] as string[])
+			.map((term) => (/([~^]$)/.test(term) ? `${term}1` : term))
+			.map((term) => {
+				if (/(^[+-]|[~^]\d+$)/.test(term)) return term;
+				if (!incompleteQuote) onComplete?.(term);
+				return `${term}*`;
+			})
+			.join(" ")
+	);
 }

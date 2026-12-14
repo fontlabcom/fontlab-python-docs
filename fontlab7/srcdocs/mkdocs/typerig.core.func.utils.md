@@ -1,9 +1,6 @@
-
-
 <a name="typerig.core.func.utils"></a>
 
 # `typerig.core.func.utils`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.core.html">core</a>.<a href="./typerig.core.func.html">func</a>.utils (<span class="info">version 0.26.2)</h2> <div class="module">  <div class="docstring">
 
@@ -51,15 +48,12 @@
 </dd></dl>
 </dl></div></div>
 
-
 <a name="typerig.core.func.utils.getFunctionName"></a>
 
 ## `getFunctionName`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.utils.getFunctionName" href="#-typerig.core.func.utils.getFunctionName"><span class="function-name">typerig.core.func.utils.getFunctionName</span></a> = getFunctionName<span class="argspec">()</span></dt><dd>
 
 <pre class="doc" markdown="0">Return the name of current function (def)</pre>
 
 </dd></dl>
-

@@ -20,17 +20,12 @@
  * IN THE SOFTWARE.
  */
 
-import {
-  Observable,
-  combineLatest,
-  distinctUntilKeyChanged,
-  map
-} from "rxjs"
+import { Observable, combineLatest, distinctUntilKeyChanged, map } from "rxjs";
 
-import { Header } from "~/components"
+import { Header } from "~/components";
 
-import { getElementOffset } from "../../element"
-import { Viewport } from "../_"
+import { getElementOffset } from "../../element";
+import { Viewport } from "../_";
 
 /* ----------------------------------------------------------------------------
  * Helper types
@@ -40,8 +35,8 @@ import { Viewport } from "../_"
  * Watch options
  */
 interface WatchOptions {
-  viewport$: Observable<Viewport>      /* Viewport observable */
-  header$: Observable<Header>          /* Header observable */
+	viewport$: Observable<Viewport> /* Viewport observable */;
+	header$: Observable<Header> /* Header observable */;
 }
 
 /* ----------------------------------------------------------------------------
@@ -57,28 +52,24 @@ interface WatchOptions {
  * @returns Viewport observable
  */
 export function watchViewportAt(
-  el: HTMLElement, { viewport$, header$ }: WatchOptions
+	el: HTMLElement,
+	{ viewport$, header$ }: WatchOptions,
 ): Observable<Viewport> {
-  const size$ = viewport$
-    .pipe(
-      distinctUntilKeyChanged("size")
-    )
+	const size$ = viewport$.pipe(distinctUntilKeyChanged("size"));
 
-  /* Compute element offset */
-  const offset$ = combineLatest([size$, header$])
-    .pipe(
-      map(() => getElementOffset(el))
-    )
+	/* Compute element offset */
+	const offset$ = combineLatest([size$, header$]).pipe(
+		map(() => getElementOffset(el)),
+	);
 
-  /* Compute relative viewport, return hot observable */
-  return combineLatest([header$, viewport$, offset$])
-    .pipe(
-      map(([{ height }, { offset, size }, { x, y }]) => ({
-        offset: {
-          x: offset.x - x,
-          y: offset.y - y + height
-        },
-        size
-      }))
-    )
+	/* Compute relative viewport, return hot observable */
+	return combineLatest([header$, viewport$, offset$]).pipe(
+		map(([{ height }, { offset, size }, { x, y }]) => ({
+			offset: {
+				x: offset.x - x,
+				y: offset.y - y + height,
+			},
+			size,
+		})),
+	);
 }

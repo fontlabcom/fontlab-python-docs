@@ -1,9 +1,6 @@
-
-
 <a name="fontlab"></a>
 
 # `fontlab`
-
 
 <h2>fontlab</h2> <div class="module">  <div class="docstring">
 
@@ -86,9 +83,7 @@ flLayerAttributes: Data wrapper</pre>
 
 </div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name">PythonQt.PythonQtInstanceWrapper</span>(<span class="bases">__builtin__.object</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./fontlab.html#YPanelManager">YPanelManager</a></span></li><li><span class="class-name"><a href="./fontlab.html#YPanelWidget">YPanelWidget</a></span></li></ul></li><li><span class="class-name"><a href="./__builtin__.html#object">__builtin__.object</a></span></li><li><ul class="tree"><li><span class="class-name">__builtin__.AccentInfo</span></li><li><span class="class-name">__builtin__.CurveEx</span></li><li><span class="class-name">__builtin__.ExportControl</span></li><li><span class="class-name">__builtin__.FaBasicPtr</span></li><li><span class="class-name">__builtin__.FontLayer</span></li><li><span class="class-name">__builtin__.FontMetrics</span></li><li><span class="class-name">__builtin__.GlyphComponent</span></li><li><span class="class-name">__builtin__.Info</span></li><li><span class="class-name">__builtin__.Interval</span></li><li><span class="class-name">__builtin__.LocationValue</span></li><li><span class="class-name">__builtin__.PaintBrush</span></li><li><span class="class-name">__builtin__.PaintBrushShape</span></li><li><span class="class-name">__builtin__.SmartCornerParameters</span></li><li><span class="class-name">__builtin__.TransformFrame</span></li><li><span class="class-name">__builtin__.fgSymbol</span></li><li><span class="class-name">__builtin__.fgSymbolList</span></li><li><span class="class-name">__builtin__.flAbstractEditor</span></li><li><span class="class-name">__builtin__.flAbstractVectorNode</span></li><li><span class="class-name">__builtin__.flAnchor</span></li><li><span class="class-name">__builtin__.flAuditInfo</span></li><li><span class="class-name">__builtin__.flAxis</span></li><li><span class="class-name">__builtin__.flBasicTool</span></li><li><span class="class-name">__builtin__.flCanvas</span></li><li><span class="class-name">__builtin__.flContour</span></li><li><span class="class-name">__builtin__.flContourInfo</span></li><li><span class="class-name">__builtin__.flContourMarker</span></li><li><span class="class-name">__builtin__.flEvent</span></li><li><span class="class-name">__builtin__.flExpression</span></li><li><span class="class-name">__builtin__.flGlyph</span></li><li><span class="class-name">__builtin__.flGlyphInfo</span></li><li><span class="class-name">__builtin__.flGraphicsInfo</span></li><li><span class="class-name">__builtin__.flGuideLine</span></li><li><span class="class-name">__builtin__.flHintingParameters</span></li><li><span class="class-name">__builtin__.flInstance</span></li><li><span class="class-name">__builtin__.flItems</span></li><li><span class="class-name">__builtin__.flLayer</span></li><li><span class="class-name">__builtin__.flLayerAttributes</span></li><li><span class="class-name">__builtin__.flLayerInfo</span></li><li><span class="class-name">__builtin__.flLocation</span></li><li><span class="class-name">__builtin__.flMarkerPoint</span></li><li><span class="class-name">__builtin__.flModel</span></li><li><span class="class-name">__builtin__.flModelProducer</span></li><li><span class="class-name">__builtin__.flMouseEvent</span></li><li><span class="class-name">__builtin__.flNode</span></li><li><span class="class-name">__builtin__.flNodeInfo</span></li><li><span class="class-name">__builtin__.flObject</span></li><li><span class="class-name">__builtin__.flObjectsList<flGuideLine></span></li><li><span class="class-name">__builtin__.flObjectsList<flShape></span></li><li><span class="class-name">__builtin__.flPackage</span></li><li><span class="class-name">__builtin__.flPaper</span></li><li><span class="class-name">__builtin__.flPinPoint</span></li><li><span class="class-name">__builtin__.flPreferences</span></li><li><span class="class-name">__builtin__.flProperty</span></li><li><span class="class-name">__builtin__.flPropertyDouble</span></li><li><span class="class-name">__builtin__.flPropertyPoint</span></li><li><span class="class-name">__builtin__.flSearchInfo</span></li><li><span class="class-name">__builtin__.flShape</span></li><li><span class="class-name">__builtin__.flShapeBuilder</span></li><li><span class="class-name">__builtin__.flShapeData</span></li><li><span class="class-name">__builtin__.flShapeInfo</span></li><li><span class="class-name">__builtin__.flSnapLine</span></li><li><span class="class-name">__builtin__.flSnapObject</span></li><li><span class="class-name">__builtin__.flSnaps</span></li><li><span class="class-name">__builtin__.flStem</span></li><li><span class="class-name">__builtin__.flSticker</span></li><li><span class="class-name">__builtin__.flTTHCommand</span></li><li><span class="class-name">__builtin__.flTextBlock</span></li><li><span class="class-name">__builtin__.flTransform</span></li><li><span class="class-name">__builtin__.flVectorNode</span></li><li><span class="class-name">__builtin__.flVisualItem</span></li><li><span class="class-name">__builtin__.flWorkspace</span></li><li><span class="class-name">__builtin__.flZone</span></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="AccentInfo" href="#AccentInfo">class <span class="class-name">AccentInfo</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Data wrapper</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="AccentInfo-__add__" href="#AccentInfo-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -187,19 +182,18 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>layer</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>layer</dt>
 </dl>
 <dl class="descriptor"><dt>offset</dt>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#AccentInfo-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="CurveEx" href="#CurveEx">class <span class="class-name">CurveEx</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">CurveEx representation
 
@@ -208,7 +202,6 @@ Constructors:
   CurveEx(QPointF p0, QPointF p1[, int leftIdx=0[, int _rightIdx=0]])
   CurveEx(QPointF p0, QPointF p1, QPointF p2, QPointF p3)
   CurveEx( list(QPointF) )</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="CurveEx-__add__" href="#CurveEx-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -337,7 +330,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bcp0</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bcp0</dt>
 <dd>
 
 <pre class="doc" markdown="0">QPointF bcp0</pre>
@@ -422,7 +415,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#CurveEx-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -430,11 +423,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="ExportControl" href="#ExportControl">class <span class="class-name">ExportControl</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">ExportControl representation
 
 Constructors:</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="ExportControl-__delattr__" href="#ExportControl-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -477,7 +468,7 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>conflictMode</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>conflictMode</dt>
 <dd>
 
 <pre class="doc" markdown="0">int</pre>
@@ -541,7 +532,7 @@ Constructors:</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#ExportControl-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -549,11 +540,9 @@ Constructors:</pre>
 </dd>
 <dt class="class"><h2><a name="FaBasicPtr" href="#FaBasicPtr">class <span class="class-name">FaBasicPtr</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">FaBasicPtr representation
 
 Constructors:</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="FaBasicPtr-__delattr__" href="#FaBasicPtr-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -586,7 +575,7 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>canBeFixed</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>canBeFixed</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -650,7 +639,7 @@ Constructors:</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#FaBasicPtr-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -658,9 +647,7 @@ Constructors:</pre>
 </dd>
 <dt class="class"><h2><a name="FontLayer" href="#FontLayer">class <span class="class-name">FontLayer</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">FontLayer object</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="FontLayer-__delattr__" href="#FontLayer-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -688,14 +675,13 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#FontLayer-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="FontMetrics" href="#FontMetrics">class <span class="class-name">FontMetrics</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">FontMetrics representation
 
@@ -705,7 +691,6 @@ Constructors:
   FontMetrics(double upm)
   FontMetrics(fg::Package *p)
   FontMetrics(flPackage p, string layer_name)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="FontMetrics-__delattr__" href="#FontMetrics-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -738,7 +723,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>ascender</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>ascender</dt>
 <dd>
 
 <pre class="doc" markdown="0">double</pre>
@@ -781,14 +766,13 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#FontMetrics-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="GlyphComponent" href="#GlyphComponent">class <span class="class-name">GlyphComponent</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">GlyphComponent representation
 
@@ -798,7 +782,6 @@ Constructors:
   GlyphComponent(uint id)
   GlyphComponent(string name)
   GlyphComponent(uint id, QTransform tx, double w, bool ua)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="GlyphComponent-__delattr__" href="#GlyphComponent-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -826,7 +809,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name_id</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name_id</dt>
 <dd>
 
 <pre class="doc" markdown="0">uint</pre>
@@ -855,7 +838,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#GlyphComponent-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -863,9 +846,7 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="Info" href="#Info">class <span class="class-name">Info</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Font Info data</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Info-__delattr__" href="#Info-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -893,7 +874,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>ascender</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>ascender</dt>
 <dd>
 
 <pre class="doc" markdown="0">Ascender value. This should be a integer or float</pre>
@@ -1566,7 +1547,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#Info-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -1574,11 +1555,9 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="Interval" href="#Interval">class <span class="class-name">Interval</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Interval representation
 
 Constructors:</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Interval-__delattr__" href="#Interval-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1666,7 +1645,7 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>d</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>d</dt>
 <dd>
 
 <pre class="doc" markdown="0">double d</pre>
@@ -1695,7 +1674,7 @@ Constructors:</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#Interval-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -1703,13 +1682,11 @@ Constructors:</pre>
 </dd>
 <dt class="class"><h2><a name="LocationValue" href="#LocationValue">class <span class="class-name">LocationValue</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">LocationValue representation
 
 Constructors:
   LocationValue(flLocation)
   LocationValue(double)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="LocationValue-__delattr__" href="#LocationValue-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1737,7 +1714,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#LocationValue-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -1745,11 +1722,9 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="PaintBrush" href="#PaintBrush">class <span class="class-name">PaintBrush</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">PaintBrush representation
 
 Constructors:</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="PaintBrush-__delattr__" href="#PaintBrush-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1797,7 +1772,7 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
 <dd>
 
 <pre class="doc" markdown="0">double</pre>
@@ -1826,7 +1801,7 @@ Constructors:</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PaintBrush-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -1834,9 +1809,7 @@ Constructors:</pre>
 </dd>
 <dt class="class"><h2><a name="PaintBrushShape" href="#PaintBrushShape">class <span class="class-name">PaintBrushShape</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Data wrapper</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="PaintBrushShape-__add__" href="#PaintBrushShape-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1935,7 +1908,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>cap0</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>cap0</dt>
 </dl>
 <dl class="descriptor"><dt>cap1</dt>
 </dl>
@@ -1946,7 +1919,7 @@ Use  of negative indices is not supported.</pre>
 <dl class="descriptor"><dt>data</dt>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PaintBrushShape-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -1954,9 +1927,7 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="SmartCornerParameters" href="#SmartCornerParameters">class <span class="class-name">SmartCornerParameters</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Data wrapper</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="SmartCornerParameters-__add__" href="#SmartCornerParameters-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -2055,10 +2026,10 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>curvature</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>curvature</dt>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#SmartCornerParameters-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -2066,11 +2037,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="TransformFrame" href="#TransformFrame">class <span class="class-name">TransformFrame</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">TransformFrame representation
 
 Constructors:</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="TransformFrame-__delattr__" href="#TransformFrame-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -2243,13 +2212,13 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="TransformFrame-expandPolygon" href="#TransformFrame-expandPolygon"><span class="function-name">expandPolygon</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="TransformFrame-expandPolygon" href="#TransformFrame-expandPolygon"><span class="function-name">expandPolygon</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">QPolygonF <a href="#TransformFrame-expandPolygon">expandPolygon</a>(QPolygonF polygon)</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bl</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bl</dt>
 <dd>
 
 <pre class="doc" markdown="0">QPointF</pre>
@@ -2285,7 +2254,7 @@ Constructors:</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#TransformFrame-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -2293,9 +2262,7 @@ Constructors:</pre>
 </dd>
 <dt class="class"><h2><a name="YPanelManager" href="#YPanelManager">class <span class="class-name">YPanelManager</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./fontlab.html#YPanelManager">YPanelManager</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
@@ -2312,7 +2279,7 @@ Constructors:</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of YPanelManager type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of YPanelManager type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#YPanelManager-blockSignals">blockSignals</a>(a, b) -> bool</pre>
 
@@ -2511,7 +2478,7 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="YPanelManager-__delattr__" href="#YPanelManager-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="YPanelManager-__delattr__" href="#YPanelManager-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#YPanelManager-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -2582,7 +2549,7 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#YPanelManager-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -2590,9 +2557,7 @@ Constructors:</pre>
 </dd>
 <dt class="class"><h2><a name="YPanelWidget" href="#YPanelWidget">class <span class="class-name">YPanelWidget</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./fontlab.html#YPanelWidget">YPanelWidget</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
@@ -2609,7 +2574,7 @@ Constructors:</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
 <dl><dt><span class="other-name">DrawWindowBackground</span> = 1</dt></dl>
 <dl><dt><span class="other-name">IgnoreMask</span> = 4</dt></dl>
 <dl><dt><span class="other-name">PaintDeviceMetric</span> = &lt;class 'PythonQt.QtGui.PaintDeviceMetric'&gt;</dt></dl>
@@ -3929,7 +3894,7 @@ Constructors:</pre>
 <dl><dt><span class="other-name">x</span> = None</dt></dl>
 <dl><dt><span class="other-name">y</span> = None</dt></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="YPanelWidget-__delattr__" href="#YPanelWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="YPanelWidget-__delattr__" href="#YPanelWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#YPanelWidget-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -4000,14 +3965,13 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#YPanelWidget-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="fgSymbol" href="#fgSymbol">class <span class="class-name">fgSymbol</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">fgSymbol representation
 
@@ -4019,7 +3983,6 @@ Constructors:
   fgSymbol(id, fgFont)
   fgSymbol(glyph_id, package_id)
   fgSymbol(unicode, 'name', id)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgSymbol-__delattr__" href="#fgSymbol-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -4102,7 +4065,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>cr</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>cr</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -4194,7 +4157,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DataCode</span> = {'Active': 9, 'ColorMark': 10, 'DoFeatures': 6, 'DoLayout': 5, 'Features': 7, 'FontSize': 3, 'GlyphIndex': 0, 'LigatureIndex': 1, 'Locked': 2, 'PackageID': 4, ...}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DataCode</span> = {'Active': 9, 'ColorMark': 10, 'DoFeatures': 6, 'DoLayout': 5, 'Features': 7, 'FontSize': 3, 'GlyphIndex': 0, 'LigatureIndex': 1, 'Locked': 2, 'PackageID': 4, ...}</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgSymbol-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
@@ -4202,7 +4165,6 @@ Constructors:
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="fgSymbolList" href="#fgSymbolList">class <span class="class-name">fgSymbolList</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">fgSymbolList representation
 
@@ -4214,7 +4176,6 @@ Constructors:
   fgSymbolList(fgSymbolList, int len)
   fgSymbolList(fgFont, fgGlyphIDsSet)
   fgSymbolList(fgFont, list(glyph_id))</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgSymbolList-__add__" href="#fgSymbolList-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -4458,7 +4419,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fgSymbolList-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -4466,13 +4427,11 @@ Use  of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="flAbstractEditor" href="#flAbstractEditor">class <span class="class-name">flAbstractEditor</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flAbstractEditor representation
 
 Constructors:
   flAbstractEditor()
   flAbstractEditor(flObject)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flAbstractEditor-__delattr__" href="#flAbstractEditor-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -4685,7 +4644,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flAbstractEditor-cloneObject" href="#flAbstractEditor-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flAbstractEditor-cloneObject" href="#flAbstractEditor-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flAbstractEditor-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -4706,7 +4665,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -4791,7 +4750,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flAbstractEditor-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -4800,13 +4759,11 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flAbstractVectorNode" href="#flAbstractVectorNode">class <span class="class-name">flAbstractVectorNode</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flAbstractVectorNode representation
 
 Constructors:
   flAbstractVectorNode(flAbstractVectorNode)
   flAbstractVectorNode(flObject)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flAbstractVectorNode-__delattr__" href="#flAbstractVectorNode-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -5274,7 +5231,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flAbstractVectorNode-cloneObject" href="#flAbstractVectorNode-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flAbstractVectorNode-cloneObject" href="#flAbstractVectorNode-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flAbstractVectorNode-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -5295,7 +5252,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
 <dd>
 
 <pre class="doc" markdown="0">angle</pre>
@@ -5513,7 +5470,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">NodeKind</span> = {'ExtraLast': 16384, 'First': 16, 'G2': 4096, 'Hobby': 8192, 'HotSpot': 2048, 'InterpolatedX': 256, 'InterpolatedY': 512, 'KindMask': 65535, 'None': 0, 'Preview': 64, ...}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">NodeKind</span> = {'ExtraLast': 16384, 'First': 16, 'G2': 4096, 'Hobby': 8192, 'HotSpot': 2048, 'InterpolatedX': 256, 'InterpolatedY': 512, 'KindMask': 65535, 'None': 0, 'Preview': 64, ...}</dt></dl>
 <dl><dt><span class="other-name">NodeType</span> = {'AnyNodeMask': 7, 'Curve': 4, 'Off': 2, 'On': 1}</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
@@ -5524,14 +5481,12 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flAnchor" href="#flAnchor">class <span class="class-name">flAnchor</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flAnchor representation
 
 Constructors:
   flAnchor() - default
   flAnchor(flAnchor) - copy
   flAnchor(flObject)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flAnchor-__delattr__" href="#flAnchor-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -5749,7 +5704,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flAnchor-cloneObject" href="#flAnchor-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flAnchor-cloneObject" href="#flAnchor-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flAnchor-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -5770,7 +5725,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>anchorCode</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>anchorCode</dt>
 <dd>
 
 <pre class="doc" markdown="0">quint64</pre>
@@ -5883,7 +5838,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">ModeSnap</span> = {'CoordSnap': 256, 'SnapToHorz': 64, 'SnapToVert': 128}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">ModeSnap</span> = {'CoordSnap': 256, 'SnapToHorz': 64, 'SnapToVert': 128}</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flAnchor-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
@@ -5893,7 +5848,6 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flAuditInfo" href="#flAuditInfo">class <span class="class-name">flAuditInfo</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flAuditInfo representation
 
 Constructors:
@@ -5901,7 +5855,6 @@ Constructors:
   flAuditInfo(flObject)
   flAuditInfo(flAuditInfo)
   flAuditInfo(FaBasic, QTransform)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flAuditInfo-__delattr__" href="#flAuditInfo-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -6109,7 +6062,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flAuditInfo-cloneObject" href="#flAuditInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flAuditInfo-cloneObject" href="#flAuditInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flAuditInfo-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -6130,7 +6083,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>basic</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>basic</dt>
 <dd>
 
 <pre class="doc" markdown="0">FaBasic</pre>
@@ -6222,7 +6175,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flAuditInfo-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -6231,14 +6184,12 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flAxis" href="#flAxis">class <span class="class-name">flAxis</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flAxis representation
 
 Constructors:
   flAxis() - default
   flAxis(string name)
   flAxis(string name, string tag, string short_name)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flAxis-__delattr__" href="#flAxis-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -6341,7 +6292,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flAxis-isWeight" href="#flAxis-isWeight"><span class="function-name">isWeight</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flAxis-isWeight" href="#flAxis-isWeight"><span class="function-name">isWeight</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">bool <a href="#flAxis-isWeight">isWeight</a>(string s)</pre>
 
@@ -6367,7 +6318,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>default</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>default</dt>
 <dd>
 
 <pre class="doc" markdown="0">double</pre>
@@ -6452,7 +6403,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flAxis-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -6460,14 +6411,12 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flBasicTool" href="#flBasicTool">class <span class="class-name">flBasicTool</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flBasicTool representation
 
 Constructors:
   flBasicTool()
   flBasicTool(flObject)
   flBasicTool(flBasicTool)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flBasicTool-__delattr__" href="#flBasicTool-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -6680,7 +6629,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flBasicTool-cloneObject" href="#flBasicTool-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flBasicTool-cloneObject" href="#flBasicTool-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flBasicTool-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -6701,7 +6650,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>cursorId</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>cursorId</dt>
 <dd>
 
 <pre class="doc" markdown="0">CursorId</pre>
@@ -6793,7 +6742,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flBasicTool-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -6802,7 +6751,6 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flCanvas" href="#flCanvas">class <span class="class-name">flCanvas</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flCanvas representation
 
 Constructors:
@@ -6810,7 +6758,6 @@ Constructors:
   flCanvas(flCanvas)
   flCanvas(flObject)
   flCanvas(id)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flCanvas-__delattr__" href="#flCanvas-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -7633,7 +7580,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flCanvas-cloneObject" href="#flCanvas-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flCanvas-cloneObject" href="#flCanvas-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flCanvas-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -7664,7 +7611,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -7833,7 +7780,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Listeners</span> = {'ClickListener': 8, 'DragListener': 4, 'HoverListener': 1, 'MoveListener': 2}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Listeners</span> = {'ClickListener': 8, 'DragListener': 4, 'HoverListener': 1, 'MoveListener': 2}</dt></dl>
 <dl><dt><span class="other-name">SetMetricsAuto</span> = 2</dt></dl>
 <dl><dt><span class="other-name">SetMetricsDefault</span> = 1</dt></dl>
 <dl><dt><span class="other-name">SetMetricsZero</span> = 0</dt></dl>
@@ -7845,7 +7792,6 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 <dt class="class"><h2><a name="flContour" href="#flContour">class <span class="class-name">flContour</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flContour representation
 
@@ -7859,7 +7805,6 @@ Constructors:
   flContour(list(QPointF)[, flNode::NodeType=flNode::On[, bool closed=false]])
   flContour(QRectF)
   flContour(QLineF)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flContour-__delattr__" href="#flContour-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -8697,7 +8642,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flContour-cloneObject" href="#flContour-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flContour-cloneObject" href="#flContour-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flContour-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -8718,7 +8663,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bounds</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bounds</dt>
 <dd>
 
 <pre class="doc" markdown="0">The bounds of the contour as tuple (xMin, yMin, xMax, yMax) or None</pre>
@@ -8950,7 +8895,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">FigureType</span> = {'figureEllipse': 1, 'figureRectangle': 2}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">FigureType</span> = {'figureEllipse': 1, 'figureRectangle': 2}</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flContour-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
@@ -8959,7 +8904,6 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 <dt class="class"><h2><a name="flContourInfo" href="#flContourInfo">class <span class="class-name">flContourInfo</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flContourInfo representation
 
@@ -8970,7 +8914,6 @@ Constructors:
   flContourInfo(flContour, flShapeInfo)
   flContourInfo(flContour, flContourInfo)
   flContourInfo(flContour, QTransform)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flContourInfo-__delattr__" href="#flContourInfo-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -9218,7 +9161,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flContourInfo-cloneObject" href="#flContourInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flContourInfo-cloneObject" href="#flContourInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flContourInfo-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -9244,7 +9187,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>contour</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>contour</dt>
 <dd>
 
 <pre class="doc" markdown="0">flContour></pre>
@@ -9357,7 +9300,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flContourInfo-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -9366,14 +9309,12 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flContourMarker" href="#flContourMarker">class <span class="class-name">flContourMarker</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flContourMarker representation
 
 Constructors:
   flContourMarker()
   flContourMarker(flObject)
   flContourMarker(flContourMarker)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flContourMarker-__delattr__" href="#flContourMarker-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -9586,7 +9527,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flContourMarker-cloneObject" href="#flContourMarker-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flContourMarker-cloneObject" href="#flContourMarker-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flContourMarker-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -9607,7 +9548,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>contour</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>contour</dt>
 <dd>
 
 <pre class="doc" markdown="0">flObject</pre>
@@ -9706,7 +9647,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flContourMarker-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -9715,13 +9656,11 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flEvent" href="#flEvent">class <span class="class-name">flEvent</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flEvent representation
 
 Constructors:
   flEvent(flEvent)
   flEvent(flEvent(EventType type[, int modifiers=-1])</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flEvent-__delattr__" href="#flEvent-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -9749,7 +9688,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>modifiers</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>modifiers</dt>
 <dd>
 
 <pre class="doc" markdown="0">int</pre>
@@ -9764,7 +9703,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">EventType</span> = {'MouseEvent': 1, 'MovementEvent': 3, 'WheelEvent': 2}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">EventType</span> = {'MouseEvent': 1, 'MovementEvent': 3, 'WheelEvent': 2}</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flEvent-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
@@ -9773,7 +9712,6 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flExpression" href="#flExpression">class <span class="class-name">flExpression</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flExpression representation
 
 Constructors:
@@ -9781,7 +9719,6 @@ Constructors:
   flExpression(flObject)
   flExpression(flExpression)
   flExpression(string)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flExpression-__delattr__" href="#flExpression-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -10019,7 +9956,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flExpression-cloneObject" href="#flExpression-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flExpression-cloneObject" href="#flExpression-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flExpression-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -10040,7 +9977,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>error</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>error</dt>
 <dd>
 
 <pre class="doc" markdown="0">int</pre>
@@ -10132,7 +10069,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flExpression-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -10141,7 +10078,6 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flGlyph" href="#flGlyph">class <span class="class-name">flGlyph</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flGlyph representation
 
 Constructors:
@@ -10149,7 +10085,6 @@ Constructors:
   flGlyph(flGlyph)
   flGlyph(flObject)
   flGlyph(fgGlyph, fgFont)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flGlyph-__delattr__" href="#flGlyph-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -10562,7 +10497,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flGlyph-clearUpdateFgGlyphs" href="#flGlyph-clearUpdateFgGlyphs"><span class="function-name">clearUpdateFgGlyphs</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flGlyph-clearUpdateFgGlyphs" href="#flGlyph-clearUpdateFgGlyphs"><span class="function-name">clearUpdateFgGlyphs</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flGlyph-clearUpdateFgGlyphs">clearUpdateFgGlyphs</a>()</pre>
 
@@ -10618,7 +10553,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>activeLayer</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>activeLayer</dt>
 <dd>
 
 <pre class="doc" markdown="0">flLayer</pre>
@@ -10878,7 +10813,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flGlyph-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -10886,7 +10821,6 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 <dt class="class"><h2><a name="flGlyphInfo" href="#flGlyphInfo">class <span class="class-name">flGlyphInfo</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flGlyphInfo representation
 
@@ -10896,7 +10830,6 @@ Constructors:
   flGlyphInfo(flGlyphInfo)
   flGlyphInfo(flGlyph, QTransform)
   flGlyphInfo(fgSymbol, fgGlyph, fgFont)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flGlyphInfo-__delattr__" href="#flGlyphInfo-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -11164,7 +11097,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flGlyphInfo-cloneObject" href="#flGlyphInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flGlyphInfo-cloneObject" href="#flGlyphInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flGlyphInfo-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -11185,7 +11118,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bodyRectOnCanvas</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bodyRectOnCanvas</dt>
 <dd>
 
 <pre class="doc" markdown="0">QRectF</pre>
@@ -11396,7 +11329,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flGlyphInfo-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -11405,14 +11338,12 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flGraphicsInfo" href="#flGraphicsInfo">class <span class="class-name">flGraphicsInfo</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flGraphicsInfo representation
 
 Constructors:
   flGraphicsInfo()
   flGraphicsInfo(flObject)
   flGraphicsInfo(flGraphicsInfo)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flGraphicsInfo-__delattr__" href="#flGraphicsInfo-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -11615,7 +11546,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flGraphicsInfo-cloneObject" href="#flGraphicsInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flGraphicsInfo-cloneObject" href="#flGraphicsInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flGraphicsInfo-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -11636,7 +11567,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -11721,7 +11652,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flGraphicsInfo-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -11729,7 +11660,6 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 <dt class="class"><h2><a name="flGuideLine" href="#flGuideLine">class <span class="class-name">flGuideLine</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flGuideLine representation
 
@@ -11740,7 +11670,6 @@ Constructors:
   flGuideLine(double angle, QPointF canvas_point, uint=flSnaps::Vector, SnapObjectsStyle=gsPageGuideline)
   flGuideLine(QLineF line, uint=flSnaps::Vector, SnapObjectsStyle=gsPageGuideline)
   flGuideLine(QPointF center, QPointF vector_point, uint =flSnaps::Vector, SnapObjectsStyle=gsPageGuideline)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flGuideLine-__delattr__" href="#flGuideLine-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -11993,7 +11922,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flGuideLine-cloneObject" href="#flGuideLine-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flGuideLine-cloneObject" href="#flGuideLine-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flGuideLine-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -12049,7 +11978,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
 <dd>
 
 <pre class="doc" markdown="0">double</pre>
@@ -12344,7 +12273,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flGuideLine-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -12353,12 +12282,10 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flHintingParameters" href="#flHintingParameters">class <span class="class-name">flHintingParameters</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flHintingParameters representation
 
 Constructors:
   flHintingParameters() - default</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flHintingParameters-__delattr__" href="#flHintingParameters-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -12391,7 +12318,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>blueFuzz</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>blueFuzz</dt>
 <dd>
 
 <pre class="doc" markdown="0">int</pre>
@@ -12518,7 +12445,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flHintingParameters-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -12526,13 +12453,11 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flInstance" href="#flInstance">class <span class="class-name">flInstance</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flInstance representation
 
 Constructors:
   flInstance()
   flInstance(string name, string tsn, flLocation location)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flInstance-__delattr__" href="#flInstance-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -12580,7 +12505,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bold</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bold</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -12658,7 +12583,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flInstance-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -12666,12 +12591,10 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flItems" href="#flItems">class <span class="class-name">flItems</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flItems representation
 
 Constructors:
   flItems()</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flItems-__delattr__" href="#flItems-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -12704,7 +12627,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flItems-appendRecentFile" href="#flItems-appendRecentFile"><span class="function-name">appendRecentFile</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flItems-appendRecentFile" href="#flItems-appendRecentFile"><span class="function-name">appendRecentFile</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flItems-appendRecentFile">appendRecentFile</a>(QString, QString file_name)</pre>
 
@@ -13455,7 +13378,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>qobject</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>qobject</dt>
 <dd>
 
 <pre class="doc" markdown="0">QObject</pre>
@@ -13470,7 +13393,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">ItemStates</span> = {'AutoUpdate': 2097152, 'Custom': 1048576, 'Hovered': 131072, 'Locked': 2, 'Normal': 0, 'Preview': 524288, 'Selected': 65536, 'Small': 262144, 'Visible': 1}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">ItemStates</span> = {'AutoUpdate': 2097152, 'Custom': 1048576, 'Hovered': 131072, 'Locked': 2, 'Normal': 0, 'Preview': 524288, 'Selected': 65536, 'Small': 262144, 'Visible': 1}</dt></dl>
 <dl><dt><span class="other-name">ItemType</span> = {}</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
@@ -13496,7 +13419,6 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flLayer" href="#flLayer">class <span class="class-name">flLayer</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flLayer representation
 
 Constructors:
@@ -13504,7 +13426,6 @@ Constructors:
   flLayer(flObject)
   flLayer(flGlyph)
   flLayer('title')</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flLayer-__delattr__" href="#flLayer-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -14137,7 +14058,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flLayer-checkTags" href="#flLayer-checkTags"><span class="function-name">checkTags</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flLayer-checkTags" href="#flLayer-checkTags"><span class="function-name">checkTags</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">bool <a href="#flLayer-checkTags">checkTags</a>(QSet<QString> glyph_tags, QString item_tags)</pre>
 
@@ -14168,7 +14089,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>advanceHeight</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>advanceHeight</dt>
 <dd>
 
 <pre class="doc" markdown="0">double</pre>
@@ -14596,7 +14517,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flLayer-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -14605,9 +14526,7 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flLayerAttributes" href="#flLayerAttributes">class <span class="class-name">flLayerAttributes</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Data wrapper</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flLayerAttributes-__add__" href="#flLayerAttributes-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -14706,7 +14625,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>isActive</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>isActive</dt>
 </dl>
 <dl class="descriptor"><dt>isLocked</dt>
 </dl>
@@ -14719,14 +14638,13 @@ Use  of negative indices is not supported.</pre>
 <dl class="descriptor"><dt>wireframeColor</dt>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flLayerAttributes-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="flLayerInfo" href="#flLayerInfo">class <span class="class-name">flLayerInfo</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flLayerInfo representation
 
@@ -14736,7 +14654,6 @@ Constructors:
   flLayerInfo(flLayerInfo)
   flLayerInfo(flLayer, QTransform)
   flLayerInfo(flLayer, flObject glyph_info, QTransform)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flLayerInfo-__delattr__" href="#flLayerInfo-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -14949,7 +14866,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flLayerInfo-cloneObject" href="#flLayerInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flLayerInfo-cloneObject" href="#flLayerInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flLayerInfo-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -14975,7 +14892,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>dist</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>dist</dt>
 <dd>
 
 <pre class="doc" markdown="0">double dist</pre>
@@ -15081,7 +14998,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flLayerInfo-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -15090,13 +15007,11 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flLocation" href="#flLocation">class <span class="class-name">flLocation</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flLocation representation
 
 Constructors:
   flLocation(flLocation)
   flLocation()</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flLocation-__delattr__" href="#flLocation-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -15144,14 +15059,13 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flLocation-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="flMarkerPoint" href="#flMarkerPoint">class <span class="class-name">flMarkerPoint</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flMarkerPoint representation
 
@@ -15160,7 +15074,6 @@ Constructors:
   flMarkerPoint(flObject)
   flMarkerPoint(flMarkerPoint)
   flMarkerPoint(double marker_pos, uint markerFlags, flSnaps::MarkerKey key)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flMarkerPoint-__delattr__" href="#flMarkerPoint-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -15373,7 +15286,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flMarkerPoint-cloneObject" href="#flMarkerPoint-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flMarkerPoint-cloneObject" href="#flMarkerPoint-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flMarkerPoint-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -15399,7 +15312,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -15512,7 +15425,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flMarkerPoint-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -15521,12 +15434,10 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flModel" href="#flModel">class <span class="class-name">flModel</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flModel representation
 
 Constructors:
 None, static only methods</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flModel-__delattr__" href="#flModel-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -15554,7 +15465,7 @@ None, static only methods</pre>
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flModel-createObject" href="#flModel-createObject"><span class="function-name">createObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flModel-createObject" href="#flModel-createObject"><span class="function-name">createObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a>/Nothing <a href="#flModel-createObject">createObject</a>(int type)</pre>
 
@@ -15595,7 +15506,7 @@ None, static only methods</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">ModelType</span> = {'Anchor': 185, 'AnchorNode': 186, 'AnchorNodeToGuidelineCoords': 187, 'AutoShape': 55, 'Bezier': 48, 'Container': 8, 'Contour': 47, 'ContourInfo': 181, 'Controls': 14, 'Edge': 101, ...}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">ModelType</span> = {'Anchor': 185, 'AnchorNode': 186, 'AnchorNodeToGuidelineCoords': 187, 'AutoShape': 55, 'Bezier': 48, 'Container': 8, 'Contour': 47, 'ContourInfo': 181, 'Controls': 14, 'Edge': 101, ...}</dt></dl>
 <dl><dt><span class="other-name">ObjectParameter</span> = {'prmBrush': 2, 'prmPen': 3, 'prmStructure': 0, 'prmTransform': 1}</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
@@ -15605,7 +15516,6 @@ None, static only methods</pre>
 </dd>
 <dt class="class"><h2><a name="flModelProducer" href="#flModelProducer">class <span class="class-name">flModelProducer</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flModelProducer representation
 
 Constructors:
@@ -15613,7 +15523,6 @@ Constructors:
   flModelProducer(flModelProducer)
   flModelProducer(flObject)
   flModelProducer(flCanvas)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flModelProducer-__delattr__" href="#flModelProducer-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -15816,7 +15725,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flModelProducer-cloneObject" href="#flModelProducer-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flModelProducer-cloneObject" href="#flModelProducer-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flModelProducer-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -15862,7 +15771,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -15940,7 +15849,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flModelProducer-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -15949,12 +15858,10 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flMouseEvent" href="#flMouseEvent">class <span class="class-name">flMouseEvent</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flMouseEvent representation
 
 Constructors:
   flMouseEvent(flMouseEvent)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flMouseEvent-__delattr__" href="#flMouseEvent-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -15982,7 +15889,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>button</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>button</dt>
 <dd>
 
 <pre class="doc" markdown="0">Qt::MouseButton</pre>
@@ -16053,14 +15960,13 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flMouseEvent-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="flNode" href="#flNode">class <span class="class-name">flNode</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flNode representation
 
@@ -16069,7 +15975,6 @@ Constructors:
   flNode(Node) - make clone
   flNode(QPointF position[, string nodeType="on"[, int nodeKind=None]])
   flNode(double x, double y[, string nodeType="on"[, int nodeKind=None]])</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flNode-__delattr__" href="#flNode-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -16532,7 +16437,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flNode-cloneObject" href="#flNode-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flNode-cloneObject" href="#flNode-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flNode-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -16553,7 +16458,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
 <dd>
 
 <pre class="doc" markdown="0">angle</pre>
@@ -16771,7 +16676,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">NodeKind</span> = {'ExtraLast': 16384, 'First': 16, 'G2': 4096, 'Hobby': 8192, 'HotSpot': 2048, 'InterpolatedX': 256, 'InterpolatedY': 512, 'KindMask': 65535, 'None': 0, 'Preview': 64, ...}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">NodeKind</span> = {'ExtraLast': 16384, 'First': 16, 'G2': 4096, 'Hobby': 8192, 'HotSpot': 2048, 'InterpolatedX': 256, 'InterpolatedY': 512, 'KindMask': 65535, 'None': 0, 'Preview': 64, ...}</dt></dl>
 <dl><dt><span class="other-name">NodeType</span> = {'AnyNodeMask': 7, 'Curve': 4, 'Off': 2, 'On': 1}</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
@@ -16781,7 +16686,6 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 <dt class="class"><h2><a name="flNodeInfo" href="#flNodeInfo">class <span class="class-name">flNodeInfo</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flNodeInfo representation
 
@@ -16793,7 +16697,6 @@ Constructors:
   flNodeInfo(flNode, flObject contour_info)
   flNodeInfo(flNode, flObject glyph_info, QTransform)
   flNodeInfo(flNode, flNodeInfo)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flNodeInfo-__delattr__" href="#flNodeInfo-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -17066,7 +16969,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flNodeInfo-cloneObject" href="#flNodeInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flNodeInfo-cloneObject" href="#flNodeInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flNodeInfo-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -17092,7 +16995,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>contourInfo</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>contourInfo</dt>
 <dd>
 
 <pre class="doc" markdown="0">flObject</pre>
@@ -17198,7 +17101,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flNodeInfo-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -17207,14 +17110,12 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flObject" href="#flObject">class <span class="class-name">flObject</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flObject representation
 
 Constructors:
   flObject()
   flObject(flObject)
   flObject(uint id)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flObject-__delattr__" href="#flObject-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -17417,7 +17318,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flObject-cloneObject" href="#flObject-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flObject-cloneObject" href="#flObject-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flObject-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -17438,7 +17339,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -17516,7 +17417,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flObject-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -17525,9 +17426,7 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flObjectsList<flGuideLine>" href="#flObjectsList<flGuideLine>">class <span class="class-name">flObjectsList<flGuideLine></span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flObjectsList<flGuideLine> doc</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flObjectsList<flGuideLine>-__delattr__" href="#flObjectsList<flGuideLine>-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -17770,7 +17669,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flObjectsList<flGuideLine>-cloneObject" href="#flObjectsList<flGuideLine>-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flObjectsList<flGuideLine>-cloneObject" href="#flObjectsList<flGuideLine>-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flObjectsList<flGuideLine>-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -17791,7 +17690,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>count</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>count</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -17897,7 +17796,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flObjectsList<flGuideLine>-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -17906,9 +17805,7 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flObjectsList<flShape>" href="#flObjectsList<flShape>">class <span class="class-name">flObjectsList<flShape></span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flObjectsList<flShape> doc</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flObjectsList<flShape>-__delattr__" href="#flObjectsList<flShape>-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -18151,7 +18048,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flObjectsList<flShape>-cloneObject" href="#flObjectsList<flShape>-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flObjectsList<flShape>-cloneObject" href="#flObjectsList<flShape>-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flObjectsList<flShape>-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -18172,7 +18069,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>count</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>count</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -18278,7 +18175,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flObjectsList<flShape>-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -18287,14 +18184,12 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flPackage" href="#flPackage">class <span class="class-name">flPackage</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flPackage representation
 
 Constructors:
   flPackage()
   flPackage(flObject)
   flPackage(fgFont)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flPackage-__delattr__" href="#flPackage-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -18972,7 +18867,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flPackage-cloneObject" href="#flPackage-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flPackage-cloneObject" href="#flPackage-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flPackage-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -19003,7 +18898,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>allGuidelines</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>allGuidelines</dt>
 <dd>
 
 <pre class="doc" markdown="0">QList<flObject></pre>
@@ -19669,7 +19564,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flPackage-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -19678,7 +19573,6 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flPaper" href="#flPaper">class <span class="class-name">flPaper</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flPaper representation
 
 Constructors:
@@ -19686,7 +19580,6 @@ Constructors:
   flPaper(flPaper)
   flPaper(flObject)
   flPaper(QBrush)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flPaper-__delattr__" href="#flPaper-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -19939,7 +19832,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flPaper-cloneObject" href="#flPaper-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flPaper-cloneObject" href="#flPaper-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flPaper-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -19965,7 +19858,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -20043,7 +19936,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flPaper-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -20052,7 +19945,6 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flPinPoint" href="#flPinPoint">class <span class="class-name">flPinPoint</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flPinPoint representation
 
 Constructors:
@@ -20060,7 +19952,6 @@ Constructors:
   flPinPoint(flPinPoint)
   flPinPoint(flObject)
   flPinPoint(QPointF[, PinPointStyle=FreePosition])</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flPinPoint-__delattr__" href="#flPinPoint-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -20268,7 +20159,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flPinPoint-cloneObject" href="#flPinPoint-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flPinPoint-cloneObject" href="#flPinPoint-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flPinPoint-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -20294,7 +20185,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>anchor</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>anchor</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -20407,7 +20298,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">PinPointStyle</span> = {'FreePosition': 1, 'ShapeBound': 2}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">PinPointStyle</span> = {'FreePosition': 1, 'ShapeBound': 2}</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flPinPoint-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
@@ -20417,12 +20308,10 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flPreferences" href="#flPreferences">class <span class="class-name">flPreferences</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flPreferences representation
 
 Constructors:
   flPreferences()</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flPreferences-__delattr__" href="#flPreferences-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -20450,7 +20339,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flPreferences-doInterpolate" href="#flPreferences-doInterpolate"><span class="function-name">doInterpolate</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flPreferences-doInterpolate" href="#flPreferences-doInterpolate"><span class="function-name">doInterpolate</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">bool <a href="#flPreferences-doInterpolate">doInterpolate</a>()</pre>
 
@@ -20536,7 +20425,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>colorEncoding</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>colorEncoding</dt>
 <dd>
 
 <pre class="doc" markdown="0">QColor</pre>
@@ -22749,7 +22638,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">ConflictOverwrite</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">ConflictOverwrite</span> = 1</dt></dl>
 <dl><dt><span class="other-name">ConflictRename</span> = 0</dt></dl>
 <dl><dt><span class="other-name">ConflictSkip</span> = 2</dt></dl>
 <dl><dt><span class="other-name">ConflictTrash</span> = 3</dt></dl>
@@ -22946,11 +22835,9 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flProperty" href="#flProperty">class <span class="class-name">flProperty</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flProperty representation
 
 Constructors:</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flProperty-__delattr__" href="#flProperty-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -23153,7 +23040,7 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flProperty-cloneObject" href="#flProperty-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flProperty-cloneObject" href="#flProperty-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flProperty-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -23174,7 +23061,7 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -23259,7 +23146,7 @@ Constructors:</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flProperty-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -23268,11 +23155,9 @@ Constructors:</pre>
 </dd>
 <dt class="class"><h2><a name="flPropertyDouble" href="#flPropertyDouble">class <span class="class-name">flPropertyDouble</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flPropertyDouble representation
 
 Constructors:</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flPropertyDouble-__delattr__" href="#flPropertyDouble-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -23475,7 +23360,7 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flPropertyDouble-cloneObject" href="#flPropertyDouble-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flPropertyDouble-cloneObject" href="#flPropertyDouble-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flPropertyDouble-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -23496,7 +23381,7 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>expression</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>expression</dt>
 <dd>
 
 <pre class="doc" markdown="0">flExpression</pre>
@@ -23588,7 +23473,7 @@ Constructors:</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flPropertyDouble-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -23597,11 +23482,9 @@ Constructors:</pre>
 </dd>
 <dt class="class"><h2><a name="flPropertyPoint" href="#flPropertyPoint">class <span class="class-name">flPropertyPoint</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flPropertyPoint representation
 
 Constructors:</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flPropertyPoint-__delattr__" href="#flPropertyPoint-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -23809,7 +23692,7 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flPropertyPoint-cloneObject" href="#flPropertyPoint-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flPropertyPoint-cloneObject" href="#flPropertyPoint-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flPropertyPoint-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -23830,7 +23713,7 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>expressionX</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>expressionX</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -23936,7 +23819,7 @@ Constructors:</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">ParameterType</span> = {'HorzLine': 0, 'Point': 2, 'VertLine': 1}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">ParameterType</span> = {'HorzLine': 0, 'Point': 2, 'VertLine': 1}</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flPropertyPoint-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
@@ -23946,7 +23829,6 @@ Constructors:</pre>
 </dd>
 <dt class="class"><h2><a name="flSearchInfo" href="#flSearchInfo">class <span class="class-name">flSearchInfo</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flSearchInfo representation
 
 Constructors:
@@ -23955,7 +23837,6 @@ Constructors:
   flSearchInfo(flSearchInfo)
   flSearchInfo(QTransform)
   flSearchInfo(QTransform, flObject glyph_info)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flSearchInfo-__delattr__" href="#flSearchInfo-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -24163,7 +24044,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flSearchInfo-cloneObject" href="#flSearchInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flSearchInfo-cloneObject" href="#flSearchInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flSearchInfo-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -24184,7 +24065,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>dist</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>dist</dt>
 <dd>
 
 <pre class="doc" markdown="0">double dist</pre>
@@ -24283,7 +24164,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flSearchInfo-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -24291,7 +24172,6 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 <dt class="class"><h2><a name="flShape" href="#flShape">class <span class="class-name">flShape</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flShape representation
 
@@ -24303,7 +24183,6 @@ Constructors:
   flShape(QImage)
   flShape(fgShape)
   flShape(flShapeBuilder)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flShape-__delattr__" href="#flShape-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -24776,7 +24655,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flShape-cloneObject" href="#flShape-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flShape-cloneObject" href="#flShape-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flShape-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -24807,7 +24686,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>active</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>active</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -25144,7 +25023,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flShape-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -25153,14 +25032,12 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flShapeBuilder" href="#flShapeBuilder">class <span class="class-name">flShapeBuilder</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flShapeBuilder representation
 
 Constructors:
   flShapeBuilder()
   flShapeBuilder(flShapeBuilder)
   flShapeBuilder(flObject)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flShapeBuilder-__delattr__" href="#flShapeBuilder-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -25413,7 +25290,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flShapeBuilder-cloneObject" href="#flShapeBuilder-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flShapeBuilder-cloneObject" href="#flShapeBuilder-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flShapeBuilder-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -25434,7 +25311,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>canUngroup</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>canUngroup</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool canUngroup()</pre>
@@ -25533,7 +25410,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flShapeBuilder-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -25542,13 +25419,11 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flShapeData" href="#flShapeData">class <span class="class-name">flShapeData</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flShapeData representation
 
 Constructors:
   flShapeData()
   flShapeData(flObject)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flShapeData-__delattr__" href="#flShapeData-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -25841,7 +25716,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flShapeData-cloneObject" href="#flShapeData-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flShapeData-cloneObject" href="#flShapeData-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flShapeData-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -25862,7 +25737,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>builder</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>builder</dt>
 <dd>
 
 <pre class="doc" markdown="0">flObject builder()</pre>
@@ -26017,7 +25892,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flShapeData-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -26025,7 +25900,6 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 <dt class="class"><h2><a name="flShapeInfo" href="#flShapeInfo">class <span class="class-name">flShapeInfo</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flShapeInfo representation
 
@@ -26039,7 +25913,6 @@ Constructors:
   flShapeInfo(flShape, QTransform, flObject glyph_info, QList<flShapeInfo> composites)
   flShapeInfo(flShape, flLayer, QTransform)
   flShapeInfo(flShape, flLayer, flObject glyph_info[, QTransform transform=QTransform()[, QList<flShapeInfo> composites=QList<flShapeInfo>()]])</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flShapeInfo-__delattr__" href="#flShapeInfo-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -26342,7 +26215,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flShapeInfo-cloneObject" href="#flShapeInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flShapeInfo-cloneObject" href="#flShapeInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flShapeInfo-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -26368,7 +26241,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>composites</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>composites</dt>
 <dd>
 
 <pre class="doc" markdown="0">QList<flShapeInfo></pre>
@@ -26488,7 +26361,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flShapeInfo-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -26497,14 +26370,12 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flSnapLine" href="#flSnapLine">class <span class="class-name">flSnapLine</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flSnapLine representation
 
 Constructors:
   flSnapLine()
   flSnapLine(flObject)
   flSnapLine(flSnapLine)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flSnapLine-__delattr__" href="#flSnapLine-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -26742,7 +26613,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flSnapLine-cloneObject" href="#flSnapLine-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flSnapLine-cloneObject" href="#flSnapLine-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flSnapLine-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -26768,7 +26639,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
 <dd>
 
 <pre class="doc" markdown="0">double</pre>
@@ -27042,7 +26913,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flSnapLine-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -27051,14 +26922,12 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flSnapObject" href="#flSnapObject">class <span class="class-name">flSnapObject</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flSnapObject representation
 
 Constructors:
   flSnapObject()
   flSnapObject(flObject)
   flSnapObject(flSnapObject)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flSnapObject-__delattr__" href="#flSnapObject-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -27296,7 +27165,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flSnapObject-cloneObject" href="#flSnapObject-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flSnapObject-cloneObject" href="#flSnapObject-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flSnapObject-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -27317,7 +27186,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -27451,7 +27320,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flSnapObject-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -27460,9 +27329,7 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flSnaps" href="#flSnaps">class <span class="class-name">flSnaps</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">snap object constants</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flSnaps-__delattr__" href="#flSnaps-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -27485,7 +27352,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">FastGuidelines</span> = {'FastGuidelines_15': 15, 'FastGuidelines_45': 45, 'FastGuidelines_5': 5, 'FastGuidelines_90': 90}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">FastGuidelines</span> = {'FastGuidelines_15': 15, 'FastGuidelines_45': 45, 'FastGuidelines_5': 5, 'FastGuidelines_90': 90}</dt></dl>
 <dl><dt><span class="other-name">MarkerFlags</span> = {'FillsShape': 16, 'LeftMetric': 32, 'RightMetric': 64}</dt></dl>
 <dl><dt><span class="other-name">MarkerKey</span> = {'AnyKeyMarker': 48, 'AutoMarker': 32, 'HandMarker': 16, 'UndefinedMarker': 0}</dt></dl>
 <dl><dt><span class="other-name">SnapLineFlags</span> = {'AbsoluteMarkersPos': 128, 'AscLine': 73792, 'Auto': 32, 'Basic': 0, 'Coordinate': 64, 'DscLine': 139328, 'Horizontal': 8192, 'HorzVert': 24576, 'NoOrdinates': 0, 'NullLine': 204864, ...}</dt></dl>
@@ -27500,14 +27367,12 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flStem" href="#flStem">class <span class="class-name">flStem</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flStem representation
 
 Constructors:
   flStem()
   flStem(double _v[, QString _n = ])
   flStem(fgStem)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flStem-__delattr__" href="#flStem-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -27560,7 +27425,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
 <dd>
 
 <pre class="doc" markdown="0">string</pre>
@@ -27596,14 +27461,13 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flStem-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="flSticker" href="#flSticker">class <span class="class-name">flSticker</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flSticker representation
 
@@ -27612,7 +27476,6 @@ Constructors:
   flSticker(flObject)
   flSticker(flSticker)
   flSticker(QString)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flSticker-__delattr__" href="#flSticker-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -27820,7 +27683,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flSticker-cloneObject" href="#flSticker-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flSticker-cloneObject" href="#flSticker-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flSticker-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -27841,7 +27704,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>boundingBox</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>boundingBox</dt>
 <dd>
 
 <pre class="doc" markdown="0">QRectF boundingBox()</pre>
@@ -27947,7 +27810,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flSticker-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -27956,12 +27819,10 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flTTHCommand" href="#flTTHCommand">class <span class="class-name">flTTHCommand</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flTTHCommand representation
 
 Constructors:
   flTTHCommand() - default</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flTTHCommand-__delattr__" href="#flTTHCommand-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -28029,7 +27890,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>code</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>code</dt>
 <dd>
 
 <pre class="doc" markdown="0">int</pre>
@@ -28051,14 +27912,13 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flTTHCommand-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 <dt class="class"><h2><a name="flTextBlock" href="#flTextBlock">class <span class="class-name">flTextBlock</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flTextBlock representation
 
@@ -28067,7 +27927,6 @@ Constructors:
   flTextBlock(flObject)
   flTextBlock(flTextBlock)
   flTextBlock(flPackage, flTextObject[, int font_size=42[, int formatMode=tbfText[, QRectF canvas_rect=QRectF(0,0, 800,600)]]])</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flTextBlock-__delattr__" href="#flTextBlock-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -28625,7 +28484,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flTextBlock-cloneObject" href="#flTextBlock-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flTextBlock-cloneObject" href="#flTextBlock-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flTextBlock-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -28651,7 +28510,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>editMode</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>editMode</dt>
 <dd>
 
 <pre class="doc" markdown="0">EditMode</pre>
@@ -28820,7 +28679,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flTextBlock-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -28829,7 +28688,6 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flTransform" href="#flTransform">class <span class="class-name">flTransform</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flTransform representation
 
 Constructors:
@@ -28837,7 +28695,6 @@ Constructors:
   flTransform(flTransform)
   flTransform(flObject)
   flTransform(QTransform)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flTransform-__delattr__" href="#flTransform-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -29055,7 +28912,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flTransform-cloneObject" href="#flTransform-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flTransform-cloneObject" href="#flTransform-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flTransform-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -29076,7 +28933,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -29168,7 +29025,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flTransform-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
@@ -29177,14 +29034,12 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flVectorNode" href="#flVectorNode">class <span class="class-name">flVectorNode</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flVectorNode representation
 
 Constructors:
   flVectorNode(flObject)
   flVectorNode(flVectorNode)
   flVectorNode(flGuideLine, QPointF)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flVectorNode-__delattr__" href="#flVectorNode-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -29657,7 +29512,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flVectorNode-cloneObject" href="#flVectorNode-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flVectorNode-cloneObject" href="#flVectorNode-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flVectorNode-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -29688,7 +29543,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
 <dd>
 
 <pre class="doc" markdown="0">angle</pre>
@@ -29920,7 +29775,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Mode</span> = {'PosAbsolute': 2, 'PosHorzDir': 4, 'PosMask': 15, 'PosParametric': 1, 'PosVertDir': 8}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Mode</span> = {'PosAbsolute': 2, 'PosHorzDir': 4, 'PosMask': 15, 'PosParametric': 1, 'PosVertDir': 8}</dt></dl>
 <dl><dt><span class="other-name">NodeKind</span> = {'ExtraLast': 16384, 'First': 16, 'G2': 4096, 'Hobby': 8192, 'HotSpot': 2048, 'InterpolatedX': 256, 'InterpolatedY': 512, 'KindMask': 65535, 'None': 0, 'Preview': 64, ...}</dt></dl>
 <dl><dt><span class="other-name">NodeType</span> = {'AnyNodeMask': 7, 'Curve': 4, 'Off': 2, 'On': 1}</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
@@ -29932,7 +29787,6 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flVisualItem" href="#flVisualItem">class <span class="class-name">flVisualItem</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flVisualItem representation
 
 Constructors:
@@ -29940,7 +29794,6 @@ Constructors:
   flVisualItem(flVisualItem)
   flVisualItem(flObject)
   flVisualItem(objId id)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flVisualItem-__delattr__" href="#flVisualItem-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -30318,7 +30171,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flVisualItem-cloneObject" href="#flVisualItem-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flVisualItem-cloneObject" href="#flVisualItem-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flVisualItem-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -30344,7 +30197,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -30471,7 +30324,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Listeners</span> = {'ClickListener': 8, 'DragListener': 4, 'HoverListener': 1, 'MoveListener': 2}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Listeners</span> = {'ClickListener': 8, 'DragListener': 4, 'HoverListener': 1, 'MoveListener': 2}</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flVisualItem-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
@@ -30481,7 +30334,6 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flWorkspace" href="#flWorkspace">class <span class="class-name">flWorkspace</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flWorkspace representation
 
 Constructors:
@@ -30490,7 +30342,6 @@ Constructors:
   flWorkspace(flObject)
   flWorkspace(objId id)
   flWorkspace(QString title)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flWorkspace-__delattr__" href="#flWorkspace-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -31043,7 +30894,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flWorkspace-cloneObject" href="#flWorkspace-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flWorkspace-cloneObject" href="#flWorkspace-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#flObject">flObject</a> <a href="#flWorkspace-cloneObject">cloneObject</a>(const <a href="#flObject">flObject</a>&);</pre>
 
@@ -31069,7 +30920,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>activeFontPanel</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>activeFontPanel</dt>
 <dd>
 
 <pre class="doc" markdown="0">QWidget*</pre>
@@ -31252,7 +31103,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">RenderMode</span> = {'RenderIfActive': 0, 'RenderIfMaximized': 1}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">RenderMode</span> = {'RenderIfActive': 0, 'RenderIfMaximized': 1}</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flWorkspace-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
@@ -31262,14 +31113,12 @@ Constructors:
 </dd>
 <dt class="class"><h2><a name="flZone" href="#flZone">class <span class="class-name">flZone</span></a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">flZone representation
 
 Constructors:
   flZone()
   flZone(double p, double w[, QString _n = ])
   flZone(flZone)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flZone-__delattr__" href="#flZone-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -31312,7 +31161,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
 <dd>
 
 <pre class="doc" markdown="0">string</pre>
@@ -31355,24 +31204,20 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#flZone-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd></dl></div></div>
 
-
 <a name="fontlab.YPanelManager"></a>
 
 ## `YPanelManager`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.YPanelManager</span> = <a name="fontlab.YPanelManager" href="#fontlab.YPanelManager">class YPanelManager</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./fontlab.html#YPanelManager">YPanelManager</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
@@ -31389,7 +31234,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of YPanelManager type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of YPanelManager type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#fontlab.YPanelManager-blockSignals">blockSignals</a>(a, b) -> bool</pre>
 
@@ -31588,7 +31433,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="YPanelManager-__delattr__" href="#YPanelManager-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="YPanelManager-__delattr__" href="#YPanelManager-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#fontlab.YPanelManager-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -31659,42 +31504,34 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.YPanelManager-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.YPanelManager.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">fontlab.YPanelManager.blockSignals</span> = &lt;unbound qt slot blockSignals of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.blockSignals</span> = \<unbound qt slot blockSignals of YPanelManager type>
 
 <a name="fontlab.YPanelManager.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">fontlab.YPanelManager.childEvent</span> = &lt;unbound qt slot py_q_childEvent of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.childEvent</span> = \<unbound qt slot py_q_childEvent of YPanelManager type>
 
 <a name="fontlab.YPanelManager.children"></a>
 
 ### `children`
 
-
-<span class="other-name">fontlab.YPanelManager.children</span> = &lt;unbound qt slot children of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.children</span> = \<unbound qt slot children of YPanelManager type>
 
 <a name="fontlab.YPanelManager.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-fontlab.YPanelManager.className" href="#-fontlab.YPanelManager.className"><span class="function-name">fontlab.YPanelManager.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -31702,28 +31539,21 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.YPanelManager.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">fontlab.YPanelManager.connect</span> = &lt;unbound qt slot connect of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.connect</span> = \<unbound qt slot connect of YPanelManager type>
 
 <a name="fontlab.YPanelManager.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">fontlab.YPanelManager.customEvent</span> = &lt;unbound qt slot py_q_customEvent of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.customEvent</span> = \<unbound qt slot py_q_customEvent of YPanelManager type>
 
 <a name="fontlab.YPanelManager.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-fontlab.YPanelManager.delete" href="#-fontlab.YPanelManager.delete"><span class="function-name">fontlab.YPanelManager.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -31731,84 +31561,63 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.YPanelManager.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">fontlab.YPanelManager.deleteLater</span> = &lt;unbound qt slot deleteLater of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.deleteLater</span> = \<unbound qt slot deleteLater of YPanelManager type>
 
 <a name="fontlab.YPanelManager.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">fontlab.YPanelManager.disconnect</span> = &lt;unbound qt slot disconnect of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.disconnect</span> = \<unbound qt slot disconnect of YPanelManager type>
 
 <a name="fontlab.YPanelManager.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">fontlab.YPanelManager.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of YPanelManager type>
 
 <a name="fontlab.YPanelManager.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">fontlab.YPanelManager.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of YPanelManager type>
 
 <a name="fontlab.YPanelManager.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">fontlab.YPanelManager.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of YPanelManager type>
 
 <a name="fontlab.YPanelManager.event"></a>
 
 ### `event`
 
-
-<span class="other-name">fontlab.YPanelManager.event</span> = &lt;unbound qt slot py_q_event of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.event</span> = \<unbound qt slot py_q_event of YPanelManager type>
 
 <a name="fontlab.YPanelManager.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">fontlab.YPanelManager.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.eventFilter</span> = \<unbound qt slot py_q_eventFilter of YPanelManager type>
 
 <a name="fontlab.YPanelManager.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">fontlab.YPanelManager.findChild</span> = &lt;unbound qt slot findChild of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.findChild</span> = \<unbound qt slot findChild of YPanelManager type>
 
 <a name="fontlab.YPanelManager.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">fontlab.YPanelManager.findChildren</span> = &lt;unbound qt slot findChildren of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.findChildren</span> = \<unbound qt slot findChildren of YPanelManager type>
 
 <a name="fontlab.YPanelManager.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-fontlab.YPanelManager.help" href="#-fontlab.YPanelManager.help"><span class="function-name">fontlab.YPanelManager.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -31816,12 +31625,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.YPanelManager.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-fontlab.YPanelManager.inherits" href="#-fontlab.YPanelManager.inherits"><span class="function-name">fontlab.YPanelManager.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -31829,178 +31635,133 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.YPanelManager.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">fontlab.YPanelManager.installEventFilter</span> = &lt;unbound qt slot installEventFilter of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.installEventFilter</span> = \<unbound qt slot installEventFilter of YPanelManager type>
 
 <a name="fontlab.YPanelManager.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">fontlab.YPanelManager.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.isSignalConnected</span> = \<unbound qt slot isSignalConnected of YPanelManager type>
 
 <a name="fontlab.YPanelManager.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">fontlab.YPanelManager.isWidgetType</span> = &lt;unbound qt slot isWidgetType of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.isWidgetType</span> = \<unbound qt slot isWidgetType of YPanelManager type>
 
 <a name="fontlab.YPanelManager.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">fontlab.YPanelManager.isWindowType</span> = &lt;unbound qt slot isWindowType of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.isWindowType</span> = \<unbound qt slot isWindowType of YPanelManager type>
 
 <a name="fontlab.YPanelManager.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">fontlab.YPanelManager.killTimer</span> = &lt;unbound qt slot killTimer of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.killTimer</span> = \<unbound qt slot killTimer of YPanelManager type>
 
 <a name="fontlab.YPanelManager.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">fontlab.YPanelManager.metaObject</span> = &lt;unbound qt slot metaObject of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.metaObject</span> = \<unbound qt slot metaObject of YPanelManager type>
 
 <a name="fontlab.YPanelManager.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">fontlab.YPanelManager.moveToThread</span> = &lt;unbound qt slot moveToThread of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.moveToThread</span> = \<unbound qt slot moveToThread of YPanelManager type>
 
 <a name="fontlab.YPanelManager.parent"></a>
 
 ### `parent`
 
-
-<span class="other-name">fontlab.YPanelManager.parent</span> = &lt;unbound qt slot parent of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.parent</span> = \<unbound qt slot parent of YPanelManager type>
 
 <a name="fontlab.YPanelManager.property"></a>
 
 ### `property`
 
-
-<span class="other-name">fontlab.YPanelManager.property</span> = &lt;unbound qt slot property of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.property</span> = \<unbound qt slot property of YPanelManager type>
 
 <a name="fontlab.YPanelManager.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">fontlab.YPanelManager.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.removeEventFilter</span> = \<unbound qt slot removeEventFilter of YPanelManager type>
 
 <a name="fontlab.YPanelManager.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">fontlab.YPanelManager.sender</span> = &lt;unbound qt slot sender of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.sender</span> = \<unbound qt slot sender of YPanelManager type>
 
 <a name="fontlab.YPanelManager.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">fontlab.YPanelManager.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of YPanelManager type>
 
 <a name="fontlab.YPanelManager.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">fontlab.YPanelManager.setObjectName</span> = &lt;unbound qt slot setObjectName of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.setObjectName</span> = \<unbound qt slot setObjectName of YPanelManager type>
 
 <a name="fontlab.YPanelManager.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">fontlab.YPanelManager.setParent</span> = &lt;unbound qt slot setParent of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.setParent</span> = \<unbound qt slot setParent of YPanelManager type>
 
 <a name="fontlab.YPanelManager.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">fontlab.YPanelManager.setProperty</span> = &lt;unbound qt slot setProperty of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.setProperty</span> = \<unbound qt slot setProperty of YPanelManager type>
 
 <a name="fontlab.YPanelManager.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">fontlab.YPanelManager.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.signalsBlocked</span> = \<unbound qt slot signalsBlocked of YPanelManager type>
 
 <a name="fontlab.YPanelManager.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">fontlab.YPanelManager.startTimer</span> = &lt;unbound qt slot startTimer of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.startTimer</span> = \<unbound qt slot startTimer of YPanelManager type>
 
 <a name="fontlab.YPanelManager.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">fontlab.YPanelManager.thread</span> = &lt;unbound qt slot thread of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.thread</span> = \<unbound qt slot thread of YPanelManager type>
 
 <a name="fontlab.YPanelManager.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">fontlab.YPanelManager.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.timerEvent</span> = \<unbound qt slot py_q_timerEvent of YPanelManager type>
 
 <a name="fontlab.YPanelManager.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">fontlab.YPanelManager.tr</span> = &lt;unbound qt slot tr of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.tr</span> = \<unbound qt slot tr of YPanelManager type>
 
 <a name="fontlab.YPanelWidget"></a>
 
 ## `YPanelWidget`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.YPanelWidget</span> = <a name="fontlab.YPanelWidget" href="#fontlab.YPanelWidget">class YPanelWidget</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./fontlab.html#YPanelWidget">YPanelWidget</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
@@ -32017,7 +31778,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
 <dl><dt><span class="other-name">DrawWindowBackground</span> = 1</dt></dl>
 <dl><dt><span class="other-name">IgnoreMask</span> = 4</dt></dl>
 <dl><dt><span class="other-name">PaintDeviceMetric</span> = &lt;class 'PythonQt.QtGui.PaintDeviceMetric'&gt;</dt></dl>
@@ -33337,7 +33098,7 @@ Constructors:
 <dl><dt><span class="other-name">x</span> = None</dt></dl>
 <dl><dt><span class="other-name">y</span> = None</dt></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="YPanelWidget-__delattr__" href="#YPanelWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="YPanelWidget-__delattr__" href="#YPanelWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#fontlab.YPanelWidget-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -33408,122 +33169,94 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.YPanelWidget-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.YPanelWidget.actionEvent"></a>
 
 ### `actionEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.actionEvent</span> = &lt;unbound qt slot py_q_actionEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.actionEvent</span> = \<unbound qt slot py_q_actionEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.actions"></a>
 
 ### `actions`
 
-
-<span class="other-name">fontlab.YPanelWidget.actions</span> = &lt;unbound qt slot actions of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.actions</span> = \<unbound qt slot actions of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.activateWindow"></a>
 
 ### `activateWindow`
 
-
-<span class="other-name">fontlab.YPanelWidget.activateWindow</span> = &lt;unbound qt slot activateWindow of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.activateWindow</span> = \<unbound qt slot activateWindow of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.addAction"></a>
 
 ### `addAction`
 
-
-<span class="other-name">fontlab.YPanelWidget.addAction</span> = &lt;unbound qt slot addAction of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.addAction</span> = \<unbound qt slot addAction of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.addActions"></a>
 
 ### `addActions`
 
-
-<span class="other-name">fontlab.YPanelWidget.addActions</span> = &lt;unbound qt slot addActions of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.addActions</span> = \<unbound qt slot addActions of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.adjustSize"></a>
 
 ### `adjustSize`
 
-
-<span class="other-name">fontlab.YPanelWidget.adjustSize</span> = &lt;unbound qt slot adjustSize of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.adjustSize</span> = \<unbound qt slot adjustSize of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.backgroundRole"></a>
 
 ### `backgroundRole`
 
-
-<span class="other-name">fontlab.YPanelWidget.backgroundRole</span> = &lt;unbound qt slot backgroundRole of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.backgroundRole</span> = \<unbound qt slot backgroundRole of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.backingStore"></a>
 
 ### `backingStore`
 
-
-<span class="other-name">fontlab.YPanelWidget.backingStore</span> = &lt;unbound qt slot backingStore of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.backingStore</span> = \<unbound qt slot backingStore of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">fontlab.YPanelWidget.blockSignals</span> = &lt;unbound qt slot blockSignals of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.blockSignals</span> = \<unbound qt slot blockSignals of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.changeEvent"></a>
 
 ### `changeEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.changeEvent</span> = &lt;unbound qt slot py_q_changeEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.changeEvent</span> = \<unbound qt slot py_q_changeEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.childAt"></a>
 
 ### `childAt`
 
-
-<span class="other-name">fontlab.YPanelWidget.childAt</span> = &lt;unbound qt slot childAt of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.childAt</span> = \<unbound qt slot childAt of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.childEvent</span> = &lt;unbound qt slot py_q_childEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.childEvent</span> = \<unbound qt slot py_q_childEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.children"></a>
 
 ### `children`
 
-
-<span class="other-name">fontlab.YPanelWidget.children</span> = &lt;unbound qt slot children of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.children</span> = \<unbound qt slot children of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-fontlab.YPanelWidget.className" href="#-fontlab.YPanelWidget.className"><span class="function-name">fontlab.YPanelWidget.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -33531,108 +33264,81 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.YPanelWidget.clearFocus"></a>
 
 ### `clearFocus`
 
-
-<span class="other-name">fontlab.YPanelWidget.clearFocus</span> = &lt;unbound qt slot clearFocus of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.clearFocus</span> = \<unbound qt slot clearFocus of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.clearMask"></a>
 
 ### `clearMask`
 
-
-<span class="other-name">fontlab.YPanelWidget.clearMask</span> = &lt;unbound qt slot clearMask of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.clearMask</span> = \<unbound qt slot clearMask of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.close"></a>
 
 ### `close`
 
-
-<span class="other-name">fontlab.YPanelWidget.close</span> = &lt;unbound qt slot close of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.close</span> = \<unbound qt slot close of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.closeEvent"></a>
 
 ### `closeEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.closeEvent</span> = &lt;unbound qt slot py_q_closeEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.closeEvent</span> = \<unbound qt slot py_q_closeEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.colorCount"></a>
 
 ### `colorCount`
 
-
-<span class="other-name">fontlab.YPanelWidget.colorCount</span> = &lt;unbound qt slot colorCount of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.colorCount</span> = \<unbound qt slot colorCount of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">fontlab.YPanelWidget.connect</span> = &lt;unbound qt slot connect of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.connect</span> = \<unbound qt slot connect of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.contentsMargins"></a>
 
 ### `contentsMargins`
 
-
-<span class="other-name">fontlab.YPanelWidget.contentsMargins</span> = &lt;unbound qt slot contentsMargins of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.contentsMargins</span> = \<unbound qt slot contentsMargins of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.contentsRect"></a>
 
 ### `contentsRect`
 
-
-<span class="other-name">fontlab.YPanelWidget.contentsRect</span> = &lt;unbound qt slot contentsRect of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.contentsRect</span> = \<unbound qt slot contentsRect of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.contextMenuEvent"></a>
 
 ### `contextMenuEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.contextMenuEvent</span> = &lt;unbound qt slot py_q_contextMenuEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.contextMenuEvent</span> = \<unbound qt slot py_q_contextMenuEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.createWindowContainer"></a>
 
 ### `createWindowContainer`
 
-
-<span class="other-name">fontlab.YPanelWidget.createWindowContainer</span> = &lt;unbound qt slot static_QWidget_createWindowContainer of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.createWindowContainer</span> = \<unbound qt slot static_QWidget_createWindowContainer of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.createWinId"></a>
 
 ### `createWinId`
 
-
-<span class="other-name">fontlab.YPanelWidget.createWinId</span> = &lt;unbound qt slot createWinId of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.createWinId</span> = \<unbound qt slot createWinId of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.customEvent</span> = &lt;unbound qt slot py_q_customEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.customEvent</span> = \<unbound qt slot py_q_customEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-fontlab.YPanelWidget.delete" href="#-fontlab.YPanelWidget.delete"><span class="function-name">fontlab.YPanelWidget.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -33640,348 +33346,261 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.YPanelWidget.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">fontlab.YPanelWidget.deleteLater</span> = &lt;unbound qt slot deleteLater of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.deleteLater</span> = \<unbound qt slot deleteLater of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.depth"></a>
 
 ### `depth`
 
-
-<span class="other-name">fontlab.YPanelWidget.depth</span> = &lt;unbound qt slot depth of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.depth</span> = \<unbound qt slot depth of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.destroy"></a>
 
 ### `destroy`
 
-
-<span class="other-name">fontlab.YPanelWidget.destroy</span> = &lt;unbound qt slot destroy of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.destroy</span> = \<unbound qt slot destroy of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.devicePixelRatio"></a>
 
 ### `devicePixelRatio`
 
-
-<span class="other-name">fontlab.YPanelWidget.devicePixelRatio</span> = &lt;unbound qt slot devicePixelRatio of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.devicePixelRatio</span> = \<unbound qt slot devicePixelRatio of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.devicePixelRatioF"></a>
 
 ### `devicePixelRatioF`
 
-
-<span class="other-name">fontlab.YPanelWidget.devicePixelRatioF</span> = &lt;unbound qt slot devicePixelRatioF of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.devicePixelRatioF</span> = \<unbound qt slot devicePixelRatioF of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.devicePixelRatioFScale"></a>
 
 ### `devicePixelRatioFScale`
 
-
-<span class="other-name">fontlab.YPanelWidget.devicePixelRatioFScale</span> = &lt;unbound qt slot static_QPaintDevice_devicePixelRatioFScale of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.devicePixelRatioFScale</span> = \<unbound qt slot static_QPaintDevice_devicePixelRatioFScale of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.devType"></a>
 
 ### `devType`
 
-
-<span class="other-name">fontlab.YPanelWidget.devType</span> = &lt;unbound qt slot py_q_devType of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.devType</span> = \<unbound qt slot py_q_devType of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">fontlab.YPanelWidget.disconnect</span> = &lt;unbound qt slot disconnect of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.disconnect</span> = \<unbound qt slot disconnect of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.dragEnterEvent"></a>
 
 ### `dragEnterEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.dragEnterEvent</span> = &lt;unbound qt slot py_q_dragEnterEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.dragEnterEvent</span> = \<unbound qt slot py_q_dragEnterEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.dragLeaveEvent"></a>
 
 ### `dragLeaveEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.dragLeaveEvent</span> = &lt;unbound qt slot py_q_dragLeaveEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.dragLeaveEvent</span> = \<unbound qt slot py_q_dragLeaveEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.dragMoveEvent"></a>
 
 ### `dragMoveEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.dragMoveEvent</span> = &lt;unbound qt slot py_q_dragMoveEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.dragMoveEvent</span> = \<unbound qt slot py_q_dragMoveEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.dropEvent"></a>
 
 ### `dropEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.dropEvent</span> = &lt;unbound qt slot py_q_dropEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.dropEvent</span> = \<unbound qt slot py_q_dropEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">fontlab.YPanelWidget.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">fontlab.YPanelWidget.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">fontlab.YPanelWidget.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.effectiveWinId"></a>
 
 ### `effectiveWinId`
 
-
-<span class="other-name">fontlab.YPanelWidget.effectiveWinId</span> = &lt;unbound qt slot effectiveWinId of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.effectiveWinId</span> = \<unbound qt slot effectiveWinId of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.ensurePolished"></a>
 
 ### `ensurePolished`
 
-
-<span class="other-name">fontlab.YPanelWidget.ensurePolished</span> = &lt;unbound qt slot ensurePolished of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.ensurePolished</span> = \<unbound qt slot ensurePolished of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.enterEvent"></a>
 
 ### `enterEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.enterEvent</span> = &lt;unbound qt slot py_q_enterEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.enterEvent</span> = \<unbound qt slot py_q_enterEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.event"></a>
 
 ### `event`
 
-
-<span class="other-name">fontlab.YPanelWidget.event</span> = &lt;unbound qt slot py_q_event of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.event</span> = \<unbound qt slot py_q_event of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">fontlab.YPanelWidget.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.eventFilter</span> = \<unbound qt slot py_q_eventFilter of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">fontlab.YPanelWidget.findChild</span> = &lt;unbound qt slot findChild of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.findChild</span> = \<unbound qt slot findChild of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">fontlab.YPanelWidget.findChildren</span> = &lt;unbound qt slot findChildren of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.findChildren</span> = \<unbound qt slot findChildren of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.focusInEvent"></a>
 
 ### `focusInEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.focusInEvent</span> = &lt;unbound qt slot py_q_focusInEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.focusInEvent</span> = \<unbound qt slot py_q_focusInEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.focusNextChild"></a>
 
 ### `focusNextChild`
 
-
-<span class="other-name">fontlab.YPanelWidget.focusNextChild</span> = &lt;unbound qt slot focusNextChild of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.focusNextChild</span> = \<unbound qt slot focusNextChild of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.focusNextPrevChild"></a>
 
 ### `focusNextPrevChild`
 
-
-<span class="other-name">fontlab.YPanelWidget.focusNextPrevChild</span> = &lt;unbound qt slot py_q_focusNextPrevChild of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.focusNextPrevChild</span> = \<unbound qt slot py_q_focusNextPrevChild of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.focusOutEvent"></a>
 
 ### `focusOutEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.focusOutEvent</span> = &lt;unbound qt slot py_q_focusOutEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.focusOutEvent</span> = \<unbound qt slot py_q_focusOutEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.focusPreviousChild"></a>
 
 ### `focusPreviousChild`
 
-
-<span class="other-name">fontlab.YPanelWidget.focusPreviousChild</span> = &lt;unbound qt slot focusPreviousChild of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.focusPreviousChild</span> = \<unbound qt slot focusPreviousChild of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.focusProxy"></a>
 
 ### `focusProxy`
 
-
-<span class="other-name">fontlab.YPanelWidget.focusProxy</span> = &lt;unbound qt slot focusProxy of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.focusProxy</span> = \<unbound qt slot focusProxy of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.focusWidget"></a>
 
 ### `focusWidget`
 
-
-<span class="other-name">fontlab.YPanelWidget.focusWidget</span> = &lt;unbound qt slot focusWidget of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.focusWidget</span> = \<unbound qt slot focusWidget of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.foregroundRole"></a>
 
 ### `foregroundRole`
 
-
-<span class="other-name">fontlab.YPanelWidget.foregroundRole</span> = &lt;unbound qt slot foregroundRole of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.foregroundRole</span> = \<unbound qt slot foregroundRole of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.grab"></a>
 
 ### `grab`
 
-
-<span class="other-name">fontlab.YPanelWidget.grab</span> = &lt;unbound qt slot grab of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.grab</span> = \<unbound qt slot grab of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.grabGesture"></a>
 
 ### `grabGesture`
 
-
-<span class="other-name">fontlab.YPanelWidget.grabGesture</span> = &lt;unbound qt slot grabGesture of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.grabGesture</span> = \<unbound qt slot grabGesture of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.grabKeyboard"></a>
 
 ### `grabKeyboard`
 
-
-<span class="other-name">fontlab.YPanelWidget.grabKeyboard</span> = &lt;unbound qt slot grabKeyboard of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.grabKeyboard</span> = \<unbound qt slot grabKeyboard of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.grabMouse"></a>
 
 ### `grabMouse`
 
-
-<span class="other-name">fontlab.YPanelWidget.grabMouse</span> = &lt;unbound qt slot grabMouse of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.grabMouse</span> = \<unbound qt slot grabMouse of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.grabShortcut"></a>
 
 ### `grabShortcut`
 
-
-<span class="other-name">fontlab.YPanelWidget.grabShortcut</span> = &lt;unbound qt slot grabShortcut of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.grabShortcut</span> = \<unbound qt slot grabShortcut of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.graphicsEffect"></a>
 
 ### `graphicsEffect`
 
-
-<span class="other-name">fontlab.YPanelWidget.graphicsEffect</span> = &lt;unbound qt slot graphicsEffect of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.graphicsEffect</span> = \<unbound qt slot graphicsEffect of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.graphicsProxyWidget"></a>
 
 ### `graphicsProxyWidget`
 
-
-<span class="other-name">fontlab.YPanelWidget.graphicsProxyWidget</span> = &lt;unbound qt slot graphicsProxyWidget of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.graphicsProxyWidget</span> = \<unbound qt slot graphicsProxyWidget of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.hasFocus"></a>
 
 ### `hasFocus`
 
-
-<span class="other-name">fontlab.YPanelWidget.hasFocus</span> = &lt;unbound qt slot hasFocus of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.hasFocus</span> = \<unbound qt slot hasFocus of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.hasHeightForWidth"></a>
 
 ### `hasHeightForWidth`
 
-
-<span class="other-name">fontlab.YPanelWidget.hasHeightForWidth</span> = &lt;unbound qt slot py_q_hasHeightForWidth of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.hasHeightForWidth</span> = \<unbound qt slot py_q_hasHeightForWidth of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.hasMouseTracking"></a>
 
 ### `hasMouseTracking`
 
-
-<span class="other-name">fontlab.YPanelWidget.hasMouseTracking</span> = &lt;unbound qt slot hasMouseTracking of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.hasMouseTracking</span> = \<unbound qt slot hasMouseTracking of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.heightForWidth"></a>
 
 ### `heightForWidth`
 
-
-<span class="other-name">fontlab.YPanelWidget.heightForWidth</span> = &lt;unbound qt slot py_q_heightForWidth of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.heightForWidth</span> = \<unbound qt slot py_q_heightForWidth of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.heightMM"></a>
 
 ### `heightMM`
 
-
-<span class="other-name">fontlab.YPanelWidget.heightMM</span> = &lt;unbound qt slot heightMM of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.heightMM</span> = \<unbound qt slot heightMM of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-fontlab.YPanelWidget.help" href="#-fontlab.YPanelWidget.help"><span class="function-name">fontlab.YPanelWidget.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -33989,28 +33608,21 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.YPanelWidget.hide"></a>
 
 ### `hide`
 
-
-<span class="other-name">fontlab.YPanelWidget.hide</span> = &lt;unbound qt slot hide of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.hide</span> = \<unbound qt slot hide of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.hideEvent"></a>
 
 ### `hideEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.hideEvent</span> = &lt;unbound qt slot py_q_hideEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.hideEvent</span> = \<unbound qt slot py_q_hideEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-fontlab.YPanelWidget.inherits" href="#-fontlab.YPanelWidget.inherits"><span class="function-name">fontlab.YPanelWidget.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -34018,1395 +33630,1046 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.YPanelWidget.initPainter"></a>
 
 ### `initPainter`
 
-
-<span class="other-name">fontlab.YPanelWidget.initPainter</span> = &lt;unbound qt slot py_q_initPainter of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.initPainter</span> = \<unbound qt slot py_q_initPainter of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.inputMethodEvent"></a>
 
 ### `inputMethodEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.inputMethodEvent</span> = &lt;unbound qt slot py_q_inputMethodEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.inputMethodEvent</span> = \<unbound qt slot py_q_inputMethodEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.inputMethodQuery"></a>
 
 ### `inputMethodQuery`
 
-
-<span class="other-name">fontlab.YPanelWidget.inputMethodQuery</span> = &lt;unbound qt slot py_q_inputMethodQuery of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.inputMethodQuery</span> = \<unbound qt slot py_q_inputMethodQuery of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.insertAction"></a>
 
 ### `insertAction`
 
-
-<span class="other-name">fontlab.YPanelWidget.insertAction</span> = &lt;unbound qt slot insertAction of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.insertAction</span> = \<unbound qt slot insertAction of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.insertActions"></a>
 
 ### `insertActions`
 
-
-<span class="other-name">fontlab.YPanelWidget.insertActions</span> = &lt;unbound qt slot insertActions of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.insertActions</span> = \<unbound qt slot insertActions of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">fontlab.YPanelWidget.installEventFilter</span> = &lt;unbound qt slot installEventFilter of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.installEventFilter</span> = \<unbound qt slot installEventFilter of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isAncestorOf"></a>
 
 ### `isAncestorOf`
 
-
-<span class="other-name">fontlab.YPanelWidget.isAncestorOf</span> = &lt;unbound qt slot isAncestorOf of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isAncestorOf</span> = \<unbound qt slot isAncestorOf of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isEnabled"></a>
 
 ### `isEnabled`
 
-
-<span class="other-name">fontlab.YPanelWidget.isEnabled</span> = &lt;unbound qt slot isEnabled of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isEnabled</span> = \<unbound qt slot isEnabled of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isEnabledTo"></a>
 
 ### `isEnabledTo`
 
-
-<span class="other-name">fontlab.YPanelWidget.isEnabledTo</span> = &lt;unbound qt slot isEnabledTo of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isEnabledTo</span> = \<unbound qt slot isEnabledTo of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isFullScreen"></a>
 
 ### `isFullScreen`
 
-
-<span class="other-name">fontlab.YPanelWidget.isFullScreen</span> = &lt;unbound qt slot isFullScreen of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isFullScreen</span> = \<unbound qt slot isFullScreen of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isHidden"></a>
 
 ### `isHidden`
 
-
-<span class="other-name">fontlab.YPanelWidget.isHidden</span> = &lt;unbound qt slot isHidden of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isHidden</span> = \<unbound qt slot isHidden of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isLeftToRight"></a>
 
 ### `isLeftToRight`
 
-
-<span class="other-name">fontlab.YPanelWidget.isLeftToRight</span> = &lt;unbound qt slot isLeftToRight of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isLeftToRight</span> = \<unbound qt slot isLeftToRight of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isMaximized"></a>
 
 ### `isMaximized`
 
-
-<span class="other-name">fontlab.YPanelWidget.isMaximized</span> = &lt;unbound qt slot isMaximized of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isMaximized</span> = \<unbound qt slot isMaximized of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isMinimized"></a>
 
 ### `isMinimized`
 
-
-<span class="other-name">fontlab.YPanelWidget.isMinimized</span> = &lt;unbound qt slot isMinimized of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isMinimized</span> = \<unbound qt slot isMinimized of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isModal"></a>
 
 ### `isModal`
 
-
-<span class="other-name">fontlab.YPanelWidget.isModal</span> = &lt;unbound qt slot isModal of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isModal</span> = \<unbound qt slot isModal of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isRightToLeft"></a>
 
 ### `isRightToLeft`
 
-
-<span class="other-name">fontlab.YPanelWidget.isRightToLeft</span> = &lt;unbound qt slot isRightToLeft of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isRightToLeft</span> = \<unbound qt slot isRightToLeft of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">fontlab.YPanelWidget.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isSignalConnected</span> = \<unbound qt slot isSignalConnected of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isVisible"></a>
 
 ### `isVisible`
 
-
-<span class="other-name">fontlab.YPanelWidget.isVisible</span> = &lt;unbound qt slot isVisible of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isVisible</span> = \<unbound qt slot isVisible of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isVisibleTo"></a>
 
 ### `isVisibleTo`
 
-
-<span class="other-name">fontlab.YPanelWidget.isVisibleTo</span> = &lt;unbound qt slot isVisibleTo of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isVisibleTo</span> = \<unbound qt slot isVisibleTo of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">fontlab.YPanelWidget.isWidgetType</span> = &lt;unbound qt slot isWidgetType of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isWidgetType</span> = \<unbound qt slot isWidgetType of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isWindow"></a>
 
 ### `isWindow`
 
-
-<span class="other-name">fontlab.YPanelWidget.isWindow</span> = &lt;unbound qt slot isWindow of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isWindow</span> = \<unbound qt slot isWindow of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isWindowModified"></a>
 
 ### `isWindowModified`
 
-
-<span class="other-name">fontlab.YPanelWidget.isWindowModified</span> = &lt;unbound qt slot isWindowModified of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isWindowModified</span> = \<unbound qt slot isWindowModified of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">fontlab.YPanelWidget.isWindowType</span> = &lt;unbound qt slot isWindowType of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isWindowType</span> = \<unbound qt slot isWindowType of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.keyboardGrabber"></a>
 
 ### `keyboardGrabber`
 
-
-<span class="other-name">fontlab.YPanelWidget.keyboardGrabber</span> = &lt;unbound qt slot static_QWidget_keyboardGrabber of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.keyboardGrabber</span> = \<unbound qt slot static_QWidget_keyboardGrabber of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.keyPressEvent"></a>
 
 ### `keyPressEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.keyPressEvent</span> = &lt;unbound qt slot py_q_keyPressEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.keyPressEvent</span> = \<unbound qt slot py_q_keyPressEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.keyReleaseEvent"></a>
 
 ### `keyReleaseEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.keyReleaseEvent</span> = &lt;unbound qt slot py_q_keyReleaseEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.keyReleaseEvent</span> = \<unbound qt slot py_q_keyReleaseEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">fontlab.YPanelWidget.killTimer</span> = &lt;unbound qt slot killTimer of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.killTimer</span> = \<unbound qt slot killTimer of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.layout"></a>
 
 ### `layout`
 
-
-<span class="other-name">fontlab.YPanelWidget.layout</span> = &lt;unbound qt slot layout of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.layout</span> = \<unbound qt slot layout of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.leaveEvent"></a>
 
 ### `leaveEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.leaveEvent</span> = &lt;unbound qt slot py_q_leaveEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.leaveEvent</span> = \<unbound qt slot py_q_leaveEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.logicalDpiX"></a>
 
 ### `logicalDpiX`
 
-
-<span class="other-name">fontlab.YPanelWidget.logicalDpiX</span> = &lt;unbound qt slot logicalDpiX of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.logicalDpiX</span> = \<unbound qt slot logicalDpiX of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.logicalDpiY"></a>
 
 ### `logicalDpiY`
 
-
-<span class="other-name">fontlab.YPanelWidget.logicalDpiY</span> = &lt;unbound qt slot logicalDpiY of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.logicalDpiY</span> = \<unbound qt slot logicalDpiY of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.lower"></a>
 
 ### `lower`
 
-
-<span class="other-name">fontlab.YPanelWidget.lower</span> = &lt;unbound qt slot lower of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.lower</span> = \<unbound qt slot lower of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mapFrom"></a>
 
 ### `mapFrom`
 
-
-<span class="other-name">fontlab.YPanelWidget.mapFrom</span> = &lt;unbound qt slot mapFrom of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mapFrom</span> = \<unbound qt slot mapFrom of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mapFromGlobal"></a>
 
 ### `mapFromGlobal`
 
-
-<span class="other-name">fontlab.YPanelWidget.mapFromGlobal</span> = &lt;unbound qt slot mapFromGlobal of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mapFromGlobal</span> = \<unbound qt slot mapFromGlobal of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mapFromParent"></a>
 
 ### `mapFromParent`
 
-
-<span class="other-name">fontlab.YPanelWidget.mapFromParent</span> = &lt;unbound qt slot mapFromParent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mapFromParent</span> = \<unbound qt slot mapFromParent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mapTo"></a>
 
 ### `mapTo`
 
-
-<span class="other-name">fontlab.YPanelWidget.mapTo</span> = &lt;unbound qt slot mapTo of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mapTo</span> = \<unbound qt slot mapTo of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mapToGlobal"></a>
 
 ### `mapToGlobal`
 
-
-<span class="other-name">fontlab.YPanelWidget.mapToGlobal</span> = &lt;unbound qt slot mapToGlobal of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mapToGlobal</span> = \<unbound qt slot mapToGlobal of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mapToParent"></a>
 
 ### `mapToParent`
 
-
-<span class="other-name">fontlab.YPanelWidget.mapToParent</span> = &lt;unbound qt slot mapToParent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mapToParent</span> = \<unbound qt slot mapToParent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mask"></a>
 
 ### `mask`
 
-
-<span class="other-name">fontlab.YPanelWidget.mask</span> = &lt;unbound qt slot mask of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mask</span> = \<unbound qt slot mask of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">fontlab.YPanelWidget.metaObject</span> = &lt;unbound qt slot metaObject of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.metaObject</span> = \<unbound qt slot metaObject of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.metric"></a>
 
 ### `metric`
 
-
-<span class="other-name">fontlab.YPanelWidget.metric</span> = &lt;unbound qt slot py_q_metric of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.metric</span> = \<unbound qt slot py_q_metric of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mouseDoubleClickEvent"></a>
 
 ### `mouseDoubleClickEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.mouseDoubleClickEvent</span> = &lt;unbound qt slot py_q_mouseDoubleClickEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mouseDoubleClickEvent</span> = \<unbound qt slot py_q_mouseDoubleClickEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mouseGrabber"></a>
 
 ### `mouseGrabber`
 
-
-<span class="other-name">fontlab.YPanelWidget.mouseGrabber</span> = &lt;unbound qt slot static_QWidget_mouseGrabber of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mouseGrabber</span> = \<unbound qt slot static_QWidget_mouseGrabber of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mouseMoveEvent"></a>
 
 ### `mouseMoveEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.mouseMoveEvent</span> = &lt;unbound qt slot py_q_mouseMoveEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mouseMoveEvent</span> = \<unbound qt slot py_q_mouseMoveEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mousePressEvent"></a>
 
 ### `mousePressEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.mousePressEvent</span> = &lt;unbound qt slot py_q_mousePressEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mousePressEvent</span> = \<unbound qt slot py_q_mousePressEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mouseReleaseEvent"></a>
 
 ### `mouseReleaseEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.mouseReleaseEvent</span> = &lt;unbound qt slot py_q_mouseReleaseEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mouseReleaseEvent</span> = \<unbound qt slot py_q_mouseReleaseEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.move"></a>
 
 ### `move`
 
-
-<span class="other-name">fontlab.YPanelWidget.move</span> = &lt;unbound qt slot move of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.move</span> = \<unbound qt slot move of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.moveEvent"></a>
 
 ### `moveEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.moveEvent</span> = &lt;unbound qt slot py_q_moveEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.moveEvent</span> = \<unbound qt slot py_q_moveEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">fontlab.YPanelWidget.moveToThread</span> = &lt;unbound qt slot moveToThread of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.moveToThread</span> = \<unbound qt slot moveToThread of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.nativeEvent"></a>
 
 ### `nativeEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.nativeEvent</span> = &lt;unbound qt slot py_q_nativeEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.nativeEvent</span> = \<unbound qt slot py_q_nativeEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.nativeParentWidget"></a>
 
 ### `nativeParentWidget`
 
-
-<span class="other-name">fontlab.YPanelWidget.nativeParentWidget</span> = &lt;unbound qt slot nativeParentWidget of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.nativeParentWidget</span> = \<unbound qt slot nativeParentWidget of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.nextInFocusChain"></a>
 
 ### `nextInFocusChain`
 
-
-<span class="other-name">fontlab.YPanelWidget.nextInFocusChain</span> = &lt;unbound qt slot nextInFocusChain of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.nextInFocusChain</span> = \<unbound qt slot nextInFocusChain of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.overrideWindowFlags"></a>
 
 ### `overrideWindowFlags`
 
-
-<span class="other-name">fontlab.YPanelWidget.overrideWindowFlags</span> = &lt;unbound qt slot overrideWindowFlags of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.overrideWindowFlags</span> = \<unbound qt slot overrideWindowFlags of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.overrideWindowState"></a>
 
 ### `overrideWindowState`
 
-
-<span class="other-name">fontlab.YPanelWidget.overrideWindowState</span> = &lt;unbound qt slot overrideWindowState of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.overrideWindowState</span> = \<unbound qt slot overrideWindowState of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.paintEngine"></a>
 
 ### `paintEngine`
 
-
-<span class="other-name">fontlab.YPanelWidget.paintEngine</span> = &lt;unbound qt slot py_q_paintEngine of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.paintEngine</span> = \<unbound qt slot py_q_paintEngine of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.paintEvent"></a>
 
 ### `paintEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.paintEvent</span> = &lt;unbound qt slot py_q_paintEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.paintEvent</span> = \<unbound qt slot py_q_paintEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.paintingActive"></a>
 
 ### `paintingActive`
 
-
-<span class="other-name">fontlab.YPanelWidget.paintingActive</span> = &lt;unbound qt slot paintingActive of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.paintingActive</span> = \<unbound qt slot paintingActive of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.parent"></a>
 
 ### `parent`
 
-
-<span class="other-name">fontlab.YPanelWidget.parent</span> = &lt;unbound qt slot parent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.parent</span> = \<unbound qt slot parent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.parentWidget"></a>
 
 ### `parentWidget`
 
-
-<span class="other-name">fontlab.YPanelWidget.parentWidget</span> = &lt;unbound qt slot parentWidget of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.parentWidget</span> = \<unbound qt slot parentWidget of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.physicalDpiX"></a>
 
 ### `physicalDpiX`
 
-
-<span class="other-name">fontlab.YPanelWidget.physicalDpiX</span> = &lt;unbound qt slot physicalDpiX of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.physicalDpiX</span> = \<unbound qt slot physicalDpiX of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.physicalDpiY"></a>
 
 ### `physicalDpiY`
 
-
-<span class="other-name">fontlab.YPanelWidget.physicalDpiY</span> = &lt;unbound qt slot physicalDpiY of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.physicalDpiY</span> = \<unbound qt slot physicalDpiY of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.previousInFocusChain"></a>
 
 ### `previousInFocusChain`
 
-
-<span class="other-name">fontlab.YPanelWidget.previousInFocusChain</span> = &lt;unbound qt slot previousInFocusChain of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.previousInFocusChain</span> = \<unbound qt slot previousInFocusChain of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.property"></a>
 
 ### `property`
 
-
-<span class="other-name">fontlab.YPanelWidget.property</span> = &lt;unbound qt slot property of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.property</span> = \<unbound qt slot property of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.raise"></a>
 
 ### `raise`
 
-
-<span class="other-name">fontlab.YPanelWidget.raise</span> = &lt;unbound qt slot raise of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.raise</span> = \<unbound qt slot raise of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.redirected"></a>
 
 ### `redirected`
 
-
-<span class="other-name">fontlab.YPanelWidget.redirected</span> = &lt;unbound qt slot py_q_redirected of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.redirected</span> = \<unbound qt slot py_q_redirected of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.releaseKeyboard"></a>
 
 ### `releaseKeyboard`
 
-
-<span class="other-name">fontlab.YPanelWidget.releaseKeyboard</span> = &lt;unbound qt slot releaseKeyboard of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.releaseKeyboard</span> = \<unbound qt slot releaseKeyboard of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.releaseMouse"></a>
 
 ### `releaseMouse`
 
-
-<span class="other-name">fontlab.YPanelWidget.releaseMouse</span> = &lt;unbound qt slot releaseMouse of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.releaseMouse</span> = \<unbound qt slot releaseMouse of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.releaseShortcut"></a>
 
 ### `releaseShortcut`
 
-
-<span class="other-name">fontlab.YPanelWidget.releaseShortcut</span> = &lt;unbound qt slot releaseShortcut of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.releaseShortcut</span> = \<unbound qt slot releaseShortcut of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.removeAction"></a>
 
 ### `removeAction`
 
-
-<span class="other-name">fontlab.YPanelWidget.removeAction</span> = &lt;unbound qt slot removeAction of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.removeAction</span> = \<unbound qt slot removeAction of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">fontlab.YPanelWidget.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.removeEventFilter</span> = \<unbound qt slot removeEventFilter of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.render"></a>
 
 ### `render`
 
-
-<span class="other-name">fontlab.YPanelWidget.render</span> = &lt;unbound qt slot render of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.render</span> = \<unbound qt slot render of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.repaint"></a>
 
 ### `repaint`
 
-
-<span class="other-name">fontlab.YPanelWidget.repaint</span> = &lt;unbound qt slot repaint of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.repaint</span> = \<unbound qt slot repaint of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.resize"></a>
 
 ### `resize`
 
-
-<span class="other-name">fontlab.YPanelWidget.resize</span> = &lt;unbound qt slot resize of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.resize</span> = \<unbound qt slot resize of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.resizeEvent"></a>
 
 ### `resizeEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.resizeEvent</span> = &lt;unbound qt slot py_q_resizeEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.resizeEvent</span> = \<unbound qt slot py_q_resizeEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.restoreGeometry"></a>
 
 ### `restoreGeometry`
 
-
-<span class="other-name">fontlab.YPanelWidget.restoreGeometry</span> = &lt;unbound qt slot restoreGeometry of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.restoreGeometry</span> = \<unbound qt slot restoreGeometry of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.saveGeometry"></a>
 
 ### `saveGeometry`
 
-
-<span class="other-name">fontlab.YPanelWidget.saveGeometry</span> = &lt;unbound qt slot saveGeometry of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.saveGeometry</span> = \<unbound qt slot saveGeometry of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.scroll"></a>
 
 ### `scroll`
 
-
-<span class="other-name">fontlab.YPanelWidget.scroll</span> = &lt;unbound qt slot scroll of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.scroll</span> = \<unbound qt slot scroll of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">fontlab.YPanelWidget.sender</span> = &lt;unbound qt slot sender of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.sender</span> = \<unbound qt slot sender of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">fontlab.YPanelWidget.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setAcceptDrops"></a>
 
 ### `setAcceptDrops`
 
-
-<span class="other-name">fontlab.YPanelWidget.setAcceptDrops</span> = &lt;unbound qt slot setAcceptDrops of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setAcceptDrops</span> = \<unbound qt slot setAcceptDrops of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setAccessibleDescription"></a>
 
 ### `setAccessibleDescription`
 
-
-<span class="other-name">fontlab.YPanelWidget.setAccessibleDescription</span> = &lt;unbound qt slot setAccessibleDescription of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setAccessibleDescription</span> = \<unbound qt slot setAccessibleDescription of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setAccessibleName"></a>
 
 ### `setAccessibleName`
 
-
-<span class="other-name">fontlab.YPanelWidget.setAccessibleName</span> = &lt;unbound qt slot setAccessibleName of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setAccessibleName</span> = \<unbound qt slot setAccessibleName of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setAttribute"></a>
 
 ### `setAttribute`
 
-
-<span class="other-name">fontlab.YPanelWidget.setAttribute</span> = &lt;unbound qt slot setAttribute of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setAttribute</span> = \<unbound qt slot setAttribute of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setAutoFillBackground"></a>
 
 ### `setAutoFillBackground`
 
-
-<span class="other-name">fontlab.YPanelWidget.setAutoFillBackground</span> = &lt;unbound qt slot setAutoFillBackground of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setAutoFillBackground</span> = \<unbound qt slot setAutoFillBackground of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setBackgroundRole"></a>
 
 ### `setBackgroundRole`
 
-
-<span class="other-name">fontlab.YPanelWidget.setBackgroundRole</span> = &lt;unbound qt slot setBackgroundRole of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setBackgroundRole</span> = \<unbound qt slot setBackgroundRole of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setBaseSize"></a>
 
 ### `setBaseSize`
 
-
-<span class="other-name">fontlab.YPanelWidget.setBaseSize</span> = &lt;unbound qt slot setBaseSize of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setBaseSize</span> = \<unbound qt slot setBaseSize of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setContentsMargins"></a>
 
 ### `setContentsMargins`
 
-
-<span class="other-name">fontlab.YPanelWidget.setContentsMargins</span> = &lt;unbound qt slot setContentsMargins of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setContentsMargins</span> = \<unbound qt slot setContentsMargins of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setContextMenuPolicy"></a>
 
 ### `setContextMenuPolicy`
 
-
-<span class="other-name">fontlab.YPanelWidget.setContextMenuPolicy</span> = &lt;unbound qt slot setContextMenuPolicy of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setContextMenuPolicy</span> = \<unbound qt slot setContextMenuPolicy of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setCursor"></a>
 
 ### `setCursor`
 
-
-<span class="other-name">fontlab.YPanelWidget.setCursor</span> = &lt;unbound qt slot setCursor of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setCursor</span> = \<unbound qt slot setCursor of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setDisabled"></a>
 
 ### `setDisabled`
 
-
-<span class="other-name">fontlab.YPanelWidget.setDisabled</span> = &lt;unbound qt slot setDisabled of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setDisabled</span> = \<unbound qt slot setDisabled of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setEnabled"></a>
 
 ### `setEnabled`
 
-
-<span class="other-name">fontlab.YPanelWidget.setEnabled</span> = &lt;unbound qt slot setEnabled of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setEnabled</span> = \<unbound qt slot setEnabled of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setFixedHeight"></a>
 
 ### `setFixedHeight`
 
-
-<span class="other-name">fontlab.YPanelWidget.setFixedHeight</span> = &lt;unbound qt slot setFixedHeight of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setFixedHeight</span> = \<unbound qt slot setFixedHeight of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setFixedSize"></a>
 
 ### `setFixedSize`
 
-
-<span class="other-name">fontlab.YPanelWidget.setFixedSize</span> = &lt;unbound qt slot setFixedSize of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setFixedSize</span> = \<unbound qt slot setFixedSize of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setFixedWidth"></a>
 
 ### `setFixedWidth`
 
-
-<span class="other-name">fontlab.YPanelWidget.setFixedWidth</span> = &lt;unbound qt slot setFixedWidth of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setFixedWidth</span> = \<unbound qt slot setFixedWidth of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setFocus"></a>
 
 ### `setFocus`
 
-
-<span class="other-name">fontlab.YPanelWidget.setFocus</span> = &lt;unbound qt slot setFocus of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setFocus</span> = \<unbound qt slot setFocus of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setFocusPolicy"></a>
 
 ### `setFocusPolicy`
 
-
-<span class="other-name">fontlab.YPanelWidget.setFocusPolicy</span> = &lt;unbound qt slot setFocusPolicy of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setFocusPolicy</span> = \<unbound qt slot setFocusPolicy of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setFocusProxy"></a>
 
 ### `setFocusProxy`
 
-
-<span class="other-name">fontlab.YPanelWidget.setFocusProxy</span> = &lt;unbound qt slot setFocusProxy of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setFocusProxy</span> = \<unbound qt slot setFocusProxy of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setFont"></a>
 
 ### `setFont`
 
-
-<span class="other-name">fontlab.YPanelWidget.setFont</span> = &lt;unbound qt slot setFont of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setFont</span> = \<unbound qt slot setFont of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setForegroundRole"></a>
 
 ### `setForegroundRole`
 
-
-<span class="other-name">fontlab.YPanelWidget.setForegroundRole</span> = &lt;unbound qt slot setForegroundRole of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setForegroundRole</span> = \<unbound qt slot setForegroundRole of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setGeometry"></a>
 
 ### `setGeometry`
 
-
-<span class="other-name">fontlab.YPanelWidget.setGeometry</span> = &lt;unbound qt slot setGeometry of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setGeometry</span> = \<unbound qt slot setGeometry of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setGraphicsEffect"></a>
 
 ### `setGraphicsEffect`
 
-
-<span class="other-name">fontlab.YPanelWidget.setGraphicsEffect</span> = &lt;unbound qt slot setGraphicsEffect of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setGraphicsEffect</span> = \<unbound qt slot setGraphicsEffect of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setHidden"></a>
 
 ### `setHidden`
 
-
-<span class="other-name">fontlab.YPanelWidget.setHidden</span> = &lt;unbound qt slot setHidden of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setHidden</span> = \<unbound qt slot setHidden of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setInputMethodHints"></a>
 
 ### `setInputMethodHints`
 
-
-<span class="other-name">fontlab.YPanelWidget.setInputMethodHints</span> = &lt;unbound qt slot setInputMethodHints of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setInputMethodHints</span> = \<unbound qt slot setInputMethodHints of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setLayout"></a>
 
 ### `setLayout`
 
-
-<span class="other-name">fontlab.YPanelWidget.setLayout</span> = &lt;unbound qt slot setLayout of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setLayout</span> = \<unbound qt slot setLayout of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setLayoutDirection"></a>
 
 ### `setLayoutDirection`
 
-
-<span class="other-name">fontlab.YPanelWidget.setLayoutDirection</span> = &lt;unbound qt slot setLayoutDirection of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setLayoutDirection</span> = \<unbound qt slot setLayoutDirection of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setLocale"></a>
 
 ### `setLocale`
 
-
-<span class="other-name">fontlab.YPanelWidget.setLocale</span> = &lt;unbound qt slot setLocale of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setLocale</span> = \<unbound qt slot setLocale of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setMask"></a>
 
 ### `setMask`
 
-
-<span class="other-name">fontlab.YPanelWidget.setMask</span> = &lt;unbound qt slot setMask of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setMask</span> = \<unbound qt slot setMask of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setMaximumHeight"></a>
 
 ### `setMaximumHeight`
 
-
-<span class="other-name">fontlab.YPanelWidget.setMaximumHeight</span> = &lt;unbound qt slot setMaximumHeight of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setMaximumHeight</span> = \<unbound qt slot setMaximumHeight of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setMaximumSize"></a>
 
 ### `setMaximumSize`
 
-
-<span class="other-name">fontlab.YPanelWidget.setMaximumSize</span> = &lt;unbound qt slot setMaximumSize of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setMaximumSize</span> = \<unbound qt slot setMaximumSize of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setMaximumWidth"></a>
 
 ### `setMaximumWidth`
 
-
-<span class="other-name">fontlab.YPanelWidget.setMaximumWidth</span> = &lt;unbound qt slot setMaximumWidth of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setMaximumWidth</span> = \<unbound qt slot setMaximumWidth of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setMinimumHeight"></a>
 
 ### `setMinimumHeight`
 
-
-<span class="other-name">fontlab.YPanelWidget.setMinimumHeight</span> = &lt;unbound qt slot setMinimumHeight of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setMinimumHeight</span> = \<unbound qt slot setMinimumHeight of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setMinimumSize"></a>
 
 ### `setMinimumSize`
 
-
-<span class="other-name">fontlab.YPanelWidget.setMinimumSize</span> = &lt;unbound qt slot setMinimumSize of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setMinimumSize</span> = \<unbound qt slot setMinimumSize of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setMinimumWidth"></a>
 
 ### `setMinimumWidth`
 
-
-<span class="other-name">fontlab.YPanelWidget.setMinimumWidth</span> = &lt;unbound qt slot setMinimumWidth of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setMinimumWidth</span> = \<unbound qt slot setMinimumWidth of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setMouseTracking"></a>
 
 ### `setMouseTracking`
 
-
-<span class="other-name">fontlab.YPanelWidget.setMouseTracking</span> = &lt;unbound qt slot setMouseTracking of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setMouseTracking</span> = \<unbound qt slot setMouseTracking of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">fontlab.YPanelWidget.setObjectName</span> = &lt;unbound qt slot setObjectName of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setObjectName</span> = \<unbound qt slot setObjectName of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setPalette"></a>
 
 ### `setPalette`
 
-
-<span class="other-name">fontlab.YPanelWidget.setPalette</span> = &lt;unbound qt slot setPalette of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setPalette</span> = \<unbound qt slot setPalette of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">fontlab.YPanelWidget.setParent</span> = &lt;unbound qt slot setParent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setParent</span> = \<unbound qt slot setParent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">fontlab.YPanelWidget.setProperty</span> = &lt;unbound qt slot setProperty of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setProperty</span> = \<unbound qt slot setProperty of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setShortcutAutoRepeat"></a>
 
 ### `setShortcutAutoRepeat`
 
-
-<span class="other-name">fontlab.YPanelWidget.setShortcutAutoRepeat</span> = &lt;unbound qt slot setShortcutAutoRepeat of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setShortcutAutoRepeat</span> = \<unbound qt slot setShortcutAutoRepeat of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setShortcutEnabled"></a>
 
 ### `setShortcutEnabled`
 
-
-<span class="other-name">fontlab.YPanelWidget.setShortcutEnabled</span> = &lt;unbound qt slot setShortcutEnabled of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setShortcutEnabled</span> = \<unbound qt slot setShortcutEnabled of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setSizeIncrement"></a>
 
 ### `setSizeIncrement`
 
-
-<span class="other-name">fontlab.YPanelWidget.setSizeIncrement</span> = &lt;unbound qt slot setSizeIncrement of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setSizeIncrement</span> = \<unbound qt slot setSizeIncrement of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setSizePolicy"></a>
 
 ### `setSizePolicy`
 
-
-<span class="other-name">fontlab.YPanelWidget.setSizePolicy</span> = &lt;unbound qt slot setSizePolicy of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setSizePolicy</span> = \<unbound qt slot setSizePolicy of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setStatusTip"></a>
 
 ### `setStatusTip`
 
-
-<span class="other-name">fontlab.YPanelWidget.setStatusTip</span> = &lt;unbound qt slot setStatusTip of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setStatusTip</span> = \<unbound qt slot setStatusTip of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setStyle"></a>
 
 ### `setStyle`
 
-
-<span class="other-name">fontlab.YPanelWidget.setStyle</span> = &lt;unbound qt slot setStyle of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setStyle</span> = \<unbound qt slot setStyle of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setStyleSheet"></a>
 
 ### `setStyleSheet`
 
-
-<span class="other-name">fontlab.YPanelWidget.setStyleSheet</span> = &lt;unbound qt slot setStyleSheet of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setStyleSheet</span> = \<unbound qt slot setStyleSheet of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setTabOrder"></a>
 
 ### `setTabOrder`
 
-
-<span class="other-name">fontlab.YPanelWidget.setTabOrder</span> = &lt;unbound qt slot static_QWidget_setTabOrder of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setTabOrder</span> = \<unbound qt slot static_QWidget_setTabOrder of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setToolTip"></a>
 
 ### `setToolTip`
 
-
-<span class="other-name">fontlab.YPanelWidget.setToolTip</span> = &lt;unbound qt slot setToolTip of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setToolTip</span> = \<unbound qt slot setToolTip of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setToolTipDuration"></a>
 
 ### `setToolTipDuration`
 
-
-<span class="other-name">fontlab.YPanelWidget.setToolTipDuration</span> = &lt;unbound qt slot setToolTipDuration of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setToolTipDuration</span> = \<unbound qt slot setToolTipDuration of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setUpdatesEnabled"></a>
 
 ### `setUpdatesEnabled`
 
-
-<span class="other-name">fontlab.YPanelWidget.setUpdatesEnabled</span> = &lt;unbound qt slot setUpdatesEnabled of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setUpdatesEnabled</span> = \<unbound qt slot setUpdatesEnabled of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setVisible"></a>
 
 ### `setVisible`
 
-
-<span class="other-name">fontlab.YPanelWidget.setVisible</span> = &lt;unbound qt slot py_q_setVisible of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setVisible</span> = \<unbound qt slot py_q_setVisible of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWhatsThis"></a>
 
 ### `setWhatsThis`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWhatsThis</span> = &lt;unbound qt slot setWhatsThis of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWhatsThis</span> = \<unbound qt slot setWhatsThis of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWindowFilePath"></a>
 
 ### `setWindowFilePath`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWindowFilePath</span> = &lt;unbound qt slot setWindowFilePath of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWindowFilePath</span> = \<unbound qt slot setWindowFilePath of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWindowFlags"></a>
 
 ### `setWindowFlags`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWindowFlags</span> = &lt;unbound qt slot setWindowFlags of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWindowFlags</span> = \<unbound qt slot setWindowFlags of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWindowIcon"></a>
 
 ### `setWindowIcon`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWindowIcon</span> = &lt;unbound qt slot setWindowIcon of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWindowIcon</span> = \<unbound qt slot setWindowIcon of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWindowIconText"></a>
 
 ### `setWindowIconText`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWindowIconText</span> = &lt;unbound qt slot setWindowIconText of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWindowIconText</span> = \<unbound qt slot setWindowIconText of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWindowModality"></a>
 
 ### `setWindowModality`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWindowModality</span> = &lt;unbound qt slot setWindowModality of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWindowModality</span> = \<unbound qt slot setWindowModality of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWindowModified"></a>
 
 ### `setWindowModified`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWindowModified</span> = &lt;unbound qt slot setWindowModified of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWindowModified</span> = \<unbound qt slot setWindowModified of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWindowOpacity"></a>
 
 ### `setWindowOpacity`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWindowOpacity</span> = &lt;unbound qt slot setWindowOpacity of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWindowOpacity</span> = \<unbound qt slot setWindowOpacity of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWindowRole"></a>
 
 ### `setWindowRole`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWindowRole</span> = &lt;unbound qt slot setWindowRole of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWindowRole</span> = \<unbound qt slot setWindowRole of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWindowState"></a>
 
 ### `setWindowState`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWindowState</span> = &lt;unbound qt slot setWindowState of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWindowState</span> = \<unbound qt slot setWindowState of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWindowTitle"></a>
 
 ### `setWindowTitle`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWindowTitle</span> = &lt;unbound qt slot setWindowTitle of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWindowTitle</span> = \<unbound qt slot setWindowTitle of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.sharedPainter"></a>
 
 ### `sharedPainter`
 
-
-<span class="other-name">fontlab.YPanelWidget.sharedPainter</span> = &lt;unbound qt slot py_q_sharedPainter of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.sharedPainter</span> = \<unbound qt slot py_q_sharedPainter of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.show"></a>
 
 ### `show`
 
-
-<span class="other-name">fontlab.YPanelWidget.show</span> = &lt;unbound qt slot show of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.show</span> = \<unbound qt slot show of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.showEvent"></a>
 
 ### `showEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.showEvent</span> = &lt;unbound qt slot py_q_showEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.showEvent</span> = \<unbound qt slot py_q_showEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.showFullScreen"></a>
 
 ### `showFullScreen`
 
-
-<span class="other-name">fontlab.YPanelWidget.showFullScreen</span> = &lt;unbound qt slot showFullScreen of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.showFullScreen</span> = \<unbound qt slot showFullScreen of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.showMaximized"></a>
 
 ### `showMaximized`
 
-
-<span class="other-name">fontlab.YPanelWidget.showMaximized</span> = &lt;unbound qt slot showMaximized of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.showMaximized</span> = \<unbound qt slot showMaximized of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.showMinimized"></a>
 
 ### `showMinimized`
 
-
-<span class="other-name">fontlab.YPanelWidget.showMinimized</span> = &lt;unbound qt slot showMinimized of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.showMinimized</span> = \<unbound qt slot showMinimized of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.showNormal"></a>
 
 ### `showNormal`
 
-
-<span class="other-name">fontlab.YPanelWidget.showNormal</span> = &lt;unbound qt slot showNormal of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.showNormal</span> = \<unbound qt slot showNormal of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">fontlab.YPanelWidget.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.signalsBlocked</span> = \<unbound qt slot signalsBlocked of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.stackUnder"></a>
 
 ### `stackUnder`
 
-
-<span class="other-name">fontlab.YPanelWidget.stackUnder</span> = &lt;unbound qt slot stackUnder of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.stackUnder</span> = \<unbound qt slot stackUnder of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">fontlab.YPanelWidget.startTimer</span> = &lt;unbound qt slot startTimer of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.startTimer</span> = \<unbound qt slot startTimer of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.style"></a>
 
 ### `style`
 
-
-<span class="other-name">fontlab.YPanelWidget.style</span> = &lt;unbound qt slot style of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.style</span> = \<unbound qt slot style of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.tabletEvent"></a>
 
 ### `tabletEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.tabletEvent</span> = &lt;unbound qt slot py_q_tabletEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.tabletEvent</span> = \<unbound qt slot py_q_tabletEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.testAttribute"></a>
 
 ### `testAttribute`
 
-
-<span class="other-name">fontlab.YPanelWidget.testAttribute</span> = &lt;unbound qt slot testAttribute of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.testAttribute</span> = \<unbound qt slot testAttribute of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">fontlab.YPanelWidget.thread</span> = &lt;unbound qt slot thread of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.thread</span> = \<unbound qt slot thread of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.timerEvent</span> = \<unbound qt slot py_q_timerEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">fontlab.YPanelWidget.tr</span> = &lt;unbound qt slot tr of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.tr</span> = \<unbound qt slot tr of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.underMouse"></a>
 
 ### `underMouse`
 
-
-<span class="other-name">fontlab.YPanelWidget.underMouse</span> = &lt;unbound qt slot underMouse of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.underMouse</span> = \<unbound qt slot underMouse of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.ungrabGesture"></a>
 
 ### `ungrabGesture`
 
-
-<span class="other-name">fontlab.YPanelWidget.ungrabGesture</span> = &lt;unbound qt slot ungrabGesture of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.ungrabGesture</span> = \<unbound qt slot ungrabGesture of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.unsetCursor"></a>
 
 ### `unsetCursor`
 
-
-<span class="other-name">fontlab.YPanelWidget.unsetCursor</span> = &lt;unbound qt slot unsetCursor of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.unsetCursor</span> = \<unbound qt slot unsetCursor of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.unsetLayoutDirection"></a>
 
 ### `unsetLayoutDirection`
 
-
-<span class="other-name">fontlab.YPanelWidget.unsetLayoutDirection</span> = &lt;unbound qt slot unsetLayoutDirection of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.unsetLayoutDirection</span> = \<unbound qt slot unsetLayoutDirection of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.unsetLocale"></a>
 
 ### `unsetLocale`
 
-
-<span class="other-name">fontlab.YPanelWidget.unsetLocale</span> = &lt;unbound qt slot unsetLocale of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.unsetLocale</span> = \<unbound qt slot unsetLocale of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.update"></a>
 
 ### `update`
 
-
-<span class="other-name">fontlab.YPanelWidget.update</span> = &lt;unbound qt slot update of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.update</span> = \<unbound qt slot update of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.updateGeometry"></a>
 
 ### `updateGeometry`
 
-
-<span class="other-name">fontlab.YPanelWidget.updateGeometry</span> = &lt;unbound qt slot updateGeometry of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.updateGeometry</span> = \<unbound qt slot updateGeometry of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.visibleRegion"></a>
 
 ### `visibleRegion`
 
-
-<span class="other-name">fontlab.YPanelWidget.visibleRegion</span> = &lt;unbound qt slot visibleRegion of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.visibleRegion</span> = \<unbound qt slot visibleRegion of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.wheelEvent"></a>
 
 ### `wheelEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.wheelEvent</span> = &lt;unbound qt slot py_q_wheelEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.wheelEvent</span> = \<unbound qt slot py_q_wheelEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.widthMM"></a>
 
 ### `widthMM`
 
-
-<span class="other-name">fontlab.YPanelWidget.widthMM</span> = &lt;unbound qt slot widthMM of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.widthMM</span> = \<unbound qt slot widthMM of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.window"></a>
 
 ### `window`
 
-
-<span class="other-name">fontlab.YPanelWidget.window</span> = &lt;unbound qt slot window of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.window</span> = \<unbound qt slot window of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.windowFlags"></a>
 
 ### `windowFlags`
 
-
-<span class="other-name">fontlab.YPanelWidget.windowFlags</span> = &lt;unbound qt slot windowFlags of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.windowFlags</span> = \<unbound qt slot windowFlags of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.windowHandle"></a>
 
 ### `windowHandle`
 
-
-<span class="other-name">fontlab.YPanelWidget.windowHandle</span> = &lt;unbound qt slot windowHandle of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.windowHandle</span> = \<unbound qt slot windowHandle of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.windowRole"></a>
 
 ### `windowRole`
 
-
-<span class="other-name">fontlab.YPanelWidget.windowRole</span> = &lt;unbound qt slot windowRole of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.windowRole</span> = \<unbound qt slot windowRole of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.windowState"></a>
 
 ### `windowState`
 
-
-<span class="other-name">fontlab.YPanelWidget.windowState</span> = &lt;unbound qt slot windowState of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.windowState</span> = \<unbound qt slot windowState of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.windowType"></a>
 
 ### `windowType`
 
-
-<span class="other-name">fontlab.YPanelWidget.windowType</span> = &lt;unbound qt slot windowType of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.windowType</span> = \<unbound qt slot windowType of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.winId"></a>
 
 ### `winId`
 
-
-<span class="other-name">fontlab.YPanelWidget.winId</span> = &lt;unbound qt slot winId of YPanelWidget type&gt;
+<span class="other-name">fontlab.YPanelWidget.winId</span> = \<unbound qt slot winId of YPanelWidget type>

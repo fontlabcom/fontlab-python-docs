@@ -1,6 +1,7 @@
 ---
 this_file: src_docs/md/packages/plugmix.md
 ---
+
 # Plugmix
 
 Plugmix is a package of native FontLab 9 plugins. It has five plugin kinds:
@@ -12,18 +13,18 @@ FontLab's PythonQt and, on older builds, Fontlabapp's editor painters. It does n
 use PySide2, and it does not emulate Glyphs.app.
 
 !!! note "Under revision"
-    Plugmix is being revised. This page describes the stable concepts. Exact
-    module names and defaults can still change.
+Plugmix is being revised. This page describes the stable concepts. Exact
+module names and defaults can still change.
 
 !!! note "Bundle delivery and the compatibility runtime"
-    The current extension pack uses App's bundle loader. New bundles use lowercase
-    `.fontlabreporter`, `.fontlabfilter`, `.fontlabtool`, `.fontlabpalette` and
-    `.fontlabgeneral` suffixes and require App 1.2.31 or newer. Instamix installs
-    their extension payloads and refuses conflicting modified/unowned legacy
-    bundles. Use Instamix 1.0.9 or newer for source-project upgrades. The separate
-    `fontlab_plugmix` compatibility runtime described below remains supported;
-    do not activate both representations of the same plugins in one session.
-    See [Instamix](instamix.md) and the [current release inputs](../guide/install.md#temporary-release-inputs).
+The current extension pack uses App's bundle loader. New bundles use lowercase
+`.fontlabreporter`, `.fontlabfilter`, `.fontlabtool`, `.fontlabpalette` and
+`.fontlabgeneral` suffixes and require App 1.2.31 or newer. Instamix installs
+their extension payloads and refuses conflicting modified/unowned legacy
+bundles. Use Instamix 1.0.9 or newer for source-project upgrades. The separate
+`fontlab_plugmix` compatibility runtime described below remains supported;
+do not activate both representations of the same plugins in one session.
+See [Instamix](instamix.md) and the [current release inputs](../guide/install.md#temporary-release-inputs).
 
 ## How it works
 
@@ -71,13 +72,13 @@ the Script menu.
 
 `install()` adds menu entries and restores your choices:
 
-| Kind | Where it appears |
-| --- | --- |
-| Reporter | One checkable **Plugmix: Show ...** action per reporter in the View menu. |
-| Filter | **Plugmix: Delete Small Paths…** in the Glyph menu, opening a non-modal parameter dialog. |
-| Palette | **Plugmix: Step and Repeat Panel** in the Window menu, checkable, hidden until shown. |
-| Tool | **Plugmix: Tool Smart Select**, which registers a native tool when enabled. |
-| General | **Plugmix: Zoom to Selection** in the View menu. |
+| Kind     | Where it appears                                                                          |
+| -------- | ----------------------------------------------------------------------------------------- |
+| Reporter | One checkable **Plugmix: Show ...** action per reporter in the View menu.                 |
+| Filter   | **Plugmix: Delete Small Paths…** in the Glyph menu, opening a non-modal parameter dialog. |
+| Palette  | **Plugmix: Step and Repeat Panel** in the Window menu, checkable, hidden until shown.     |
+| Tool     | **Plugmix: Tool Smart Select**, which registers a native tool when enabled.               |
+| General  | **Plugmix: Zoom to Selection** in the View menu.                                          |
 
 Choices live in one JSON file in FontLab's `Data` folder, with these keys:
 `enabled` (reporters), `enabled_filters`, `enabled_palettes`, `enabled_tools`,
@@ -92,27 +93,27 @@ and panels and keeps the saved choices.
 
 Built-in reporters:
 
-| Reporter | Overlay |
-| --- | --- |
-| Duplicate Anchor Rings | Rings around anchors less than one font unit apart. |
-| Node Indexes | Contour index beside every on- and off-curve node. |
-| Selected Node Coordinates | Coordinates beside selected nodes. |
-| Two Point Distance | Segment, length and angle for exactly two selected nodes. |
+| Reporter                                                     | Overlay                                                                                          |
+| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| Duplicate Anchor Rings                                       | Rings around anchors less than one font unit apart.                                              |
+| Node Indexes                                                 | Contour index beside every on- and off-curve node.                                               |
+| Selected Node Coordinates                                    | Coordinates beside selected nodes.                                                               |
+| Two Point Distance                                           | Segment, length and angle for exactly two selected nodes.                                        |
 | Off-curve Handles Outside Bounds (`offcurve_outside_bounds`) | Off-curve handles beyond the on-curve bounding rectangle. It tests bounds, not path containment. |
-| Center Lines | Advance/2, x-height/2 and cap-height/2 lines. |
-| Vertical Metrics | Labelled ascender, descender, x-height, cap-height and baseline. |
-| Angled Handles | Rings on off-curve handles outside horizontal, vertical and italic axes. |
-| Crosshair | Guides through selected nodes. |
-| Tops and Bottoms | Rings and y labels at tied highest and lowest on-curve positions. |
-| Segment Length | Straight and flattened curve lengths for selected segments. |
-| Glyph Focus | Shade outside the advance box between descender and ascender. |
-| Emphasise Selected Handles | Accent lines and rings for handles next to selected nodes. |
-| Anchor Cloud | Names and positions of the current glyph's anchors. |
-| RSB Line | Advance boundary plus RSB and LSB labels. |
-| Unitizer | Vertical grid at UPM / 18 increments. |
-| Nodes Close to Zones | Rings on on-curves near zone edges or metric heights. |
-| Imprecise Italic Angle | Straight segments close to, but not exactly on, the master slant. |
-| Smooth Node Angles | Handle-angle mismatch and handle-length ratio at smooth nodes. |
+| Center Lines                                                 | Advance/2, x-height/2 and cap-height/2 lines.                                                    |
+| Vertical Metrics                                             | Labelled ascender, descender, x-height, cap-height and baseline.                                 |
+| Angled Handles                                               | Rings on off-curve handles outside horizontal, vertical and italic axes.                         |
+| Crosshair                                                    | Guides through selected nodes.                                                                   |
+| Tops and Bottoms                                             | Rings and y labels at tied highest and lowest on-curve positions.                                |
+| Segment Length                                               | Straight and flattened curve lengths for selected segments.                                      |
+| Glyph Focus                                                  | Shade outside the advance box between descender and ascender.                                    |
+| Emphasise Selected Handles                                   | Accent lines and rings for handles next to selected nodes.                                       |
+| Anchor Cloud                                                 | Names and positions of the current glyph's anchors.                                              |
+| RSB Line                                                     | Advance boundary plus RSB and LSB labels.                                                        |
+| Unitizer                                                     | Vertical grid at UPM / 18 increments.                                                            |
+| Nodes Close to Zones                                         | Rings on on-curves near zone edges or metric heights.                                            |
+| Imprecise Italic Angle                                       | Straight segments close to, but not exactly on, the master slant.                                |
+| Smooth Node Angles                                           | Handle-angle mismatch and handle-length ratio at smooth nodes.                                   |
 
 ### Write your own reporter
 

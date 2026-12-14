@@ -1,19 +1,14 @@
-
-
 <a name="fontgate.fgZone"></a>
 
 # `fgZone`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgZone</span> = <a name="fontgate.fgZone" href="#fontgate.fgZone">class fgZone</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Zone representation
 
 Constructors:
   fgZone() - default
   fgZone(fgZone) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgZone-__cmp__" href="#fgZone-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -71,7 +66,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
 <dd>
 
 <pre class="doc" markdown="0">(string)</pre>
@@ -107,18 +102,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgZone-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgZone.clear"></a>
 
 ## `clear`
-
 
 <dl class="function"><dt><a name="-fontgate.fgZone.clear" href="#-fontgate.fgZone.clear"><span class="function-name">fontgate.fgZone.clear</span></a> = clear<span class="argspec">(...)</span></dt><dd>
 
@@ -126,12 +119,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgZone.getIntValues"></a>
 
 ## `getIntValues`
-
 
 <dl class="function"><dt><a name="-fontgate.fgZone.getIntValues" href="#-fontgate.fgZone.getIntValues"><span class="function-name">fontgate.fgZone.getIntValues</span></a> = getIntValues<span class="argspec">(...)</span></dt><dd>
 
@@ -139,12 +129,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgZone.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontgate.fgZone.name</dt>
 <dd>
@@ -154,12 +141,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgZone.position"></a>
 
 ## `position`
-
 
 <dl class="descriptor"><dt>fontgate.fgZone.position</dt>
 <dd>
@@ -169,12 +153,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgZone.program"></a>
 
 ## `program`
-
 
 <dl class="descriptor"><dt>fontgate.fgZone.program</dt>
 <dd>
@@ -184,12 +165,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgZone.top"></a>
 
 ## `top`
-
 
 <dl class="descriptor"><dt>fontgate.fgZone.top</dt>
 <dd>
@@ -199,12 +177,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgZone.v0"></a>
 
 ## `v0`
-
 
 <dl class="function"><dt><a name="-fontgate.fgZone.v0" href="#-fontgate.fgZone.v0"><span class="function-name">fontgate.fgZone.v0</span></a> = v0<span class="argspec">(...)</span></dt><dd>
 
@@ -212,12 +187,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgZone.v1"></a>
 
 ## `v1`
-
 
 <dl class="function"><dt><a name="-fontgate.fgZone.v1" href="#-fontgate.fgZone.v1"><span class="function-name">fontgate.fgZone.v1</span></a> = v1<span class="argspec">(...)</span></dt><dd>
 
@@ -225,12 +197,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgZone.width"></a>
 
 ## `width`
-
 
 <dl class="descriptor"><dt>fontgate.fgZone.width</dt>
 <dd>
@@ -239,4 +208,3 @@ Constructors:
 
 </dd>
 </dl>
-

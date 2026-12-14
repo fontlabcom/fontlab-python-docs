@@ -260,3 +260,13 @@ fontlab7/data/settings.json
 # docs/ is the published site (Pages source), verified against the build manifest:
 # no generic pattern above may drop a page from it.
 !docs/**
+
+# Python and macOS (pypitrust)
+build/
+dist/
+.venv/
+.ruff_cache/
+__version__.py
+_version.py
+# Re-ignore macOS metadata inside the committed site (after !docs/**)
+docs/**/.DS_Store

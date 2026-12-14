@@ -20,7 +20,7 @@
  * IN THE SOFTWARE.
  */
 
-import { getElement, getLocation } from "~/browser"
+import { getElement, getLocation } from "~/browser";
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -30,31 +30,31 @@ import { getElement, getLocation } from "~/browser"
  * Feature flag
  */
 export type Flag =
-  | "announce.dismiss"                 /* Dismissable announcement bar */
-  | "content.code.annotate"            /* Code annotations */
-  | "content.code.copy"                /* Code copy button */
-  | "content.code.select"              /* Code selection */
-  | "content.footnote.tooltips"        /* Footnote tooltips */
-  | "content.lazy"                     /* Lazy content elements */
-  | "content.tabs.link"                /* Link content tabs */
-  | "content.tooltips"                 /* Tooltips */
-  | "header.autohide"                  /* Hide header */
-  | "navigation.expand"                /* Automatic expansion */
-  | "navigation.indexes"               /* Section pages */
-  | "navigation.instant"               /* Instant navigation */
-  | "navigation.instant.prefetch"      /* Instant navigation prefetching */
-  | "navigation.instant.progress"      /* Instant navigation progress */
-  | "navigation.instant.preview"       /* Instant preview */
-  | "navigation.sections"              /* Section navigation */
-  | "navigation.tabs"                  /* Tabs navigation */
-  | "navigation.tabs.sticky"           /* Tabs navigation (sticky) */
-  | "navigation.top"                   /* Back-to-top button */
-  | "navigation.tracking"              /* Anchor tracking */
-  | "search.highlight"                 /* Search highlighting */
-  | "search.share"                     /* Search sharing */
-  | "search.suggest"                   /* Search suggestions */
-  | "toc.follow"                       /* Following table of contents */
-  | "toc.integrate"                    /* Integrated table of contents */
+	| "announce.dismiss" /* Dismissable announcement bar */
+	| "content.code.annotate" /* Code annotations */
+	| "content.code.copy" /* Code copy button */
+	| "content.code.select" /* Code selection */
+	| "content.footnote.tooltips" /* Footnote tooltips */
+	| "content.lazy" /* Lazy content elements */
+	| "content.tabs.link" /* Link content tabs */
+	| "content.tooltips" /* Tooltips */
+	| "header.autohide" /* Hide header */
+	| "navigation.expand" /* Automatic expansion */
+	| "navigation.indexes" /* Section pages */
+	| "navigation.instant" /* Instant navigation */
+	| "navigation.instant.prefetch" /* Instant navigation prefetching */
+	| "navigation.instant.progress" /* Instant navigation progress */
+	| "navigation.instant.preview" /* Instant preview */
+	| "navigation.sections" /* Section navigation */
+	| "navigation.tabs" /* Tabs navigation */
+	| "navigation.tabs.sticky" /* Tabs navigation (sticky) */
+	| "navigation.top" /* Back-to-top button */
+	| "navigation.tracking" /* Anchor tracking */
+	| "search.highlight" /* Search highlighting */
+	| "search.share" /* Search sharing */
+	| "search.suggest" /* Search suggestions */
+	| "toc.follow" /* Following table of contents */
+	| "toc.integrate"; /* Integrated table of contents */
 
 /* ------------------------------------------------------------------------- */
 
@@ -62,24 +62,23 @@ export type Flag =
  * Translation
  */
 export type Translation =
-  | "clipboard.copy"                   /* Copy to clipboard */
-  | "clipboard.copied"                 /* Copied to clipboard */
-  | "code.download"                    /* Download code block */
-  | "code.select"                      /* Toggle line selection */
-  | "search.result.placeholder"        /* Type to start searching */
-  | "search.result.none"               /* No matching documents */
-  | "search.result.one"                /* 1 matching document */
-  | "search.result.other"              /* # matching documents */
-  | "search.result.more.one"           /* 1 more on this page */
-  | "search.result.more.other"         /* # more on this page */
-  | "search.result.term.missing"       /* Missing */
-  | "select.version"                   /* Version selector */
+	| "clipboard.copy" /* Copy to clipboard */
+	| "clipboard.copied" /* Copied to clipboard */
+	| "code.download" /* Download code block */
+	| "code.select" /* Toggle line selection */
+	| "search.result.placeholder" /* Type to start searching */
+	| "search.result.none" /* No matching documents */
+	| "search.result.one" /* 1 matching document */
+	| "search.result.other" /* # matching documents */
+	| "search.result.more.one" /* 1 more on this page */
+	| "search.result.more.other" /* # more on this page */
+	| "search.result.term.missing" /* Missing */
+	| "select.version"; /* Version selector */
 
 /**
  * Translations
  */
-export type Translations =
-  Record<Translation, string>
+export type Translations = Record<Translation, string>;
 
 /* ------------------------------------------------------------------------- */
 
@@ -87,22 +86,22 @@ export type Translations =
  * Versioning
  */
 export interface Versioning {
-  provider: "mike"                     /* Version provider */
-  default?: string | string[]          /* Default version */
-  alias?: boolean                      /* Show alias */
+	provider: "mike" /* Version provider */;
+	default?: string | string[] /* Default version */;
+	alias?: boolean /* Show alias */;
 }
 
 /**
  * Configuration
  */
 export interface Config {
-  base: string                         /* Base URL */
-  features: Flag[]                     /* Feature flags */
-  translations: Translations           /* Translations */
-  search: string                       /* Search worker URL */
-  annotate?: Record<string, string[]>  /* Annotation mappings */
-  tags?: Record<string, string>        /* Tags mapping */
-  version?: Versioning                 /* Versioning */
+	base: string /* Base URL */;
+	features: Flag[] /* Feature flags */;
+	translations: Translations /* Translations */;
+	search: string /* Search worker URL */;
+	annotate?: Record<string, string[]> /* Annotation mappings */;
+	tags?: Record<string, string> /* Tags mapping */;
+	version?: Versioning /* Versioning */;
 }
 
 /* ----------------------------------------------------------------------------
@@ -112,9 +111,9 @@ export interface Config {
 /**
  * Retrieve global configuration and make base URL absolute
  */
-const script = getElement("#__config")
-const config: Config = JSON.parse(script.textContent!)
-config.base = `${new URL(config.base, getLocation())}`
+const script = getElement("#__config");
+const config: Config = JSON.parse(script.textContent!);
+config.base = `${new URL(config.base, getLocation())}`;
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -126,7 +125,7 @@ config.base = `${new URL(config.base, getLocation())}`
  * @returns Global configuration
  */
 export function configuration(): Config {
-  return config
+	return config;
 }
 
 /**
@@ -137,7 +136,7 @@ export function configuration(): Config {
  * @returns Test result
  */
 export function feature(flag: Flag): boolean {
-  return config.features.includes(flag)
+	return config.features.includes(flag);
 }
 
 /**
@@ -148,10 +147,8 @@ export function feature(flag: Flag): boolean {
  *
  * @returns Translation
  */
-export function translation(
-  key: Translation, value?: string | number
-): string {
-  return typeof value !== "undefined"
-    ? config.translations[key].replace("#", value.toString())
-    : config.translations[key]
+export function translation(key: Translation, value?: string | number): string {
+	return typeof value !== "undefined"
+		? config.translations[key].replace("#", value.toString())
+		: config.translations[key];
 }

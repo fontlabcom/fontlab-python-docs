@@ -131,4 +131,3 @@ Note: The repository snapshot shows numerous `FL.*.html`, `fontlab.*.html`, and 
   - `cd fontlab7/build && python2 -m mkdocs build -v -f ../mkdocs.yml --dirty`
 - Build PythonQt API docs (similar):
   - `cd pythonqt/build && python2 -m mkdocs build -v -f ../mkdocs.yml --dirty`
-

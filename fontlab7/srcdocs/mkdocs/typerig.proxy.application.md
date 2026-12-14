@@ -1,9 +1,6 @@
-
-
 <a name="typerig.proxy.application"></a>
 
 # `typerig.proxy.application`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.proxy.html">proxy</a>.application</h2> <div class="module">  <div class="docstring">
 

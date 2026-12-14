@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgStem"></a>
 
 # `fgStem`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgStem</span> = <a name="fontgate.fgStem" href="#fontgate.fgStem">class fgStem</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Stem representation
 
@@ -14,7 +10,6 @@ Constructors:
   fgStem() - default
   fgStem(fgStem) - copy
   fgStem(float)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgStem-__cmp__" href="#fgStem-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -72,7 +67,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
 <dd>
 
 <pre class="doc" markdown="0">(string)</pre>
@@ -94,18 +89,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgStem-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgStem.clear"></a>
 
 ## `clear`
-
 
 <dl class="function"><dt><a name="-fontgate.fgStem.clear" href="#-fontgate.fgStem.clear"><span class="function-name">fontgate.fgStem.clear</span></a> = clear<span class="argspec">(...)</span></dt><dd>
 
@@ -113,12 +106,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgStem.fillProgram"></a>
 
 ## `fillProgram`
-
 
 <dl class="function"><dt><a name="-fontgate.fgStem.fillProgram" href="#-fontgate.fgStem.fillProgram"><span class="function-name">fontgate.fgStem.fillProgram</span></a> = fillProgram<span class="argspec">(...)</span></dt><dd>
 
@@ -126,12 +116,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgStem.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontgate.fgStem.name</dt>
 <dd>
@@ -141,12 +128,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgStem.ppm"></a>
 
 ## `ppm`
-
 
 <dl class="function"><dt><a name="-fontgate.fgStem.ppm" href="#-fontgate.fgStem.ppm"><span class="function-name">fontgate.fgStem.ppm</span></a> = ppm<span class="argspec">(...)</span></dt><dd>
 
@@ -154,12 +138,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgStem.program"></a>
 
 ## `program`
-
 
 <dl class="descriptor"><dt>fontgate.fgStem.program</dt>
 <dd>
@@ -169,12 +150,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgStem.setProgram"></a>
 
 ## `setProgram`
-
 
 <dl class="function"><dt><a name="-fontgate.fgStem.setProgram" href="#-fontgate.fgStem.setProgram"><span class="function-name">fontgate.fgStem.setProgram</span></a> = setProgram<span class="argspec">(...)</span></dt><dd>
 
@@ -182,12 +160,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgStem.value"></a>
 
 ## `value`
-
 
 <dl class="descriptor"><dt>fontgate.fgStem.value</dt>
 <dd>
@@ -196,4 +171,3 @@ Constructors:
 
 </dd>
 </dl>
-

@@ -1,9 +1,6 @@
-
-
 <a name="typerig.proxy.pens"></a>
 
 # `typerig.proxy.pens`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.proxy.html">proxy</a>.pens</h2> <div class="module">  <div class="docstring">
 

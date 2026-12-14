@@ -1,6 +1,7 @@
 ---
 this_file: src_docs/md/packages/typerig.md
 ---
+
 # TypeRig
 
 TypeRig is Vassil Kateliev's font-development library: outline objects, points

@@ -4,7 +4,6 @@ this_file: src_docs/md/guide/glyport-metadata.md
 
 # Legacy Unicode snapshots and ROS metadata
 
-
 The numerical ordinary-artifact results below identify their retained predecessor
 checkpoint. The [current manager/profile guide](glyport-managers.md) documents
 the H source changes. Earlier source assumptions are corrected below; original
@@ -32,17 +31,18 @@ do not qualify native history, save/reopen or complete original scripts. The
 The global name factory reads maintained GlyphData. Its `unicode` and
 `unicodeLegacy` fields answer different questions:
 
-| Requested name | Canonical name | `unicode` | `unicodeLegacy` |
-| --- | --- | --- | --- |
-| `A` | `A` | `"0041"` | `None` |
-| `alef-ar` | `alef-ar` | `"0627"` | `None` |
-| `alef-ar.isol` | `alef-ar.isol` | `None` | `"FE8D"` |
-| `aleffinalarabic` | `alef-ar.fina` | `None` | `"FE8E"` |
+| Requested name    | Canonical name | `unicode` | `unicodeLegacy` |
+| ----------------- | -------------- | --------- | --------------- |
+| `A`               | `A`            | `"0041"`  | `None`          |
+| `alef-ar`         | `alef-ar`      | `"0627"`  | `None`          |
+| `alef-ar.isol`    | `alef-ar.isol` | `None`    | `"FE8D"`        |
+| `aleffinalarabic` | `alef-ar.fina` | `None`    | `"FE8E"`        |
 
 The owned application fixture supplies no host bridge or persistent defaults.
 It does not activate the synthetic `GlyphsApp` module.
 
 <!-- example: glyport-legacy-primary -->
+
 ```python
 from types import SimpleNamespace
 from fontlab_glyport.glyphsapp import GSApplication
@@ -61,6 +61,7 @@ Aliases resolve to the maintained canonical record, including its legacy field.
 They do not create a second independent primary-Unicode record.
 
 <!-- example: glyport-legacy-alias -->
+
 ```python
 from types import SimpleNamespace
 from fontlab_glyport.glyphsapp import GSApplication
@@ -93,6 +94,7 @@ The fixture below preserves active-font isolation while explicitly checking
 selected-manager delegation and propagation of an invalid font's access error.
 
 <!-- example: glyport-legacy-active-isolation -->
+
 ```python
 from types import SimpleNamespace
 from fontlab_glyport.errors import UnsupportedCapability
@@ -128,6 +130,7 @@ snapshot. This package makes snapshots read-only and refuses assignment with
 policy does not describe the native object's mutability.
 
 <!-- example: glyport-legacy-raw-snapshot -->
+
 ```python
 from types import SimpleNamespace
 from fontlab_glyport.errors import UnsupportedCapability
@@ -170,6 +173,7 @@ Direct global lookup of `FE8D` returns `alef-ar.isol` with database primary `Non
 and legacy `FE8D`. The shared-index correction does not bypass the model branch.
 
 <!-- example: glyport-legacy-model-snapshot -->
+
 ```python
 from fontlab_glyport.glyphsapp import GSGlyphInfo
 from fontlab_glyport.model import GSGlyph
@@ -203,10 +207,10 @@ equivalent substitutes; no approximated map is supplied.
 The exact shared-manager text contract is:
 
 1. Split on a hyphen (`-`).
-2. Only when that result has a count other than three, retry with comma plus
+1. Only when that result has a count other than three, retry with comma plus
    one space (`, `).
-3. Require exactly three pieces. Preserve case and whitespace.
-4. Use the first two pieces for the map name. Ignore the supplement; it need
+1. Require exactly three pieces. Preserve case and whitespace.
+1. Use the first two pieces for the map name. Ignore the supplement; it need
    not be numeric or nonempty.
 
 Requests naming `Adobe-CNS1`, `Adobe-GB1`, `Adobe-Japan1`, `Adobe-KR` or
@@ -216,6 +220,7 @@ the unavailable map, so that does not bypass refusal. The revision comparison
 below is an explicitly owned backend diagnostic, not native dirty-state proof.
 
 <!-- example: glyport-ros-refusal -->
+
 ```python
 from fontlab_glyport.errors import UnsupportedCapability
 from fontlab_glyport.model import Model
@@ -253,6 +258,7 @@ map matches. Conversely, `Adobe-Japan1-7\n` and `Adobe, Japan1, 7-extra` still
 require the missing map: the supplement is ignored after delimiter selection.
 
 <!-- example: glyport-ros-unknown-text -->
+
 ```python
 from fontlab_glyport.model import Model
 from fontlab_glyport.model.fake_backend import FakeBackend
@@ -275,6 +281,7 @@ Objective-C description conversion; they raise `GSGlyphInfo.ROS.value` rather
 than using Python `str`, truthiness or an invented native representation.
 
 <!-- example: glyport-ros-selection-and-value -->
+
 ```python
 from fontlab_glyport.errors import UnsupportedCapability
 from fontlab_glyport.model import GSCustomParameter, Model

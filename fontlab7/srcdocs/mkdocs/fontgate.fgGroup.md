@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgGroup"></a>
 
 # `fgGroup`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgGroup</span> = <a name="fontgate.fgGroup" href="#fontgate.fgGroup">class fgGroup</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Kerning/Metrics group
 
@@ -15,7 +11,6 @@ Constructors:
   fgGroup(fgGroup) - copy
   fgGroup( tuple('name', list(ids), mode, 'mainglyphname') ) - parametric
            possible values for mode are 'FeaClassGroupMode', 'KernLeftGroupMode', 'KernRightGroupMode', 'KernBothSideGroupMode'</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGroup-__add__" href="#fgGroup-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -119,7 +114,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>id</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>id</dt>
 <dd>
 
 <pre class="doc" markdown="0">(int) group id</pre>
@@ -141,18 +136,16 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgGroup-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgGroup.id"></a>
 
 ## `id`
-
 
 <dl class="descriptor"><dt>fontgate.fgGroup.id</dt>
 <dd>
@@ -162,12 +155,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGroup.isBoth"></a>
 
 ## `isBoth`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGroup.isBoth" href="#-fontgate.fgGroup.isBoth"><span class="function-name">fontgate.fgGroup.isBoth</span></a> = isBoth<span class="argspec">(...)</span></dt><dd>
 
@@ -175,12 +165,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGroup.isFeaGroup"></a>
 
 ## `isFeaGroup`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGroup.isFeaGroup" href="#-fontgate.fgGroup.isFeaGroup"><span class="function-name">fontgate.fgGroup.isFeaGroup</span></a> = isFeaGroup<span class="argspec">(...)</span></dt><dd>
 
@@ -188,12 +175,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGroup.isLeft"></a>
 
 ## `isLeft`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGroup.isLeft" href="#-fontgate.fgGroup.isLeft"><span class="function-name">fontgate.fgGroup.isLeft</span></a> = isLeft<span class="argspec">(...)</span></dt><dd>
 
@@ -201,12 +185,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGroup.isRight"></a>
 
 ## `isRight`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGroup.isRight" href="#-fontgate.fgGroup.isRight"><span class="function-name">fontgate.fgGroup.isRight</span></a> = isRight<span class="argspec">(...)</span></dt><dd>
 
@@ -214,12 +195,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGroup.mode"></a>
 
 ## `mode`
-
 
 <dl class="descriptor"><dt>fontgate.fgGroup.mode</dt>
 <dd>
@@ -229,12 +207,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGroup.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontgate.fgGroup.name</dt>
 <dd>
@@ -243,4 +218,3 @@ Use  of negative indices is not supported.</pre>
 
 </dd>
 </dl>
-

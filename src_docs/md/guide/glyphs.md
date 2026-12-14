@@ -9,11 +9,9 @@ show raw container identity, retained rank caches, debug/shared construction,
 observer cleanup and source-derived font/error control flow over visible owned
 primitives. Actual native fonts/defaults/resources remain separately qualified.
 
-
 Use [sidebar trees and document metadata](glyport-sidebar.md) to experiment with
 current visibility, row identity, resource order, delayed counts and local URL
 loading. The guide states each owned primitive and the remaining native gaps.
-
 
 The numerical ordinary-artifact results below identify their retained predecessor
 checkpoint. The [current manager/profile guide](glyport-managers.md) documents
@@ -22,7 +20,7 @@ preimages remain in verification evidence. Old receipts do not qualify the new
 ordinary tuple or native behavior.
 
 [Glyport](../packages/glyport.md) runs Glyphs scripts and plugins inside FontLab
-9. Each run gets the `GlyphsApp` module a Glyphs script expects: `Glyphs`, the GS*
+9\. Each run gets the `GlyphsApp` module a Glyphs script expects: `Glyphs`, the GS\*
 model classes over the FontLab font, callback events and dialogs, plus Vanilla,
 AppKit and `objc` translated to FontLab's Qt. The
 [`GlyphsApp` reference](../reference/fontlab_glyport.md) lists every name.

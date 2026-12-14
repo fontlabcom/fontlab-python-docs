@@ -1,12 +1,8 @@
-
-
 <a name="fontlab.flSearchInfo"></a>
 
 # `flSearchInfo`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flSearchInfo</span> = <a name="fontlab.flSearchInfo" href="#fontlab.flSearchInfo">class flSearchInfo</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flSearchInfo representation
 
@@ -16,7 +12,6 @@ Constructors:
   flSearchInfo(flSearchInfo)
   flSearchInfo(QTransform)
   flSearchInfo(QTransform, flObject glyph_info)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flSearchInfo-__delattr__" href="#flSearchInfo-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -224,7 +219,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flSearchInfo-cloneObject" href="#flSearchInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flSearchInfo-cloneObject" href="#flSearchInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">flObject <a href="#fontlab.flSearchInfo-cloneObject">cloneObject</a>(const flObject&);</pre>
 
@@ -245,7 +240,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>dist</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>dist</dt>
 <dd>
 
 <pre class="doc" markdown="0">double dist</pre>
@@ -344,7 +339,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flSearchInfo-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -352,11 +347,9 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 
-
 <a name="fontlab.flSearchInfo.changed"></a>
 
 ## `changed`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.changed" href="#-fontlab.flSearchInfo.changed"><span class="function-name">fontlab.flSearchInfo.changed</span></a> = changed<span class="argspec">(...)</span></dt><dd>
 
@@ -364,12 +357,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.checkInitHistoryState"></a>
 
 ## `checkInitHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.checkInitHistoryState" href="#-fontlab.flSearchInfo.checkInitHistoryState"><span class="function-name">fontlab.flSearchInfo.checkInitHistoryState</span></a> = checkInitHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -377,12 +367,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.clearAboveHistory"></a>
 
 ## `clearAboveHistory`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.clearAboveHistory" href="#-fontlab.flSearchInfo.clearAboveHistory"><span class="function-name">fontlab.flSearchInfo.clearAboveHistory</span></a> = clearAboveHistory<span class="argspec">(...)</span></dt><dd>
 
@@ -390,12 +377,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.clearFlag"></a>
 
 ## `clearFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.clearFlag" href="#-fontlab.flSearchInfo.clearFlag"><span class="function-name">fontlab.flSearchInfo.clearFlag</span></a> = clearFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -403,12 +387,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.clearFlags"></a>
 
 ## `clearFlags`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.clearFlags" href="#-fontlab.flSearchInfo.clearFlags"><span class="function-name">fontlab.flSearchInfo.clearFlags</span></a> = clearFlags<span class="argspec">(...)</span></dt><dd>
 
@@ -416,12 +397,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.clone"></a>
 
 ## `clone`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.clone" href="#-fontlab.flSearchInfo.clone"><span class="function-name">fontlab.flSearchInfo.clone</span></a> = clone<span class="argspec">(...)</span></dt><dd>
 
@@ -429,12 +407,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.cloneObject"></a>
 
 ## `cloneObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.cloneObject" href="#-fontlab.flSearchInfo.cloneObject"><span class="function-name">fontlab.flSearchInfo.cloneObject</span></a> = cloneObject<span class="argspec">(...)</span></dt><dd>
 
@@ -442,12 +417,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.combine"></a>
 
 ## `combine`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.combine" href="#-fontlab.flSearchInfo.combine"><span class="function-name">fontlab.flSearchInfo.combine</span></a> = combine<span class="argspec">(...)</span></dt><dd>
 
@@ -455,12 +427,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.createHistoryState"></a>
 
 ## `createHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.createHistoryState" href="#-fontlab.flSearchInfo.createHistoryState"><span class="function-name">fontlab.flSearchInfo.createHistoryState</span></a> = createHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -468,12 +437,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.createObject"></a>
 
 ## `createObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.createObject" href="#-fontlab.flSearchInfo.createObject"><span class="function-name">fontlab.flSearchInfo.createObject</span></a> = createObject<span class="argspec">(...)</span></dt><dd>
 
@@ -481,12 +447,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.currentHistoryState"></a>
 
 ## `currentHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.currentHistoryState" href="#-fontlab.flSearchInfo.currentHistoryState"><span class="function-name">fontlab.flSearchInfo.currentHistoryState</span></a> = currentHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -494,12 +457,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.dist"></a>
 
 ## `dist`
-
 
 <dl class="descriptor"><dt>fontlab.flSearchInfo.dist</dt>
 <dd>
@@ -509,12 +469,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSearchInfo.flag"></a>
 
 ## `flag`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.flag" href="#-fontlab.flSearchInfo.flag"><span class="function-name">fontlab.flSearchInfo.flag</span></a> = flag<span class="argspec">(...)</span></dt><dd>
 
@@ -522,20 +479,15 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.flObjectFlags"></a>
 
 ## `flObjectFlags`
 
-
 <span class="other-name">fontlab.flSearchInfo.flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}
-
 
 <a name="fontlab.flSearchInfo.getProperties"></a>
 
 ## `getProperties`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.getProperties" href="#-fontlab.flSearchInfo.getProperties"><span class="function-name">fontlab.flSearchInfo.getProperties</span></a> = getProperties<span class="argspec">(...)</span></dt><dd>
 
@@ -543,12 +495,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.getProperty"></a>
 
 ## `getProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.getProperty" href="#-fontlab.flSearchInfo.getProperty"><span class="function-name">fontlab.flSearchInfo.getProperty</span></a> = getProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -556,12 +505,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.getPropertyFloat"></a>
 
 ## `getPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.getPropertyFloat" href="#-fontlab.flSearchInfo.getPropertyFloat"><span class="function-name">fontlab.flSearchInfo.getPropertyFloat</span></a> = getPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -569,12 +515,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.getPropertyInt"></a>
 
 ## `getPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.getPropertyInt" href="#-fontlab.flSearchInfo.getPropertyInt"><span class="function-name">fontlab.flSearchInfo.getPropertyInt</span></a> = getPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -582,12 +525,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.glyphInfo"></a>
 
 ## `glyphInfo`
-
 
 <dl class="descriptor"><dt>fontlab.flSearchInfo.glyphInfo</dt>
 <dd>
@@ -597,12 +537,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSearchInfo.hasChanges"></a>
 
 ## `hasChanges`
-
 
 <dl class="descriptor"><dt>fontlab.flSearchInfo.hasChanges</dt>
 <dd>
@@ -612,12 +549,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSearchInfo.hasHistoryState"></a>
 
 ## `hasHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.hasHistoryState" href="#-fontlab.flSearchInfo.hasHistoryState"><span class="function-name">fontlab.flSearchInfo.hasHistoryState</span></a> = hasHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -625,12 +559,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.hasHistoryStates"></a>
 
 ## `hasHistoryStates`
-
 
 <dl class="descriptor"><dt>fontlab.flSearchInfo.hasHistoryStates</dt>
 <dd>
@@ -640,12 +571,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSearchInfo.haveObject"></a>
 
 ## `haveObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.haveObject" href="#-fontlab.flSearchInfo.haveObject"><span class="function-name">fontlab.flSearchInfo.haveObject</span></a> = haveObject<span class="argspec">(...)</span></dt><dd>
 
@@ -653,12 +581,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.historyStates"></a>
 
 ## `historyStates`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.historyStates" href="#-fontlab.flSearchInfo.historyStates"><span class="function-name">fontlab.flSearchInfo.historyStates</span></a> = historyStates<span class="argspec">(...)</span></dt><dd>
 
@@ -666,12 +591,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.id"></a>
 
 ## `id`
-
 
 <dl class="descriptor"><dt>fontlab.flSearchInfo.id</dt>
 <dd>
@@ -681,12 +603,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSearchInfo.independedAll"></a>
 
 ## `independedAll`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.independedAll" href="#-fontlab.flSearchInfo.independedAll"><span class="function-name">fontlab.flSearchInfo.independedAll</span></a> = independedAll<span class="argspec">(...)</span></dt><dd>
 
@@ -694,12 +613,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.initialHistoryState"></a>
 
 ## `initialHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.initialHistoryState" href="#-fontlab.flSearchInfo.initialHistoryState"><span class="function-name">fontlab.flSearchInfo.initialHistoryState</span></a> = initialHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -707,12 +623,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.instanceType"></a>
 
 ## `instanceType`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.instanceType" href="#-fontlab.flSearchInfo.instanceType"><span class="function-name">fontlab.flSearchInfo.instanceType</span></a> = instanceType<span class="argspec">(...)</span></dt><dd>
 
@@ -720,12 +633,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.isChanged"></a>
 
 ## `isChanged`
-
 
 <dl class="descriptor"><dt>fontlab.flSearchInfo.isChanged</dt>
 <dd>
@@ -735,12 +645,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSearchInfo.isEqual"></a>
 
 ## `isEqual`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.isEqual" href="#-fontlab.flSearchInfo.isEqual"><span class="function-name">fontlab.flSearchInfo.isEqual</span></a> = isEqual<span class="argspec">(...)</span></dt><dd>
 
@@ -748,12 +655,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.isNull"></a>
 
 ## `isNull`
-
 
 <dl class="descriptor"><dt>fontlab.flSearchInfo.isNull</dt>
 <dd>
@@ -763,12 +667,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSearchInfo.isPresent"></a>
 
 ## `isPresent`
-
 
 <dl class="descriptor"><dt>fontlab.flSearchInfo.isPresent</dt>
 <dd>
@@ -778,12 +679,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSearchInfo.isReleased"></a>
 
 ## `isReleased`
-
 
 <dl class="descriptor"><dt>fontlab.flSearchInfo.isReleased</dt>
 <dd>
@@ -793,12 +691,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSearchInfo.isValid"></a>
 
 ## `isValid`
-
 
 <dl class="descriptor"><dt>fontlab.flSearchInfo.isValid</dt>
 <dd>
@@ -808,12 +703,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSearchInfo.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontlab.flSearchInfo.name</dt>
 <dd>
@@ -823,12 +715,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSearchInfo.refCnt"></a>
 
 ## `refCnt`
-
 
 <dl class="descriptor"><dt>fontlab.flSearchInfo.refCnt</dt>
 <dd>
@@ -838,12 +727,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSearchInfo.release"></a>
 
 ## `release`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.release" href="#-fontlab.flSearchInfo.release"><span class="function-name">fontlab.flSearchInfo.release</span></a> = release<span class="argspec">(...)</span></dt><dd>
 
@@ -851,12 +737,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.remove" href="#-fontlab.flSearchInfo.remove"><span class="function-name">fontlab.flSearchInfo.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -864,12 +747,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.removeChild"></a>
 
 ## `removeChild`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.removeChild" href="#-fontlab.flSearchInfo.removeChild"><span class="function-name">fontlab.flSearchInfo.removeChild</span></a> = removeChild<span class="argspec">(...)</span></dt><dd>
 
@@ -877,12 +757,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.removeProperty"></a>
 
 ## `removeProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.removeProperty" href="#-fontlab.flSearchInfo.removeProperty"><span class="function-name">fontlab.flSearchInfo.removeProperty</span></a> = removeProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -890,12 +767,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.restoreHistoryState"></a>
 
 ## `restoreHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.restoreHistoryState" href="#-fontlab.flSearchInfo.restoreHistoryState"><span class="function-name">fontlab.flSearchInfo.restoreHistoryState</span></a> = restoreHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -903,12 +777,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.setFlag"></a>
 
 ## `setFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.setFlag" href="#-fontlab.flSearchInfo.setFlag"><span class="function-name">fontlab.flSearchInfo.setFlag</span></a> = setFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -916,12 +787,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.setProperty"></a>
 
 ## `setProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.setProperty" href="#-fontlab.flSearchInfo.setProperty"><span class="function-name">fontlab.flSearchInfo.setProperty</span></a> = setProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -929,12 +797,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.setPropertyFloat"></a>
 
 ## `setPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.setPropertyFloat" href="#-fontlab.flSearchInfo.setPropertyFloat"><span class="function-name">fontlab.flSearchInfo.setPropertyFloat</span></a> = setPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -942,12 +807,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.setPropertyInt"></a>
 
 ## `setPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.setPropertyInt" href="#-fontlab.flSearchInfo.setPropertyInt"><span class="function-name">fontlab.flSearchInfo.setPropertyInt</span></a> = setPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -955,12 +817,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.tag"></a>
 
 ## `tag`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.tag" href="#-fontlab.flSearchInfo.tag"><span class="function-name">fontlab.flSearchInfo.tag</span></a> = tag<span class="argspec">(...)</span></dt><dd>
 
@@ -968,12 +827,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flSearchInfo.transform"></a>
 
 ## `transform`
-
 
 <dl class="descriptor"><dt>fontlab.flSearchInfo.transform</dt>
 <dd>
@@ -983,12 +839,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSearchInfo.type"></a>
 
 ## `type`
-
 
 <dl class="descriptor"><dt>fontlab.flSearchInfo.type</dt>
 <dd>
@@ -998,16 +851,12 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flSearchInfo.update"></a>
 
 ## `update`
-
 
 <dl class="function"><dt><a name="-fontlab.flSearchInfo.update" href="#-fontlab.flSearchInfo.update"><span class="function-name">fontlab.flSearchInfo.update</span></a> = update<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">update()</pre>
 
 </dd></dl>
-

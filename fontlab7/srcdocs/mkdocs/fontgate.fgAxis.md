@@ -1,18 +1,13 @@
-
-
 <a name="fontgate.fgAxis"></a>
 
 # `fgAxis`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgAxis</span> = <a name="fontgate.fgAxis" href="#fontgate.fgAxis">class fgAxis</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Axis representation
 
 Constructors:
   fgAxis('name') - create with name='name'</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgAxis-__cmp__" href="#fgAxis-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -50,7 +45,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>blendMap</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>blendMap</dt>
 <dd>
 
 <pre class="doc" markdown="0">(list(Point))</pre>
@@ -86,18 +81,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgAxis-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgAxis.blendMap"></a>
 
 ## `blendMap`
-
 
 <dl class="descriptor"><dt>fontgate.fgAxis.blendMap</dt>
 <dd>
@@ -107,12 +100,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgAxis.map"></a>
 
 ## `map`
-
 
 <dl class="descriptor"><dt>fontgate.fgAxis.map</dt>
 <dd>
@@ -122,12 +112,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgAxis.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontgate.fgAxis.name</dt>
 <dd>
@@ -137,12 +124,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgAxis.shortName"></a>
 
 ## `shortName`
-
 
 <dl class="descriptor"><dt>fontgate.fgAxis.shortName</dt>
 <dd>
@@ -152,12 +136,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgAxis.type"></a>
 
 ## `type`
-
 
 <dl class="descriptor"><dt>fontgate.fgAxis.type</dt>
 <dd>
@@ -166,4 +147,3 @@ Constructors:
 
 </dd>
 </dl>
-

@@ -1,9 +1,6 @@
-
-
 <a name="typerig.core.objects.point"></a>
 
 # `typerig.core.objects.point`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.core.html">core</a>.<a href="./typerig.core.objects.html">objects</a>.point (<span class="info">version 0.26.2)</h2> <div class="module">  <div class="docstring">
 
@@ -16,9 +13,7 @@
 
 </div>  <div class="modules"><h3>Modules</h3><ul class="list"><li>math</li></ul></div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name"><a href="./__builtin__.html#object">__builtin__.object</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.core.objects.point.html#Point">Point</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.core.objects.point.html#Void">Void</a></span></li></ul></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="Point" href="#Point">class <span class="class-name">Point</span></a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"># - Classes -----------------------------</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Point-__abs__" href="#Point-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
 
@@ -114,7 +109,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -145,9 +140,7 @@
 </dd>
 <dt class="class"><h2><a name="Void" href="#Void">class <span class="class-name">Void</span></a>(<a href="./typerig.core.objects.point.html#Point">Point</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.point.html#Void">Void</a></dd><dd><a href="./typerig.core.objects.point.html#Point">Point</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Void-__init__" href="#Void-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *argv)</span></dt><dd>
 
@@ -155,7 +148,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.point.html#Point">Point</a></h4><dl class="function"><dt><a name="Void-__abs__" href="#Void-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.point.html#Point">Point</a></h4><dl class="function"><dt><a name="Void-__abs__" href="#Void-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -256,7 +249,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.point.html#Point">Point</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.point.html#Point">Point</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -286,17 +279,13 @@
 </dl>
 </dd></dl></div></div>
 
-
 <a name="typerig.core.objects.point.Point"></a>
 
 ## `Point`
 
-
 <dt class="class"><h2><span class="class-name">typerig.core.objects.point.Point</span> = <a name="typerig.core.objects.point.Point" href="#typerig.core.objects.point.Point">class Point</a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"># - Classes -----------------------------</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Point-__abs__" href="#Point-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
 
@@ -392,7 +381,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -422,11 +411,9 @@
 </dl>
 </dd>
 
-
 <a name="typerig.core.objects.point.Point.solve_width"></a>
 
 ### `solve_width`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.point.Point.solve_width" href="#-typerig.core.objects.point.Point.solve_width"><span class="function-name">typerig.core.objects.point.Point.solve_width</span></a> = solve_width<span class="argspec">(self, y<span class="parameter-default">=0</span>)</span><span class="note"> unbound <a href="./typerig.core.objects.point.html#Point">typerig.core.objects.point.Point</a> method</span></dt><dd>
 
@@ -434,16 +421,12 @@
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.point.Point.angle_to"></a>
 
 ### `angle_to`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.point.Point.angle_to" href="#-typerig.core.objects.point.Point.angle_to"><span class="function-name">typerig.core.objects.point.Point.angle_to</span></a> = angle_to<span class="argspec">(self, other, add<span class="parameter-default">=90</span>)</span><span class="note"> unbound <a href="./typerig.core.objects.point.html#Point">typerig.core.objects.point.Point</a> method</span></dt><dd>
 
 <pre class="doc" markdown="0">Angle to another point in radians</pre>
 
 </dd></dl>
-

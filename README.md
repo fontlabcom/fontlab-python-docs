@@ -64,11 +64,9 @@ gate after dependency/source provisioning. The gate provisions Playwright
 Chromium (network needed if uncached) and requires all 20 shipped-worker queries;
 missing inputs cannot silently skip. Lightweight test-only runs may skip this full-corpus case.
 
-Accessibility acceptance is local: run `uv run python scripts/a11y_check.py --site .build/site --out
-a11y.json` locally; `--pages` overrides the fixed representative page list.
+Accessibility acceptance is local: run `uv run python scripts/a11y_check.py --site .build/site --out a11y.json` locally; `--pages` overrides the fixed representative page list.
 Interaction receipts (deep links, type links, aliases, a deliberately late search
-shard, keyboard paths) come from `uv run python -m scripts.interaction_check --site
-.build/site --out DIR/receipt.json`; screenshots are written beside the receipt.
+shard, keyboard paths) come from `uv run python -m scripts.interaction_check --site .build/site --out DIR/receipt.json`; screenshots are written beside the receipt.
 
 Complete search retains every original row in content-addressed page shards. Its checked global vocabulary/postings load before readiness; queries hydrate
 complete matching rows through the original MaterialX/Lunr engine. The initial
@@ -122,7 +120,7 @@ current anchor for the URL fragment when one exists.
 Echopy ships static shims for APIs that only exist at run time; they render as
 their own top-level references: `fontlabapp_shim` (FontLab menus, 606 QActions,
 panels, glyph actions; from fontlabapp's read-only capture), `GlyphsApp` (the
-module glyport synthesizes per Glyphs script; GS* classes link to fontlab_glyport)
+module glyport synthesizes per Glyphs script; GS\* classes link to fontlab_glyport)
 and `aidus_code_tools` (the FontLab tools the Aidus agent calls). A shim is a
 `fontlab_echopy/<name>/` package marked by `_shim.json`, which is a locked input.
 
@@ -204,7 +202,6 @@ workflow candidate rebuilds every main push with the exact private input packet,
 then independently rebuilds the immutable generated commit before requesting
 Pages from `main:/docs`. Real Actions, Pages and live acceptance are separate
 delivery gates; local tests do not establish them.
-
 
 ## Pinned source checkpoint
 

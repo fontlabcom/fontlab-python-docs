@@ -1,12 +1,8 @@
-
-
 <a name="fontlab.CurveEx"></a>
 
 # `CurveEx`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.CurveEx</span> = <a name="fontlab.CurveEx" href="#fontlab.CurveEx">class CurveEx</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">CurveEx representation
 
@@ -15,7 +11,6 @@ Constructors:
   CurveEx(QPointF p0, QPointF p1[, int leftIdx=0[, int _rightIdx=0]])
   CurveEx(QPointF p0, QPointF p1, QPointF p2, QPointF p3)
   CurveEx( list(QPointF) )</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="CurveEx-__add__" href="#CurveEx-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -144,7 +139,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bcp0</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bcp0</dt>
 <dd>
 
 <pre class="doc" markdown="0">QPointF bcp0</pre>
@@ -229,18 +224,16 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.CurveEx-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.CurveEx.applyTransform"></a>
 
 ## `applyTransform`
-
 
 <dl class="function"><dt><a name="-fontlab.CurveEx.applyTransform" href="#-fontlab.CurveEx.applyTransform"><span class="function-name">fontlab.CurveEx.applyTransform</span></a> = applyTransform<span class="argspec">(...)</span></dt><dd>
 
@@ -248,12 +241,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.CurveEx.bcp0"></a>
 
 ## `bcp0`
-
 
 <dl class="descriptor"><dt>fontlab.CurveEx.bcp0</dt>
 <dd>
@@ -263,12 +253,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.CurveEx.bcp1"></a>
 
 ## `bcp1`
-
 
 <dl class="descriptor"><dt>fontlab.CurveEx.bcp1</dt>
 <dd>
@@ -278,12 +265,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.CurveEx.bcv0"></a>
 
 ## `bcv0`
-
 
 <dl class="descriptor"><dt>fontlab.CurveEx.bcv0</dt>
 <dd>
@@ -293,12 +277,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.CurveEx.bcv1"></a>
 
 ## `bcv1`
-
 
 <dl class="descriptor"><dt>fontlab.CurveEx.bcv1</dt>
 <dd>
@@ -308,12 +289,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.CurveEx.brect"></a>
 
 ## `brect`
-
 
 <dl class="descriptor"><dt>fontlab.CurveEx.brect</dt>
 <dd>
@@ -323,12 +301,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.CurveEx.contourIx"></a>
 
 ## `contourIx`
-
 
 <dl class="descriptor"><dt>fontlab.CurveEx.contourIx</dt>
 <dd>
@@ -338,12 +313,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.CurveEx.countPoints"></a>
 
 ## `countPoints`
-
 
 <dl class="descriptor"><dt>fontlab.CurveEx.countPoints</dt>
 <dd>
@@ -353,12 +325,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.CurveEx.empty"></a>
 
 ## `empty`
-
 
 <dl class="function"><dt><a name="-fontlab.CurveEx.empty" href="#-fontlab.CurveEx.empty"><span class="function-name">fontlab.CurveEx.empty</span></a> = empty<span class="argspec">(...)</span></dt><dd>
 
@@ -366,12 +335,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.CurveEx.extremum"></a>
 
 ## `extremum`
-
 
 <dl class="function"><dt><a name="-fontlab.CurveEx.extremum" href="#-fontlab.CurveEx.extremum"><span class="function-name">fontlab.CurveEx.extremum</span></a> = extremum<span class="argspec">(...)</span></dt><dd>
 
@@ -379,12 +345,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.CurveEx.fastLength"></a>
 
 ## `fastLength`
-
 
 <dl class="function"><dt><a name="-fontlab.CurveEx.fastLength" href="#-fontlab.CurveEx.fastLength"><span class="function-name">fontlab.CurveEx.fastLength</span></a> = fastLength<span class="argspec">(...)</span></dt><dd>
 
@@ -392,12 +355,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.CurveEx.improve"></a>
 
 ## `improve`
-
 
 <dl class="function"><dt><a name="-fontlab.CurveEx.improve" href="#-fontlab.CurveEx.improve"><span class="function-name">fontlab.CurveEx.improve</span></a> = improve<span class="argspec">(...)</span></dt><dd>
 
@@ -405,12 +365,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.CurveEx.leftIdx"></a>
 
 ## `leftIdx`
-
 
 <dl class="descriptor"><dt>fontlab.CurveEx.leftIdx</dt>
 <dd>
@@ -420,12 +377,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.CurveEx.p0"></a>
 
 ## `p0`
-
 
 <dl class="descriptor"><dt>fontlab.CurveEx.p0</dt>
 <dd>
@@ -435,12 +389,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.CurveEx.p1"></a>
 
 ## `p1`
-
 
 <dl class="descriptor"><dt>fontlab.CurveEx.p1</dt>
 <dd>
@@ -450,12 +401,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.CurveEx.paramT"></a>
 
 ## `paramT`
-
 
 <dl class="descriptor"><dt>fontlab.CurveEx.paramT</dt>
 <dd>
@@ -465,12 +413,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.CurveEx.rightIdx"></a>
 
 ## `rightIdx`
-
 
 <dl class="descriptor"><dt>fontlab.CurveEx.rightIdx</dt>
 <dd>
@@ -480,12 +425,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.CurveEx.smooth"></a>
 
 ## `smooth`
-
 
 <dl class="function"><dt><a name="-fontlab.CurveEx.smooth" href="#-fontlab.CurveEx.smooth"><span class="function-name">fontlab.CurveEx.smooth</span></a> = smooth<span class="argspec">(...)</span></dt><dd>
 
@@ -493,12 +435,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.CurveEx.smoothCurvature"></a>
 
 ## `smoothCurvature`
-
 
 <dl class="function"><dt><a name="-fontlab.CurveEx.smoothCurvature" href="#-fontlab.CurveEx.smoothCurvature"><span class="function-name">fontlab.CurveEx.smoothCurvature</span></a> = smoothCurvature<span class="argspec">(...)</span></dt><dd>
 
@@ -506,12 +445,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.CurveEx.split"></a>
 
 ## `split`
-
 
 <dl class="function"><dt><a name="-fontlab.CurveEx.split" href="#-fontlab.CurveEx.split"><span class="function-name">fontlab.CurveEx.split</span></a> = split<span class="argspec">(...)</span></dt><dd>
 
@@ -519,16 +455,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.CurveEx.updateBRect"></a>
 
 ## `updateBRect`
-
 
 <dl class="function"><dt><a name="-fontlab.CurveEx.updateBRect" href="#-fontlab.CurveEx.updateBRect"><span class="function-name">fontlab.CurveEx.updateBRect</span></a> = updateBRect<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">void updateBRect()</pre>
 
 </dd></dl>
-

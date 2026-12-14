@@ -1,19 +1,14 @@
-
-
 <a name="fontlab.flInstance"></a>
 
 # `flInstance`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flInstance</span> = <a name="fontlab.flInstance" href="#fontlab.flInstance">class flInstance</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flInstance representation
 
 Constructors:
   flInstance()
   flInstance(string name, string tsn, flLocation location)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flInstance-__delattr__" href="#flInstance-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -61,7 +56,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bold</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bold</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -139,18 +134,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flInstance-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.flInstance.autoSGN"></a>
 
 ## `autoSGN`
-
 
 <dl class="function"><dt><a name="-fontlab.flInstance.autoSGN" href="#-fontlab.flInstance.autoSGN"><span class="function-name">fontlab.flInstance.autoSGN</span></a> = autoSGN<span class="argspec">(...)</span></dt><dd>
 
@@ -158,12 +151,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flInstance.autoSLV"></a>
 
 ## `autoSLV`
-
 
 <dl class="function"><dt><a name="-fontlab.flInstance.autoSLV" href="#-fontlab.flInstance.autoSLV"><span class="function-name">fontlab.flInstance.autoSLV</span></a> = autoSLV<span class="argspec">(...)</span></dt><dd>
 
@@ -171,12 +161,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flInstance.autoTSN"></a>
 
 ## `autoTSN`
-
 
 <dl class="function"><dt><a name="-fontlab.flInstance.autoTSN" href="#-fontlab.flInstance.autoTSN"><span class="function-name">fontlab.flInstance.autoTSN</span></a> = autoTSN<span class="argspec">(...)</span></dt><dd>
 
@@ -184,12 +171,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flInstance.bold"></a>
 
 ## `bold`
-
 
 <dl class="descriptor"><dt>fontlab.flInstance.bold</dt>
 <dd>
@@ -199,12 +183,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flInstance.exportable"></a>
 
 ## `exportable`
-
 
 <dl class="descriptor"><dt>fontlab.flInstance.exportable</dt>
 <dd>
@@ -214,12 +195,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flInstance.italic"></a>
 
 ## `italic`
-
 
 <dl class="descriptor"><dt>fontlab.flInstance.italic</dt>
 <dd>
@@ -229,12 +207,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flInstance.location"></a>
 
 ## `location`
-
 
 <dl class="descriptor"><dt>fontlab.flInstance.location</dt>
 <dd>
@@ -244,12 +219,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flInstance.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontlab.flInstance.name</dt>
 <dd>
@@ -259,12 +231,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flInstance.setSLV"></a>
 
 ## `setSLV`
-
 
 <dl class="function"><dt><a name="-fontlab.flInstance.setSLV" href="#-fontlab.flInstance.setSLV"><span class="function-name">fontlab.flInstance.setSLV</span></a> = setSLV<span class="argspec">(...)</span></dt><dd>
 
@@ -272,12 +241,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flInstance.sgn"></a>
 
 ## `sgn`
-
 
 <dl class="descriptor"><dt>fontlab.flInstance.sgn</dt>
 <dd>
@@ -287,12 +253,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flInstance.slv"></a>
 
 ## `slv`
-
 
 <dl class="descriptor"><dt>fontlab.flInstance.slv</dt>
 <dd>
@@ -302,12 +265,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flInstance.tsn"></a>
 
 ## `tsn`
-
 
 <dl class="descriptor"><dt>fontlab.flInstance.tsn</dt>
 <dd>
@@ -317,12 +277,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flInstance.weight"></a>
 
 ## `weight`
-
 
 <dl class="descriptor"><dt>fontlab.flInstance.weight</dt>
 <dd>
@@ -332,12 +289,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flInstance.weightValue"></a>
 
 ## `weightValue`
-
 
 <dl class="descriptor"><dt>fontlab.flInstance.weightValue</dt>
 <dd>
@@ -347,12 +301,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flInstance.width"></a>
 
 ## `width`
-
 
 <dl class="descriptor"><dt>fontlab.flInstance.width</dt>
 <dd>
@@ -361,4 +312,3 @@ Constructors:
 
 </dd>
 </dl>
-

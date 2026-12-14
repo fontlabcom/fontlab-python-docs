@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgGuide"></a>
 
 # `fgGuide`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgGuide</span> = <a name="fontgate.fgGuide" href="#fontgate.fgGuide">class fgGuide</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Guide representation
 
@@ -15,7 +11,6 @@ Constructors:
   fgGuide(fgGuide) - copy
   fgGuide(float pos[, bool horizontal = false])
   fgGuide(fgPoint p0, fgPoint p1[, name=''[, horizonta=false[, color=fgColor]]])</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGuide-__cmp__" href="#fgGuide-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -53,7 +48,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>color</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>color</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgColor)</pre>
@@ -110,18 +105,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgGuide-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgGuide.color"></a>
 
 ## `color`
-
 
 <dl class="descriptor"><dt>fontgate.fgGuide.color</dt>
 <dd>
@@ -131,12 +124,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGuide.copy"></a>
 
 ## `copy`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGuide.copy" href="#-fontgate.fgGuide.copy"><span class="function-name">fontgate.fgGuide.copy</span></a> = copy<span class="argspec">(...)</span></dt><dd>
 
@@ -144,12 +134,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGuide.horizontal"></a>
 
 ## `horizontal`
-
 
 <dl class="descriptor"><dt>fontgate.fgGuide.horizontal</dt>
 <dd>
@@ -159,12 +146,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGuide.index"></a>
 
 ## `index`
-
 
 <dl class="descriptor"><dt>fontgate.fgGuide.index</dt>
 <dd>
@@ -174,12 +158,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGuide.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontgate.fgGuide.name</dt>
 <dd>
@@ -189,12 +170,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGuide.p0"></a>
 
 ## `p0`
-
 
 <dl class="descriptor"><dt>fontgate.fgGuide.p0</dt>
 <dd>
@@ -204,12 +182,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGuide.p1"></a>
 
 ## `p1`
-
 
 <dl class="descriptor"><dt>fontgate.fgGuide.p1</dt>
 <dd>
@@ -219,12 +194,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGuide.position"></a>
 
 ## `position`
-
 
 <dl class="descriptor"><dt>fontgate.fgGuide.position</dt>
 <dd>
@@ -234,12 +206,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGuide.vertical"></a>
 
 ## `vertical`
-
 
 <dl class="descriptor"><dt>fontgate.fgGuide.vertical</dt>
 <dd>
@@ -248,4 +217,3 @@ Constructors:
 
 </dd>
 </dl>
-

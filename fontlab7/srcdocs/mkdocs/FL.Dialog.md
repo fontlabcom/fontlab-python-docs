@@ -1,12 +1,8 @@
-
-
 <a name="FL.Dialog"></a>
 
 # `Dialog`
 
-
 <dt class="class"><h2><span class="class-name">FL.Dialog</span> = <a name="FL.Dialog" href="#FL.Dialog">class Dialog</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">===============================================
   Dialog - class to represent Dialog
@@ -43,7 +39,6 @@ METHODS
   Repaint(string identifier)  - redraw the specified (custom)control
   Run()                       - run the dialog
   End()|End(integer returnvalue) - end the dialog</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Dialog-AddControl" href="#Dialog-AddControl"><span class="function-name">AddControl</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -131,7 +126,7 @@ METHODS
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>cancel</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>cancel</dt>
 </dl>
 <dl class="descriptor"><dt>ok</dt>
 </dl>
@@ -144,7 +139,7 @@ METHODS
 <dl class="descriptor"><dt>title</dt>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#FL.Dialog-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 

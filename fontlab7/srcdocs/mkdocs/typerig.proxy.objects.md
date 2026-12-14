@@ -1,9 +1,6 @@
-
-
 <a name="typerig.proxy.objects"></a>
 
 # `typerig.proxy.objects`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.proxy.html">proxy</a>.objects</h2> <div class="module">  <div class="docstring">
 

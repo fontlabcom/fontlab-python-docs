@@ -1,9 +1,6 @@
-
-
 <a name="typerig.gui"></a>
 
 # `typerig.gui`
-
 
 <h2><a href="./typerig.html">typerig</a>.gui</h2> <div class="module">  <div class="docstring">
 

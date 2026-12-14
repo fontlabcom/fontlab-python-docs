@@ -1,12 +1,8 @@
-
-
 <a name="FL.Image"></a>
 
 # `Image`
 
-
 <dt class="class"><h2><span class="class-name">FL.Image</span> = <a name="FL.Image" href="#FL.Image">class Image</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">===============================================
   Image - class to represent bitmap image
@@ -28,7 +24,6 @@ OPERATIONS:
   Trace (Glyph) - Traces the image with the current option and adds it to the glyph
 
 METHODS</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Image-Clear" href="#Image-Clear"><span class="function-name">Clear</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -96,7 +91,7 @@ METHODS</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#FL.Image-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 

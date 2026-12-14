@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgPackages"></a>
 
 # `fgPackages`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgPackages</span> = <a name="fontgate.fgPackages" href="#fontgate.fgPackages">class fgPackages</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Font packages representation
 
@@ -14,7 +10,6 @@ Constructors:
   fgPackages() - default
   fgPackages(fgPackages) - copy
   fgPackages('pathToFontFileOrFolder')</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgPackages-__add__" href="#fgPackages-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -133,18 +128,16 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgPackages-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgPackages.add"></a>
 
 ## `add`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPackages.add" href="#-fontgate.fgPackages.add"><span class="function-name">fontgate.fgPackages.add</span></a> = add<span class="argspec">(...)</span></dt><dd>
 
@@ -152,12 +145,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPackages.close"></a>
 
 ## `close`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPackages.close" href="#-fontgate.fgPackages.close"><span class="function-name">fontgate.fgPackages.close</span></a> = close<span class="argspec">(...)</span></dt><dd>
 
@@ -165,12 +155,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPackages.copyFrom"></a>
 
 ## `copyFrom`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPackages.copyFrom" href="#-fontgate.fgPackages.copyFrom"><span class="function-name">fontgate.fgPackages.copyFrom</span></a> = copyFrom<span class="argspec">(...)</span></dt><dd>
 
@@ -178,12 +165,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPackages.create"></a>
 
 ## `create`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPackages.create" href="#-fontgate.fgPackages.create"><span class="function-name">fontgate.fgPackages.create</span></a> = create<span class="argspec">(...)</span></dt><dd>
 
@@ -191,12 +175,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPackages.indexOf"></a>
 
 ## `indexOf`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPackages.indexOf" href="#-fontgate.fgPackages.indexOf"><span class="function-name">fontgate.fgPackages.indexOf</span></a> = indexOf<span class="argspec">(...)</span></dt><dd>
 
@@ -204,12 +185,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPackages.open"></a>
 
 ## `open`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPackages.open" href="#-fontgate.fgPackages.open"><span class="function-name">fontgate.fgPackages.open</span></a> = open<span class="argspec">(...)</span></dt><dd>
 
@@ -217,16 +195,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPackages.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPackages.remove" href="#-fontgate.fgPackages.remove"><span class="function-name">fontgate.fgPackages.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">remove(int index) - remove font by index</pre>
 
 </dd></dl>
-

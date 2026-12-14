@@ -1,9 +1,6 @@
-
-
 <a name="typerig.core.base.message"></a>
 
 # `typerig.core.base.message`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.core.html">core</a>.<a href="./typerig.core.base.html">base</a>.message (<span class="info">version 0.0.2)</h2> <div class="module">  <div class="docstring">
 
@@ -16,9 +13,7 @@
 
 </div>  <div class="modules"><h3>Modules</h3><ul class="list"><li>os</li><li>warnings</li></ul></div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name"><a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></span>(<span class="bases">exceptions.Warning</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.core.base.message.html#ContourWarning">ContourWarning</a></span></li><li><span class="class-name"><a href="./typerig.core.base.message.html#FileImportWarning">FileImportWarning</a></span></li><li><span class="class-name"><a href="./typerig.core.base.message.html#FileOpenWarning">FileOpenWarning</a></span></li><li><span class="class-name"><a href="./typerig.core.base.message.html#FileSaveWarning">FileSaveWarning</a></span></li><li><span class="class-name"><a href="./typerig.core.base.message.html#FontWarning">FontWarning</a></span></li><li><span class="class-name"><a href="./typerig.core.base.message.html#GlyphWarning">GlyphWarning</a></span></li><li><span class="class-name"><a href="./typerig.core.base.message.html#JSONimportWarning">JSONimportWarning</a></span></li><li><span class="class-name"><a href="./typerig.core.base.message.html#LayerWarning">LayerWarning</a></span></li><li><span class="class-name"><a href="./typerig.core.base.message.html#NAMdataMissing">NAMdataMissing</a></span></li><li><span class="class-name"><a href="./typerig.core.base.message.html#NAMimportWarning">NAMimportWarning</a></span></li><li><span class="class-name"><a href="./typerig.core.base.message.html#NodeWarning">NodeWarning</a></span></li><li><span class="class-name"><a href="./typerig.core.base.message.html#SVGimportWarning">SVGimportWarning</a></span></li><li><span class="class-name"><a href="./typerig.core.base.message.html#TXTimportWarning">TXTimportWarning</a></span></li><li><span class="class-name"><a href="./typerig.core.base.message.html#VFJimportWarning">VFJimportWarning</a></span></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="ContourWarning" href="#ContourWarning">class <span class="class-name">ContourWarning</span></a>(<a href="./exceptions.html#UserWarning">exceptions.UserWarning</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.base.message.html#ContourWarning">ContourWarning</a></dd><dd><a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></dd><dd><a href="./exceptions.html#Warning">exceptions.Warning</a></dd><dd><a href="./exceptions.html#Exception">exceptions.Exception</a></dd><dd><a href="./exceptions.html#BaseException">exceptions.BaseException</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__weakref__</dt>
 <dd>
@@ -28,19 +23,19 @@
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="ContourWarning-__init__" href="#ContourWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="ContourWarning-__init__" href="#ContourWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#ContourWarning-__init__">__init__</a>(...) initializes x; see help(type(x)) for signature</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#ContourWarning-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="ContourWarning-__delattr__" href="#ContourWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="ContourWarning-__delattr__" href="#ContourWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#ContourWarning-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -93,7 +88,7 @@ Use of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
 </dl>
 <dl class="descriptor"><dt>args</dt>
 </dl>
@@ -102,9 +97,7 @@ Use of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="FileImportWarning" href="#FileImportWarning">class <span class="class-name">FileImportWarning</span></a>(<a href="./exceptions.html#UserWarning">exceptions.UserWarning</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.base.message.html#FileImportWarning">FileImportWarning</a></dd><dd><a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></dd><dd><a href="./exceptions.html#Warning">exceptions.Warning</a></dd><dd><a href="./exceptions.html#Exception">exceptions.Exception</a></dd><dd><a href="./exceptions.html#BaseException">exceptions.BaseException</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__weakref__</dt>
 <dd>
@@ -114,19 +107,19 @@ Use of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="FileImportWarning-__init__" href="#FileImportWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="FileImportWarning-__init__" href="#FileImportWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#FileImportWarning-__init__">__init__</a>(...) initializes x; see help(type(x)) for signature</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#FileImportWarning-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="FileImportWarning-__delattr__" href="#FileImportWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="FileImportWarning-__delattr__" href="#FileImportWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#FileImportWarning-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -179,7 +172,7 @@ Use of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
 </dl>
 <dl class="descriptor"><dt>args</dt>
 </dl>
@@ -188,9 +181,7 @@ Use of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="FileOpenWarning" href="#FileOpenWarning">class <span class="class-name">FileOpenWarning</span></a>(<a href="./exceptions.html#UserWarning">exceptions.UserWarning</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.base.message.html#FileOpenWarning">FileOpenWarning</a></dd><dd><a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></dd><dd><a href="./exceptions.html#Warning">exceptions.Warning</a></dd><dd><a href="./exceptions.html#Exception">exceptions.Exception</a></dd><dd><a href="./exceptions.html#BaseException">exceptions.BaseException</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__weakref__</dt>
 <dd>
@@ -200,19 +191,19 @@ Use of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="FileOpenWarning-__init__" href="#FileOpenWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="FileOpenWarning-__init__" href="#FileOpenWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#FileOpenWarning-__init__">__init__</a>(...) initializes x; see help(type(x)) for signature</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#FileOpenWarning-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="FileOpenWarning-__delattr__" href="#FileOpenWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="FileOpenWarning-__delattr__" href="#FileOpenWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#FileOpenWarning-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -265,7 +256,7 @@ Use of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
 </dl>
 <dl class="descriptor"><dt>args</dt>
 </dl>
@@ -274,9 +265,7 @@ Use of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="FileSaveWarning" href="#FileSaveWarning">class <span class="class-name">FileSaveWarning</span></a>(<a href="./exceptions.html#UserWarning">exceptions.UserWarning</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"># -- IO Related ---------------------</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.base.message.html#FileSaveWarning">FileSaveWarning</a></dd><dd><a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></dd><dd><a href="./exceptions.html#Warning">exceptions.Warning</a></dd><dd><a href="./exceptions.html#Exception">exceptions.Exception</a></dd><dd><a href="./exceptions.html#BaseException">exceptions.BaseException</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__weakref__</dt>
 <dd>
@@ -286,19 +275,19 @@ Use of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="FileSaveWarning-__init__" href="#FileSaveWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="FileSaveWarning-__init__" href="#FileSaveWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#FileSaveWarning-__init__">__init__</a>(...) initializes x; see help(type(x)) for signature</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#FileSaveWarning-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="FileSaveWarning-__delattr__" href="#FileSaveWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="FileSaveWarning-__delattr__" href="#FileSaveWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#FileSaveWarning-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -351,7 +340,7 @@ Use of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
 </dl>
 <dl class="descriptor"><dt>args</dt>
 </dl>
@@ -360,9 +349,7 @@ Use of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="FontWarning" href="#FontWarning">class <span class="class-name">FontWarning</span></a>(<a href="./exceptions.html#UserWarning">exceptions.UserWarning</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.base.message.html#FontWarning">FontWarning</a></dd><dd><a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></dd><dd><a href="./exceptions.html#Warning">exceptions.Warning</a></dd><dd><a href="./exceptions.html#Exception">exceptions.Exception</a></dd><dd><a href="./exceptions.html#BaseException">exceptions.BaseException</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__weakref__</dt>
 <dd>
@@ -372,19 +359,19 @@ Use of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="FontWarning-__init__" href="#FontWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="FontWarning-__init__" href="#FontWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#FontWarning-__init__">__init__</a>(...) initializes x; see help(type(x)) for signature</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#FontWarning-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="FontWarning-__delattr__" href="#FontWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="FontWarning-__delattr__" href="#FontWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#FontWarning-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -437,7 +424,7 @@ Use of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
 </dl>
 <dl class="descriptor"><dt>args</dt>
 </dl>
@@ -446,9 +433,7 @@ Use of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="GlyphWarning" href="#GlyphWarning">class <span class="class-name">GlyphWarning</span></a>(<a href="./exceptions.html#UserWarning">exceptions.UserWarning</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.base.message.html#GlyphWarning">GlyphWarning</a></dd><dd><a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></dd><dd><a href="./exceptions.html#Warning">exceptions.Warning</a></dd><dd><a href="./exceptions.html#Exception">exceptions.Exception</a></dd><dd><a href="./exceptions.html#BaseException">exceptions.BaseException</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__weakref__</dt>
 <dd>
@@ -458,19 +443,19 @@ Use of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="GlyphWarning-__init__" href="#GlyphWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="GlyphWarning-__init__" href="#GlyphWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#GlyphWarning-__init__">__init__</a>(...) initializes x; see help(type(x)) for signature</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#GlyphWarning-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="GlyphWarning-__delattr__" href="#GlyphWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="GlyphWarning-__delattr__" href="#GlyphWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#GlyphWarning-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -523,7 +508,7 @@ Use of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
 </dl>
 <dl class="descriptor"><dt>args</dt>
 </dl>
@@ -532,9 +517,7 @@ Use of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="JSONimportWarning" href="#JSONimportWarning">class <span class="class-name">JSONimportWarning</span></a>(<a href="./exceptions.html#UserWarning">exceptions.UserWarning</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.base.message.html#JSONimportWarning">JSONimportWarning</a></dd><dd><a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></dd><dd><a href="./exceptions.html#Warning">exceptions.Warning</a></dd><dd><a href="./exceptions.html#Exception">exceptions.Exception</a></dd><dd><a href="./exceptions.html#BaseException">exceptions.BaseException</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__weakref__</dt>
 <dd>
@@ -544,19 +527,19 @@ Use of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="JSONimportWarning-__init__" href="#JSONimportWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="JSONimportWarning-__init__" href="#JSONimportWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#JSONimportWarning-__init__">__init__</a>(...) initializes x; see help(type(x)) for signature</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#JSONimportWarning-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="JSONimportWarning-__delattr__" href="#JSONimportWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="JSONimportWarning-__delattr__" href="#JSONimportWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#JSONimportWarning-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -609,7 +592,7 @@ Use of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
 </dl>
 <dl class="descriptor"><dt>args</dt>
 </dl>
@@ -618,9 +601,7 @@ Use of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="LayerWarning" href="#LayerWarning">class <span class="class-name">LayerWarning</span></a>(<a href="./exceptions.html#UserWarning">exceptions.UserWarning</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.base.message.html#LayerWarning">LayerWarning</a></dd><dd><a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></dd><dd><a href="./exceptions.html#Warning">exceptions.Warning</a></dd><dd><a href="./exceptions.html#Exception">exceptions.Exception</a></dd><dd><a href="./exceptions.html#BaseException">exceptions.BaseException</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__weakref__</dt>
 <dd>
@@ -630,19 +611,19 @@ Use of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="LayerWarning-__init__" href="#LayerWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="LayerWarning-__init__" href="#LayerWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#LayerWarning-__init__">__init__</a>(...) initializes x; see help(type(x)) for signature</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#LayerWarning-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="LayerWarning-__delattr__" href="#LayerWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="LayerWarning-__delattr__" href="#LayerWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#LayerWarning-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -695,7 +676,7 @@ Use of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
 </dl>
 <dl class="descriptor"><dt>args</dt>
 </dl>
@@ -704,9 +685,7 @@ Use of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="NAMdataMissing" href="#NAMdataMissing">class <span class="class-name">NAMdataMissing</span></a>(<a href="./exceptions.html#UserWarning">exceptions.UserWarning</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.base.message.html#NAMdataMissing">NAMdataMissing</a></dd><dd><a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></dd><dd><a href="./exceptions.html#Warning">exceptions.Warning</a></dd><dd><a href="./exceptions.html#Exception">exceptions.Exception</a></dd><dd><a href="./exceptions.html#BaseException">exceptions.BaseException</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__weakref__</dt>
 <dd>
@@ -716,19 +695,19 @@ Use of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="NAMdataMissing-__init__" href="#NAMdataMissing-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="NAMdataMissing-__init__" href="#NAMdataMissing-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#NAMdataMissing-__init__">__init__</a>(...) initializes x; see help(type(x)) for signature</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#NAMdataMissing-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="NAMdataMissing-__delattr__" href="#NAMdataMissing-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="NAMdataMissing-__delattr__" href="#NAMdataMissing-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#NAMdataMissing-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -781,7 +760,7 @@ Use of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
 </dl>
 <dl class="descriptor"><dt>args</dt>
 </dl>
@@ -790,9 +769,7 @@ Use of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="NAMimportWarning" href="#NAMimportWarning">class <span class="class-name">NAMimportWarning</span></a>(<a href="./exceptions.html#UserWarning">exceptions.UserWarning</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.base.message.html#NAMimportWarning">NAMimportWarning</a></dd><dd><a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></dd><dd><a href="./exceptions.html#Warning">exceptions.Warning</a></dd><dd><a href="./exceptions.html#Exception">exceptions.Exception</a></dd><dd><a href="./exceptions.html#BaseException">exceptions.BaseException</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__weakref__</dt>
 <dd>
@@ -802,19 +779,19 @@ Use of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="NAMimportWarning-__init__" href="#NAMimportWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="NAMimportWarning-__init__" href="#NAMimportWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#NAMimportWarning-__init__">__init__</a>(...) initializes x; see help(type(x)) for signature</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#NAMimportWarning-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="NAMimportWarning-__delattr__" href="#NAMimportWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="NAMimportWarning-__delattr__" href="#NAMimportWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#NAMimportWarning-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -867,7 +844,7 @@ Use of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
 </dl>
 <dl class="descriptor"><dt>args</dt>
 </dl>
@@ -876,10 +853,8 @@ Use of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="NodeWarning" href="#NodeWarning">class <span class="class-name">NodeWarning</span></a>(<a href="./exceptions.html#UserWarning">exceptions.UserWarning</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"># - Warnings -------------------------
 # -- Font related --------------------</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.base.message.html#NodeWarning">NodeWarning</a></dd><dd><a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></dd><dd><a href="./exceptions.html#Warning">exceptions.Warning</a></dd><dd><a href="./exceptions.html#Exception">exceptions.Exception</a></dd><dd><a href="./exceptions.html#BaseException">exceptions.BaseException</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__weakref__</dt>
 <dd>
@@ -889,19 +864,19 @@ Use of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="NodeWarning-__init__" href="#NodeWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="NodeWarning-__init__" href="#NodeWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#NodeWarning-__init__">__init__</a>(...) initializes x; see help(type(x)) for signature</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#NodeWarning-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="NodeWarning-__delattr__" href="#NodeWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="NodeWarning-__delattr__" href="#NodeWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#NodeWarning-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -954,7 +929,7 @@ Use of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
 </dl>
 <dl class="descriptor"><dt>args</dt>
 </dl>
@@ -963,9 +938,7 @@ Use of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="SVGimportWarning" href="#SVGimportWarning">class <span class="class-name">SVGimportWarning</span></a>(<a href="./exceptions.html#UserWarning">exceptions.UserWarning</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.base.message.html#SVGimportWarning">SVGimportWarning</a></dd><dd><a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></dd><dd><a href="./exceptions.html#Warning">exceptions.Warning</a></dd><dd><a href="./exceptions.html#Exception">exceptions.Exception</a></dd><dd><a href="./exceptions.html#BaseException">exceptions.BaseException</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__weakref__</dt>
 <dd>
@@ -975,19 +948,19 @@ Use of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="SVGimportWarning-__init__" href="#SVGimportWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="SVGimportWarning-__init__" href="#SVGimportWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#SVGimportWarning-__init__">__init__</a>(...) initializes x; see help(type(x)) for signature</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#SVGimportWarning-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="SVGimportWarning-__delattr__" href="#SVGimportWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="SVGimportWarning-__delattr__" href="#SVGimportWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#SVGimportWarning-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -1040,7 +1013,7 @@ Use of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
 </dl>
 <dl class="descriptor"><dt>args</dt>
 </dl>
@@ -1049,9 +1022,7 @@ Use of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="TXTimportWarning" href="#TXTimportWarning">class <span class="class-name">TXTimportWarning</span></a>(<a href="./exceptions.html#UserWarning">exceptions.UserWarning</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.base.message.html#TXTimportWarning">TXTimportWarning</a></dd><dd><a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></dd><dd><a href="./exceptions.html#Warning">exceptions.Warning</a></dd><dd><a href="./exceptions.html#Exception">exceptions.Exception</a></dd><dd><a href="./exceptions.html#BaseException">exceptions.BaseException</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__weakref__</dt>
 <dd>
@@ -1061,19 +1032,19 @@ Use of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="TXTimportWarning-__init__" href="#TXTimportWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="TXTimportWarning-__init__" href="#TXTimportWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#TXTimportWarning-__init__">__init__</a>(...) initializes x; see help(type(x)) for signature</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#TXTimportWarning-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="TXTimportWarning-__delattr__" href="#TXTimportWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="TXTimportWarning-__delattr__" href="#TXTimportWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#TXTimportWarning-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -1126,7 +1097,7 @@ Use of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
 </dl>
 <dl class="descriptor"><dt>args</dt>
 </dl>
@@ -1135,9 +1106,7 @@ Use of negative indices is not supported.</pre>
 </dd>
 <dt class="class"><h2><a name="VFJimportWarning" href="#VFJimportWarning">class <span class="class-name">VFJimportWarning</span></a>(<a href="./exceptions.html#UserWarning">exceptions.UserWarning</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.base.message.html#VFJimportWarning">VFJimportWarning</a></dd><dd><a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></dd><dd><a href="./exceptions.html#Warning">exceptions.Warning</a></dd><dd><a href="./exceptions.html#Exception">exceptions.Exception</a></dd><dd><a href="./exceptions.html#BaseException">exceptions.BaseException</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__weakref__</dt>
 <dd>
@@ -1147,19 +1116,19 @@ Use of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="VFJimportWarning-__init__" href="#VFJimportWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl class="function"><dt><a name="VFJimportWarning-__init__" href="#VFJimportWarning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#VFJimportWarning-__init__">__init__</a>(...) initializes x; see help(type(x)) for signature</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./exceptions.html#UserWarning">exceptions.UserWarning</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#VFJimportWarning-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="VFJimportWarning-__delattr__" href="#VFJimportWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="function"><dt><a name="VFJimportWarning-__delattr__" href="#VFJimportWarning-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#VFJimportWarning-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -1212,7 +1181,7 @@ Use of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./exceptions.html#BaseException">exceptions.BaseException</a></h4><dl class="descriptor"><dt>__dict__</dt>
 </dl>
 <dl class="descriptor"><dt>args</dt>
 </dl>

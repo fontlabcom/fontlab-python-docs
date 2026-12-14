@@ -202,7 +202,12 @@ def _native_landing(path: str, plan: dict[str, Any], page: dict[str, Any]) -> li
     functions = [m for m in page["members"] if symbols[m]["kind"] == "function"]
     constants = [m for m in page["members"] if symbols[m]["kind"] != "function"]
     if functions:
-        lines += ["## Functions", "", "| Function | Signature | Summary |", "| --- | --- | --- |"]
+        lines += [
+            "## Functions",
+            "",
+            "| Function | Signature | Summary |",
+            "| --- | --- | --- |",
+        ]
         for member in functions:
             row = symbols[member]
             lines += [
@@ -214,17 +219,30 @@ def _native_landing(path: str, plan: dict[str, Any], page: dict[str, Any]) -> li
         for name in page["modules"]:
             row = symbols[name]
             text = fixed.get(row["name"]) or summary(row.get("docstring"))
-            lines += [f"| [`{row['name']}`]({relative_link(path, row['url'])}) | {cell(text)} |"]
+            lines += [
+                f"| [`{row['name']}`]({relative_link(path, row['url'])}) | {cell(text)} |"
+            ]
         lines += [""]
     if page["classes"]:
         lines += ["## Classes", "", "| Class | Summary |", "| --- | --- |"]
         for name in page["classes"]:
             row = symbols[name]
-            text = fixed.get(row["name"]) or summary(row.get("docstring")) or listed.get(row["name"], "")
-            lines += [f"| [`{row['name']}`]({relative_link(path, row['url'])}) | {cell(text)} |"]
+            text = (
+                fixed.get(row["name"])
+                or summary(row.get("docstring"))
+                or listed.get(row["name"], "")
+            )
+            lines += [
+                f"| [`{row['name']}`]({relative_link(path, row['url'])}) | {cell(text)} |"
+            ]
         lines += [""]
     if constants:
-        lines += ["## Constants and attributes", "", "| Name | Type | Summary |", "| --- | --- | --- |"]
+        lines += [
+            "## Constants and attributes",
+            "",
+            "| Name | Type | Summary |",
+            "| --- | --- | --- |",
+        ]
         for member in constants:
             row = symbols[member]
             kind = (row.get("signature") or "").removeprefix(": ")

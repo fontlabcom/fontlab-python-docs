@@ -1,19 +1,14 @@
-
-
 <a name="fontgate.fgPen"></a>
 
 # `fgPen`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgPen</span> = <a name="fontgate.fgPen" href="#fontgate.fgPen">class fgPen</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Pen representation
 
 Constructors:
   fgPen(fgGlyph) - default
   fgPen(fgPen) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgPen-__delattr__" href="#fgPen-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -81,7 +76,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>smooth</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>smooth</dt>
 <dd>
 
 <pre class="doc" markdown="0">(bool)</pre>
@@ -89,18 +84,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgPen-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgPen.beginPath"></a>
 
 ## `beginPath`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPen.beginPath" href="#-fontgate.fgPen.beginPath"><span class="function-name">fontgate.fgPen.beginPath</span></a> = beginPath<span class="argspec">(...)</span></dt><dd>
 
@@ -108,12 +101,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPen.closePath"></a>
 
 ## `closePath`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPen.closePath" href="#-fontgate.fgPen.closePath"><span class="function-name">fontgate.fgPen.closePath</span></a> = closePath<span class="argspec">(...)</span></dt><dd>
 
@@ -121,12 +111,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPen.curveTo"></a>
 
 ## `curveTo`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPen.curveTo" href="#-fontgate.fgPen.curveTo"><span class="function-name">fontgate.fgPen.curveTo</span></a> = curveTo<span class="argspec">(...)</span></dt><dd>
 
@@ -134,12 +121,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPen.curveToOne"></a>
 
 ## `curveToOne`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPen.curveToOne" href="#-fontgate.fgPen.curveToOne"><span class="function-name">fontgate.fgPen.curveToOne</span></a> = curveToOne<span class="argspec">(...)</span></dt><dd>
 
@@ -147,12 +131,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPen.endPath"></a>
 
 ## `endPath`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPen.endPath" href="#-fontgate.fgPen.endPath"><span class="function-name">fontgate.fgPen.endPath</span></a> = endPath<span class="argspec">(...)</span></dt><dd>
 
@@ -160,12 +141,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPen.lineTo"></a>
 
 ## `lineTo`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPen.lineTo" href="#-fontgate.fgPen.lineTo"><span class="function-name">fontgate.fgPen.lineTo</span></a> = lineTo<span class="argspec">(...)</span></dt><dd>
 
@@ -173,12 +151,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPen.moveTo"></a>
 
 ## `moveTo`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPen.moveTo" href="#-fontgate.fgPen.moveTo"><span class="function-name">fontgate.fgPen.moveTo</span></a> = moveTo<span class="argspec">(...)</span></dt><dd>
 
@@ -186,12 +161,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPen.qCurveToOne"></a>
 
 ## `qCurveToOne`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPen.qCurveToOne" href="#-fontgate.fgPen.qCurveToOne"><span class="function-name">fontgate.fgPen.qCurveToOne</span></a> = qCurveToOne<span class="argspec">(...)</span></dt><dd>
 
@@ -199,12 +171,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPen.smooth"></a>
 
 ## `smooth`
-
 
 <dl class="descriptor"><dt>fontgate.fgPen.smooth</dt>
 <dd>
@@ -213,4 +182,3 @@ Constructors:
 
 </dd>
 </dl>
-

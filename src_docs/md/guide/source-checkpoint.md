@@ -18,13 +18,13 @@ have no pages.
 
 ## Workflows added in App .98
 
-| Workflow | Public source interface |
-| --- | --- |
-| Two component dependency graph profiles | [`components.graph.model.show` and `show_official`](../reference/fontlabapp/components/graph/model.md) |
-| Two metrics and revision worksheets | [`proof.numeric.launcher.show` and `show_detailed`](../reference/fontlabapp/proof/numeric/launcher.md) |
-| Same-kerning-groups proof | [`kerning.group_proof.model.run`](../reference/fontlabapp/kerning/group_proof/model.md) |
-| Close But No Cigar report | [`contours.near_miss.model.show`](../reference/fontlabapp/contours/near_miss/model.md) |
-| Two local spacing-offset slider profiles | [`metrics.offset.model.show` and `show_stacked`](../reference/fontlabapp/metrics/offset/model.md) |
+| Workflow                                 | Public source interface                                                                                |
+| ---------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| Two component dependency graph profiles  | [`components.graph.model.show` and `show_official`](../reference/fontlabapp/components/graph/model.md) |
+| Two metrics and revision worksheets      | [`proof.numeric.launcher.show` and `show_detailed`](../reference/fontlabapp/proof/numeric/launcher.md) |
+| Same-kerning-groups proof                | [`kerning.group_proof.model.run`](../reference/fontlabapp/kerning/group_proof/model.md)                |
+| Close But No Cigar report                | [`contours.near_miss.model.show`](../reference/fontlabapp/contours/near_miss/model.md)                 |
+| Two local spacing-offset slider profiles | [`metrics.offset.model.show` and `show_stacked`](../reference/fontlabapp/metrics/offset/model.md)      |
 
 These entries preserve the distinct original profiles and complete controls.
 Local graph movement, numeric estimates and spacing-offset previews do not edit

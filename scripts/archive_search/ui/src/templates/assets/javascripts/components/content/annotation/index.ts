@@ -20,6 +20,6 @@
  * IN THE SOFTWARE.
  */
 
-export * from "./_"
-export * from "./block"
-export * from "./list"
+export * from "./_";
+export * from "./block";
+export * from "./list";

@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgKerningObjectPair"></a>
 
 # `fgKerningObjectPair`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgKerningObjectPair</span> = <a name="fontgate.fgKerningObjectPair" href="#fontgate.fgKerningObjectPair">class fgKerningObjectPair</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">KerningObjectPair representation
 
@@ -16,7 +12,6 @@ Constructors:  fgKerningObjectPair() - default
   fgKerningObjectPair('nameLeft', 'nameRight')
   fgKerningObjectPair(fgKerningObject, fgKerningObject)
   fgKerningObjectPair('nameLeft', 'nameRight', modeLeft, modeRight) - modeLeft, modeRight must be one of 'glyphMode'/'groupMode'</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgKerningObjectPair-__add__" href="#fgKerningObjectPair-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -120,7 +115,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>left</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>left</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgKerningObject) - left glyph or group</pre>
@@ -135,18 +130,16 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgKerningObjectPair-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgKerningObjectPair.asDict"></a>
 
 ## `asDict`
-
 
 <dl class="function"><dt><a name="-fontgate.fgKerningObjectPair.asDict" href="#-fontgate.fgKerningObjectPair.asDict"><span class="function-name">fontgate.fgKerningObjectPair.asDict</span></a> = asDict<span class="argspec">(...)</span></dt><dd>
 
@@ -154,12 +147,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgKerningObjectPair.asTuple"></a>
 
 ## `asTuple`
-
 
 <dl class="function"><dt><a name="-fontgate.fgKerningObjectPair.asTuple" href="#-fontgate.fgKerningObjectPair.asTuple"><span class="function-name">fontgate.fgKerningObjectPair.asTuple</span></a> = asTuple<span class="argspec">(...)</span></dt><dd>
 
@@ -167,12 +157,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgKerningObjectPair.left"></a>
 
 ## `left`
-
 
 <dl class="descriptor"><dt>fontgate.fgKerningObjectPair.left</dt>
 <dd>
@@ -182,12 +169,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgKerningObjectPair.right"></a>
 
 ## `right`
-
 
 <dl class="descriptor"><dt>fontgate.fgKerningObjectPair.right</dt>
 <dd>
@@ -196,4 +180,3 @@ Use  of negative indices is not supported.</pre>
 
 </dd>
 </dl>
-

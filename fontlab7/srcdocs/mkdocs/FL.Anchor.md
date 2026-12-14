@@ -1,12 +1,8 @@
-
-
 <a name="FL.Anchor"></a>
 
 # `Anchor`
 
-
 <dt class="class"><h2><span class="class-name">FL.Anchor</span> = <a name="FL.Anchor" href="#FL.Anchor">class Anchor</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">===============================================
   Anchor - class to represent Anchor point
@@ -31,7 +27,6 @@ METHODS
   Transform(Matrix m) - applies Matrix transformation to the Anchor(see Matrix().__doc__)
   Layer(int layer_index) - returns position for the "layer_index" master
   SetLayer(int layer_index, Point position) - sets "position" position for the "layer_index" master</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Anchor-Layer" href="#Anchor-Layer"><span class="function-name">Layer</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -74,7 +69,7 @@ METHODS
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#FL.Anchor-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 

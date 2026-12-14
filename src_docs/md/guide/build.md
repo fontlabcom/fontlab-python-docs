@@ -1,6 +1,7 @@
 ---
 this_file: src_docs/md/guide/build.md
 ---
+
 # Rebuild and contribute
 
 The reference consumes Echopy's captured/enriched Python sources and adjacent
@@ -39,5 +40,7 @@ hashes. A normal build refuses changed input bytes. Review producer changes
 before requesting a lock refresh.
 
 <!--codeinclude-->
+
 [Source-lock helper](../../../scripts/source_lock.py)
+
 <!--/codeinclude-->

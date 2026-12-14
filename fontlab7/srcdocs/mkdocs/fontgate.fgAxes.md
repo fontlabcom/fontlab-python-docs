@@ -1,19 +1,14 @@
-
-
 <a name="fontgate.fgAxes"></a>
 
 # `fgAxes`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgAxes</span> = <a name="fontgate.fgAxes" href="#fontgate.fgAxes">class fgAxes</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Axes list representation
 
 Constructors:
   fgAxes() - default
   fgAxes(fgAxes) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgAxes-__add__" href="#fgAxes-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -107,7 +102,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>masters</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>masters</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgMasters) - masters</pre>
@@ -115,18 +110,16 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgAxes-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgAxes.masters"></a>
 
 ## `masters`
-
 
 <dl class="descriptor"><dt>fontgate.fgAxes.masters</dt>
 <dd>
@@ -135,4 +128,3 @@ Use  of negative indices is not supported.</pre>
 
 </dd>
 </dl>
-

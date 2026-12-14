@@ -1,12 +1,8 @@
-
-
 <a name="fontlab.flPinPoint"></a>
 
 # `flPinPoint`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flPinPoint</span> = <a name="fontlab.flPinPoint" href="#fontlab.flPinPoint">class flPinPoint</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flPinPoint representation
 
@@ -15,7 +11,6 @@ Constructors:
   flPinPoint(flPinPoint)
   flPinPoint(flObject)
   flPinPoint(QPointF[, PinPointStyle=FreePosition])</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flPinPoint-__delattr__" href="#flPinPoint-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -223,7 +218,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flPinPoint-cloneObject" href="#flPinPoint-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flPinPoint-cloneObject" href="#flPinPoint-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">flObject <a href="#fontlab.flPinPoint-cloneObject">cloneObject</a>(const flObject&);</pre>
 
@@ -249,7 +244,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>anchor</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>anchor</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -362,7 +357,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">PinPointStyle</span> = {'FreePosition': 1, 'ShapeBound': 2}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">PinPointStyle</span> = {'FreePosition': 1, 'ShapeBound': 2}</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flPinPoint-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
@@ -371,11 +366,9 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 
-
 <a name="fontlab.flPinPoint.anchor"></a>
 
 ## `anchor`
-
 
 <dl class="descriptor"><dt>fontlab.flPinPoint.anchor</dt>
 <dd>
@@ -385,12 +378,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPinPoint.changed"></a>
 
 ## `changed`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.changed" href="#-fontlab.flPinPoint.changed"><span class="function-name">fontlab.flPinPoint.changed</span></a> = changed<span class="argspec">(...)</span></dt><dd>
 
@@ -398,12 +388,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.checkInitHistoryState"></a>
 
 ## `checkInitHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.checkInitHistoryState" href="#-fontlab.flPinPoint.checkInitHistoryState"><span class="function-name">fontlab.flPinPoint.checkInitHistoryState</span></a> = checkInitHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -411,12 +398,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.clearAboveHistory"></a>
 
 ## `clearAboveHistory`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.clearAboveHistory" href="#-fontlab.flPinPoint.clearAboveHistory"><span class="function-name">fontlab.flPinPoint.clearAboveHistory</span></a> = clearAboveHistory<span class="argspec">(...)</span></dt><dd>
 
@@ -424,12 +408,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.clearFlag"></a>
 
 ## `clearFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.clearFlag" href="#-fontlab.flPinPoint.clearFlag"><span class="function-name">fontlab.flPinPoint.clearFlag</span></a> = clearFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -437,12 +418,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.clearFlags"></a>
 
 ## `clearFlags`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.clearFlags" href="#-fontlab.flPinPoint.clearFlags"><span class="function-name">fontlab.flPinPoint.clearFlags</span></a> = clearFlags<span class="argspec">(...)</span></dt><dd>
 
@@ -450,12 +428,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.clone"></a>
 
 ## `clone`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.clone" href="#-fontlab.flPinPoint.clone"><span class="function-name">fontlab.flPinPoint.clone</span></a> = clone<span class="argspec">(...)</span></dt><dd>
 
@@ -463,12 +438,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.cloneObject"></a>
 
 ## `cloneObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.cloneObject" href="#-fontlab.flPinPoint.cloneObject"><span class="function-name">fontlab.flPinPoint.cloneObject</span></a> = cloneObject<span class="argspec">(...)</span></dt><dd>
 
@@ -476,12 +448,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.cloudEnabled"></a>
 
 ## `cloudEnabled`
-
 
 <dl class="descriptor"><dt>fontlab.flPinPoint.cloudEnabled</dt>
 <dd>
@@ -491,12 +460,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPinPoint.createHistoryState"></a>
 
 ## `createHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.createHistoryState" href="#-fontlab.flPinPoint.createHistoryState"><span class="function-name">fontlab.flPinPoint.createHistoryState</span></a> = createHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -504,12 +470,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.createInstance"></a>
 
 ## `createInstance`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.createInstance" href="#-fontlab.flPinPoint.createInstance"><span class="function-name">fontlab.flPinPoint.createInstance</span></a> = createInstance<span class="argspec">(...)</span></dt><dd>
 
@@ -517,12 +480,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.createObject"></a>
 
 ## `createObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.createObject" href="#-fontlab.flPinPoint.createObject"><span class="function-name">fontlab.flPinPoint.createObject</span></a> = createObject<span class="argspec">(...)</span></dt><dd>
 
@@ -530,12 +490,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.currentHistoryState"></a>
 
 ## `currentHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.currentHistoryState" href="#-fontlab.flPinPoint.currentHistoryState"><span class="function-name">fontlab.flPinPoint.currentHistoryState</span></a> = currentHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -543,12 +500,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.flag"></a>
 
 ## `flag`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.flag" href="#-fontlab.flPinPoint.flag"><span class="function-name">fontlab.flPinPoint.flag</span></a> = flag<span class="argspec">(...)</span></dt><dd>
 
@@ -556,20 +510,15 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.flObjectFlags"></a>
 
 ## `flObjectFlags`
 
-
 <span class="other-name">fontlab.flPinPoint.flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}
-
 
 <a name="fontlab.flPinPoint.getProperties"></a>
 
 ## `getProperties`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.getProperties" href="#-fontlab.flPinPoint.getProperties"><span class="function-name">fontlab.flPinPoint.getProperties</span></a> = getProperties<span class="argspec">(...)</span></dt><dd>
 
@@ -577,12 +526,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.getProperty"></a>
 
 ## `getProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.getProperty" href="#-fontlab.flPinPoint.getProperty"><span class="function-name">fontlab.flPinPoint.getProperty</span></a> = getProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -590,12 +536,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.getPropertyFloat"></a>
 
 ## `getPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.getPropertyFloat" href="#-fontlab.flPinPoint.getPropertyFloat"><span class="function-name">fontlab.flPinPoint.getPropertyFloat</span></a> = getPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -603,12 +546,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.getPropertyInt"></a>
 
 ## `getPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.getPropertyInt" href="#-fontlab.flPinPoint.getPropertyInt"><span class="function-name">fontlab.flPinPoint.getPropertyInt</span></a> = getPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -616,12 +556,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.hasChanges"></a>
 
 ## `hasChanges`
-
 
 <dl class="descriptor"><dt>fontlab.flPinPoint.hasChanges</dt>
 <dd>
@@ -631,12 +568,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPinPoint.hasHistoryState"></a>
 
 ## `hasHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.hasHistoryState" href="#-fontlab.flPinPoint.hasHistoryState"><span class="function-name">fontlab.flPinPoint.hasHistoryState</span></a> = hasHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -644,12 +578,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.hasHistoryStates"></a>
 
 ## `hasHistoryStates`
-
 
 <dl class="descriptor"><dt>fontlab.flPinPoint.hasHistoryStates</dt>
 <dd>
@@ -659,12 +590,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPinPoint.haveObject"></a>
 
 ## `haveObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.haveObject" href="#-fontlab.flPinPoint.haveObject"><span class="function-name">fontlab.flPinPoint.haveObject</span></a> = haveObject<span class="argspec">(...)</span></dt><dd>
 
@@ -672,12 +600,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.historyStates"></a>
 
 ## `historyStates`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.historyStates" href="#-fontlab.flPinPoint.historyStates"><span class="function-name">fontlab.flPinPoint.historyStates</span></a> = historyStates<span class="argspec">(...)</span></dt><dd>
 
@@ -685,12 +610,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.id"></a>
 
 ## `id`
-
 
 <dl class="descriptor"><dt>fontlab.flPinPoint.id</dt>
 <dd>
@@ -700,12 +622,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPinPoint.independedAll"></a>
 
 ## `independedAll`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.independedAll" href="#-fontlab.flPinPoint.independedAll"><span class="function-name">fontlab.flPinPoint.independedAll</span></a> = independedAll<span class="argspec">(...)</span></dt><dd>
 
@@ -713,12 +632,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.initialHistoryState"></a>
 
 ## `initialHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.initialHistoryState" href="#-fontlab.flPinPoint.initialHistoryState"><span class="function-name">fontlab.flPinPoint.initialHistoryState</span></a> = initialHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -726,12 +642,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.instanceType"></a>
 
 ## `instanceType`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.instanceType" href="#-fontlab.flPinPoint.instanceType"><span class="function-name">fontlab.flPinPoint.instanceType</span></a> = instanceType<span class="argspec">(...)</span></dt><dd>
 
@@ -739,12 +652,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.isChanged"></a>
 
 ## `isChanged`
-
 
 <dl class="descriptor"><dt>fontlab.flPinPoint.isChanged</dt>
 <dd>
@@ -754,12 +664,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPinPoint.isEqual"></a>
 
 ## `isEqual`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.isEqual" href="#-fontlab.flPinPoint.isEqual"><span class="function-name">fontlab.flPinPoint.isEqual</span></a> = isEqual<span class="argspec">(...)</span></dt><dd>
 
@@ -767,12 +674,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.isLatch"></a>
 
 ## `isLatch`
-
 
 <dl class="descriptor"><dt>fontlab.flPinPoint.isLatch</dt>
 <dd>
@@ -782,12 +686,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPinPoint.isNull"></a>
 
 ## `isNull`
-
 
 <dl class="descriptor"><dt>fontlab.flPinPoint.isNull</dt>
 <dd>
@@ -797,12 +698,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPinPoint.isPresent"></a>
 
 ## `isPresent`
-
 
 <dl class="descriptor"><dt>fontlab.flPinPoint.isPresent</dt>
 <dd>
@@ -812,12 +710,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPinPoint.isReleased"></a>
 
 ## `isReleased`
-
 
 <dl class="descriptor"><dt>fontlab.flPinPoint.isReleased</dt>
 <dd>
@@ -827,12 +722,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPinPoint.isValid"></a>
 
 ## `isValid`
-
 
 <dl class="descriptor"><dt>fontlab.flPinPoint.isValid</dt>
 <dd>
@@ -842,12 +734,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPinPoint.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontlab.flPinPoint.name</dt>
 <dd>
@@ -857,20 +746,15 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPinPoint.PinPointStyle"></a>
 
 ## `PinPointStyle`
 
-
 <span class="other-name">fontlab.flPinPoint.PinPointStyle</span> = {'FreePosition': 1, 'ShapeBound': 2}
-
 
 <a name="fontlab.flPinPoint.point"></a>
 
 ## `point`
-
 
 <dl class="descriptor"><dt>fontlab.flPinPoint.point</dt>
 <dd>
@@ -880,12 +764,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPinPoint.refCnt"></a>
 
 ## `refCnt`
-
 
 <dl class="descriptor"><dt>fontlab.flPinPoint.refCnt</dt>
 <dd>
@@ -895,12 +776,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPinPoint.release"></a>
 
 ## `release`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.release" href="#-fontlab.flPinPoint.release"><span class="function-name">fontlab.flPinPoint.release</span></a> = release<span class="argspec">(...)</span></dt><dd>
 
@@ -908,12 +786,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.remove" href="#-fontlab.flPinPoint.remove"><span class="function-name">fontlab.flPinPoint.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -921,12 +796,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.removeChild"></a>
 
 ## `removeChild`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.removeChild" href="#-fontlab.flPinPoint.removeChild"><span class="function-name">fontlab.flPinPoint.removeChild</span></a> = removeChild<span class="argspec">(...)</span></dt><dd>
 
@@ -934,12 +806,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.removeProperty"></a>
 
 ## `removeProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.removeProperty" href="#-fontlab.flPinPoint.removeProperty"><span class="function-name">fontlab.flPinPoint.removeProperty</span></a> = removeProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -947,12 +816,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.restoreHistoryState"></a>
 
 ## `restoreHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.restoreHistoryState" href="#-fontlab.flPinPoint.restoreHistoryState"><span class="function-name">fontlab.flPinPoint.restoreHistoryState</span></a> = restoreHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -960,12 +826,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.setFlag"></a>
 
 ## `setFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.setFlag" href="#-fontlab.flPinPoint.setFlag"><span class="function-name">fontlab.flPinPoint.setFlag</span></a> = setFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -973,12 +836,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.setProperty"></a>
 
 ## `setProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.setProperty" href="#-fontlab.flPinPoint.setProperty"><span class="function-name">fontlab.flPinPoint.setProperty</span></a> = setProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -986,12 +846,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.setPropertyFloat"></a>
 
 ## `setPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.setPropertyFloat" href="#-fontlab.flPinPoint.setPropertyFloat"><span class="function-name">fontlab.flPinPoint.setPropertyFloat</span></a> = setPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -999,12 +856,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.setPropertyInt"></a>
 
 ## `setPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.setPropertyInt" href="#-fontlab.flPinPoint.setPropertyInt"><span class="function-name">fontlab.flPinPoint.setPropertyInt</span></a> = setPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -1012,12 +866,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.style"></a>
 
 ## `style`
-
 
 <dl class="descriptor"><dt>fontlab.flPinPoint.style</dt>
 <dd>
@@ -1027,12 +878,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPinPoint.tag"></a>
 
 ## `tag`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.tag" href="#-fontlab.flPinPoint.tag"><span class="function-name">fontlab.flPinPoint.tag</span></a> = tag<span class="argspec">(...)</span></dt><dd>
 
@@ -1040,12 +888,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.translate"></a>
 
 ## `translate`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.translate" href="#-fontlab.flPinPoint.translate"><span class="function-name">fontlab.flPinPoint.translate</span></a> = translate<span class="argspec">(...)</span></dt><dd>
 
@@ -1053,12 +898,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPinPoint.type"></a>
 
 ## `type`
-
 
 <dl class="descriptor"><dt>fontlab.flPinPoint.type</dt>
 <dd>
@@ -1068,16 +910,12 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPinPoint.update"></a>
 
 ## `update`
-
 
 <dl class="function"><dt><a name="-fontlab.flPinPoint.update" href="#-fontlab.flPinPoint.update"><span class="function-name">fontlab.flPinPoint.update</span></a> = update<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">update()</pre>
 
 </dd></dl>
-

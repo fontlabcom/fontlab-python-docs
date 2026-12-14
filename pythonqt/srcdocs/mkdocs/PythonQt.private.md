@@ -1,9 +1,6 @@
-
-
 <a name="PythonQt.private"></a>
 
 # `PythonQt.private`
-
 
 <h2><a href="./PythonQt.html">PythonQt</a>.private</h2> <div class="module">  <div class="docstring">
 
@@ -11,9 +8,7 @@
 
 </div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name">PythonQt.PythonQtInstanceWrapper</span>(<span class="bases">__builtin__.object</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./PythonQt.private.html#PythonQtDebugAPI">PythonQtDebugAPI</a></span></li><li><span class="class-name"><a href="./PythonQt.private.html#QMacStyle">QMacStyle</a></span></li><li><span class="class-name"><a href="./PythonQt.private.html#QObject">QObject</a></span></li><li><span class="class-name"><a href="./PythonQt.private.html#VictoriaApplication">VictoriaApplication</a></span></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="PythonQtDebugAPI" href="#PythonQtDebugAPI">class <span class="class-name">PythonQtDebugAPI</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.private.html#PythonQtDebugAPI">PythonQtDebugAPI</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
@@ -30,7 +25,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of PythonQtDebugAPI type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of PythonQtDebugAPI type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#PythonQtDebugAPI-blockSignals">blockSignals</a>(a, b) -> bool</pre>
 
@@ -259,7 +254,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="PythonQtDebugAPI-__delattr__" href="#PythonQtDebugAPI-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="PythonQtDebugAPI-__delattr__" href="#PythonQtDebugAPI-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQtDebugAPI-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -330,7 +325,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQtDebugAPI-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -338,9 +333,7 @@
 </dd>
 <dt class="class"><h2><a name="QMacStyle" href="#QMacStyle">class <span class="class-name">QMacStyle</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.private.html#QMacStyle">QMacStyle</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
@@ -357,7 +350,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">CC_ComboBox</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">CC_ComboBox</span> = 1</dt></dl>
 <dl><dt><span class="other-name">CC_CustomBase</span> = -268435456</dt></dl>
 <dl><dt><span class="other-name">CC_Dial</span> = 6</dt></dl>
 <dl><dt><span class="other-name">CC_GroupBox</span> = 7</dt></dl>
@@ -1252,7 +1245,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QMacStyle-__delattr__" href="#QMacStyle-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QMacStyle-__delattr__" href="#QMacStyle-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QMacStyle-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -1323,7 +1316,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QMacStyle-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -1331,9 +1324,7 @@
 </dd>
 <dt class="class"><h2><a name="QObject" href="#QObject">class <span class="class-name">QObject</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.private.html#QObject">QObject</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QObject-__init__" href="#QObject-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1341,7 +1332,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1356,7 +1347,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of QObject type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of QObject type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#QObject-blockSignals">blockSignals</a>(a, b) -> bool</pre>
 
@@ -1550,7 +1541,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QObject-__delattr__" href="#QObject-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QObject-__delattr__" href="#QObject-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QObject-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -1616,7 +1607,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QObject-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -1624,9 +1615,7 @@
 </dd>
 <dt class="class"><h2><a name="VictoriaApplication" href="#VictoriaApplication">class <span class="class-name">VictoriaApplication</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.private.html#VictoriaApplication">VictoriaApplication</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
@@ -1643,7 +1632,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">ApplicationFlags</span> = 329992</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">ApplicationFlags</span> = 329992</dt></dl>
 <dl><dt><span class="other-name">ColorSpec</span> = &lt;class 'PythonQt.QtGui.ColorSpec'&gt;</dt></dl>
 <dl><dt><span class="other-name">CustomColor</span> = 1</dt></dl>
 <dl><dt><span class="other-name">ManyColor</span> = 2</dt></dl>
@@ -2398,7 +2387,7 @@
 </dd></dl>
 <dl><dt><span class="other-name">windowIcon</span> = QIcon (QIcon at: 0x0)</dt></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="VictoriaApplication-__delattr__" href="#VictoriaApplication-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="VictoriaApplication-__delattr__" href="#VictoriaApplication-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#VictoriaApplication-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -2469,24 +2458,20 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#VictoriaApplication-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd></dl></div></div>
 
-
 <a name="PythonQt.private.PythonQtDebugAPI"></a>
 
 ## `PythonQtDebugAPI`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.private.PythonQtDebugAPI</span> = <a name="PythonQt.private.PythonQtDebugAPI" href="#PythonQt.private.PythonQtDebugAPI">class PythonQtDebugAPI</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.private.html#PythonQtDebugAPI">PythonQtDebugAPI</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
@@ -2503,7 +2488,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of PythonQtDebugAPI type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of PythonQtDebugAPI type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#PythonQt.private.PythonQtDebugAPI-blockSignals">blockSignals</a>(a, b) -> bool</pre>
 
@@ -2732,7 +2717,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="PythonQtDebugAPI-__delattr__" href="#PythonQtDebugAPI-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="PythonQtDebugAPI-__delattr__" href="#PythonQtDebugAPI-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.private.PythonQtDebugAPI-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -2803,42 +2788,34 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.private.PythonQtDebugAPI-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.private.PythonQtDebugAPI.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.blockSignals</span> = &lt;unbound qt slot blockSignals of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.blockSignals</span> = \<unbound qt slot blockSignals of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.childEvent</span> = &lt;unbound qt slot py_q_childEvent of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.childEvent</span> = \<unbound qt slot py_q_childEvent of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.children"></a>
 
 ### `children`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.children</span> = &lt;unbound qt slot children of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.children</span> = \<unbound qt slot children of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.private.PythonQtDebugAPI.className" href="#-PythonQt.private.PythonQtDebugAPI.className"><span class="function-name">PythonQt.private.PythonQtDebugAPI.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -2846,28 +2823,21 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.private.PythonQtDebugAPI.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.connect</span> = &lt;unbound qt slot connect of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.connect</span> = \<unbound qt slot connect of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.customEvent</span> = &lt;unbound qt slot py_q_customEvent of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.customEvent</span> = \<unbound qt slot py_q_customEvent of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.private.PythonQtDebugAPI.delete" href="#-PythonQt.private.PythonQtDebugAPI.delete"><span class="function-name">PythonQt.private.PythonQtDebugAPI.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -2875,92 +2845,69 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.private.PythonQtDebugAPI.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.deleteLater</span> = &lt;unbound qt slot deleteLater of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.deleteLater</span> = \<unbound qt slot deleteLater of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.disconnect</span> = &lt;unbound qt slot disconnect of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.disconnect</span> = \<unbound qt slot disconnect of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.event"></a>
 
 ### `event`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.event</span> = &lt;unbound qt slot py_q_event of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.event</span> = \<unbound qt slot py_q_event of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.eventFilter</span> = \<unbound qt slot py_q_eventFilter of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.findChild</span> = &lt;unbound qt slot findChild of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.findChild</span> = \<unbound qt slot findChild of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.findChildren</span> = &lt;unbound qt slot findChildren of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.findChildren</span> = \<unbound qt slot findChildren of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.hasExtraShellRefCount"></a>
 
 ### `hasExtraShellRefCount`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.hasExtraShellRefCount</span> = &lt;unbound qt slot hasExtraShellRefCount of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.hasExtraShellRefCount</span> = \<unbound qt slot hasExtraShellRefCount of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.private.PythonQtDebugAPI.help" href="#-PythonQt.private.PythonQtDebugAPI.help"><span class="function-name">PythonQt.private.PythonQtDebugAPI.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -2968,12 +2915,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.private.PythonQtDebugAPI.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.private.PythonQtDebugAPI.inherits" href="#-PythonQt.private.PythonQtDebugAPI.inherits"><span class="function-name">PythonQt.private.PythonQtDebugAPI.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -2981,226 +2925,169 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.private.PythonQtDebugAPI.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.installEventFilter</span> = &lt;unbound qt slot installEventFilter of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.installEventFilter</span> = \<unbound qt slot installEventFilter of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.isDerivedShellInstance"></a>
 
 ### `isDerivedShellInstance`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.isDerivedShellInstance</span> = &lt;unbound qt slot isDerivedShellInstance of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.isDerivedShellInstance</span> = \<unbound qt slot isDerivedShellInstance of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.isOwnedByPython"></a>
 
 ### `isOwnedByPython`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.isOwnedByPython</span> = &lt;unbound qt slot isOwnedByPython of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.isOwnedByPython</span> = \<unbound qt slot isOwnedByPython of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.isPythonQtClassWrapper"></a>
 
 ### `isPythonQtClassWrapper`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.isPythonQtClassWrapper</span> = &lt;unbound qt slot isPythonQtClassWrapper of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.isPythonQtClassWrapper</span> = \<unbound qt slot isPythonQtClassWrapper of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.isPythonQtInstanceWrapper"></a>
 
 ### `isPythonQtInstanceWrapper`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.isPythonQtInstanceWrapper</span> = &lt;unbound qt slot isPythonQtInstanceWrapper of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.isPythonQtInstanceWrapper</span> = \<unbound qt slot isPythonQtInstanceWrapper of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.isSignalConnected</span> = \<unbound qt slot isSignalConnected of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.isWidgetType</span> = &lt;unbound qt slot isWidgetType of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.isWidgetType</span> = \<unbound qt slot isWidgetType of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.isWindowType</span> = &lt;unbound qt slot isWindowType of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.isWindowType</span> = \<unbound qt slot isWindowType of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.killTimer</span> = &lt;unbound qt slot killTimer of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.killTimer</span> = \<unbound qt slot killTimer of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.metaObject</span> = &lt;unbound qt slot metaObject of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.metaObject</span> = \<unbound qt slot metaObject of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.moveToThread</span> = &lt;unbound qt slot moveToThread of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.moveToThread</span> = \<unbound qt slot moveToThread of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.parent"></a>
 
 ### `parent`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.parent</span> = &lt;unbound qt slot parent of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.parent</span> = \<unbound qt slot parent of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.passOwnershipToCPP"></a>
 
 ### `passOwnershipToCPP`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.passOwnershipToCPP</span> = &lt;unbound qt slot passOwnershipToCPP of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.passOwnershipToCPP</span> = \<unbound qt slot passOwnershipToCPP of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.passOwnershipToPython"></a>
 
 ### `passOwnershipToPython`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.passOwnershipToPython</span> = &lt;unbound qt slot passOwnershipToPython of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.passOwnershipToPython</span> = \<unbound qt slot passOwnershipToPython of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.property"></a>
 
 ### `property`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.property</span> = &lt;unbound qt slot property of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.property</span> = \<unbound qt slot property of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.removeEventFilter</span> = \<unbound qt slot removeEventFilter of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.sender</span> = &lt;unbound qt slot sender of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.sender</span> = \<unbound qt slot sender of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.setObjectName</span> = &lt;unbound qt slot setObjectName of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.setObjectName</span> = \<unbound qt slot setObjectName of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.setParent</span> = &lt;unbound qt slot setParent of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.setParent</span> = \<unbound qt slot setParent of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.setProperty</span> = &lt;unbound qt slot setProperty of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.setProperty</span> = \<unbound qt slot setProperty of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.signalsBlocked</span> = \<unbound qt slot signalsBlocked of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.startTimer</span> = &lt;unbound qt slot startTimer of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.startTimer</span> = \<unbound qt slot startTimer of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.thread</span> = &lt;unbound qt slot thread of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.thread</span> = \<unbound qt slot thread of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.timerEvent</span> = \<unbound qt slot py_q_timerEvent of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.PythonQtDebugAPI.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">PythonQt.private.PythonQtDebugAPI.tr</span> = &lt;unbound qt slot tr of PythonQtDebugAPI type&gt;
-
+<span class="other-name">PythonQt.private.PythonQtDebugAPI.tr</span> = \<unbound qt slot tr of PythonQtDebugAPI type>
 
 <a name="PythonQt.private.QMacStyle"></a>
 
 ## `QMacStyle`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.private.QMacStyle</span> = <a name="PythonQt.private.QMacStyle" href="#PythonQt.private.QMacStyle">class QMacStyle</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.private.html#QMacStyle">QMacStyle</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
@@ -3217,7 +3104,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">CC_ComboBox</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">CC_ComboBox</span> = 1</dt></dl>
 <dl><dt><span class="other-name">CC_CustomBase</span> = -268435456</dt></dl>
 <dl><dt><span class="other-name">CC_Dial</span> = 6</dt></dl>
 <dl><dt><span class="other-name">CC_GroupBox</span> = 7</dt></dl>
@@ -4112,7 +3999,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QMacStyle-__delattr__" href="#QMacStyle-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QMacStyle-__delattr__" href="#QMacStyle-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.private.QMacStyle-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -4183,50 +4070,40 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.private.QMacStyle-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.private.QMacStyle.alignedRect"></a>
 
 ### `alignedRect`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.alignedRect</span> = &lt;unbound qt slot static_QStyle_alignedRect of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.alignedRect</span> = \<unbound qt slot static_QStyle_alignedRect of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.blockSignals</span> = &lt;unbound qt slot blockSignals of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.blockSignals</span> = \<unbound qt slot blockSignals of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.childEvent</span> = &lt;unbound qt slot py_q_childEvent of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.childEvent</span> = \<unbound qt slot py_q_childEvent of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.children"></a>
 
 ### `children`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.children</span> = &lt;unbound qt slot children of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.children</span> = \<unbound qt slot children of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.private.QMacStyle.className" href="#-PythonQt.private.QMacStyle.className"><span class="function-name">PythonQt.private.QMacStyle.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -4234,36 +4111,27 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.private.QMacStyle.combinedLayoutSpacing"></a>
 
 ### `combinedLayoutSpacing`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.combinedLayoutSpacing</span> = &lt;unbound qt slot combinedLayoutSpacing of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.combinedLayoutSpacing</span> = \<unbound qt slot combinedLayoutSpacing of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.connect</span> = &lt;unbound qt slot connect of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.connect</span> = \<unbound qt slot connect of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.customEvent</span> = &lt;unbound qt slot py_q_customEvent of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.customEvent</span> = \<unbound qt slot py_q_customEvent of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.private.QMacStyle.delete" href="#-PythonQt.private.QMacStyle.delete"><span class="function-name">PythonQt.private.QMacStyle.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -4271,132 +4139,99 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.private.QMacStyle.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.deleteLater</span> = &lt;unbound qt slot deleteLater of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.deleteLater</span> = \<unbound qt slot deleteLater of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.disconnect</span> = &lt;unbound qt slot disconnect of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.disconnect</span> = \<unbound qt slot disconnect of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.drawComplexControl"></a>
 
 ### `drawComplexControl`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.drawComplexControl</span> = &lt;unbound qt slot py_q_drawComplexControl of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.drawComplexControl</span> = \<unbound qt slot py_q_drawComplexControl of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.drawControl"></a>
 
 ### `drawControl`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.drawControl</span> = &lt;unbound qt slot py_q_drawControl of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.drawControl</span> = \<unbound qt slot py_q_drawControl of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.drawItemPixmap"></a>
 
 ### `drawItemPixmap`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.drawItemPixmap</span> = &lt;unbound qt slot py_q_drawItemPixmap of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.drawItemPixmap</span> = \<unbound qt slot py_q_drawItemPixmap of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.drawItemText"></a>
 
 ### `drawItemText`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.drawItemText</span> = &lt;unbound qt slot py_q_drawItemText of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.drawItemText</span> = \<unbound qt slot py_q_drawItemText of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.drawPrimitive"></a>
 
 ### `drawPrimitive`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.drawPrimitive</span> = &lt;unbound qt slot py_q_drawPrimitive of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.drawPrimitive</span> = \<unbound qt slot py_q_drawPrimitive of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.event"></a>
 
 ### `event`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.event</span> = &lt;unbound qt slot py_q_event of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.event</span> = \<unbound qt slot py_q_event of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.eventFilter</span> = \<unbound qt slot py_q_eventFilter of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.findChild</span> = &lt;unbound qt slot findChild of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.findChild</span> = \<unbound qt slot findChild of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.findChildren</span> = &lt;unbound qt slot findChildren of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.findChildren</span> = \<unbound qt slot findChildren of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.generatedIconPixmap"></a>
 
 ### `generatedIconPixmap`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.generatedIconPixmap</span> = &lt;unbound qt slot py_q_generatedIconPixmap of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.generatedIconPixmap</span> = \<unbound qt slot py_q_generatedIconPixmap of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.private.QMacStyle.help" href="#-PythonQt.private.QMacStyle.help"><span class="function-name">PythonQt.private.QMacStyle.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -4404,20 +4239,15 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.private.QMacStyle.hitTestComplexControl"></a>
 
 ### `hitTestComplexControl`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.hitTestComplexControl</span> = &lt;unbound qt slot py_q_hitTestComplexControl of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.hitTestComplexControl</span> = \<unbound qt slot py_q_hitTestComplexControl of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.private.QMacStyle.inherits" href="#-PythonQt.private.QMacStyle.inherits"><span class="function-name">PythonQt.private.QMacStyle.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -4425,322 +4255,241 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.private.QMacStyle.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.installEventFilter</span> = &lt;unbound qt slot installEventFilter of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.installEventFilter</span> = \<unbound qt slot installEventFilter of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.isSignalConnected</span> = \<unbound qt slot isSignalConnected of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.isWidgetType</span> = &lt;unbound qt slot isWidgetType of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.isWidgetType</span> = \<unbound qt slot isWidgetType of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.isWindowType</span> = &lt;unbound qt slot isWindowType of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.isWindowType</span> = \<unbound qt slot isWindowType of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.itemPixmapRect"></a>
 
 ### `itemPixmapRect`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.itemPixmapRect</span> = &lt;unbound qt slot py_q_itemPixmapRect of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.itemPixmapRect</span> = \<unbound qt slot py_q_itemPixmapRect of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.killTimer</span> = &lt;unbound qt slot killTimer of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.killTimer</span> = \<unbound qt slot killTimer of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.layoutSpacing"></a>
 
 ### `layoutSpacing`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.layoutSpacing</span> = &lt;unbound qt slot py_q_layoutSpacing of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.layoutSpacing</span> = \<unbound qt slot py_q_layoutSpacing of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.metaObject</span> = &lt;unbound qt slot metaObject of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.metaObject</span> = \<unbound qt slot metaObject of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.moveToThread</span> = &lt;unbound qt slot moveToThread of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.moveToThread</span> = \<unbound qt slot moveToThread of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.parent"></a>
 
 ### `parent`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.parent</span> = &lt;unbound qt slot parent of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.parent</span> = \<unbound qt slot parent of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.pixelMetric"></a>
 
 ### `pixelMetric`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.pixelMetric</span> = &lt;unbound qt slot py_q_pixelMetric of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.pixelMetric</span> = \<unbound qt slot py_q_pixelMetric of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.polish"></a>
 
 ### `polish`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.polish</span> = &lt;unbound qt slot py_q_polish of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.polish</span> = \<unbound qt slot py_q_polish of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.property"></a>
 
 ### `property`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.property</span> = &lt;unbound qt slot property of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.property</span> = \<unbound qt slot property of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.proxy"></a>
 
 ### `proxy`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.proxy</span> = &lt;unbound qt slot proxy of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.proxy</span> = \<unbound qt slot proxy of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.removeEventFilter</span> = \<unbound qt slot removeEventFilter of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.sender</span> = &lt;unbound qt slot sender of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.sender</span> = \<unbound qt slot sender of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.setObjectName</span> = &lt;unbound qt slot setObjectName of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.setObjectName</span> = \<unbound qt slot setObjectName of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.setParent</span> = &lt;unbound qt slot setParent of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.setParent</span> = \<unbound qt slot setParent of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.setProperty</span> = &lt;unbound qt slot setProperty of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.setProperty</span> = \<unbound qt slot setProperty of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.signalsBlocked</span> = \<unbound qt slot signalsBlocked of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.sizeFromContents"></a>
 
 ### `sizeFromContents`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.sizeFromContents</span> = &lt;unbound qt slot py_q_sizeFromContents of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.sizeFromContents</span> = \<unbound qt slot py_q_sizeFromContents of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.sliderPositionFromValue"></a>
 
 ### `sliderPositionFromValue`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.sliderPositionFromValue</span> = &lt;unbound qt slot static_QStyle_sliderPositionFromValue of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.sliderPositionFromValue</span> = \<unbound qt slot static_QStyle_sliderPositionFromValue of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.sliderValueFromPosition"></a>
 
 ### `sliderValueFromPosition`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.sliderValueFromPosition</span> = &lt;unbound qt slot static_QStyle_sliderValueFromPosition of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.sliderValueFromPosition</span> = \<unbound qt slot static_QStyle_sliderValueFromPosition of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.standardIcon"></a>
 
 ### `standardIcon`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.standardIcon</span> = &lt;unbound qt slot py_q_standardIcon of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.standardIcon</span> = \<unbound qt slot py_q_standardIcon of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.standardPalette"></a>
 
 ### `standardPalette`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.standardPalette</span> = &lt;unbound qt slot py_q_standardPalette of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.standardPalette</span> = \<unbound qt slot py_q_standardPalette of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.standardPixmap"></a>
 
 ### `standardPixmap`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.standardPixmap</span> = &lt;unbound qt slot py_q_standardPixmap of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.standardPixmap</span> = \<unbound qt slot py_q_standardPixmap of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.startTimer</span> = &lt;unbound qt slot startTimer of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.startTimer</span> = \<unbound qt slot startTimer of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.styleHint"></a>
 
 ### `styleHint`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.styleHint</span> = &lt;unbound qt slot py_q_styleHint of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.styleHint</span> = \<unbound qt slot py_q_styleHint of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.subControlRect"></a>
 
 ### `subControlRect`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.subControlRect</span> = &lt;unbound qt slot py_q_subControlRect of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.subControlRect</span> = \<unbound qt slot py_q_subControlRect of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.subElementRect"></a>
 
 ### `subElementRect`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.subElementRect</span> = &lt;unbound qt slot py_q_subElementRect of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.subElementRect</span> = \<unbound qt slot py_q_subElementRect of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.thread</span> = &lt;unbound qt slot thread of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.thread</span> = \<unbound qt slot thread of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.timerEvent</span> = \<unbound qt slot py_q_timerEvent of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.tr</span> = &lt;unbound qt slot tr of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.tr</span> = \<unbound qt slot tr of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.unpolish"></a>
 
 ### `unpolish`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.unpolish</span> = &lt;unbound qt slot py_q_unpolish of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.unpolish</span> = \<unbound qt slot py_q_unpolish of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.visualAlignment"></a>
 
 ### `visualAlignment`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.visualAlignment</span> = &lt;unbound qt slot static_QStyle_visualAlignment of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.visualAlignment</span> = \<unbound qt slot static_QStyle_visualAlignment of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.visualPos"></a>
 
 ### `visualPos`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.visualPos</span> = &lt;unbound qt slot static_QStyle_visualPos of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.visualPos</span> = \<unbound qt slot static_QStyle_visualPos of QMacStyle type>
 
 <a name="PythonQt.private.QMacStyle.visualRect"></a>
 
 ### `visualRect`
 
-
-<span class="other-name">PythonQt.private.QMacStyle.visualRect</span> = &lt;unbound qt slot static_QStyle_visualRect of QMacStyle type&gt;
-
+<span class="other-name">PythonQt.private.QMacStyle.visualRect</span> = \<unbound qt slot static_QStyle_visualRect of QMacStyle type>
 
 <a name="PythonQt.private.QObject"></a>
 
 ## `QObject`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.private.QObject</span> = <a name="PythonQt.private.QObject" href="#PythonQt.private.QObject">class QObject</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.private.html#QObject">QObject</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QObject-__init__" href="#QObject-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -4748,7 +4497,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -4763,7 +4512,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of QObject type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of QObject type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#PythonQt.private.QObject-blockSignals">blockSignals</a>(a, b) -> bool</pre>
 
@@ -4957,7 +4706,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QObject-__delattr__" href="#QObject-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QObject-__delattr__" href="#QObject-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.private.QObject-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -5023,42 +4772,34 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.private.QObject-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.private.QObject.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">PythonQt.private.QObject.blockSignals</span> = &lt;unbound qt slot blockSignals of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.blockSignals</span> = \<unbound qt slot blockSignals of QObject type>
 
 <a name="PythonQt.private.QObject.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">PythonQt.private.QObject.childEvent</span> = &lt;unbound qt slot py_q_childEvent of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.childEvent</span> = \<unbound qt slot py_q_childEvent of QObject type>
 
 <a name="PythonQt.private.QObject.children"></a>
 
 ### `children`
 
-
-<span class="other-name">PythonQt.private.QObject.children</span> = &lt;unbound qt slot children of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.children</span> = \<unbound qt slot children of QObject type>
 
 <a name="PythonQt.private.QObject.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.private.QObject.className" href="#-PythonQt.private.QObject.className"><span class="function-name">PythonQt.private.QObject.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -5066,28 +4807,21 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.private.QObject.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">PythonQt.private.QObject.connect</span> = &lt;unbound qt slot connect of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.connect</span> = \<unbound qt slot connect of QObject type>
 
 <a name="PythonQt.private.QObject.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">PythonQt.private.QObject.customEvent</span> = &lt;unbound qt slot py_q_customEvent of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.customEvent</span> = \<unbound qt slot py_q_customEvent of QObject type>
 
 <a name="PythonQt.private.QObject.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.private.QObject.delete" href="#-PythonQt.private.QObject.delete"><span class="function-name">PythonQt.private.QObject.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -5095,84 +4829,63 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.private.QObject.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">PythonQt.private.QObject.deleteLater</span> = &lt;unbound qt slot deleteLater of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.deleteLater</span> = \<unbound qt slot deleteLater of QObject type>
 
 <a name="PythonQt.private.QObject.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">PythonQt.private.QObject.disconnect</span> = &lt;unbound qt slot disconnect of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.disconnect</span> = \<unbound qt slot disconnect of QObject type>
 
 <a name="PythonQt.private.QObject.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">PythonQt.private.QObject.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of QObject type>
 
 <a name="PythonQt.private.QObject.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">PythonQt.private.QObject.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of QObject type>
 
 <a name="PythonQt.private.QObject.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">PythonQt.private.QObject.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of QObject type>
 
 <a name="PythonQt.private.QObject.event"></a>
 
 ### `event`
 
-
-<span class="other-name">PythonQt.private.QObject.event</span> = &lt;unbound qt slot py_q_event of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.event</span> = \<unbound qt slot py_q_event of QObject type>
 
 <a name="PythonQt.private.QObject.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">PythonQt.private.QObject.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.eventFilter</span> = \<unbound qt slot py_q_eventFilter of QObject type>
 
 <a name="PythonQt.private.QObject.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">PythonQt.private.QObject.findChild</span> = &lt;unbound qt slot findChild of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.findChild</span> = \<unbound qt slot findChild of QObject type>
 
 <a name="PythonQt.private.QObject.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">PythonQt.private.QObject.findChildren</span> = &lt;unbound qt slot findChildren of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.findChildren</span> = \<unbound qt slot findChildren of QObject type>
 
 <a name="PythonQt.private.QObject.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.private.QObject.help" href="#-PythonQt.private.QObject.help"><span class="function-name">PythonQt.private.QObject.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -5180,12 +4893,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.private.QObject.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.private.QObject.inherits" href="#-PythonQt.private.QObject.inherits"><span class="function-name">PythonQt.private.QObject.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -5193,178 +4903,133 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.private.QObject.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">PythonQt.private.QObject.installEventFilter</span> = &lt;unbound qt slot installEventFilter of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.installEventFilter</span> = \<unbound qt slot installEventFilter of QObject type>
 
 <a name="PythonQt.private.QObject.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">PythonQt.private.QObject.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.isSignalConnected</span> = \<unbound qt slot isSignalConnected of QObject type>
 
 <a name="PythonQt.private.QObject.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">PythonQt.private.QObject.isWidgetType</span> = &lt;unbound qt slot isWidgetType of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.isWidgetType</span> = \<unbound qt slot isWidgetType of QObject type>
 
 <a name="PythonQt.private.QObject.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">PythonQt.private.QObject.isWindowType</span> = &lt;unbound qt slot isWindowType of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.isWindowType</span> = \<unbound qt slot isWindowType of QObject type>
 
 <a name="PythonQt.private.QObject.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">PythonQt.private.QObject.killTimer</span> = &lt;unbound qt slot killTimer of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.killTimer</span> = \<unbound qt slot killTimer of QObject type>
 
 <a name="PythonQt.private.QObject.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">PythonQt.private.QObject.metaObject</span> = &lt;unbound qt slot metaObject of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.metaObject</span> = \<unbound qt slot metaObject of QObject type>
 
 <a name="PythonQt.private.QObject.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">PythonQt.private.QObject.moveToThread</span> = &lt;unbound qt slot moveToThread of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.moveToThread</span> = \<unbound qt slot moveToThread of QObject type>
 
 <a name="PythonQt.private.QObject.parent"></a>
 
 ### `parent`
 
-
-<span class="other-name">PythonQt.private.QObject.parent</span> = &lt;unbound qt slot parent of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.parent</span> = \<unbound qt slot parent of QObject type>
 
 <a name="PythonQt.private.QObject.property"></a>
 
 ### `property`
 
-
-<span class="other-name">PythonQt.private.QObject.property</span> = &lt;unbound qt slot property of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.property</span> = \<unbound qt slot property of QObject type>
 
 <a name="PythonQt.private.QObject.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">PythonQt.private.QObject.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.removeEventFilter</span> = \<unbound qt slot removeEventFilter of QObject type>
 
 <a name="PythonQt.private.QObject.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">PythonQt.private.QObject.sender</span> = &lt;unbound qt slot sender of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.sender</span> = \<unbound qt slot sender of QObject type>
 
 <a name="PythonQt.private.QObject.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">PythonQt.private.QObject.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of QObject type>
 
 <a name="PythonQt.private.QObject.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">PythonQt.private.QObject.setObjectName</span> = &lt;unbound qt slot setObjectName of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.setObjectName</span> = \<unbound qt slot setObjectName of QObject type>
 
 <a name="PythonQt.private.QObject.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">PythonQt.private.QObject.setParent</span> = &lt;unbound qt slot setParent of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.setParent</span> = \<unbound qt slot setParent of QObject type>
 
 <a name="PythonQt.private.QObject.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">PythonQt.private.QObject.setProperty</span> = &lt;unbound qt slot setProperty of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.setProperty</span> = \<unbound qt slot setProperty of QObject type>
 
 <a name="PythonQt.private.QObject.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">PythonQt.private.QObject.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.signalsBlocked</span> = \<unbound qt slot signalsBlocked of QObject type>
 
 <a name="PythonQt.private.QObject.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">PythonQt.private.QObject.startTimer</span> = &lt;unbound qt slot startTimer of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.startTimer</span> = \<unbound qt slot startTimer of QObject type>
 
 <a name="PythonQt.private.QObject.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">PythonQt.private.QObject.thread</span> = &lt;unbound qt slot thread of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.thread</span> = \<unbound qt slot thread of QObject type>
 
 <a name="PythonQt.private.QObject.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">PythonQt.private.QObject.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.timerEvent</span> = \<unbound qt slot py_q_timerEvent of QObject type>
 
 <a name="PythonQt.private.QObject.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">PythonQt.private.QObject.tr</span> = &lt;unbound qt slot tr of QObject type&gt;
-
+<span class="other-name">PythonQt.private.QObject.tr</span> = \<unbound qt slot tr of QObject type>
 
 <a name="PythonQt.private.VictoriaApplication"></a>
 
 ## `VictoriaApplication`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.private.VictoriaApplication</span> = <a name="PythonQt.private.VictoriaApplication" href="#PythonQt.private.VictoriaApplication">class VictoriaApplication</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.private.html#VictoriaApplication">VictoriaApplication</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
@@ -5381,7 +5046,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">ApplicationFlags</span> = 329992</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">ApplicationFlags</span> = 329992</dt></dl>
 <dl><dt><span class="other-name">ColorSpec</span> = &lt;class 'PythonQt.QtGui.ColorSpec'&gt;</dt></dl>
 <dl><dt><span class="other-name">CustomColor</span> = 1</dt></dl>
 <dl><dt><span class="other-name">ManyColor</span> = 2</dt></dl>
@@ -6136,7 +5801,7 @@
 </dd></dl>
 <dl><dt><span class="other-name">windowIcon</span> = QIcon (QIcon at: 0x0)</dt></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="VictoriaApplication-__delattr__" href="#VictoriaApplication-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="VictoriaApplication-__delattr__" href="#VictoriaApplication-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.private.VictoriaApplication-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -6207,154 +5872,118 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.private.VictoriaApplication-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.private.VictoriaApplication.aboutQt"></a>
 
 ### `aboutQt`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.aboutQt</span> = &lt;unbound qt slot aboutQt of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.aboutQt</span> = \<unbound qt slot aboutQt of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.activeModalWidget"></a>
 
 ### `activeModalWidget`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.activeModalWidget</span> = &lt;unbound qt slot static_QApplication_activeModalWidget of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.activeModalWidget</span> = \<unbound qt slot static_QApplication_activeModalWidget of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.activePopupWidget"></a>
 
 ### `activePopupWidget`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.activePopupWidget</span> = &lt;unbound qt slot static_QApplication_activePopupWidget of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.activePopupWidget</span> = \<unbound qt slot static_QApplication_activePopupWidget of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.activeWindow"></a>
 
 ### `activeWindow`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.activeWindow</span> = &lt;unbound qt slot static_QApplication_activeWindow of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.activeWindow</span> = \<unbound qt slot static_QApplication_activeWindow of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.addLibraryPath"></a>
 
 ### `addLibraryPath`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.addLibraryPath</span> = &lt;unbound qt slot static_QCoreApplication_addLibraryPath of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.addLibraryPath</span> = \<unbound qt slot static_QCoreApplication_addLibraryPath of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.alert"></a>
 
 ### `alert`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.alert</span> = &lt;unbound qt slot static_QApplication_alert of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.alert</span> = \<unbound qt slot static_QApplication_alert of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.allWidgets"></a>
 
 ### `allWidgets`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.allWidgets</span> = &lt;unbound qt slot static_QApplication_allWidgets of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.allWidgets</span> = \<unbound qt slot static_QApplication_allWidgets of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.allWindows"></a>
 
 ### `allWindows`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.allWindows</span> = &lt;unbound qt slot static_QGuiApplication_allWindows of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.allWindows</span> = \<unbound qt slot static_QGuiApplication_allWindows of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.applicationDirPath"></a>
 
 ### `applicationDirPath`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.applicationDirPath</span> = &lt;unbound qt slot static_QCoreApplication_applicationDirPath of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.applicationDirPath</span> = \<unbound qt slot static_QCoreApplication_applicationDirPath of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.applicationFilePath"></a>
 
 ### `applicationFilePath`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.applicationFilePath</span> = &lt;unbound qt slot static_QCoreApplication_applicationFilePath of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.applicationFilePath</span> = \<unbound qt slot static_QCoreApplication_applicationFilePath of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.applicationPid"></a>
 
 ### `applicationPid`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.applicationPid</span> = &lt;unbound qt slot static_QCoreApplication_applicationPid of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.applicationPid</span> = \<unbound qt slot static_QCoreApplication_applicationPid of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.applicationState"></a>
 
 ### `applicationState`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.applicationState</span> = &lt;unbound qt slot static_QGuiApplication_applicationState of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.applicationState</span> = \<unbound qt slot static_QGuiApplication_applicationState of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.beep"></a>
 
 ### `beep`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.beep</span> = &lt;unbound qt slot static_QApplication_beep of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.beep</span> = \<unbound qt slot static_QApplication_beep of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.blockSignals</span> = &lt;unbound qt slot blockSignals of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.blockSignals</span> = \<unbound qt slot blockSignals of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.changeOverrideCursor"></a>
 
 ### `changeOverrideCursor`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.changeOverrideCursor</span> = &lt;unbound qt slot static_QGuiApplication_changeOverrideCursor of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.changeOverrideCursor</span> = \<unbound qt slot static_QGuiApplication_changeOverrideCursor of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.childEvent</span> = &lt;unbound qt slot py_q_childEvent of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.childEvent</span> = \<unbound qt slot py_q_childEvent of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.children"></a>
 
 ### `children`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.children</span> = &lt;unbound qt slot children of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.children</span> = \<unbound qt slot children of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.private.VictoriaApplication.className" href="#-PythonQt.private.VictoriaApplication.className"><span class="function-name">PythonQt.private.VictoriaApplication.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -6362,60 +5991,45 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.private.VictoriaApplication.clipboard"></a>
 
 ### `clipboard`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.clipboard</span> = &lt;unbound qt slot static_QGuiApplication_clipboard of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.clipboard</span> = \<unbound qt slot static_QGuiApplication_clipboard of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.closeAllWindows"></a>
 
 ### `closeAllWindows`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.closeAllWindows</span> = &lt;unbound qt slot closeAllWindows of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.closeAllWindows</span> = \<unbound qt slot closeAllWindows of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.closingDown"></a>
 
 ### `closingDown`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.closingDown</span> = &lt;unbound qt slot static_QCoreApplication_closingDown of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.closingDown</span> = \<unbound qt slot static_QCoreApplication_closingDown of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.colorSpec"></a>
 
 ### `colorSpec`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.colorSpec</span> = &lt;unbound qt slot static_QApplication_colorSpec of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.colorSpec</span> = \<unbound qt slot static_QApplication_colorSpec of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.connect</span> = &lt;unbound qt slot connect of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.connect</span> = \<unbound qt slot connect of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.customEvent</span> = &lt;unbound qt slot py_q_customEvent of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.customEvent</span> = \<unbound qt slot py_q_customEvent of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.private.VictoriaApplication.delete" href="#-PythonQt.private.VictoriaApplication.delete"><span class="function-name">PythonQt.private.VictoriaApplication.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -6423,188 +6037,141 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.private.VictoriaApplication.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.deleteLater</span> = &lt;unbound qt slot deleteLater of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.deleteLater</span> = \<unbound qt slot deleteLater of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.desktop"></a>
 
 ### `desktop`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.desktop</span> = &lt;unbound qt slot static_QApplication_desktop of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.desktop</span> = \<unbound qt slot static_QApplication_desktop of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.desktopSettingsAware"></a>
 
 ### `desktopSettingsAware`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.desktopSettingsAware</span> = &lt;unbound qt slot static_QGuiApplication_desktopSettingsAware of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.desktopSettingsAware</span> = \<unbound qt slot static_QGuiApplication_desktopSettingsAware of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.devicePixelRatio"></a>
 
 ### `devicePixelRatio`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.devicePixelRatio</span> = &lt;unbound qt slot devicePixelRatio of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.devicePixelRatio</span> = \<unbound qt slot devicePixelRatio of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.disconnect</span> = &lt;unbound qt slot disconnect of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.disconnect</span> = \<unbound qt slot disconnect of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.doZoomWindow"></a>
 
 ### `doZoomWindow`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.doZoomWindow</span> = &lt;unbound qt slot doZoomWindow of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.doZoomWindow</span> = \<unbound qt slot doZoomWindow of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.event"></a>
 
 ### `event`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.event</span> = &lt;unbound qt slot py_q_event of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.event</span> = \<unbound qt slot py_q_event of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.eventDispatcher"></a>
 
 ### `eventDispatcher`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.eventDispatcher</span> = &lt;unbound qt slot static_QCoreApplication_eventDispatcher of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.eventDispatcher</span> = \<unbound qt slot static_QCoreApplication_eventDispatcher of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.eventFilter</span> = \<unbound qt slot py_q_eventFilter of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.exec"></a>
 
 ### `exec`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.exec</span> = &lt;unbound qt slot static_QApplication_exec of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.exec</span> = \<unbound qt slot static_QApplication_exec of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.exit"></a>
 
 ### `exit`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.exit</span> = &lt;unbound qt slot static_QCoreApplication_exit of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.exit</span> = \<unbound qt slot static_QCoreApplication_exit of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.findChild</span> = &lt;unbound qt slot findChild of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.findChild</span> = \<unbound qt slot findChild of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.findChildren</span> = &lt;unbound qt slot findChildren of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.findChildren</span> = \<unbound qt slot findChildren of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.flush"></a>
 
 ### `flush`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.flush</span> = &lt;unbound qt slot static_QCoreApplication_flush of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.flush</span> = \<unbound qt slot static_QCoreApplication_flush of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.focusObject"></a>
 
 ### `focusObject`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.focusObject</span> = &lt;unbound qt slot static_QGuiApplication_focusObject of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.focusObject</span> = \<unbound qt slot static_QGuiApplication_focusObject of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.focusWidget"></a>
 
 ### `focusWidget`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.focusWidget</span> = &lt;unbound qt slot static_QApplication_focusWidget of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.focusWidget</span> = \<unbound qt slot static_QApplication_focusWidget of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.focusWindow"></a>
 
 ### `focusWindow`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.focusWindow</span> = &lt;unbound qt slot static_QGuiApplication_focusWindow of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.focusWindow</span> = \<unbound qt slot static_QGuiApplication_focusWindow of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.font"></a>
 
 ### `font`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.font</span> = &lt;unbound qt slot static_QApplication_font of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.font</span> = \<unbound qt slot static_QApplication_font of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.hasPendingEvents"></a>
 
 ### `hasPendingEvents`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.hasPendingEvents</span> = &lt;unbound qt slot static_QCoreApplication_hasPendingEvents of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.hasPendingEvents</span> = \<unbound qt slot static_QCoreApplication_hasPendingEvents of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.private.VictoriaApplication.help" href="#-PythonQt.private.VictoriaApplication.help"><span class="function-name">PythonQt.private.VictoriaApplication.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -6612,12 +6179,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.private.VictoriaApplication.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.private.VictoriaApplication.inherits" href="#-PythonQt.private.VictoriaApplication.inherits"><span class="function-name">PythonQt.private.VictoriaApplication.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -6625,739 +6189,554 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.private.VictoriaApplication.inputMethod"></a>
 
 ### `inputMethod`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.inputMethod</span> = &lt;unbound qt slot static_QGuiApplication_inputMethod of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.inputMethod</span> = \<unbound qt slot static_QGuiApplication_inputMethod of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.installEventFilter</span> = &lt;unbound qt slot installEventFilter of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.installEventFilter</span> = \<unbound qt slot installEventFilter of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.installTranslator"></a>
 
 ### `installTranslator`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.installTranslator</span> = &lt;unbound qt slot static_QCoreApplication_installTranslator of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.installTranslator</span> = \<unbound qt slot static_QCoreApplication_installTranslator of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.instance"></a>
 
 ### `instance`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.instance</span> = &lt;unbound qt slot static_QCoreApplication_instance of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.instance</span> = \<unbound qt slot static_QCoreApplication_instance of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.isEffectEnabled"></a>
 
 ### `isEffectEnabled`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.isEffectEnabled</span> = &lt;unbound qt slot static_QApplication_isEffectEnabled of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.isEffectEnabled</span> = \<unbound qt slot static_QApplication_isEffectEnabled of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.isFallbackSessionManagementEnabled"></a>
 
 ### `isFallbackSessionManagementEnabled`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.isFallbackSessionManagementEnabled</span> = &lt;unbound qt slot static_QGuiApplication_isFallba...ionManagementEnabled of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.isFallbackSessionManagementEnabled</span> = \<unbound qt slot static_QGuiApplication_isFallba...ionManagementEnabled of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.isLeftToRight"></a>
 
 ### `isLeftToRight`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.isLeftToRight</span> = &lt;unbound qt slot static_QGuiApplication_isLeftToRight of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.isLeftToRight</span> = \<unbound qt slot static_QGuiApplication_isLeftToRight of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.isQuitLockEnabled"></a>
 
 ### `isQuitLockEnabled`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.isQuitLockEnabled</span> = &lt;unbound qt slot static_QCoreApplication_isQuitLockEnabled of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.isQuitLockEnabled</span> = \<unbound qt slot static_QCoreApplication_isQuitLockEnabled of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.isRightToLeft"></a>
 
 ### `isRightToLeft`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.isRightToLeft</span> = &lt;unbound qt slot static_QGuiApplication_isRightToLeft of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.isRightToLeft</span> = \<unbound qt slot static_QGuiApplication_isRightToLeft of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.isSavingSession"></a>
 
 ### `isSavingSession`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.isSavingSession</span> = &lt;unbound qt slot isSavingSession of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.isSavingSession</span> = \<unbound qt slot isSavingSession of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.isSessionRestored"></a>
 
 ### `isSessionRestored`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.isSessionRestored</span> = &lt;unbound qt slot isSessionRestored of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.isSessionRestored</span> = \<unbound qt slot isSessionRestored of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.isSetuidAllowed"></a>
 
 ### `isSetuidAllowed`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.isSetuidAllowed</span> = &lt;unbound qt slot static_QCoreApplication_isSetuidAllowed of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.isSetuidAllowed</span> = \<unbound qt slot static_QCoreApplication_isSetuidAllowed of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.isSignalConnected</span> = \<unbound qt slot isSignalConnected of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.isWidgetType</span> = &lt;unbound qt slot isWidgetType of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.isWidgetType</span> = \<unbound qt slot isWidgetType of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.isWindowType</span> = &lt;unbound qt slot isWindowType of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.isWindowType</span> = \<unbound qt slot isWindowType of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.keyboardModifiers"></a>
 
 ### `keyboardModifiers`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.keyboardModifiers</span> = &lt;unbound qt slot static_QGuiApplication_keyboardModifiers of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.keyboardModifiers</span> = \<unbound qt slot static_QGuiApplication_keyboardModifiers of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.killTimer</span> = &lt;unbound qt slot killTimer of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.killTimer</span> = \<unbound qt slot killTimer of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.libraryPaths"></a>
 
 ### `libraryPaths`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.libraryPaths</span> = &lt;unbound qt slot static_QCoreApplication_libraryPaths of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.libraryPaths</span> = \<unbound qt slot static_QCoreApplication_libraryPaths of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.metaObject</span> = &lt;unbound qt slot metaObject of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.metaObject</span> = \<unbound qt slot metaObject of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.modalWindow"></a>
 
 ### `modalWindow`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.modalWindow</span> = &lt;unbound qt slot static_QGuiApplication_modalWindow of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.modalWindow</span> = \<unbound qt slot static_QGuiApplication_modalWindow of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.mouseButtons"></a>
 
 ### `mouseButtons`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.mouseButtons</span> = &lt;unbound qt slot static_QGuiApplication_mouseButtons of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.mouseButtons</span> = \<unbound qt slot static_QGuiApplication_mouseButtons of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.moveToThread</span> = &lt;unbound qt slot moveToThread of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.moveToThread</span> = \<unbound qt slot moveToThread of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.notify"></a>
 
 ### `notify`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.notify</span> = &lt;unbound qt slot py_q_notify of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.notify</span> = \<unbound qt slot py_q_notify of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.overrideCursor"></a>
 
 ### `overrideCursor`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.overrideCursor</span> = &lt;unbound qt slot static_QGuiApplication_overrideCursor of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.overrideCursor</span> = \<unbound qt slot static_QGuiApplication_overrideCursor of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.palette"></a>
 
 ### `palette`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.palette</span> = &lt;unbound qt slot static_QApplication_palette of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.palette</span> = \<unbound qt slot static_QApplication_palette of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.parent"></a>
 
 ### `parent`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.parent</span> = &lt;unbound qt slot parent of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.parent</span> = \<unbound qt slot parent of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.postEvent"></a>
 
 ### `postEvent`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.postEvent</span> = &lt;unbound qt slot static_QCoreApplication_postEvent of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.postEvent</span> = \<unbound qt slot static_QCoreApplication_postEvent of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.processEvents"></a>
 
 ### `processEvents`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.processEvents</span> = &lt;unbound qt slot static_QCoreApplication_processEvents of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.processEvents</span> = \<unbound qt slot static_QCoreApplication_processEvents of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.property"></a>
 
 ### `property`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.property</span> = &lt;unbound qt slot property of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.property</span> = \<unbound qt slot property of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.queryKeyboardModifiers"></a>
 
 ### `queryKeyboardModifiers`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.queryKeyboardModifiers</span> = &lt;unbound qt slot static_QGuiApplication_queryKeyboardModifiers of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.queryKeyboardModifiers</span> = \<unbound qt slot static_QGuiApplication_queryKeyboardModifiers of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.quit"></a>
 
 ### `quit`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.quit</span> = &lt;unbound qt slot quit of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.quit</span> = \<unbound qt slot quit of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.removeEventFilter</span> = \<unbound qt slot removeEventFilter of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.removeLibraryPath"></a>
 
 ### `removeLibraryPath`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.removeLibraryPath</span> = &lt;unbound qt slot static_QCoreApplication_removeLibraryPath of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.removeLibraryPath</span> = \<unbound qt slot static_QCoreApplication_removeLibraryPath of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.removePostedEvents"></a>
 
 ### `removePostedEvents`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.removePostedEvents</span> = &lt;unbound qt slot static_QCoreApplication_removePostedEvents of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.removePostedEvents</span> = \<unbound qt slot static_QCoreApplication_removePostedEvents of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.removeTranslator"></a>
 
 ### `removeTranslator`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.removeTranslator</span> = &lt;unbound qt slot static_QCoreApplication_removeTranslator of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.removeTranslator</span> = \<unbound qt slot static_QCoreApplication_removeTranslator of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.restoreOverrideCursor"></a>
 
 ### `restoreOverrideCursor`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.restoreOverrideCursor</span> = &lt;unbound qt slot static_QGuiApplication_restoreOverrideCursor of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.restoreOverrideCursor</span> = \<unbound qt slot static_QGuiApplication_restoreOverrideCursor of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.screens"></a>
 
 ### `screens`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.screens</span> = &lt;unbound qt slot static_QGuiApplication_screens of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.screens</span> = \<unbound qt slot static_QGuiApplication_screens of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.sender</span> = &lt;unbound qt slot sender of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.sender</span> = \<unbound qt slot sender of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.sendEvent"></a>
 
 ### `sendEvent`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.sendEvent</span> = &lt;unbound qt slot static_QCoreApplication_sendEvent of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.sendEvent</span> = \<unbound qt slot static_QCoreApplication_sendEvent of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.sendPostedEvents"></a>
 
 ### `sendPostedEvents`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.sendPostedEvents</span> = &lt;unbound qt slot static_QCoreApplication_sendPostedEvents of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.sendPostedEvents</span> = \<unbound qt slot static_QCoreApplication_sendPostedEvents of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.sessionId"></a>
 
 ### `sessionId`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.sessionId</span> = &lt;unbound qt slot sessionId of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.sessionId</span> = \<unbound qt slot sessionId of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.sessionKey"></a>
 
 ### `sessionKey`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.sessionKey</span> = &lt;unbound qt slot sessionKey of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.sessionKey</span> = \<unbound qt slot sessionKey of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setActiveWindow"></a>
 
 ### `setActiveWindow`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setActiveWindow</span> = &lt;unbound qt slot static_QApplication_setActiveWindow of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setActiveWindow</span> = \<unbound qt slot static_QApplication_setActiveWindow of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setApplicationDisplayName"></a>
 
 ### `setApplicationDisplayName`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setApplicationDisplayName</span> = &lt;unbound qt slot static_QGuiApplication_setApplicationDisplayName of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setApplicationDisplayName</span> = \<unbound qt slot static_QGuiApplication_setApplicationDisplayName of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setApplicationName"></a>
 
 ### `setApplicationName`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setApplicationName</span> = &lt;unbound qt slot static_QCoreApplication_setApplicationName of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setApplicationName</span> = \<unbound qt slot static_QCoreApplication_setApplicationName of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setApplicationVersion"></a>
 
 ### `setApplicationVersion`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setApplicationVersion</span> = &lt;unbound qt slot static_QCoreApplication_setApplicationVersion of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setApplicationVersion</span> = \<unbound qt slot static_QCoreApplication_setApplicationVersion of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setAttribute"></a>
 
 ### `setAttribute`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setAttribute</span> = &lt;unbound qt slot static_QCoreApplication_setAttribute of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setAttribute</span> = \<unbound qt slot static_QCoreApplication_setAttribute of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setAutoSipEnabled"></a>
 
 ### `setAutoSipEnabled`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setAutoSipEnabled</span> = &lt;unbound qt slot setAutoSipEnabled of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setAutoSipEnabled</span> = \<unbound qt slot setAutoSipEnabled of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setColorSpec"></a>
 
 ### `setColorSpec`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setColorSpec</span> = &lt;unbound qt slot static_QApplication_setColorSpec of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setColorSpec</span> = \<unbound qt slot static_QApplication_setColorSpec of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setCursorFlashTime"></a>
 
 ### `setCursorFlashTime`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setCursorFlashTime</span> = &lt;unbound qt slot static_QApplication_setCursorFlashTime of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setCursorFlashTime</span> = \<unbound qt slot static_QApplication_setCursorFlashTime of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setDesktopSettingsAware"></a>
 
 ### `setDesktopSettingsAware`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setDesktopSettingsAware</span> = &lt;unbound qt slot static_QGuiApplication_setDesktopSettingsAware of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setDesktopSettingsAware</span> = \<unbound qt slot static_QGuiApplication_setDesktopSettingsAware of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setDoubleClickInterval"></a>
 
 ### `setDoubleClickInterval`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setDoubleClickInterval</span> = &lt;unbound qt slot static_QApplication_setDoubleClickInterval of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setDoubleClickInterval</span> = \<unbound qt slot static_QApplication_setDoubleClickInterval of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setEffectEnabled"></a>
 
 ### `setEffectEnabled`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setEffectEnabled</span> = &lt;unbound qt slot static_QApplication_setEffectEnabled of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setEffectEnabled</span> = \<unbound qt slot static_QApplication_setEffectEnabled of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setEventDispatcher"></a>
 
 ### `setEventDispatcher`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setEventDispatcher</span> = &lt;unbound qt slot static_QCoreApplication_setEventDispatcher of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setEventDispatcher</span> = \<unbound qt slot static_QCoreApplication_setEventDispatcher of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setFallbackSessionManagementEnabled"></a>
 
 ### `setFallbackSessionManagementEnabled`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setFallbackSessionManagementEnabled</span> = &lt;unbound qt slot static_QGuiApplication_setFallb...ionManagementEnabled of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setFallbackSessionManagementEnabled</span> = \<unbound qt slot static_QGuiApplication_setFallb...ionManagementEnabled of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setFont"></a>
 
 ### `setFont`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setFont</span> = &lt;unbound qt slot static_QApplication_setFont of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setFont</span> = \<unbound qt slot static_QApplication_setFont of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setGlobalStrut"></a>
 
 ### `setGlobalStrut`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setGlobalStrut</span> = &lt;unbound qt slot static_QApplication_setGlobalStrut of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setGlobalStrut</span> = \<unbound qt slot static_QApplication_setGlobalStrut of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setKeyboardInputInterval"></a>
 
 ### `setKeyboardInputInterval`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setKeyboardInputInterval</span> = &lt;unbound qt slot static_QApplication_setKeyboardInputInterval of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setKeyboardInputInterval</span> = \<unbound qt slot static_QApplication_setKeyboardInputInterval of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setLayoutDirection"></a>
 
 ### `setLayoutDirection`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setLayoutDirection</span> = &lt;unbound qt slot static_QGuiApplication_setLayoutDirection of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setLayoutDirection</span> = \<unbound qt slot static_QGuiApplication_setLayoutDirection of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setLibraryPaths"></a>
 
 ### `setLibraryPaths`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setLibraryPaths</span> = &lt;unbound qt slot static_QCoreApplication_setLibraryPaths of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setLibraryPaths</span> = \<unbound qt slot static_QCoreApplication_setLibraryPaths of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setObjectName</span> = &lt;unbound qt slot setObjectName of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setObjectName</span> = \<unbound qt slot setObjectName of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setOrganizationDomain"></a>
 
 ### `setOrganizationDomain`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setOrganizationDomain</span> = &lt;unbound qt slot static_QCoreApplication_setOrganizationDomain of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setOrganizationDomain</span> = \<unbound qt slot static_QCoreApplication_setOrganizationDomain of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setOrganizationName"></a>
 
 ### `setOrganizationName`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setOrganizationName</span> = &lt;unbound qt slot static_QCoreApplication_setOrganizationName of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setOrganizationName</span> = \<unbound qt slot static_QCoreApplication_setOrganizationName of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setOverrideCursor"></a>
 
 ### `setOverrideCursor`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setOverrideCursor</span> = &lt;unbound qt slot static_QGuiApplication_setOverrideCursor of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setOverrideCursor</span> = \<unbound qt slot static_QGuiApplication_setOverrideCursor of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setPalette"></a>
 
 ### `setPalette`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setPalette</span> = &lt;unbound qt slot static_QApplication_setPalette of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setPalette</span> = \<unbound qt slot static_QApplication_setPalette of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setParent</span> = &lt;unbound qt slot setParent of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setParent</span> = \<unbound qt slot setParent of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setProperty</span> = &lt;unbound qt slot setProperty of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setProperty</span> = \<unbound qt slot setProperty of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setQuitLockEnabled"></a>
 
 ### `setQuitLockEnabled`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setQuitLockEnabled</span> = &lt;unbound qt slot static_QCoreApplication_setQuitLockEnabled of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setQuitLockEnabled</span> = \<unbound qt slot static_QCoreApplication_setQuitLockEnabled of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setQuitOnLastWindowClosed"></a>
 
 ### `setQuitOnLastWindowClosed`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setQuitOnLastWindowClosed</span> = &lt;unbound qt slot static_QGuiApplication_setQuitOnLastWindowClosed of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setQuitOnLastWindowClosed</span> = \<unbound qt slot static_QGuiApplication_setQuitOnLastWindowClosed of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setSetuidAllowed"></a>
 
 ### `setSetuidAllowed`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setSetuidAllowed</span> = &lt;unbound qt slot static_QCoreApplication_setSetuidAllowed of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setSetuidAllowed</span> = \<unbound qt slot static_QCoreApplication_setSetuidAllowed of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setStartDragDistance"></a>
 
 ### `setStartDragDistance`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setStartDragDistance</span> = &lt;unbound qt slot static_QApplication_setStartDragDistance of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setStartDragDistance</span> = \<unbound qt slot static_QApplication_setStartDragDistance of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setStartDragTime"></a>
 
 ### `setStartDragTime`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setStartDragTime</span> = &lt;unbound qt slot static_QApplication_setStartDragTime of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setStartDragTime</span> = \<unbound qt slot static_QApplication_setStartDragTime of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setStyle"></a>
 
 ### `setStyle`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setStyle</span> = &lt;unbound qt slot static_QApplication_setStyle of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setStyle</span> = \<unbound qt slot static_QApplication_setStyle of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setStyleSheet"></a>
 
 ### `setStyleSheet`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setStyleSheet</span> = &lt;unbound qt slot setStyleSheet of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setStyleSheet</span> = \<unbound qt slot setStyleSheet of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setWheelScrollLines"></a>
 
 ### `setWheelScrollLines`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setWheelScrollLines</span> = &lt;unbound qt slot static_QApplication_setWheelScrollLines of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setWheelScrollLines</span> = \<unbound qt slot static_QApplication_setWheelScrollLines of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.setWindowIcon"></a>
 
 ### `setWindowIcon`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.setWindowIcon</span> = &lt;unbound qt slot static_QApplication_setWindowIcon of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.setWindowIcon</span> = \<unbound qt slot static_QApplication_setWindowIcon of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.signalsBlocked</span> = \<unbound qt slot signalsBlocked of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.startingUp"></a>
 
 ### `startingUp`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.startingUp</span> = &lt;unbound qt slot static_QCoreApplication_startingUp of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.startingUp</span> = \<unbound qt slot static_QCoreApplication_startingUp of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.startTimer</span> = &lt;unbound qt slot startTimer of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.startTimer</span> = \<unbound qt slot startTimer of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.style"></a>
 
 ### `style`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.style</span> = &lt;unbound qt slot static_QApplication_style of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.style</span> = \<unbound qt slot static_QApplication_style of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.styleHints"></a>
 
 ### `styleHints`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.styleHints</span> = &lt;unbound qt slot static_QGuiApplication_styleHints of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.styleHints</span> = \<unbound qt slot static_QGuiApplication_styleHints of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.sync"></a>
 
 ### `sync`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.sync</span> = &lt;unbound qt slot static_QGuiApplication_sync of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.sync</span> = \<unbound qt slot static_QGuiApplication_sync of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.testAttribute"></a>
 
 ### `testAttribute`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.testAttribute</span> = &lt;unbound qt slot static_QCoreApplication_testAttribute of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.testAttribute</span> = \<unbound qt slot static_QCoreApplication_testAttribute of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.thread</span> = &lt;unbound qt slot thread of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.thread</span> = \<unbound qt slot thread of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.timerEvent</span> = \<unbound qt slot py_q_timerEvent of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.topLevelAt"></a>
 
 ### `topLevelAt`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.topLevelAt</span> = &lt;unbound qt slot static_QApplication_topLevelAt of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.topLevelAt</span> = \<unbound qt slot static_QApplication_topLevelAt of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.topLevelWidgets"></a>
 
 ### `topLevelWidgets`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.topLevelWidgets</span> = &lt;unbound qt slot static_QApplication_topLevelWidgets of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.topLevelWidgets</span> = \<unbound qt slot static_QApplication_topLevelWidgets of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.topLevelWindows"></a>
 
 ### `topLevelWindows`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.topLevelWindows</span> = &lt;unbound qt slot static_QGuiApplication_topLevelWindows of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.topLevelWindows</span> = \<unbound qt slot static_QGuiApplication_topLevelWindows of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.tr</span> = &lt;unbound qt slot tr of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.tr</span> = \<unbound qt slot tr of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.translate"></a>
 
 ### `translate`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.translate</span> = &lt;unbound qt slot static_QCoreApplication_translate of VictoriaApplication type&gt;
-
+<span class="other-name">PythonQt.private.VictoriaApplication.translate</span> = \<unbound qt slot static_QCoreApplication_translate of VictoriaApplication type>
 
 <a name="PythonQt.private.VictoriaApplication.widgetAt"></a>
 
 ### `widgetAt`
 
-
-<span class="other-name">PythonQt.private.VictoriaApplication.widgetAt</span> = &lt;unbound qt slot static_QApplication_widgetAt of VictoriaApplication type&gt;
+<span class="other-name">PythonQt.private.VictoriaApplication.widgetAt</span> = \<unbound qt slot static_QApplication_widgetAt of VictoriaApplication type>

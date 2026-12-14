@@ -1,9 +1,6 @@
-
-
 <a name="typerig.core.objects.transform"></a>
 
 # `typerig.core.objects.transform`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.core.html">core</a>.<a href="./typerig.core.objects.html">objects</a>.transform (<span class="info">version 0.26.0)</h2> <div class="module">  <div class="docstring">
 
@@ -16,9 +13,7 @@
 
 </div>  <div class="modules"><h3>Modules</h3><ul class="list"><li>math</li></ul></div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name"><a href="./__builtin__.html#object">__builtin__.object</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.core.objects.transform.html#AdaptiveScale">AdaptiveScale</a></span></li><li><span class="class-name"><a href="./typerig.core.objects.transform.html#Transform">Transform</a></span></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="AdaptiveScale" href="#AdaptiveScale">class <span class="class-name">AdaptiveScale</span></a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"># -- Adaptive scaling ------------------------------------</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="AdaptiveScale-__init__" href="#AdaptiveScale-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, point_arrays, stem_arrays)</span></dt><dd>
 
@@ -26,7 +21,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -43,9 +38,7 @@
 </dd>
 <dt class="class"><h2><a name="Transform" href="#Transform">class <span class="class-name">Transform</span></a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Affine transformations (Object)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Transform-__cmp__" href="#Transform-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(self, other)</span></dt><dd>
 
@@ -128,7 +121,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -144,17 +137,13 @@
 </dl>
 </dd></dl></div></div>
 
-
 <a name="typerig.core.objects.transform.Transform"></a>
 
 ## `Transform`
 
-
 <dt class="class"><h2><span class="class-name">typerig.core.objects.transform.Transform</span> = <a name="typerig.core.objects.transform.Transform" href="#typerig.core.objects.transform.Transform">class Transform</a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Affine transformations (Object)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Transform-__cmp__" href="#Transform-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(self, other)</span></dt><dd>
 
@@ -237,7 +226,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>

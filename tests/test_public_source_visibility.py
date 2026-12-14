@@ -78,7 +78,9 @@ def test_inventory_when_absolute_self_alias_then_private_body_has_public_route(
     assert "pkg.api.value" not in plan["symbols"], "Keep one canonical body"
 
 
-@pytest.mark.parametrize("annotation", ["InitVar[int]", "dataclasses.InitVar[int]", "InitVar"])
+@pytest.mark.parametrize(
+    "annotation", ["InitVar[int]", "dataclasses.InitVar[int]", "InitVar"]
+)
 def test_inventory_when_dataclass_initvar_then_it_is_not_a_member(tmp_path, annotation):
     """InitVar pseudo-fields are __init__ arguments, never class attributes."""
     package = tmp_path / "pkg"

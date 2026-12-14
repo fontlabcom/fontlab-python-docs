@@ -1,15 +1,10 @@
-
-
 <a name="fontgate.fgCmapRecord"></a>
 
 # `fgCmapRecord`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgCmapRecord</span> = <a name="fontgate.fgCmapRecord" href="#fontgate.fgCmapRecord">class fgCmapRecord</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgCmapRecord representation</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgCmapRecord-__add__" href="#fgCmapRecord-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -108,7 +103,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>eid</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>eid</dt>
 </dl>
 <dl class="descriptor"><dt>format</dt>
 </dl>
@@ -123,18 +118,16 @@ Use  of negative indices is not supported.</pre>
 <dl class="descriptor"><dt>type</dt>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgCmapRecord-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgCmapRecord.asDict"></a>
 
 ## `asDict`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCmapRecord.asDict" href="#-fontgate.fgCmapRecord.asDict"><span class="function-name">fontgate.fgCmapRecord.asDict</span></a> = asDict<span class="argspec">(...)</span></dt><dd>
 
@@ -142,16 +135,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCmapRecord.asTuple"></a>
 
 ## `asTuple`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCmapRecord.asTuple" href="#-fontgate.fgCmapRecord.asTuple"><span class="function-name">fontgate.fgCmapRecord.asTuple</span></a> = asTuple<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">represent object as tuple</pre>
 
 </dd></dl>
-

@@ -1,9 +1,6 @@
-
-
 <a name="typerig.core.objects.collection"></a>
 
 # `typerig.core.objects.collection`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.core.html">core</a>.<a href="./typerig.core.objects.html">objects</a>.collection (<span class="info">version 0.28.6)</h2> <div class="module">  <div class="docstring">
 
@@ -16,10 +13,8 @@
 
 </div>  <div class="modules"><h3>Modules</h3><ul class="list"><li>json</li></ul></div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name"><a href="./_abcoll.html#MutableMapping">_abcoll.MutableMapping</a></span>(<span class="bases">_abcoll.Mapping</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.core.objects.collection.html#biDict">biDict</a></span></li><li><span class="class-name"><a href="./typerig.core.objects.collection.html#extBiDict">extBiDict</a></span></li></ul></li></ul></li><li><span class="class-name"><a href="./_abcoll.html#MutableSequence">_abcoll.MutableSequence</a></span>(<span class="bases">_abcoll.Sequence</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.core.objects.collection.html#CustomList">CustomList</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.core.objects.collection.html#dimList">dimList</a></span></li></ul></li></ul></li><li><span class="class-name"><a href="./collections.html#defaultdict">collections.defaultdict</a></span>(<span class="bases">__builtin__.dict</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.core.objects.collection.html#attribdict">attribdict</a></span></li><li><span class="class-name"><a href="./typerig.core.objects.collection.html#treeDict">treeDict</a></span></li></ul></li><li><span class="class-name"><a href="./json.decoder.html#JSONDecoder">json.decoder.JSONDecoder</a></span>(<span class="bases">__builtin__.object</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.core.objects.collection.html#vfj_decoder">vfj_decoder</a></span></li></ul></li><li><span class="class-name"><a href="./json.encoder.html#JSONEncoder">json.encoder.JSONEncoder</a></span>(<span class="bases">__builtin__.object</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.core.objects.collection.html#vfj_encoder">vfj_encoder</a></span></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="CustomDict" href="#CustomDict">class <span class="class-name">CustomDict</span></a>(<a href="./_abcoll.html#MutableMapping">_abcoll.MutableMapping</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">A more or less complete user-defined wrapper around dictionary objects.
 Adapted from Source: https://github.com/enthought/Python-2.7.3/blob/master/Lib/self.__class__.py</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></dd><dd><a href="./_abcoll.html#MutableMapping">_abcoll.MutableMapping</a></dd><dd><a href="./_abcoll.html#Mapping">_abcoll.Mapping</a></dd><dd><a href="./_abcoll.html#Sized">_abcoll.Sized</a></dd><dd><a href="./_abcoll.html#Iterable">_abcoll.Iterable</a></dd><dd><a href="./_abcoll.html#Container">_abcoll.Container</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="CustomDict-__cmp__" href="#CustomDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(self, dict)</span></dt><dd>
 
@@ -137,16 +132,16 @@ Adapted from Source: https://github.com/enthought/Python-2.7.3/blob/master/Lib/s
 
 </dd></dl>
 
-  <h4 class="head-class-methods">Class methods </h4><dl class="function"><dt><a name="CustomDict-fromkeys" href="#CustomDict-fromkeys"><span class="function-name">fromkeys</span></a><span class="argspec">(cls, iterable, value<span class="parameter-default">=None</span>)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
+<h4 class="head-class-methods">Class methods </h4><dl class="function"><dt><a name="CustomDict-fromkeys" href="#CustomDict-fromkeys"><span class="function-name">fromkeys</span></a><span class="argspec">(cls, iterable, value<span class="parameter-default">=None</span>)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
 <dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./_abcoll.html#Mapping">_abcoll.Mapping</a></h4><dl class="function"><dt><a name="CustomDict-__eq__" href="#CustomDict-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(self, other)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./_abcoll.html#Mapping">_abcoll.Mapping</a></h4><dl class="function"><dt><a name="CustomDict-__eq__" href="#CustomDict-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(self, other)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -157,13 +152,13 @@ Adapted from Source: https://github.com/enthought/Python-2.7.3/blob/master/Lib/s
 
 </dd></dl>
 
-  <h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="CustomDict-__subclasshook__" href="#CustomDict-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
+<h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="CustomDict-__subclasshook__" href="#CustomDict-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -178,7 +173,7 @@ Adapted from Source: https://github.com/enthought/Python-2.7.3/blob/master/Lib/s
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
 
 <pre class="doc" markdown="0">Metaclass for defining Abstract Base Classes (ABCs).
 
@@ -196,10 +191,8 @@ even via super()).</pre>
 </dd>
 <dt class="class"><h2><a name="CustomList" href="#CustomList">class <span class="class-name">CustomList</span></a>(<a href="./_abcoll.html#MutableSequence">_abcoll.MutableSequence</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">A more or less complete user-defined wrapper around list objects.
 Adapted from Source: https://github.com/enthought/Python-2.7.3/blob/master/Lib/UserList.py</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.collection.html#CustomList">CustomList</a></dd><dd><a href="./_abcoll.html#MutableSequence">_abcoll.MutableSequence</a></dd><dd><a href="./_abcoll.html#Sequence">_abcoll.Sequence</a></dd><dd><a href="./_abcoll.html#Sized">_abcoll.Sized</a></dd><dd><a href="./_abcoll.html#Iterable">_abcoll.Iterable</a></dd><dd><a href="./_abcoll.html#Container">_abcoll.Container</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="CustomList-__add__" href="#CustomList-__add__"><span class="function-name">__add__</span></a><span class="argspec">(self, other)</span></dt><dd>
 
@@ -358,10 +351,10 @@ Adapted from Source: https://github.com/enthought/Python-2.7.3/blob/master/Lib/U
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
 <dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./_abcoll.html#Sequence">_abcoll.Sequence</a></h4><dl class="function"><dt><a name="CustomList-__iter__" href="#CustomList-__iter__"><span class="function-name">__iter__</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./_abcoll.html#Sequence">_abcoll.Sequence</a></h4><dl class="function"><dt><a name="CustomList-__iter__" href="#CustomList-__iter__"><span class="function-name">__iter__</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -372,13 +365,13 @@ Adapted from Source: https://github.com/enthought/Python-2.7.3/blob/master/Lib/U
 
 </dd></dl>
 
-  <h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="CustomList-__subclasshook__" href="#CustomList-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
+<h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="CustomList-__subclasshook__" href="#CustomList-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -393,7 +386,7 @@ Adapted from Source: https://github.com/enthought/Python-2.7.3/blob/master/Lib/U
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
 
 <pre class="doc" markdown="0">Metaclass for defining Abstract Base Classes (ABCs).
 
@@ -411,9 +404,7 @@ even via super()).</pre>
 </dd>
 <dt class="class"><h2><a name="attribdict" href="#attribdict">class <span class="class-name">attribdict</span></a>(<a href="./collections.html#defaultdict">collections.defaultdict</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Default dictionary where keys can be accessed as attributes.</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.collection.html#attribdict">attribdict</a></dd><dd><a href="./collections.html#defaultdict">collections.defaultdict</a></dd><dd><a href="./__builtin__.html#dict">__builtin__.dict</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="attribdict-__delattr__" href="#attribdict-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(self, name)</span></dt><dd>
 
@@ -495,7 +486,7 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -510,7 +501,7 @@ Returns:
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="function"><dt><a name="attribdict-__copy__" href="#attribdict-__copy__"><span class="function-name">__copy__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="function"><dt><a name="attribdict-__copy__" href="#attribdict-__copy__"><span class="function-name">__copy__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">D.<a href="#attribdict-copy">copy</a>() -> a shallow copy of D.</pre>
 
@@ -534,7 +525,7 @@ return value</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="descriptor"><dt>default_factory</dt>
+<h4 class="head-desc">Descriptors from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="descriptor"><dt>default_factory</dt>
 <dd>
 
 <pre class="doc" markdown="0">Factory for default value called by __missing__().</pre>
@@ -542,7 +533,7 @@ return value</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl class="function"><dt><a name="attribdict-__cmp__" href="#attribdict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl class="function"><dt><a name="attribdict-__cmp__" href="#attribdict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#attribdict-__cmp__">__cmp__</a>(y) <==> cmp(x,y)</pre>
 
@@ -704,7 +695,7 @@ In either case, this is followed by: for k in F: D[k] = F[k]</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#attribdict-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -712,10 +703,8 @@ In either case, this is followed by: for k in F: D[k] = F[k]</pre>
 </dd>
 <dt class="class"><h2><a name="biDict" href="#biDict">class <span class="class-name">biDict</span></a>(<a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Bi-directioanl dictionary partly based on Basj answer st:
 https://stackoverflow.com/questions/3318625/efficient-bidirectional-hash-table-in-python</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.collection.html#biDict">biDict</a></dd><dd><a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></dd><dd><a href="./_abcoll.html#MutableMapping">_abcoll.MutableMapping</a></dd><dd><a href="./_abcoll.html#Mapping">_abcoll.Mapping</a></dd><dd><a href="./_abcoll.html#Sized">_abcoll.Sized</a></dd><dd><a href="./_abcoll.html#Iterable">_abcoll.Iterable</a></dd><dd><a href="./_abcoll.html#Container">_abcoll.Container</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="biDict-__delitem__" href="#biDict-__delitem__"><span class="function-name">__delitem__</span></a><span class="argspec">(self, key)</span></dt><dd>
 
@@ -733,9 +722,9 @@ https://stackoverflow.com/questions/3318625/efficient-bidirectional-hash-table-i
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl class="function"><dt><a name="biDict-__cmp__" href="#biDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(self, dict)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl class="function"><dt><a name="biDict-__cmp__" href="#biDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(self, dict)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -836,15 +825,15 @@ https://stackoverflow.com/questions/3318625/efficient-bidirectional-hash-table-i
 
 </dd></dl>
 
-  <h4 class="head-class-methods">Class methods from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl class="function"><dt><a name="biDict-fromkeys" href="#biDict-fromkeys"><span class="function-name">fromkeys</span></a><span class="argspec">(cls, iterable, value<span class="parameter-default">=None</span>)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
+<h4 class="head-class-methods">Class methods from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl class="function"><dt><a name="biDict-fromkeys" href="#biDict-fromkeys"><span class="function-name">fromkeys</span></a><span class="argspec">(cls, iterable, value<span class="parameter-default">=None</span>)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./_abcoll.html#Mapping">_abcoll.Mapping</a></h4><dl class="function"><dt><a name="biDict-__eq__" href="#biDict-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(self, other)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./_abcoll.html#Mapping">_abcoll.Mapping</a></h4><dl class="function"><dt><a name="biDict-__eq__" href="#biDict-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(self, other)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -855,13 +844,13 @@ https://stackoverflow.com/questions/3318625/efficient-bidirectional-hash-table-i
 
 </dd></dl>
 
-  <h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="biDict-__subclasshook__" href="#biDict-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
+<h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="biDict-__subclasshook__" href="#biDict-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -876,7 +865,7 @@ https://stackoverflow.com/questions/3318625/efficient-bidirectional-hash-table-i
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
 
 <pre class="doc" markdown="0">Metaclass for defining Abstract Base Classes (ABCs).
 
@@ -894,12 +883,10 @@ even via super()).</pre>
 </dd>
 <dt class="class"><h2><a name="dimList" href="#dimList">class <span class="class-name">dimList</span></a>(<a href="./typerig.core.objects.collection.html#CustomList">CustomList</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Custom list object that supports multiple dimensions
 Example: 
         a = dimList([[[1, 2, 3, 4], ['a', 'b', 'c', 'd']], [[5, 6, 7, 8], ['e', 'f', 'g', 'h']]])
         print(a[0,1,2])</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.collection.html#dimList">dimList</a></dd><dd><a href="./typerig.core.objects.collection.html#CustomList">CustomList</a></dd><dd><a href="./_abcoll.html#MutableSequence">_abcoll.MutableSequence</a></dd><dd><a href="./_abcoll.html#Sequence">_abcoll.Sequence</a></dd><dd><a href="./_abcoll.html#Sized">_abcoll.Sized</a></dd><dd><a href="./_abcoll.html#Iterable">_abcoll.Iterable</a></dd><dd><a href="./_abcoll.html#Container">_abcoll.Container</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="dimList-__getitem__" href="#dimList-__getitem__"><span class="function-name">__getitem__</span></a><span class="argspec">(self, *args)</span></dt><dd>
 
@@ -917,12 +904,12 @@ Example:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>dim</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>dim</dt>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.collection.html#CustomList">CustomList</a></h4><dl class="function"><dt><a name="dimList-__add__" href="#dimList-__add__"><span class="function-name">__add__</span></a><span class="argspec">(self, other)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.collection.html#CustomList">CustomList</a></h4><dl class="function"><dt><a name="dimList-__add__" href="#dimList-__add__"><span class="function-name">__add__</span></a><span class="argspec">(self, other)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -1068,9 +1055,9 @@ Example:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.collection.html#CustomList">CustomList</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.collection.html#CustomList">CustomList</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./_abcoll.html#Sequence">_abcoll.Sequence</a></h4><dl class="function"><dt><a name="dimList-__iter__" href="#dimList-__iter__"><span class="function-name">__iter__</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./_abcoll.html#Sequence">_abcoll.Sequence</a></h4><dl class="function"><dt><a name="dimList-__iter__" href="#dimList-__iter__"><span class="function-name">__iter__</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -1081,13 +1068,13 @@ Example:
 
 </dd></dl>
 
-  <h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="dimList-__subclasshook__" href="#dimList-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
+<h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="dimList-__subclasshook__" href="#dimList-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1102,7 +1089,7 @@ Example:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
 
 <pre class="doc" markdown="0">Metaclass for defining Abstract Base Classes (ABCs).
 
@@ -1120,9 +1107,7 @@ even via super()).</pre>
 </dd>
 <dt class="class"><h2><a name="extBiDict" href="#extBiDict">class <span class="class-name">extBiDict</span></a>(<a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Bi-directioanl dictionary with lists for values</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.collection.html#extBiDict">extBiDict</a></dd><dd><a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></dd><dd><a href="./_abcoll.html#MutableMapping">_abcoll.MutableMapping</a></dd><dd><a href="./_abcoll.html#Mapping">_abcoll.Mapping</a></dd><dd><a href="./_abcoll.html#Sized">_abcoll.Sized</a></dd><dd><a href="./_abcoll.html#Iterable">_abcoll.Iterable</a></dd><dd><a href="./_abcoll.html#Container">_abcoll.Container</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="extBiDict-__delitem__" href="#extBiDict-__delitem__"><span class="function-name">__delitem__</span></a><span class="argspec">(self, key)</span></dt><dd>
 
@@ -1140,9 +1125,9 @@ even via super()).</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl class="function"><dt><a name="extBiDict-__cmp__" href="#extBiDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(self, dict)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl class="function"><dt><a name="extBiDict-__cmp__" href="#extBiDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(self, dict)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -1243,15 +1228,15 @@ even via super()).</pre>
 
 </dd></dl>
 
-  <h4 class="head-class-methods">Class methods from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl class="function"><dt><a name="extBiDict-fromkeys" href="#extBiDict-fromkeys"><span class="function-name">fromkeys</span></a><span class="argspec">(cls, iterable, value<span class="parameter-default">=None</span>)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
+<h4 class="head-class-methods">Class methods from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl class="function"><dt><a name="extBiDict-fromkeys" href="#extBiDict-fromkeys"><span class="function-name">fromkeys</span></a><span class="argspec">(cls, iterable, value<span class="parameter-default">=None</span>)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./_abcoll.html#Mapping">_abcoll.Mapping</a></h4><dl class="function"><dt><a name="extBiDict-__eq__" href="#extBiDict-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(self, other)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./_abcoll.html#Mapping">_abcoll.Mapping</a></h4><dl class="function"><dt><a name="extBiDict-__eq__" href="#extBiDict-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(self, other)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -1262,13 +1247,13 @@ even via super()).</pre>
 
 </dd></dl>
 
-  <h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="extBiDict-__subclasshook__" href="#extBiDict-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
+<h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="extBiDict-__subclasshook__" href="#extBiDict-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1283,7 +1268,7 @@ even via super()).</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
 
 <pre class="doc" markdown="0">Metaclass for defining Abstract Base Classes (ABCs).
 
@@ -1301,11 +1286,9 @@ even via super()).</pre>
 </dd>
 <dt class="class"><h2><span class="class-name">jsontree</span> = <a name="jsontree" href="#jsontree">class treeDict</a>(<a href="./collections.html#defaultdict">collections.defaultdict</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Default dictionary where keys can be accessed as attributes. Light Version
 ----
 Adapted from JsonTree by Doug Napoleone: https://github.com/dougn/jsontree</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.collection.html#treeDict">treeDict</a></dd><dd><a href="./collections.html#defaultdict">collections.defaultdict</a></dd><dd><a href="./__builtin__.html#dict">__builtin__.dict</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="treeDict-__getattribute__" href="#treeDict-__getattribute__"><span class="function-name">__getattribute__</span></a><span class="argspec">(self, name)</span></dt><dd>
 
@@ -1328,7 +1311,7 @@ Adapted from JsonTree by Doug Napoleone: https://github.com/dougn/jsontree</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1343,7 +1326,7 @@ Adapted from JsonTree by Doug Napoleone: https://github.com/dougn/jsontree</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="function"><dt><a name="treeDict-__copy__" href="#treeDict-__copy__"><span class="function-name">__copy__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="function"><dt><a name="treeDict-__copy__" href="#treeDict-__copy__"><span class="function-name">__copy__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">D.<a href="#jsontree-copy">copy</a>() -> a shallow copy of D.</pre>
 
@@ -1367,7 +1350,7 @@ return value</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="descriptor"><dt>default_factory</dt>
+<h4 class="head-desc">Descriptors from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="descriptor"><dt>default_factory</dt>
 <dd>
 
 <pre class="doc" markdown="0">Factory for default value called by __missing__().</pre>
@@ -1375,7 +1358,7 @@ return value</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl class="function"><dt><a name="treeDict-__cmp__" href="#treeDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl class="function"><dt><a name="treeDict-__cmp__" href="#treeDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#jsontree-__cmp__">__cmp__</a>(y) <==> cmp(x,y)</pre>
 
@@ -1537,7 +1520,7 @@ In either case, this is followed by: for k in F: D[k] = F[k]</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#jsontree-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
@@ -1546,11 +1529,9 @@ In either case, this is followed by: for k in F: D[k] = F[k]</pre>
 </dd>
 <dt class="class"><h2><a name="treeDict" href="#treeDict">class <span class="class-name">treeDict</span></a>(<a href="./collections.html#defaultdict">collections.defaultdict</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Default dictionary where keys can be accessed as attributes. Light Version
 ----
 Adapted from JsonTree by Doug Napoleone: https://github.com/dougn/jsontree</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.collection.html#treeDict">treeDict</a></dd><dd><a href="./collections.html#defaultdict">collections.defaultdict</a></dd><dd><a href="./__builtin__.html#dict">__builtin__.dict</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="treeDict-__getattribute__" href="#treeDict-__getattribute__"><span class="function-name">__getattribute__</span></a><span class="argspec">(self, name)</span></dt><dd>
 
@@ -1573,7 +1554,7 @@ Adapted from JsonTree by Doug Napoleone: https://github.com/dougn/jsontree</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1588,7 +1569,7 @@ Adapted from JsonTree by Doug Napoleone: https://github.com/dougn/jsontree</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="function"><dt><a name="treeDict-__copy__" href="#treeDict-__copy__"><span class="function-name">__copy__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="function"><dt><a name="treeDict-__copy__" href="#treeDict-__copy__"><span class="function-name">__copy__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">D.<a href="#treeDict-copy">copy</a>() -> a shallow copy of D.</pre>
 
@@ -1612,7 +1593,7 @@ return value</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="descriptor"><dt>default_factory</dt>
+<h4 class="head-desc">Descriptors from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="descriptor"><dt>default_factory</dt>
 <dd>
 
 <pre class="doc" markdown="0">Factory for default value called by __missing__().</pre>
@@ -1620,7 +1601,7 @@ return value</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl class="function"><dt><a name="treeDict-__cmp__" href="#treeDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl class="function"><dt><a name="treeDict-__cmp__" href="#treeDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#treeDict-__cmp__">__cmp__</a>(y) <==> cmp(x,y)</pre>
 
@@ -1782,7 +1763,7 @@ In either case, this is followed by: for k in F: D[k] = F[k]</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#treeDict-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
@@ -1791,11 +1772,9 @@ In either case, this is followed by: for k in F: D[k] = F[k]</pre>
 </dd>
 <dt class="class"><h2><a name="vfj_decoder" href="#vfj_decoder">class <span class="class-name">vfj_decoder</span></a>(<a href="./json.decoder.html#JSONDecoder">json.decoder.JSONDecoder</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">VFJ (JSON) decoder class for deserializing to a jsontree object structure.
 ----
 Parts adapted from JsonTree by Doug Napoleone: https://github.com/dougn/jsontree</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.collection.html#vfj_decoder">vfj_decoder</a></dd><dd><a href="./json.decoder.html#JSONDecoder">json.decoder.JSONDecoder</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="vfj_decoder-__init__" href="#vfj_decoder-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *args, **kwdargs)</span></dt><dd>
 
@@ -1803,7 +1782,7 @@ Parts adapted from JsonTree by Doug Napoleone: https://github.com/dougn/jsontree
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./json.decoder.html#JSONDecoder">json.decoder.JSONDecoder</a></h4><dl class="function"><dt><a name="vfj_decoder-decode" href="#vfj_decoder-decode"><span class="function-name">decode</span></a><span class="argspec">(self, s, _w<span class="parameter-default">=&lt;built-in method match of _sre.SRE_Pattern object&gt;</span>)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./json.decoder.html#JSONDecoder">json.decoder.JSONDecoder</a></h4><dl class="function"><dt><a name="vfj_decoder-decode" href="#vfj_decoder-decode"><span class="function-name">decode</span></a><span class="argspec">(self, s, _w<span class="parameter-default">=&lt;built-in method match of _sre.SRE_Pattern object&gt;</span>)</span></dt><dd>
 
 <pre class="doc" markdown="0">Return the Python representation of ``s`` (a ``str`` or ``unicode``
 instance containing a JSON document)</pre>
@@ -1820,7 +1799,7 @@ have extraneous data at the end.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./json.decoder.html#JSONDecoder">json.decoder.JSONDecoder</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./json.decoder.html#JSONDecoder">json.decoder.JSONDecoder</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1837,11 +1816,9 @@ have extraneous data at the end.</pre>
 </dd>
 <dt class="class"><h2><a name="vfj_encoder" href="#vfj_encoder">class <span class="class-name">vfj_encoder</span></a>(<a href="./json.encoder.html#JSONEncoder">json.encoder.JSONEncoder</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">VFJ (JSON) encoder class that serializes out jsontree object structures.
 ----
 Parts adapted from JsonTree by Doug Napoleone: https://github.com/dougn/jsontree</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.collection.html#vfj_encoder">vfj_encoder</a></dd><dd><a href="./json.encoder.html#JSONEncoder">json.encoder.JSONEncoder</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="vfj_encoder-__init__" href="#vfj_encoder-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *args, **kwdargs)</span></dt><dd>
 
@@ -1854,7 +1831,7 @@ Parts adapted from JsonTree by Doug Napoleone: https://github.com/dougn/jsontree
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./json.encoder.html#JSONEncoder">json.encoder.JSONEncoder</a></h4><dl class="function"><dt><a name="vfj_encoder-encode" href="#vfj_encoder-encode"><span class="function-name">encode</span></a><span class="argspec">(self, o)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./json.encoder.html#JSONEncoder">json.encoder.JSONEncoder</a></h4><dl class="function"><dt><a name="vfj_encoder-encode" href="#vfj_encoder-encode"><span class="function-name">encode</span></a><span class="argspec">(self, o)</span></dt><dd>
 
 <pre class="doc" markdown="0">Return a JSON string representation of a Python data structure.
 
@@ -1874,7 +1851,7 @@ For example::
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./json.encoder.html#JSONEncoder">json.encoder.JSONEncoder</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./json.encoder.html#JSONEncoder">json.encoder.JSONEncoder</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1889,22 +1866,18 @@ For example::
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./json.encoder.html#JSONEncoder">json.encoder.JSONEncoder</a></h4><dl><dt><span class="other-name">item_separator</span> = ', '</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./json.encoder.html#JSONEncoder">json.encoder.JSONEncoder</a></h4><dl><dt><span class="other-name">item_separator</span> = ', '</dt></dl>
 <dl><dt><span class="other-name">key_separator</span> = ': '</dt></dl>
 </dd></dl></div></div>
-
 
 <a name="typerig.core.objects.collection.CustomList"></a>
 
 ## `CustomList`
 
-
 <dt class="class"><h2><span class="class-name">typerig.core.objects.collection.CustomList</span> = <a name="typerig.core.objects.collection.CustomList" href="#typerig.core.objects.collection.CustomList">class CustomList</a>(<a href="./_abcoll.html#MutableSequence">_abcoll.MutableSequence</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">A more or less complete user-defined wrapper around list objects.
 Adapted from Source: https://github.com/enthought/Python-2.7.3/blob/master/Lib/UserList.py</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.collection.html#CustomList">CustomList</a></dd><dd><a href="./_abcoll.html#MutableSequence">_abcoll.MutableSequence</a></dd><dd><a href="./_abcoll.html#Sequence">_abcoll.Sequence</a></dd><dd><a href="./_abcoll.html#Sized">_abcoll.Sized</a></dd><dd><a href="./_abcoll.html#Iterable">_abcoll.Iterable</a></dd><dd><a href="./_abcoll.html#Container">_abcoll.Container</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="CustomList-__add__" href="#CustomList-__add__"><span class="function-name">__add__</span></a><span class="argspec">(self, other)</span></dt><dd>
 
@@ -2063,10 +2036,10 @@ Adapted from Source: https://github.com/enthought/Python-2.7.3/blob/master/Lib/U
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
 <dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./_abcoll.html#Sequence">_abcoll.Sequence</a></h4><dl class="function"><dt><a name="CustomList-__iter__" href="#CustomList-__iter__"><span class="function-name">__iter__</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./_abcoll.html#Sequence">_abcoll.Sequence</a></h4><dl class="function"><dt><a name="CustomList-__iter__" href="#CustomList-__iter__"><span class="function-name">__iter__</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -2077,13 +2050,13 @@ Adapted from Source: https://github.com/enthought/Python-2.7.3/blob/master/Lib/U
 
 </dd></dl>
 
-  <h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="CustomList-__subclasshook__" href="#CustomList-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
+<h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="CustomList-__subclasshook__" href="#CustomList-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -2098,7 +2071,7 @@ Adapted from Source: https://github.com/enthought/Python-2.7.3/blob/master/Lib/U
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
 
 <pre class="doc" markdown="0">Metaclass for defining Abstract Base Classes (ABCs).
 
@@ -2115,20 +2088,16 @@ even via super()).</pre>
 </dd></dl>
 </dd>
 
-
 <a name="typerig.core.objects.collection.dimList"></a>
 
 ## `dimList`
 
-
 <dt class="class"><h2><span class="class-name">typerig.core.objects.collection.dimList</span> = <a name="typerig.core.objects.collection.dimList" href="#typerig.core.objects.collection.dimList">class dimList</a>(<a href="./typerig.core.objects.collection.html#CustomList">CustomList</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Custom list object that supports multiple dimensions
 Example: 
         a = dimList([[[1, 2, 3, 4], ['a', 'b', 'c', 'd']], [[5, 6, 7, 8], ['e', 'f', 'g', 'h']]])
         print(a[0,1,2])</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.collection.html#dimList">dimList</a></dd><dd><a href="./typerig.core.objects.collection.html#CustomList">CustomList</a></dd><dd><a href="./_abcoll.html#MutableSequence">_abcoll.MutableSequence</a></dd><dd><a href="./_abcoll.html#Sequence">_abcoll.Sequence</a></dd><dd><a href="./_abcoll.html#Sized">_abcoll.Sized</a></dd><dd><a href="./_abcoll.html#Iterable">_abcoll.Iterable</a></dd><dd><a href="./_abcoll.html#Container">_abcoll.Container</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="dimList-__getitem__" href="#dimList-__getitem__"><span class="function-name">__getitem__</span></a><span class="argspec">(self, *args)</span></dt><dd>
 
@@ -2146,12 +2115,12 @@ Example:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>dim</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>dim</dt>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.collection.html#CustomList">CustomList</a></h4><dl class="function"><dt><a name="dimList-__add__" href="#dimList-__add__"><span class="function-name">__add__</span></a><span class="argspec">(self, other)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.collection.html#CustomList">CustomList</a></h4><dl class="function"><dt><a name="dimList-__add__" href="#dimList-__add__"><span class="function-name">__add__</span></a><span class="argspec">(self, other)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -2297,9 +2266,9 @@ Example:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.collection.html#CustomList">CustomList</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.collection.html#CustomList">CustomList</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./_abcoll.html#Sequence">_abcoll.Sequence</a></h4><dl class="function"><dt><a name="dimList-__iter__" href="#dimList-__iter__"><span class="function-name">__iter__</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./_abcoll.html#Sequence">_abcoll.Sequence</a></h4><dl class="function"><dt><a name="dimList-__iter__" href="#dimList-__iter__"><span class="function-name">__iter__</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -2310,13 +2279,13 @@ Example:
 
 </dd></dl>
 
-  <h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="dimList-__subclasshook__" href="#dimList-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
+<h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="dimList-__subclasshook__" href="#dimList-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -2331,7 +2300,7 @@ Example:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
 
 <pre class="doc" markdown="0">Metaclass for defining Abstract Base Classes (ABCs).
 
@@ -2348,18 +2317,14 @@ even via super()).</pre>
 </dd></dl>
 </dd>
 
-
 <a name="typerig.core.objects.collection.CustomDict"></a>
 
 ## `CustomDict`
 
-
 <dt class="class"><h2><span class="class-name">typerig.core.objects.collection.CustomDict</span> = <a name="typerig.core.objects.collection.CustomDict" href="#typerig.core.objects.collection.CustomDict">class CustomDict</a>(<a href="./_abcoll.html#MutableMapping">_abcoll.MutableMapping</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">A more or less complete user-defined wrapper around dictionary objects.
 Adapted from Source: https://github.com/enthought/Python-2.7.3/blob/master/Lib/self.__class__.py</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></dd><dd><a href="./_abcoll.html#MutableMapping">_abcoll.MutableMapping</a></dd><dd><a href="./_abcoll.html#Mapping">_abcoll.Mapping</a></dd><dd><a href="./_abcoll.html#Sized">_abcoll.Sized</a></dd><dd><a href="./_abcoll.html#Iterable">_abcoll.Iterable</a></dd><dd><a href="./_abcoll.html#Container">_abcoll.Container</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="CustomDict-__cmp__" href="#CustomDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(self, dict)</span></dt><dd>
 
@@ -2477,16 +2442,16 @@ Adapted from Source: https://github.com/enthought/Python-2.7.3/blob/master/Lib/s
 
 </dd></dl>
 
-  <h4 class="head-class-methods">Class methods </h4><dl class="function"><dt><a name="CustomDict-fromkeys" href="#CustomDict-fromkeys"><span class="function-name">fromkeys</span></a><span class="argspec">(cls, iterable, value<span class="parameter-default">=None</span>)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
+<h4 class="head-class-methods">Class methods </h4><dl class="function"><dt><a name="CustomDict-fromkeys" href="#CustomDict-fromkeys"><span class="function-name">fromkeys</span></a><span class="argspec">(cls, iterable, value<span class="parameter-default">=None</span>)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
 <dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./_abcoll.html#Mapping">_abcoll.Mapping</a></h4><dl class="function"><dt><a name="CustomDict-__eq__" href="#CustomDict-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(self, other)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./_abcoll.html#Mapping">_abcoll.Mapping</a></h4><dl class="function"><dt><a name="CustomDict-__eq__" href="#CustomDict-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(self, other)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -2497,13 +2462,13 @@ Adapted from Source: https://github.com/enthought/Python-2.7.3/blob/master/Lib/s
 
 </dd></dl>
 
-  <h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="CustomDict-__subclasshook__" href="#CustomDict-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
+<h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="CustomDict-__subclasshook__" href="#CustomDict-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -2518,7 +2483,7 @@ Adapted from Source: https://github.com/enthought/Python-2.7.3/blob/master/Lib/s
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
 
 <pre class="doc" markdown="0">Metaclass for defining Abstract Base Classes (ABCs).
 
@@ -2535,18 +2500,14 @@ even via super()).</pre>
 </dd></dl>
 </dd>
 
-
 <a name="typerig.core.objects.collection.biDict"></a>
 
 ## `biDict`
 
-
 <dt class="class"><h2><span class="class-name">typerig.core.objects.collection.biDict</span> = <a name="typerig.core.objects.collection.biDict" href="#typerig.core.objects.collection.biDict">class biDict</a>(<a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Bi-directioanl dictionary partly based on Basj answer st:
 https://stackoverflow.com/questions/3318625/efficient-bidirectional-hash-table-in-python</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.collection.html#biDict">biDict</a></dd><dd><a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></dd><dd><a href="./_abcoll.html#MutableMapping">_abcoll.MutableMapping</a></dd><dd><a href="./_abcoll.html#Mapping">_abcoll.Mapping</a></dd><dd><a href="./_abcoll.html#Sized">_abcoll.Sized</a></dd><dd><a href="./_abcoll.html#Iterable">_abcoll.Iterable</a></dd><dd><a href="./_abcoll.html#Container">_abcoll.Container</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="biDict-__delitem__" href="#biDict-__delitem__"><span class="function-name">__delitem__</span></a><span class="argspec">(self, key)</span></dt><dd>
 
@@ -2564,9 +2525,9 @@ https://stackoverflow.com/questions/3318625/efficient-bidirectional-hash-table-i
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl class="function"><dt><a name="biDict-__cmp__" href="#biDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(self, dict)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl class="function"><dt><a name="biDict-__cmp__" href="#biDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(self, dict)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -2667,15 +2628,15 @@ https://stackoverflow.com/questions/3318625/efficient-bidirectional-hash-table-i
 
 </dd></dl>
 
-  <h4 class="head-class-methods">Class methods from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl class="function"><dt><a name="biDict-fromkeys" href="#biDict-fromkeys"><span class="function-name">fromkeys</span></a><span class="argspec">(cls, iterable, value<span class="parameter-default">=None</span>)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
+<h4 class="head-class-methods">Class methods from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl class="function"><dt><a name="biDict-fromkeys" href="#biDict-fromkeys"><span class="function-name">fromkeys</span></a><span class="argspec">(cls, iterable, value<span class="parameter-default">=None</span>)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./_abcoll.html#Mapping">_abcoll.Mapping</a></h4><dl class="function"><dt><a name="biDict-__eq__" href="#biDict-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(self, other)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./_abcoll.html#Mapping">_abcoll.Mapping</a></h4><dl class="function"><dt><a name="biDict-__eq__" href="#biDict-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(self, other)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -2686,13 +2647,13 @@ https://stackoverflow.com/questions/3318625/efficient-bidirectional-hash-table-i
 
 </dd></dl>
 
-  <h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="biDict-__subclasshook__" href="#biDict-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
+<h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="biDict-__subclasshook__" href="#biDict-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -2707,7 +2668,7 @@ https://stackoverflow.com/questions/3318625/efficient-bidirectional-hash-table-i
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
 
 <pre class="doc" markdown="0">Metaclass for defining Abstract Base Classes (ABCs).
 
@@ -2724,17 +2685,13 @@ even via super()).</pre>
 </dd></dl>
 </dd>
 
-
 <a name="typerig.core.objects.collection.extBiDict"></a>
 
 ## `extBiDict`
 
-
 <dt class="class"><h2><span class="class-name">typerig.core.objects.collection.extBiDict</span> = <a name="typerig.core.objects.collection.extBiDict" href="#typerig.core.objects.collection.extBiDict">class extBiDict</a>(<a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Bi-directioanl dictionary with lists for values</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.collection.html#extBiDict">extBiDict</a></dd><dd><a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></dd><dd><a href="./_abcoll.html#MutableMapping">_abcoll.MutableMapping</a></dd><dd><a href="./_abcoll.html#Mapping">_abcoll.Mapping</a></dd><dd><a href="./_abcoll.html#Sized">_abcoll.Sized</a></dd><dd><a href="./_abcoll.html#Iterable">_abcoll.Iterable</a></dd><dd><a href="./_abcoll.html#Container">_abcoll.Container</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="extBiDict-__delitem__" href="#extBiDict-__delitem__"><span class="function-name">__delitem__</span></a><span class="argspec">(self, key)</span></dt><dd>
 
@@ -2752,9 +2709,9 @@ even via super()).</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__abstractmethods__</span> = frozenset([])</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl class="function"><dt><a name="extBiDict-__cmp__" href="#extBiDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(self, dict)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl class="function"><dt><a name="extBiDict-__cmp__" href="#extBiDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(self, dict)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -2855,15 +2812,15 @@ even via super()).</pre>
 
 </dd></dl>
 
-  <h4 class="head-class-methods">Class methods from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl class="function"><dt><a name="extBiDict-fromkeys" href="#extBiDict-fromkeys"><span class="function-name">fromkeys</span></a><span class="argspec">(cls, iterable, value<span class="parameter-default">=None</span>)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
+<h4 class="head-class-methods">Class methods from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl class="function"><dt><a name="extBiDict-fromkeys" href="#extBiDict-fromkeys"><span class="function-name">fromkeys</span></a><span class="argspec">(cls, iterable, value<span class="parameter-default">=None</span>)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.collection.html#CustomDict">CustomDict</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./_abcoll.html#Mapping">_abcoll.Mapping</a></h4><dl class="function"><dt><a name="extBiDict-__eq__" href="#extBiDict-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(self, other)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./_abcoll.html#Mapping">_abcoll.Mapping</a></h4><dl class="function"><dt><a name="extBiDict-__eq__" href="#extBiDict-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(self, other)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -2874,13 +2831,13 @@ even via super()).</pre>
 
 </dd></dl>
 
-  <h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="extBiDict-__subclasshook__" href="#extBiDict-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
+<h4 class="head-class-methods">Class methods from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="function"><dt><a name="extBiDict-__subclasshook__" href="#extBiDict-__subclasshook__"><span class="function-name">__subclasshook__</span></a><span class="argspec">(cls, C)</span><span class="note"> from <a href="./abc.html#ABCMeta">abc.ABCMeta</a></span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -2895,7 +2852,7 @@ even via super()).</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./_abcoll.html#Sized">_abcoll.Sized</a></h4><dl><dt><span class="other-name">__metaclass__</span> = &lt;class 'abc.ABCMeta'&gt;<dd>
 
 <pre class="doc" markdown="0">Metaclass for defining Abstract Base Classes (ABCs).
 
@@ -2912,17 +2869,13 @@ even via super()).</pre>
 </dd></dl>
 </dd>
 
-
 <a name="typerig.core.objects.collection.attribdict"></a>
 
 ## `attribdict`
 
-
 <dt class="class"><h2><span class="class-name">typerig.core.objects.collection.attribdict</span> = <a name="typerig.core.objects.collection.attribdict" href="#typerig.core.objects.collection.attribdict">class attribdict</a>(<a href="./collections.html#defaultdict">collections.defaultdict</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Default dictionary where keys can be accessed as attributes.</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.collection.html#attribdict">attribdict</a></dd><dd><a href="./collections.html#defaultdict">collections.defaultdict</a></dd><dd><a href="./__builtin__.html#dict">__builtin__.dict</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="attribdict-__delattr__" href="#attribdict-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(self, name)</span></dt><dd>
 
@@ -3004,7 +2957,7 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -3019,7 +2972,7 @@ Returns:
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="function"><dt><a name="attribdict-__copy__" href="#attribdict-__copy__"><span class="function-name">__copy__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="function"><dt><a name="attribdict-__copy__" href="#attribdict-__copy__"><span class="function-name">__copy__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">D.<a href="#typerig.core.objects.collection.attribdict-copy">copy</a>() -> a shallow copy of D.</pre>
 
@@ -3043,7 +2996,7 @@ return value</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="descriptor"><dt>default_factory</dt>
+<h4 class="head-desc">Descriptors from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="descriptor"><dt>default_factory</dt>
 <dd>
 
 <pre class="doc" markdown="0">Factory for default value called by __missing__().</pre>
@@ -3051,7 +3004,7 @@ return value</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl class="function"><dt><a name="attribdict-__cmp__" href="#attribdict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl class="function"><dt><a name="attribdict-__cmp__" href="#attribdict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#typerig.core.objects.collection.attribdict-__cmp__">__cmp__</a>(y) <==> cmp(x,y)</pre>
 
@@ -3213,18 +3166,16 @@ In either case, this is followed by: for k in F: D[k] = F[k]</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#typerig.core.objects.collection.attribdict-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="typerig.core.objects.collection.attribdict.extract"></a>
 
 ### `extract`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.collection.attribdict.extract" href="#-typerig.core.objects.collection.attribdict.extract"><span class="function-name">typerig.core.objects.collection.attribdict.extract</span></a> = extract<span class="argspec">(self, search)</span><span class="note"> unbound <a href="./typerig.core.objects.collection.html#attribdict">typerig.core.objects.collection.attribdict</a> method</span></dt><dd>
 
@@ -3238,12 +3189,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.collection.attribdict.where"></a>
 
 ### `where`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.collection.attribdict.where" href="#-typerig.core.objects.collection.attribdict.where"><span class="function-name">typerig.core.objects.collection.attribdict.where</span></a> = where<span class="argspec">(self, search, search_type<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.core.objects.collection.html#attribdict">typerig.core.objects.collection.attribdict</a> method</span></dt><dd>
 
@@ -3257,12 +3205,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.collection.attribdict.contains"></a>
 
 ### `contains`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.collection.attribdict.contains" href="#-typerig.core.objects.collection.attribdict.contains"><span class="function-name">typerig.core.objects.collection.attribdict.contains</span></a> = contains<span class="argspec">(self, search, search_type<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.core.objects.collection.html#attribdict">typerig.core.objects.collection.attribdict</a> method</span></dt><dd>
 
@@ -3277,20 +3222,15 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.collection.treeDict"></a>
 
 ## `treeDict`
 
-
 <dt class="class"><h2><span class="class-name">typerig.core.objects.collection.treeDict</span> = <a name="typerig.core.objects.collection.treeDict" href="#typerig.core.objects.collection.treeDict">class treeDict</a>(<a href="./collections.html#defaultdict">collections.defaultdict</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Default dictionary where keys can be accessed as attributes. Light Version
 ----
 Adapted from JsonTree by Doug Napoleone: https://github.com/dougn/jsontree</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.collection.html#treeDict">treeDict</a></dd><dd><a href="./collections.html#defaultdict">collections.defaultdict</a></dd><dd><a href="./__builtin__.html#dict">__builtin__.dict</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="treeDict-__getattribute__" href="#treeDict-__getattribute__"><span class="function-name">__getattribute__</span></a><span class="argspec">(self, name)</span></dt><dd>
 
@@ -3313,7 +3253,7 @@ Adapted from JsonTree by Doug Napoleone: https://github.com/dougn/jsontree</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -3328,7 +3268,7 @@ Adapted from JsonTree by Doug Napoleone: https://github.com/dougn/jsontree</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="function"><dt><a name="treeDict-__copy__" href="#treeDict-__copy__"><span class="function-name">__copy__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="function"><dt><a name="treeDict-__copy__" href="#treeDict-__copy__"><span class="function-name">__copy__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">D.<a href="#typerig.core.objects.collection.treeDict-copy">copy</a>() -> a shallow copy of D.</pre>
 
@@ -3352,7 +3292,7 @@ return value</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="descriptor"><dt>default_factory</dt>
+<h4 class="head-desc">Descriptors from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="descriptor"><dt>default_factory</dt>
 <dd>
 
 <pre class="doc" markdown="0">Factory for default value called by __missing__().</pre>
@@ -3360,7 +3300,7 @@ return value</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl class="function"><dt><a name="treeDict-__cmp__" href="#treeDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl class="function"><dt><a name="treeDict-__cmp__" href="#treeDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#typerig.core.objects.collection.treeDict-__cmp__">__cmp__</a>(y) <==> cmp(x,y)</pre>
 
@@ -3522,7 +3462,7 @@ In either case, this is followed by: for k in F: D[k] = F[k]</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#typerig.core.objects.collection.treeDict-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
@@ -3530,19 +3470,15 @@ In either case, this is followed by: for k in F: D[k] = F[k]</pre>
 </dd></dl>
 </dd>
 
-
 <a name="typerig.core.objects.collection.jsontree"></a>
 
 ## `treeDict`
 
-
 <dt class="class"><h2><span class="class-name">typerig.core.objects.collection.jsontree</span> = <a name="typerig.core.objects.collection.jsontree" href="#typerig.core.objects.collection.jsontree">class treeDict</a>(<a href="./collections.html#defaultdict">collections.defaultdict</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Default dictionary where keys can be accessed as attributes. Light Version
 ----
 Adapted from JsonTree by Doug Napoleone: https://github.com/dougn/jsontree</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.collection.html#treeDict">treeDict</a></dd><dd><a href="./collections.html#defaultdict">collections.defaultdict</a></dd><dd><a href="./__builtin__.html#dict">__builtin__.dict</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="treeDict-__getattribute__" href="#treeDict-__getattribute__"><span class="function-name">__getattribute__</span></a><span class="argspec">(self, name)</span></dt><dd>
 
@@ -3565,7 +3501,7 @@ Adapted from JsonTree by Doug Napoleone: https://github.com/dougn/jsontree</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -3580,7 +3516,7 @@ Adapted from JsonTree by Doug Napoleone: https://github.com/dougn/jsontree</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="function"><dt><a name="treeDict-__copy__" href="#treeDict-__copy__"><span class="function-name">__copy__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="function"><dt><a name="treeDict-__copy__" href="#treeDict-__copy__"><span class="function-name">__copy__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">D.<a href="#typerig.core.objects.collection.jsontree-copy">copy</a>() -> a shallow copy of D.</pre>
 
@@ -3604,7 +3540,7 @@ return value</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="descriptor"><dt>default_factory</dt>
+<h4 class="head-desc">Descriptors from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="descriptor"><dt>default_factory</dt>
 <dd>
 
 <pre class="doc" markdown="0">Factory for default value called by __missing__().</pre>
@@ -3612,7 +3548,7 @@ return value</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl class="function"><dt><a name="treeDict-__cmp__" href="#treeDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl class="function"><dt><a name="treeDict-__cmp__" href="#treeDict-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#typerig.core.objects.collection.jsontree-__cmp__">__cmp__</a>(y) <==> cmp(x,y)</pre>
 
@@ -3774,7 +3710,7 @@ In either case, this is followed by: for k in F: D[k] = F[k]</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#typerig.core.objects.collection.jsontree-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
@@ -3782,19 +3718,15 @@ In either case, this is followed by: for k in F: D[k] = F[k]</pre>
 </dd></dl>
 </dd>
 
-
 <a name="typerig.core.objects.collection.vfj_decoder"></a>
 
 ## `vfj_decoder`
 
-
 <dt class="class"><h2><span class="class-name">typerig.core.objects.collection.vfj_decoder</span> = <a name="typerig.core.objects.collection.vfj_decoder" href="#typerig.core.objects.collection.vfj_decoder">class vfj_decoder</a>(<a href="./json.decoder.html#JSONDecoder">json.decoder.JSONDecoder</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">VFJ (JSON) decoder class for deserializing to a jsontree object structure.
 ----
 Parts adapted from JsonTree by Doug Napoleone: https://github.com/dougn/jsontree</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.collection.html#vfj_decoder">vfj_decoder</a></dd><dd><a href="./json.decoder.html#JSONDecoder">json.decoder.JSONDecoder</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="vfj_decoder-__init__" href="#vfj_decoder-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *args, **kwdargs)</span></dt><dd>
 
@@ -3802,7 +3734,7 @@ Parts adapted from JsonTree by Doug Napoleone: https://github.com/dougn/jsontree
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./json.decoder.html#JSONDecoder">json.decoder.JSONDecoder</a></h4><dl class="function"><dt><a name="vfj_decoder-decode" href="#vfj_decoder-decode"><span class="function-name">decode</span></a><span class="argspec">(self, s, _w<span class="parameter-default">=&lt;built-in method match of _sre.SRE_Pattern object&gt;</span>)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./json.decoder.html#JSONDecoder">json.decoder.JSONDecoder</a></h4><dl class="function"><dt><a name="vfj_decoder-decode" href="#vfj_decoder-decode"><span class="function-name">decode</span></a><span class="argspec">(self, s, _w<span class="parameter-default">=&lt;built-in method match of _sre.SRE_Pattern object&gt;</span>)</span></dt><dd>
 
 <pre class="doc" markdown="0">Return the Python representation of ``s`` (a ``str`` or ``unicode``
 instance containing a JSON document)</pre>
@@ -3819,7 +3751,7 @@ have extraneous data at the end.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./json.decoder.html#JSONDecoder">json.decoder.JSONDecoder</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./json.decoder.html#JSONDecoder">json.decoder.JSONDecoder</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -3835,19 +3767,15 @@ have extraneous data at the end.</pre>
 </dl>
 </dd>
 
-
 <a name="typerig.core.objects.collection.vfj_encoder"></a>
 
 ## `vfj_encoder`
 
-
 <dt class="class"><h2><span class="class-name">typerig.core.objects.collection.vfj_encoder</span> = <a name="typerig.core.objects.collection.vfj_encoder" href="#typerig.core.objects.collection.vfj_encoder">class vfj_encoder</a>(<a href="./json.encoder.html#JSONEncoder">json.encoder.JSONEncoder</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">VFJ (JSON) encoder class that serializes out jsontree object structures.
 ----
 Parts adapted from JsonTree by Doug Napoleone: https://github.com/dougn/jsontree</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.collection.html#vfj_encoder">vfj_encoder</a></dd><dd><a href="./json.encoder.html#JSONEncoder">json.encoder.JSONEncoder</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="vfj_encoder-__init__" href="#vfj_encoder-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *args, **kwdargs)</span></dt><dd>
 
@@ -3860,7 +3788,7 @@ Parts adapted from JsonTree by Doug Napoleone: https://github.com/dougn/jsontree
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./json.encoder.html#JSONEncoder">json.encoder.JSONEncoder</a></h4><dl class="function"><dt><a name="vfj_encoder-encode" href="#vfj_encoder-encode"><span class="function-name">encode</span></a><span class="argspec">(self, o)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./json.encoder.html#JSONEncoder">json.encoder.JSONEncoder</a></h4><dl class="function"><dt><a name="vfj_encoder-encode" href="#vfj_encoder-encode"><span class="function-name">encode</span></a><span class="argspec">(self, o)</span></dt><dd>
 
 <pre class="doc" markdown="0">Return a JSON string representation of a Python data structure.
 
@@ -3880,7 +3808,7 @@ For example::
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./json.encoder.html#JSONEncoder">json.encoder.JSONEncoder</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./json.encoder.html#JSONEncoder">json.encoder.JSONEncoder</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -3895,6 +3823,6 @@ For example::
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./json.encoder.html#JSONEncoder">json.encoder.JSONEncoder</a></h4><dl><dt><span class="other-name">item_separator</span> = ', '</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./json.encoder.html#JSONEncoder">json.encoder.JSONEncoder</a></h4><dl><dt><span class="other-name">item_separator</span> = ', '</dt></dl>
 <dl><dt><span class="other-name">key_separator</span> = ': '</dt></dl>
 </dd>

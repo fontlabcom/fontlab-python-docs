@@ -10,11 +10,11 @@ in the matching `0.2.26.dev333` artifact. Older rescued adapters lack that name.
 Keep the separate **Node Duplicator** panel for its per-glyph reference selection,
 preview and declared-master controls.
 
-| Menu action in Contours | Source policy |
-| --- | --- |
+| Menu action in Contours               | Source policy                                                                                                              |
+| ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | Duplicate Nodes All Foreground Layers | Broadcast the first selected layer's on-curve indices to every stored foreground layer of each selected parent occurrence. |
-| Duplicate Nodes Current Layer | Copy selected on-curves in the first selected layer only. |
-| Duplicate Nodes with Two Handles | First selected layer only; insert two coincident controls and a copied curve endpoint per selected on-curve. |
+| Duplicate Nodes Current Layer         | Copy selected on-curves in the first selected layer only.                                                                  |
+| Duplicate Nodes with Two Handles      | First selected layer only; insert two coincident controls and a copied curve endpoint per selected on-curve.               |
 
 The two-handle source's filename says “all masters”, but its body has no
 all-master loop. The actions preserve that distinction. All-layer mode retains
@@ -41,6 +41,7 @@ Only node1 in the first selected layer supplies the reference selection.
 The native adapter keeps display names separately from these stable identities.
 
 <!-- setup: original-node-owned-source -->
+
 ```python
 from dataclasses import replace
 from fontlabapp.node_duplicator import Node, Path, Layer, Source, plan
@@ -64,6 +65,7 @@ The source graph remains unchanged. History enrollment can deduplicate owners;
 the operation program must retain repeated occurrences.
 
 <!-- example: original-node-all-occurrences -->
+
 ```python
 source = owned_source()
 result = plan(source, "all")
@@ -82,6 +84,7 @@ coordinates and properties; the new controls do not pretend to be copies.
 Only the first selected layer changes in either mode.
 
 <!-- example: original-node-current-and-handles -->
+
 ```python
 source = owned_source()
 current, handles = plan(source, "current"), plan(source, "handles")
@@ -106,6 +109,7 @@ has too few nodes. Both skips retain their target identities and exact indices;
 the native result window supplies captured glyph/layer names alongside them.
 
 <!-- example: original-node-missing-targets -->
+
 ```python
 source = owned_source()
 layers = list(source.layers)
@@ -126,6 +130,7 @@ the entire selection; handle mode has no corresponding message branch.
 All three produce no insertions in this owned example.
 
 <!-- example: original-node-empty-selection -->
+
 ```python
 source = replace(owned_source(), selection=(), any_selection=True)
 all_layers = plan(source, "all")

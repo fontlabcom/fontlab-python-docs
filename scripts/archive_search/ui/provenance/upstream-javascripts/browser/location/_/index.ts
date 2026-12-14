@@ -20,10 +20,10 @@
  * IN THE SOFTWARE.
  */
 
-import { Subject } from "rxjs"
+import { Subject } from "rxjs";
 
-import { feature } from "~/_"
-import { h } from "~/utilities"
+import { feature } from "~/_";
+import { h } from "~/utilities";
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -40,7 +40,7 @@ import { h } from "~/utilities"
  * @returns URL
  */
 export function getLocation(): URL {
-  return new URL(location.href)
+	return new URL(location.href);
 }
 
 /**
@@ -58,19 +58,20 @@ export function getLocation(): URL {
  * @param navigate - Force navigation
  */
 export function setLocation(
-  url: URL | HTMLLinkElement, navigate = false
+	url: URL | HTMLLinkElement,
+	navigate = false,
 ): void {
-  if (feature("navigation.instant") && !navigate) {
-    const el = h("a", { href: url.href })
-    document.body.appendChild(el)
-    el.click()
-    el.remove()
+	if (feature("navigation.instant") && !navigate) {
+		const el = h("a", { href: url.href });
+		document.body.appendChild(el);
+		el.click();
+		el.remove();
 
-  // If we're not using instant navigation, and the page should not be reloaded
-  // just instruct the browser to navigate to the given URL
-  } else {
-    location.href = url.href
-  }
+		// If we're not using instant navigation, and the page should not be reloaded
+		// just instruct the browser to navigate to the given URL
+	} else {
+		location.href = url.href;
+	}
 }
 
 /* ------------------------------------------------------------------------- */
@@ -81,5 +82,5 @@ export function setLocation(
  * @returns Location subject
  */
 export function watchLocation(): Subject<URL> {
-  return new Subject<URL>()
+	return new Subject<URL>();
 }

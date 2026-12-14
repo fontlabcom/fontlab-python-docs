@@ -48,6 +48,7 @@ serialized lock still applies: one native run at a time. Don't quit or restart
 FontLab, and don't close fonts from Python, because that has crashed the host.
 
 <!-- shared-theme-integration:start -->
+
 ## Shared theme maintenance
 
 Read [THEME.md](THEME.md) before changing shared chrome, MaterialX configuration
@@ -60,6 +61,7 @@ Preserve one menu and one search control, documented ownership defaults, scoped
 HTML after overlays; a source-only change is not proof of a live deployment.
 Do not commit unrelated local edits or hand-edit generated CSS as the source fix.
 Work directly unless the current user explicitly requests delegation.
+
 <!-- shared-theme-integration:end -->
 
 ## Milestones and delivery

@@ -1,9 +1,6 @@
-
-
 <a name="typerig.proxy.application.app"></a>
 
 # `typerig.proxy.application.app`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.proxy.html">proxy</a>.<a href="./typerig.proxy.application.html">application</a>.app (<span class="info">version 0.76.0)</h2> <div class="module">  <div class="docstring">
 
@@ -16,7 +13,6 @@
 
 </div>  <div class="modules"><h3>Modules</h3><ul class="list"><li>fontgate</li><li>fontlab</li><li>PythonQt</li></ul></div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name"><a href="./__builtin__.html#object">__builtin__.object</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.proxy.application.app.html#pItems">pItems</a></span></li><li><span class="class-name"><a href="./typerig.proxy.application.app.html#pTextBlock">pTextBlock</a></span></li><li><span class="class-name"><a href="./typerig.proxy.application.app.html#pWorkspace">pWorkspace</a></span></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="pItems" href="#pItems">class <span class="class-name">pItems</span></a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Proxy to flItems object
 
 Constructor:
@@ -24,7 +20,6 @@ Constructor:
 
 Attributes:
         .fl (flItems): Current workspace</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pItems-__init__" href="#pItems-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self)</span></dt><dd>
 
@@ -42,7 +37,7 @@ Attributes:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -59,7 +54,6 @@ Attributes:
 </dd>
 <dt class="class"><h2><a name="pTextBlock" href="#pTextBlock">class <span class="class-name">pTextBlock</span></a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Proxy to flTextBlock object
 
 Constructor:
@@ -67,7 +61,6 @@ Constructor:
 
 Attributes:
         .fl (flTextBlock): flTextBlock Parent</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pTextBlock-__init__" href="#pTextBlock-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, textBlock)</span></dt><dd>
 
@@ -185,7 +178,7 @@ Attributes:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -202,7 +195,6 @@ Attributes:
 </dd>
 <dt class="class"><h2><a name="pWorkspace" href="#pWorkspace">class <span class="class-name">pWorkspace</span></a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Proxy to flWorkspace object
 
 Constructor:
@@ -211,7 +203,6 @@ Constructor:
 Attributes:
         .fl (flWorkspace): Current workspace
         .main (QWidget): Main QWidget's window</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pWorkspace-__init__" href="#pWorkspace-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self)</span></dt><dd>
 
@@ -284,7 +275,7 @@ Attributes:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -305,11 +296,9 @@ Attributes:
 </dd></dl>
 </dl></div></div>
 
-
 <a name="typerig.proxy.application.app.openFont"></a>
 
 ## `openFont`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.application.app.openFont" href="#-typerig.proxy.application.app.openFont"><span class="function-name">typerig.proxy.application.app.openFont</span></a> = openFont<span class="argspec">(file_path)</span></dt><dd>
 
@@ -317,15 +306,11 @@ Attributes:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.application.app.pItems"></a>
 
 ## `pItems`
 
-
 <dt class="class"><h2><span class="class-name">typerig.proxy.application.app.pItems</span> = <a name="typerig.proxy.application.app.pItems" href="#typerig.proxy.application.app.pItems">class pItems</a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Proxy to flItems object
 
@@ -334,7 +319,6 @@ Constructor:
 
 Attributes:
         .fl (flItems): Current workspace</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pItems-__init__" href="#pItems-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self)</span></dt><dd>
 
@@ -352,7 +336,7 @@ Attributes:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -368,11 +352,9 @@ Attributes:
 </dl>
 </dd>
 
-
 <a name="typerig.proxy.application.app.pItems.outputString"></a>
 
 ### `outputString`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.application.app.pItems.outputString" href="#-typerig.proxy.application.app.pItems.outputString"><span class="function-name">typerig.proxy.application.app.pItems.outputString</span></a> = outputString<span class="argspec">(self, string, cursor_location<span class="parameter-default">=0</span>)</span><span class="note"> unbound <a href="./typerig.proxy.application.app.html#pItems">typerig.proxy.application.app.pItems</a> method</span></dt><dd>
 
@@ -380,12 +362,9 @@ Attributes:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.application.app.pItems.outputGlyphNames"></a>
 
 ### `outputGlyphNames`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.application.app.pItems.outputGlyphNames" href="#-typerig.proxy.application.app.pItems.outputGlyphNames"><span class="function-name">typerig.proxy.application.app.pItems.outputGlyphNames</span></a> = outputGlyphNames<span class="argspec">(self, glyphNamesList, layerList<span class="parameter-default">=[]</span>, cursor_location<span class="parameter-default">=0</span>)</span><span class="note"> unbound <a href="./typerig.proxy.application.app.html#pItems">typerig.proxy.application.app.pItems</a> method</span></dt><dd>
 
@@ -393,15 +372,11 @@ Attributes:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.application.app.pWorkspace"></a>
 
 ## `pWorkspace`
 
-
 <dt class="class"><h2><span class="class-name">typerig.proxy.application.app.pWorkspace</span> = <a name="typerig.proxy.application.app.pWorkspace" href="#typerig.proxy.application.app.pWorkspace">class pWorkspace</a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Proxy to flWorkspace object
 
@@ -411,7 +386,6 @@ Constructor:
 Attributes:
         .fl (flWorkspace): Current workspace
         .main (QWidget): Main QWidget's window</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pWorkspace-__init__" href="#pWorkspace-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self)</span></dt><dd>
 
@@ -484,7 +458,7 @@ Attributes:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -500,14 +474,11 @@ Attributes:
 </dl>
 </dd>
 
-
 <a name="typerig.proxy.application.app.pTextBlock"></a>
 
 ## `pTextBlock`
 
-
 <dt class="class"><h2><span class="class-name">typerig.proxy.application.app.pTextBlock</span> = <a name="typerig.proxy.application.app.pTextBlock" href="#typerig.proxy.application.app.pTextBlock">class pTextBlock</a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Proxy to flTextBlock object
 
@@ -516,7 +487,6 @@ Constructor:
 
 Attributes:
         .fl (flTextBlock): flTextBlock Parent</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pTextBlock-__init__" href="#pTextBlock-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, textBlock)</span></dt><dd>
 
@@ -634,7 +604,7 @@ Attributes:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>

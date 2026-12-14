@@ -1,9 +1,6 @@
-
-
 <a name="PythonQt"></a>
 
 # `PythonQt`
-
 
 <h2>PythonQt</h2> <div class="module">  <div class="docstring">
 

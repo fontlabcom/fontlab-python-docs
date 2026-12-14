@@ -15,7 +15,7 @@ def test_rewrite_when_paths_overlap_then_preserve_boundaries_and_bindings():
     migration = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(migration)
     mapping = migration.load_mapping()
-    source = '''from fly.ap import scripting as api
+    source = """from fly.ap import scripting as api
 from fontlabapp import masters, draft_signals
 from fontlabapp.masters.inspect import model
 import fly.ap.glyph_catalog as catalog
@@ -28,8 +28,8 @@ fontlabapp.scripting_extra other.fontlabapp.scripting fly.ap.scripting_extra
 fontlabapp.masters.inspect.model.capture
 {"api_module": "glyph_tree", "unrelated": "glyph_tree"}
 assert row["api_module"] == "glyph_tree"
-'''
-    expected = '''import fly.ap.core.scripting as api
+"""
+    expected = """import fly.ap.core.scripting as api
 import fontlabapp.masters.inspect.model as masters
 import fontlabapp.core.signals.scope as draft_signals
 from fontlabapp.masters.inspect import model
@@ -43,10 +43,14 @@ fontlabapp.scripting_extra other.fontlabapp.scripting fly.ap.scripting_extra
 fontlabapp.masters.inspect.model.capture
 {"api_module": "glyphs.tree.model", "unrelated": "glyph_tree"}
 assert row["api_module"] == "glyphs.tree.model"
-'''
+"""
     rewritten = migration.rewrite(source, mapping)
-    assert rewritten == expected, "Change only complete module paths; retain imported local names"
-    assert migration.rewrite(rewritten, mapping) == rewritten, "Canonical paths must be stable"
+    assert rewritten == expected, (
+        "Change only complete module paths; retain imported local names"
+    )
+    assert migration.rewrite(rewritten, mapping) == rewritten, (
+        "Canonical paths must be stable"
+    )
 
 
 def test_migrate_when_archive_present_then_leave_it_untouched(tmp_path):
@@ -59,8 +63,12 @@ def test_migrate_when_archive_present_then_leave_it_untouched(tmp_path):
         target = tmp_path / name
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text("import fly.ap.scripting\n")
-    assert migration.migrate(tmp_path, migration.load_mapping()) == ["scripts/current.py"]
-    assert (tmp_path / "scripts/_reference/archived.py").read_text() == "import fly.ap.scripting\n"
+    assert migration.migrate(tmp_path, migration.load_mapping()) == [
+        "scripts/current.py"
+    ]
+    assert (
+        tmp_path / "scripts/_reference/archived.py"
+    ).read_text() == "import fly.ap.scripting\n"
 
 
 def test_reference_aliases_when_public_then_target_canonical_definitions():
@@ -70,7 +78,10 @@ def test_reference_aliases_when_public_then_target_canonical_definitions():
         "fontlabapp.FontLab": "fontlabapp.core.controls.FontLab",
         "fontlabapp.Application": "fontlabapp.core.application.context.Application",
     }
-    plan = {"aliases": {}, "symbols": {target: {"kind": "class"} for target in expected.values()}}
+    plan = {
+        "aliases": {},
+        "symbols": {target: {"kind": "class"} for target in expected.values()},
+    }
     assert _aliases(plan) == expected, "Public aliases must reach defining modules"
 
 
@@ -78,7 +89,9 @@ def test_interaction_plan_when_remopy_then_members_and_routes_are_canonical():
     from scripts.interaction_check import PLAN
 
     type_link = PLAN["type_link"]
-    assert type_link["page"] == "reference/fontlab_remopy/client/FontLab/members-001.html"
+    assert (
+        type_link["page"] == "reference/fontlab_remopy/client/FontLab/members-001.html"
+    )
     assert type_link["member"] == "fontlab_remopy.client.FontLab.run"
     assert type_link["target"] == (
         "reference/fontlab_remopy/results/ExecutionResult.html"
@@ -125,7 +138,9 @@ def test_load_mapping_when_explicit_root_then_precedes_sibling_without_native_im
 ):
     package = tmp_path / "frozen inputs/fontlabapp"
     package.mkdir(parents=True)
-    (package / "__init__.py").write_text("raise AssertionError('native package imported')\n")
+    (package / "__init__.py").write_text(
+        "raise AssertionError('native package imported')\n"
+    )
     (package / "_legacy.py").write_text(
         "ALIASES = {'fontlabapp.old': 'fontlabapp.canonical'}\n"
     )
@@ -148,7 +163,9 @@ def test_load_mapping_when_no_explicit_root_then_preserves_sibling(
 ):
     sibling = tmp_path / "fontlab-fontlabapp/src/fontlabapp"
     sibling.mkdir(parents=True)
-    (sibling / "__init__.py").write_text("raise AssertionError('native package imported')\n")
+    (sibling / "__init__.py").write_text(
+        "raise AssertionError('native package imported')\n"
+    )
     (sibling / "_legacy.py").write_text(
         "ALIASES = {'fontlabapp.old': 'fontlabapp.sibling'}\n"
     )
@@ -169,4 +186,3 @@ def test_load_mapping_when_explicit_oracle_missing_then_fails_without_sibling_fa
     with pytest.raises(FileNotFoundError) as failure:
         migration.load_mapping()
     assert Path(failure.value.filename) == root / "fontlabapp/_legacy.py"
-

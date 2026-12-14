@@ -1,15 +1,10 @@
-
-
 <a name="fontgate.fgExtMapUIntToString"></a>
 
 # `fgExtMapUIntToString`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgExtMapUIntToString</span> = <a name="fontgate.fgExtMapUIntToString" href="#fontgate.fgExtMapUIntToString">class fgExtMapUIntToString</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgExtMapUIntToString dictionary</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgExtMapUIntToString-__cmp__" href="#fgExtMapUIntToString-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -87,7 +82,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgExtMapUIntToString-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 

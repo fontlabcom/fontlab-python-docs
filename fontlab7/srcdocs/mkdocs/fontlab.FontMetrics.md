@@ -1,12 +1,8 @@
-
-
 <a name="fontlab.FontMetrics"></a>
 
 # `FontMetrics`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.FontMetrics</span> = <a name="fontlab.FontMetrics" href="#fontlab.FontMetrics">class FontMetrics</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">FontMetrics representation
 
@@ -16,7 +12,6 @@ Constructors:
   FontMetrics(double upm)
   FontMetrics(fg::Package *p)
   FontMetrics(flPackage p, string layer_name)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="FontMetrics-__delattr__" href="#FontMetrics-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -49,7 +44,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>ascender</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>ascender</dt>
 <dd>
 
 <pre class="doc" markdown="0">double</pre>
@@ -92,18 +87,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.FontMetrics-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.FontMetrics.ascender"></a>
 
 ## `ascender`
-
 
 <dl class="descriptor"><dt>fontlab.FontMetrics.ascender</dt>
 <dd>
@@ -113,12 +106,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.FontMetrics.capsHeight"></a>
 
 ## `capsHeight`
-
 
 <dl class="descriptor"><dt>fontlab.FontMetrics.capsHeight</dt>
 <dd>
@@ -128,12 +118,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.FontMetrics.descender"></a>
 
 ## `descender`
-
 
 <dl class="descriptor"><dt>fontlab.FontMetrics.descender</dt>
 <dd>
@@ -143,12 +130,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.FontMetrics.init"></a>
 
 ## `init`
-
 
 <dl class="function"><dt><a name="-fontlab.FontMetrics.init" href="#-fontlab.FontMetrics.init"><span class="function-name">fontlab.FontMetrics.init</span></a> = init<span class="argspec">(...)</span></dt><dd>
 
@@ -156,12 +140,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.FontMetrics.lineGap"></a>
 
 ## `lineGap`
-
 
 <dl class="descriptor"><dt>fontlab.FontMetrics.lineGap</dt>
 <dd>
@@ -171,12 +152,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.FontMetrics.upm"></a>
 
 ## `upm`
-
 
 <dl class="descriptor"><dt>fontlab.FontMetrics.upm</dt>
 <dd>
@@ -186,12 +164,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.FontMetrics.xHeight"></a>
 
 ## `xHeight`
-
 
 <dl class="descriptor"><dt>fontlab.FontMetrics.xHeight</dt>
 <dd>
@@ -200,4 +175,3 @@ Constructors:
 
 </dd>
 </dl>
-

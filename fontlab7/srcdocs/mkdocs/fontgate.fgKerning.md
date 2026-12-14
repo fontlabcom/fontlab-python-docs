@@ -1,18 +1,13 @@
-
-
 <a name="fontgate.fgKerning"></a>
 
 # `fgKerning`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgKerning</span> = <a name="fontgate.fgKerning" href="#fontgate.fgKerning">class fgKerning</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Kerning representation
 
 Constructors:
   fgKerning(fgDataOwnerData)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgKerning-__add__" href="#fgKerning-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -186,7 +181,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>groups</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>groups</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -194,18 +189,16 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgKerning-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgKerning.asDict"></a>
 
 ## `asDict`
-
 
 <dl class="function"><dt><a name="-fontgate.fgKerning.asDict" href="#-fontgate.fgKerning.asDict"><span class="function-name">fontgate.fgKerning.asDict</span></a> = asDict<span class="argspec">(...)</span></dt><dd>
 
@@ -213,12 +206,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgKerning.get"></a>
 
 ## `get`
-
 
 <dl class="function"><dt><a name="-fontgate.fgKerning.get" href="#-fontgate.fgKerning.get"><span class="function-name">fontgate.fgKerning.get</span></a> = get<span class="argspec">(...)</span></dt><dd>
 
@@ -226,12 +216,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgKerning.has_key"></a>
 
 ## `has_key`
-
 
 <dl class="function"><dt><a name="-fontgate.fgKerning.has_key" href="#-fontgate.fgKerning.has_key"><span class="function-name">fontgate.fgKerning.has_key</span></a> = has_key<span class="argspec">(...)</span></dt><dd>
 
@@ -239,12 +226,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgKerning.items"></a>
 
 ## `items`
-
 
 <dl class="function"><dt><a name="-fontgate.fgKerning.items" href="#-fontgate.fgKerning.items"><span class="function-name">fontgate.fgKerning.items</span></a> = items<span class="argspec">(...)</span></dt><dd>
 
@@ -252,12 +236,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgKerning.keys"></a>
 
 ## `keys`
-
 
 <dl class="function"><dt><a name="-fontgate.fgKerning.keys" href="#-fontgate.fgKerning.keys"><span class="function-name">fontgate.fgKerning.keys</span></a> = keys<span class="argspec">(...)</span></dt><dd>
 
@@ -265,16 +246,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgKerning.values"></a>
 
 ## `values`
-
 
 <dl class="function"><dt><a name="-fontgate.fgKerning.values" href="#-fontgate.fgKerning.values"><span class="function-name">fontgate.fgKerning.values</span></a> = values<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">list( float ) values()</pre>
 
 </dd></dl>
-

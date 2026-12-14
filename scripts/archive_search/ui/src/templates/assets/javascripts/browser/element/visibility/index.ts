@@ -21,25 +21,25 @@
  */
 
 import {
-  NEVER,
-  Observable,
-  Subject,
-  defer,
-  distinctUntilChanged,
-  finalize,
-  map,
-  merge,
-  of,
-  shareReplay,
-  switchMap,
-  tap
-} from "rxjs"
+	NEVER,
+	Observable,
+	Subject,
+	defer,
+	distinctUntilChanged,
+	finalize,
+	map,
+	merge,
+	of,
+	shareReplay,
+	switchMap,
+	tap,
+} from "rxjs";
 
 import {
-  getElementContentSize,
-  getElementSize,
-  watchElementContentOffset
-} from "~/browser"
+	getElementContentSize,
+	getElementSize,
+	watchElementContentOffset,
+} from "~/browser";
 
 /* ----------------------------------------------------------------------------
  * Data
@@ -48,7 +48,7 @@ import {
 /**
  * Intersection observer entry subjects by target
  */
-const subjects = new Map<Element, Subject<IntersectionObserverEntry>>()
+const subjects = new Map<Element, Subject<IntersectionObserverEntry>>();
 
 /**
  * Intersection observer observable
@@ -58,22 +58,23 @@ const subjects = new Map<Element, Subject<IntersectionObserverEntry>>()
  *
  * @see https://bit.ly/3iIYfEm - Google Groups on performance
  */
-const observer$ = defer(() => of(
-  new IntersectionObserver(entries => {
-    for (const entry of entries)
-      subjects.get(entry.target)?.next(entry)
-  }, {
-    threshold: 0
-  })
-))
-  .pipe(
-    switchMap(observer => merge(NEVER, of(observer))
-      .pipe(
-        finalize(() => observer.disconnect())
-      )
-    ),
-    shareReplay(1)
-  )
+const observer$ = defer(() =>
+	of(
+		new IntersectionObserver(
+			(entries) => {
+				for (const entry of entries) subjects.get(entry.target)?.next(entry);
+			},
+			{
+				threshold: 0,
+			},
+		),
+	),
+).pipe(
+	switchMap((observer) =>
+		merge(NEVER, of(observer)).pipe(finalize(() => observer.disconnect())),
+	),
+	shareReplay(1),
+);
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -86,28 +87,26 @@ const observer$ = defer(() => of(
  *
  * @returns Element visibility observable
  */
-export function watchElementVisibility(
-  el: HTMLElement
-): Observable<boolean> {
-  return observer$
-    .pipe(
-      tap(observer => observer.observe(el)),
-      switchMap(observer => {
-        const entry$ = subjects.get(el) || new Subject<IntersectionObserverEntry>()
-        subjects.set(el, entry$)
-        return entry$.pipe(
-          finalize(() => {
-            try {
-              observer.unobserve(el)
-            } finally {
-              if (!entry$.observed && subjects.get(el) === entry$)
-                subjects.delete(el)
-            }
-          }),
-          map(({ isIntersecting }) => isIntersecting)
-        )
-      })
-    )
+export function watchElementVisibility(el: HTMLElement): Observable<boolean> {
+	return observer$.pipe(
+		tap((observer) => observer.observe(el)),
+		switchMap((observer) => {
+			const entry$ =
+				subjects.get(el) || new Subject<IntersectionObserverEntry>();
+			subjects.set(el, entry$);
+			return entry$.pipe(
+				finalize(() => {
+					try {
+						observer.unobserve(el);
+					} finally {
+						if (!entry$.observed && subjects.get(el) === entry$)
+							subjects.delete(el);
+					}
+				}),
+				map(({ isIntersecting }) => isIntersecting),
+			);
+		}),
+	);
 }
 
 /**
@@ -122,17 +121,15 @@ export function watchElementVisibility(
  * @returns Element boundary observable
  */
 export function watchElementBoundary(
-  el: HTMLElement, threshold = 16
+	el: HTMLElement,
+	threshold = 16,
 ): Observable<boolean> {
-  return watchElementContentOffset(el)
-    .pipe(
-      map(({ y }) => {
-        const visible = getElementSize(el)
-        const content = getElementContentSize(el)
-        return y >= (
-          content.height - visible.height - threshold
-        )
-      }),
-      distinctUntilChanged()
-    )
+	return watchElementContentOffset(el).pipe(
+		map(({ y }) => {
+			const visible = getElementSize(el);
+			const content = getElementContentSize(el);
+			return y >= content.height - visible.height - threshold;
+		}),
+		distinctUntilChanged(),
+	);
 }

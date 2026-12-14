@@ -1,15 +1,10 @@
-
-
 <a name="fontgate.fgOpt_VfbExport"></a>
 
 # `fgOpt_VfbExport`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgOpt_VfbExport</span> = <a name="fontgate.fgOpt_VfbExport" href="#fontgate.fgOpt_VfbExport">class fgOpt_VfbExport</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgOpt_VfbExport options page</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOpt_VfbExport-__delattr__" href="#fgOpt_VfbExport-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -42,7 +37,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>saveEncoding</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>saveEncoding</dt>
 <dd>
 
 <pre class="doc" markdown="0"></pre>
@@ -50,7 +45,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgOpt_VfbExport-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 

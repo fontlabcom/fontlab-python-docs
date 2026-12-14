@@ -1,6 +1,7 @@
 ---
 this_file: src_docs/md/guide/native.md
 ---
+
 # Native scripting
 
 Inside FontLab, `echopy.fontlab` delegates to the original `fontlab` objects;
@@ -29,16 +30,16 @@ and tables of its functions, classes and constants.
 
 Fly provides nine lazy module aliases:
 
-| Alias | Target |
-| --- | --- |
-| `fly.fl` | `echopy.fontlab` |
-| `fly.fg` | `echopy.fontgate` |
-| `fly.tr` | `typerig` |
-| `fly.pr` | `echopy.fontpr` |
-| `fly.qt` | native `PythonQt` |
-| `fly.ap` | `fontlabapp` |
-| `fly.qs` | `pythonqtside` |
-| `fly.gp` | `fontlab_glyport` |
+| Alias    | Target             |
+| -------- | ------------------ |
+| `fly.fl` | `echopy.fontlab`   |
+| `fly.fg` | `echopy.fontgate`  |
+| `fly.tr` | `typerig`          |
+| `fly.pr` | `echopy.fontpr`    |
+| `fly.qt` | native `PythonQt`  |
+| `fly.ap` | `fontlabapp`       |
+| `fly.qs` | `pythonqtside`     |
+| `fly.gp` | `fontlab_glyport`  |
 | `fly.fp` | `fontlab_fontport` |
 
 They share the canonical module objects. Documentation names use the live API's
@@ -46,7 +47,6 @@ natural namespaces, while source and enrichment hashes retain provenance.
 
 Outside FontLab, native construction and operations fail with `NativeUnavailable`.
 Documentation builds read source and stubs without invoking these operations.
-
 
 ## Read and extend the Font-window selection
 
@@ -70,6 +70,7 @@ check rejects a font switch; it does not prove an atomic snapshot if native
 state changes and changes back during the scan.
 
 <!-- example: selection-read -->
+
 ```python
 from time import monotonic
 from fontlabapp.core.scripting import current_package, names_font_window_selection
@@ -100,6 +101,7 @@ outlines. Activate the regular Font window first. Readable selection data from a
 Glyph window does not make the legacy selection writers safe there.
 
 <!-- example: selection-add -->
+
 ```python
 from fontlabapp.core.scripting import select_glyphs
 
@@ -140,7 +142,6 @@ inside the viewport. Test reads and writes on owned fonts, including font switch
 filtered views and multiple cells for one glyph; source examples alone do not
 establish complete font, history or view-state preservation.
 
-
 ## Handle writer results and failures
 
 A successful Python call does not prove that FontLab preserved every unrelated
@@ -162,18 +163,19 @@ dates. Ordinary App writers disclose this as `pending_updates` and `pending_note
 instead of refusing solely because the queue is nonempty. They do not clear the
 queue or restore unrelated dates to conceal the change.
 
-| Field | Meaning |
-| --- | --- |
-| `pending_updates` | Tuple of native glyph IDs captured before the write; these are not names or proof that those glyphs changed. |
-| `pending_note` | Human-readable date caveat, or an empty string. |
-| `undo_steps` | Raise Ascender’s completed changed occurrences, not a guarantee that a later Undo succeeded. |
-| `nodes` | Raise Ascender’s counted node moves across its sequential occurrences. |
-| `guides`, `layers` | Perpendicular Guides’ reported additions and affected-layer count. |
+| Field              | Meaning                                                                                                      |
+| ------------------ | ------------------------------------------------------------------------------------------------------------ |
+| `pending_updates`  | Tuple of native glyph IDs captured before the write; these are not names or proof that those glyphs changed. |
+| `pending_note`     | Human-readable date caveat, or an empty string.                                                              |
+| `undo_steps`       | Raise Ascender’s completed changed occurrences, not a guarantee that a later Undo succeeded.                 |
+| `nodes`            | Raise Ascender’s counted node moves across its sequential occurrences.                                       |
+| `guides`, `layers` | Perpendicular Guides’ reported additions and affected-layer count.                                           |
 
 Use the stored note when formatting a result. Reading the native queue again can
 observe different state and lose the warning that applied to this action.
 
 <!-- example: writer-status -->
+
 ```python
 from fontlabapp.core.edit_guards import append_note
 
@@ -201,6 +203,7 @@ This wrapper uses the formatter above. Defining it is safe outside FontLab;
 calling it requires FontLab and can change the current font.
 
 <!-- example: raise-caller -->
+
 ```python
 from fontlabapp.core.edit_guards import append_note
 from fontlabapp.contours.raise_ascender.native import Backend
@@ -267,6 +270,7 @@ rechecks it before history and refuses stale facts rather than silently rescanni
 and applying a different plan.
 
 <!-- example: background-caller -->
+
 ```python
 from fontlabapp.masters.background.clear.model import plan as background_plan
 from fontlabapp.masters.background.clear.native import Backend as BackgroundBackend

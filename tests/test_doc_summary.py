@@ -16,7 +16,9 @@ def test_summary_when_placeholder_lead_then_next_informative_sentence():
 
 
 def test_summary_when_only_structural_or_placeholder_then_empty():
-    assert summary("Data wrapper\n\nConstructors:\n  Foo()\n\nNative bases: object") == ""
+    assert (
+        summary("Data wrapper\n\nConstructors:\n  Foo()\n\nNative bases: object") == ""
+    )
     assert summary(None) == ""
 
 
@@ -62,6 +64,10 @@ def test_signature_cell_when_star_args_and_dunder_then_no_markdown_emphasis():
     star = signature_cell("(*args, **kwargs) -> Any")
     dunder = cell("Call `__init__` or `_private` first.")
     assert "*" not in star and "_" not in dunder.replace("&#95;", "")
-    rendered = markdown.markdown(f"| a | b |\n| --- | --- |\n| {star} | {dunder} |", extensions=["tables"])
+    rendered = markdown.markdown(
+        f"| a | b |\n| --- | --- |\n| {star} | {dunder} |", extensions=["tables"]
+    )
     assert "<em>" not in rendered and "<strong>" not in rendered
-    assert "(&#42;args, &#42;&#42;kwargs)" in star and "&#95;&#95;init&#95;&#95;" in dunder
+    assert (
+        "(&#42;args, &#42;&#42;kwargs)" in star and "&#95;&#95;init&#95;&#95;" in dunder
+    )

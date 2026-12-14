@@ -1,19 +1,14 @@
-
-
 <a name="fontlab.flAbstractVectorNode"></a>
 
 # `flAbstractVectorNode`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flAbstractVectorNode</span> = <a name="fontlab.flAbstractVectorNode" href="#fontlab.flAbstractVectorNode">class flAbstractVectorNode</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flAbstractVectorNode representation
 
 Constructors:
   flAbstractVectorNode(flAbstractVectorNode)
   flAbstractVectorNode(flObject)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flAbstractVectorNode-__delattr__" href="#flAbstractVectorNode-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -481,7 +476,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flAbstractVectorNode-cloneObject" href="#flAbstractVectorNode-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flAbstractVectorNode-cloneObject" href="#flAbstractVectorNode-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">flObject <a href="#fontlab.flAbstractVectorNode-cloneObject">cloneObject</a>(const flObject&);</pre>
 
@@ -502,7 +497,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
 <dd>
 
 <pre class="doc" markdown="0">angle</pre>
@@ -720,7 +715,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">NodeKind</span> = {'ExtraLast': 16384, 'First': 16, 'G2': 4096, 'Hobby': 8192, 'HotSpot': 2048, 'InterpolatedX': 256, 'InterpolatedY': 512, 'KindMask': 65535, 'None': 0, 'Preview': 64, ...}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">NodeKind</span> = {'ExtraLast': 16384, 'First': 16, 'G2': 4096, 'Hobby': 8192, 'HotSpot': 2048, 'InterpolatedX': 256, 'InterpolatedY': 512, 'KindMask': 65535, 'None': 0, 'Preview': 64, ...}</dt></dl>
 <dl><dt><span class="other-name">NodeType</span> = {'AnyNodeMask': 7, 'Curve': 4, 'Off': 2, 'On': 1}</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
@@ -730,11 +725,9 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 
-
 <a name="fontlab.flAbstractVectorNode.angle"></a>
 
 ## `angle`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.angle</dt>
 <dd>
@@ -744,12 +737,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.angleTo"></a>
 
 ## `angleTo`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.angleTo" href="#-fontlab.flAbstractVectorNode.angleTo"><span class="function-name">fontlab.flAbstractVectorNode.angleTo</span></a> = angleTo<span class="argspec">(...)</span></dt><dd>
 
@@ -757,12 +747,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.applyTransform"></a>
 
 ## `applyTransform`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.applyTransform" href="#-fontlab.flAbstractVectorNode.applyTransform"><span class="function-name">fontlab.flAbstractVectorNode.applyTransform</span></a> = applyTransform<span class="argspec">(...)</span></dt><dd>
 
@@ -770,12 +757,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.canBeHobby"></a>
 
 ## `canBeHobby`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.canBeHobby" href="#-fontlab.flAbstractVectorNode.canBeHobby"><span class="function-name">fontlab.flAbstractVectorNode.canBeHobby</span></a> = canBeHobby<span class="argspec">(...)</span></dt><dd>
 
@@ -783,12 +767,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.canBeSmooth"></a>
 
 ## `canBeSmooth`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.canBeSmooth" href="#-fontlab.flAbstractVectorNode.canBeSmooth"><span class="function-name">fontlab.flAbstractVectorNode.canBeSmooth</span></a> = canBeSmooth<span class="argspec">(...)</span></dt><dd>
 
@@ -796,12 +777,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.canCollapse"></a>
 
 ## `canCollapse`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.canCollapse" href="#-fontlab.flAbstractVectorNode.canCollapse"><span class="function-name">fontlab.flAbstractVectorNode.canCollapse</span></a> = canCollapse<span class="argspec">(...)</span></dt><dd>
 
@@ -809,12 +787,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.canImprove"></a>
 
 ## `canImprove`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.canImprove" href="#-fontlab.flAbstractVectorNode.canImprove"><span class="function-name">fontlab.flAbstractVectorNode.canImprove</span></a> = canImprove<span class="argspec">(...)</span></dt><dd>
 
@@ -822,12 +797,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.changed"></a>
 
 ## `changed`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.changed" href="#-fontlab.flAbstractVectorNode.changed"><span class="function-name">fontlab.flAbstractVectorNode.changed</span></a> = changed<span class="argspec">(...)</span></dt><dd>
 
@@ -835,12 +807,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.checkInitHistoryState"></a>
 
 ## `checkInitHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.checkInitHistoryState" href="#-fontlab.flAbstractVectorNode.checkInitHistoryState"><span class="function-name">fontlab.flAbstractVectorNode.checkInitHistoryState</span></a> = checkInitHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -848,12 +817,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.checkVectors"></a>
 
 ## `checkVectors`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.checkVectors" href="#-fontlab.flAbstractVectorNode.checkVectors"><span class="function-name">fontlab.flAbstractVectorNode.checkVectors</span></a> = checkVectors<span class="argspec">(...)</span></dt><dd>
 
@@ -861,12 +827,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.clearAboveHistory"></a>
 
 ## `clearAboveHistory`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.clearAboveHistory" href="#-fontlab.flAbstractVectorNode.clearAboveHistory"><span class="function-name">fontlab.flAbstractVectorNode.clearAboveHistory</span></a> = clearAboveHistory<span class="argspec">(...)</span></dt><dd>
 
@@ -874,12 +837,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.clearFlag"></a>
 
 ## `clearFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.clearFlag" href="#-fontlab.flAbstractVectorNode.clearFlag"><span class="function-name">fontlab.flAbstractVectorNode.clearFlag</span></a> = clearFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -887,12 +847,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.clearFlags"></a>
 
 ## `clearFlags`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.clearFlags" href="#-fontlab.flAbstractVectorNode.clearFlags"><span class="function-name">fontlab.flAbstractVectorNode.clearFlags</span></a> = clearFlags<span class="argspec">(...)</span></dt><dd>
 
@@ -900,12 +857,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.clearStored"></a>
 
 ## `clearStored`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.clearStored" href="#-fontlab.flAbstractVectorNode.clearStored"><span class="function-name">fontlab.flAbstractVectorNode.clearStored</span></a> = clearStored<span class="argspec">(...)</span></dt><dd>
 
@@ -913,12 +867,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.clone"></a>
 
 ## `clone`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.clone" href="#-fontlab.flAbstractVectorNode.clone"><span class="function-name">fontlab.flAbstractVectorNode.clone</span></a> = clone<span class="argspec">(...)</span></dt><dd>
 
@@ -926,12 +877,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.cloneMapped"></a>
 
 ## `cloneMapped`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.cloneMapped" href="#-fontlab.flAbstractVectorNode.cloneMapped"><span class="function-name">fontlab.flAbstractVectorNode.cloneMapped</span></a> = cloneMapped<span class="argspec">(...)</span></dt><dd>
 
@@ -939,12 +887,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.cloneObject"></a>
 
 ## `cloneObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.cloneObject" href="#-fontlab.flAbstractVectorNode.cloneObject"><span class="function-name">fontlab.flAbstractVectorNode.cloneObject</span></a> = cloneObject<span class="argspec">(...)</span></dt><dd>
 
@@ -952,12 +897,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.collapseHandles"></a>
 
 ## `collapseHandles`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.collapseHandles" href="#-fontlab.flAbstractVectorNode.collapseHandles"><span class="function-name">fontlab.flAbstractVectorNode.collapseHandles</span></a> = collapseHandles<span class="argspec">(...)</span></dt><dd>
 
@@ -965,12 +907,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.contour"></a>
 
 ## `contour`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.contour</dt>
 <dd>
@@ -980,12 +919,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.convertToCurve"></a>
 
 ## `convertToCurve`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.convertToCurve" href="#-fontlab.flAbstractVectorNode.convertToCurve"><span class="function-name">fontlab.flAbstractVectorNode.convertToCurve</span></a> = convertToCurve<span class="argspec">(...)</span></dt><dd>
 
@@ -993,12 +929,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.convertToCurves"></a>
 
 ## `convertToCurves`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.convertToCurves" href="#-fontlab.flAbstractVectorNode.convertToCurves"><span class="function-name">fontlab.flAbstractVectorNode.convertToCurves</span></a> = convertToCurves<span class="argspec">(...)</span></dt><dd>
 
@@ -1006,12 +939,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.convertToLine"></a>
 
 ## `convertToLine`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.convertToLine" href="#-fontlab.flAbstractVectorNode.convertToLine"><span class="function-name">fontlab.flAbstractVectorNode.convertToLine</span></a> = convertToLine<span class="argspec">(...)</span></dt><dd>
 
@@ -1019,12 +949,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.copyFrom"></a>
 
 ## `copyFrom`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.copyFrom" href="#-fontlab.flAbstractVectorNode.copyFrom"><span class="function-name">fontlab.flAbstractVectorNode.copyFrom</span></a> = copyFrom<span class="argspec">(...)</span></dt><dd>
 
@@ -1032,12 +959,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.createHistoryState"></a>
 
 ## `createHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.createHistoryState" href="#-fontlab.flAbstractVectorNode.createHistoryState"><span class="function-name">fontlab.flAbstractVectorNode.createHistoryState</span></a> = createHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1045,12 +969,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.createObject"></a>
 
 ## `createObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.createObject" href="#-fontlab.flAbstractVectorNode.createObject"><span class="function-name">fontlab.flAbstractVectorNode.createObject</span></a> = createObject<span class="argspec">(...)</span></dt><dd>
 
@@ -1058,12 +979,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.currentHistoryState"></a>
 
 ## `currentHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.currentHistoryState" href="#-fontlab.flAbstractVectorNode.currentHistoryState"><span class="function-name">fontlab.flAbstractVectorNode.currentHistoryState</span></a> = currentHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1071,12 +989,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.distanceTo"></a>
 
 ## `distanceTo`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.distanceTo" href="#-fontlab.flAbstractVectorNode.distanceTo"><span class="function-name">fontlab.flAbstractVectorNode.distanceTo</span></a> = distanceTo<span class="argspec">(...)</span></dt><dd>
 
@@ -1084,12 +999,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.flag"></a>
 
 ## `flag`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.flag" href="#-fontlab.flAbstractVectorNode.flag"><span class="function-name">fontlab.flAbstractVectorNode.flag</span></a> = flag<span class="argspec">(...)</span></dt><dd>
 
@@ -1097,20 +1009,15 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.flObjectFlags"></a>
 
 ## `flObjectFlags`
 
-
 <span class="other-name">fontlab.flAbstractVectorNode.flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}
-
 
 <a name="fontlab.flAbstractVectorNode.g2"></a>
 
 ## `g2`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.g2</dt>
 <dd>
@@ -1120,12 +1027,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.getLines"></a>
 
 ## `getLines`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.getLines" href="#-fontlab.flAbstractVectorNode.getLines"><span class="function-name">fontlab.flAbstractVectorNode.getLines</span></a> = getLines<span class="argspec">(...)</span></dt><dd>
 
@@ -1133,12 +1037,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.getOn"></a>
 
 ## `getOn`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.getOn" href="#-fontlab.flAbstractVectorNode.getOn"><span class="function-name">fontlab.flAbstractVectorNode.getOn</span></a> = getOn<span class="argspec">(...)</span></dt><dd>
 
@@ -1146,12 +1047,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.getProperties"></a>
 
 ## `getProperties`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.getProperties" href="#-fontlab.flAbstractVectorNode.getProperties"><span class="function-name">fontlab.flAbstractVectorNode.getProperties</span></a> = getProperties<span class="argspec">(...)</span></dt><dd>
 
@@ -1159,12 +1057,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.getProperty"></a>
 
 ## `getProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.getProperty" href="#-fontlab.flAbstractVectorNode.getProperty"><span class="function-name">fontlab.flAbstractVectorNode.getProperty</span></a> = getProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -1172,12 +1067,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.getPropertyFloat"></a>
 
 ## `getPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.getPropertyFloat" href="#-fontlab.flAbstractVectorNode.getPropertyFloat"><span class="function-name">fontlab.flAbstractVectorNode.getPropertyFloat</span></a> = getPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -1185,12 +1077,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.getPropertyInt"></a>
 
 ## `getPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.getPropertyInt" href="#-fontlab.flAbstractVectorNode.getPropertyInt"><span class="function-name">fontlab.flAbstractVectorNode.getPropertyInt</span></a> = getPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -1198,12 +1087,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.hasChanges"></a>
 
 ## `hasChanges`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.hasChanges</dt>
 <dd>
@@ -1213,12 +1099,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.hasHistoryState"></a>
 
 ## `hasHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.hasHistoryState" href="#-fontlab.flAbstractVectorNode.hasHistoryState"><span class="function-name">fontlab.flAbstractVectorNode.hasHistoryState</span></a> = hasHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1226,12 +1109,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.hasHistoryStates"></a>
 
 ## `hasHistoryStates`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.hasHistoryStates</dt>
 <dd>
@@ -1241,12 +1121,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.haveObject"></a>
 
 ## `haveObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.haveObject" href="#-fontlab.flAbstractVectorNode.haveObject"><span class="function-name">fontlab.flAbstractVectorNode.haveObject</span></a> = haveObject<span class="argspec">(...)</span></dt><dd>
 
@@ -1254,12 +1131,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.historyStates"></a>
 
 ## `historyStates`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.historyStates" href="#-fontlab.flAbstractVectorNode.historyStates"><span class="function-name">fontlab.flAbstractVectorNode.historyStates</span></a> = historyStates<span class="argspec">(...)</span></dt><dd>
 
@@ -1267,12 +1141,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.hobby"></a>
 
 ## `hobby`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.hobby</dt>
 <dd>
@@ -1282,12 +1153,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.id"></a>
 
 ## `id`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.id</dt>
 <dd>
@@ -1297,12 +1165,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.improve"></a>
 
 ## `improve`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.improve" href="#-fontlab.flAbstractVectorNode.improve"><span class="function-name">fontlab.flAbstractVectorNode.improve</span></a> = improve<span class="argspec">(...)</span></dt><dd>
 
@@ -1310,12 +1175,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.independedAll"></a>
 
 ## `independedAll`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.independedAll" href="#-fontlab.flAbstractVectorNode.independedAll"><span class="function-name">fontlab.flAbstractVectorNode.independedAll</span></a> = independedAll<span class="argspec">(...)</span></dt><dd>
 
@@ -1323,12 +1185,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.index"></a>
 
 ## `index`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.index</dt>
 <dd>
@@ -1338,12 +1197,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.initialHistoryState"></a>
 
 ## `initialHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.initialHistoryState" href="#-fontlab.flAbstractVectorNode.initialHistoryState"><span class="function-name">fontlab.flAbstractVectorNode.initialHistoryState</span></a> = initialHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1351,12 +1207,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.instanceType"></a>
 
 ## `instanceType`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.instanceType" href="#-fontlab.flAbstractVectorNode.instanceType"><span class="function-name">fontlab.flAbstractVectorNode.instanceType</span></a> = instanceType<span class="argspec">(...)</span></dt><dd>
 
@@ -1364,12 +1217,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.interpolated"></a>
 
 ## `interpolated`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.interpolated</dt>
 <dd>
@@ -1379,12 +1229,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.interpolatedX"></a>
 
 ## `interpolatedX`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.interpolatedX</dt>
 <dd>
@@ -1394,12 +1241,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.interpolatedY"></a>
 
 ## `interpolatedY`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.interpolatedY</dt>
 <dd>
@@ -1409,12 +1253,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.isChanged"></a>
 
 ## `isChanged`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.isChanged</dt>
 <dd>
@@ -1424,12 +1265,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.isCorner"></a>
 
 ## `isCorner`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.isCorner" href="#-fontlab.flAbstractVectorNode.isCorner"><span class="function-name">fontlab.flAbstractVectorNode.isCorner</span></a> = isCorner<span class="argspec">(...)</span></dt><dd>
 
@@ -1437,12 +1275,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.isCurve"></a>
 
 ## `isCurve`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.isCurve" href="#-fontlab.flAbstractVectorNode.isCurve"><span class="function-name">fontlab.flAbstractVectorNode.isCurve</span></a> = isCurve<span class="argspec">(...)</span></dt><dd>
 
@@ -1450,12 +1285,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.isEqual"></a>
 
 ## `isEqual`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.isEqual" href="#-fontlab.flAbstractVectorNode.isEqual"><span class="function-name">fontlab.flAbstractVectorNode.isEqual</span></a> = isEqual<span class="argspec">(...)</span></dt><dd>
 
@@ -1463,12 +1295,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.isEqualTo"></a>
 
 ## `isEqualTo`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.isEqualTo" href="#-fontlab.flAbstractVectorNode.isEqualTo"><span class="function-name">fontlab.flAbstractVectorNode.isEqualTo</span></a> = isEqualTo<span class="argspec">(...)</span></dt><dd>
 
@@ -1476,12 +1305,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.isExtreme"></a>
 
 ## `isExtreme`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.isExtreme" href="#-fontlab.flAbstractVectorNode.isExtreme"><span class="function-name">fontlab.flAbstractVectorNode.isExtreme</span></a> = isExtreme<span class="argspec">(...)</span></dt><dd>
 
@@ -1489,12 +1315,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.isFirst"></a>
 
 ## `isFirst`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.isFirst" href="#-fontlab.flAbstractVectorNode.isFirst"><span class="function-name">fontlab.flAbstractVectorNode.isFirst</span></a> = isFirst<span class="argspec">(...)</span></dt><dd>
 
@@ -1502,12 +1325,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.isG2"></a>
 
 ## `isG2`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.isG2" href="#-fontlab.flAbstractVectorNode.isG2"><span class="function-name">fontlab.flAbstractVectorNode.isG2</span></a> = isG2<span class="argspec">(...)</span></dt><dd>
 
@@ -1515,12 +1335,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.isInternal"></a>
 
 ## `isInternal`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.isInternal" href="#-fontlab.flAbstractVectorNode.isInternal"><span class="function-name">fontlab.flAbstractVectorNode.isInternal</span></a> = isInternal<span class="argspec">(...)</span></dt><dd>
 
@@ -1528,12 +1345,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.isInterpolated"></a>
 
 ## `isInterpolated`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.isInterpolated" href="#-fontlab.flAbstractVectorNode.isInterpolated"><span class="function-name">fontlab.flAbstractVectorNode.isInterpolated</span></a> = isInterpolated<span class="argspec">(...)</span></dt><dd>
 
@@ -1541,12 +1355,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.isLast"></a>
 
 ## `isLast`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.isLast" href="#-fontlab.flAbstractVectorNode.isLast"><span class="function-name">fontlab.flAbstractVectorNode.isLast</span></a> = isLast<span class="argspec">(...)</span></dt><dd>
 
@@ -1554,12 +1365,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.isNull"></a>
 
 ## `isNull`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.isNull</dt>
 <dd>
@@ -1569,12 +1377,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.isOff"></a>
 
 ## `isOff`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.isOff" href="#-fontlab.flAbstractVectorNode.isOff"><span class="function-name">fontlab.flAbstractVectorNode.isOff</span></a> = isOff<span class="argspec">(...)</span></dt><dd>
 
@@ -1582,12 +1387,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.isOn"></a>
 
 ## `isOn`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.isOn" href="#-fontlab.flAbstractVectorNode.isOn"><span class="function-name">fontlab.flAbstractVectorNode.isOn</span></a> = isOn<span class="argspec">(...)</span></dt><dd>
 
@@ -1595,12 +1397,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.isPresent"></a>
 
 ## `isPresent`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.isPresent</dt>
 <dd>
@@ -1610,12 +1409,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.isReleased"></a>
 
 ## `isReleased`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.isReleased</dt>
 <dd>
@@ -1625,12 +1421,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.isSelectedAlone"></a>
 
 ## `isSelectedAlone`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.isSelectedAlone</dt>
 <dd>
@@ -1640,12 +1433,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.isSmartAngle"></a>
 
 ## `isSmartAngle`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.isSmartAngle" href="#-fontlab.flAbstractVectorNode.isSmartAngle"><span class="function-name">fontlab.flAbstractVectorNode.isSmartAngle</span></a> = isSmartAngle<span class="argspec">(...)</span></dt><dd>
 
@@ -1653,12 +1443,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.isTerminal"></a>
 
 ## `isTerminal`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.isTerminal</dt>
 <dd>
@@ -1668,12 +1455,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.isValid"></a>
 
 ## `isValid`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.isValid</dt>
 <dd>
@@ -1683,12 +1467,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.makeStart"></a>
 
 ## `makeStart`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.makeStart" href="#-fontlab.flAbstractVectorNode.makeStart"><span class="function-name">fontlab.flAbstractVectorNode.makeStart</span></a> = makeStart<span class="argspec">(...)</span></dt><dd>
 
@@ -1696,12 +1477,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.moveBy"></a>
 
 ## `moveBy`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.moveBy" href="#-fontlab.flAbstractVectorNode.moveBy"><span class="function-name">fontlab.flAbstractVectorNode.moveBy</span></a> = moveBy<span class="argspec">(...)</span></dt><dd>
 
@@ -1709,12 +1487,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.name</dt>
 <dd>
@@ -1724,12 +1499,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.nextNode"></a>
 
 ## `nextNode`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.nextNode" href="#-fontlab.flAbstractVectorNode.nextNode"><span class="function-name">fontlab.flAbstractVectorNode.nextNode</span></a> = nextNode<span class="argspec">(...)</span></dt><dd>
 
@@ -1737,20 +1509,15 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.NodeKind"></a>
 
 ## `NodeKind`
 
-
 <span class="other-name">fontlab.flAbstractVectorNode.NodeKind</span> = {'ExtraLast': 16384, 'First': 16, 'G2': 4096, 'Hobby': 8192, 'HotSpot': 2048, 'InterpolatedX': 256, 'InterpolatedY': 512, 'KindMask': 65535, 'None': 0, 'Preview': 64, ...}
-
 
 <a name="fontlab.flAbstractVectorNode.nodeState"></a>
 
 ## `nodeState`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.nodeState</dt>
 <dd>
@@ -1760,20 +1527,15 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.NodeType"></a>
 
 ## `NodeType`
 
-
 <span class="other-name">fontlab.flAbstractVectorNode.NodeType</span> = {'AnyNodeMask': 7, 'Curve': 4, 'Off': 2, 'On': 1}
-
 
 <a name="fontlab.flAbstractVectorNode.pointG2"></a>
 
 ## `pointG2`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.pointG2" href="#-fontlab.flAbstractVectorNode.pointG2"><span class="function-name">fontlab.flAbstractVectorNode.pointG2</span></a> = pointG2<span class="argspec">(...)</span></dt><dd>
 
@@ -1781,12 +1543,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.position"></a>
 
 ## `position`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.position</dt>
 <dd>
@@ -1796,12 +1555,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.preview"></a>
 
 ## `preview`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.preview</dt>
 <dd>
@@ -1811,12 +1567,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.prevNode"></a>
 
 ## `prevNode`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.prevNode" href="#-fontlab.flAbstractVectorNode.prevNode"><span class="function-name">fontlab.flAbstractVectorNode.prevNode</span></a> = prevNode<span class="argspec">(...)</span></dt><dd>
 
@@ -1824,12 +1577,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.refCnt"></a>
 
 ## `refCnt`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.refCnt</dt>
 <dd>
@@ -1839,12 +1589,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.release"></a>
 
 ## `release`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.release" href="#-fontlab.flAbstractVectorNode.release"><span class="function-name">fontlab.flAbstractVectorNode.release</span></a> = release<span class="argspec">(...)</span></dt><dd>
 
@@ -1852,12 +1599,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.remove" href="#-fontlab.flAbstractVectorNode.remove"><span class="function-name">fontlab.flAbstractVectorNode.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -1865,12 +1609,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.removeChild"></a>
 
 ## `removeChild`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.removeChild" href="#-fontlab.flAbstractVectorNode.removeChild"><span class="function-name">fontlab.flAbstractVectorNode.removeChild</span></a> = removeChild<span class="argspec">(...)</span></dt><dd>
 
@@ -1878,12 +1619,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.removeProperty"></a>
 
 ## `removeProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.removeProperty" href="#-fontlab.flAbstractVectorNode.removeProperty"><span class="function-name">fontlab.flAbstractVectorNode.removeProperty</span></a> = removeProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -1891,12 +1629,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.restoreCoordinates"></a>
 
 ## `restoreCoordinates`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.restoreCoordinates" href="#-fontlab.flAbstractVectorNode.restoreCoordinates"><span class="function-name">fontlab.flAbstractVectorNode.restoreCoordinates</span></a> = restoreCoordinates<span class="argspec">(...)</span></dt><dd>
 
@@ -1904,12 +1639,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.restoreHistoryState"></a>
 
 ## `restoreHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.restoreHistoryState" href="#-fontlab.flAbstractVectorNode.restoreHistoryState"><span class="function-name">fontlab.flAbstractVectorNode.restoreHistoryState</span></a> = restoreHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1917,12 +1649,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.rotateBy"></a>
 
 ## `rotateBy`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.rotateBy" href="#-fontlab.flAbstractVectorNode.rotateBy"><span class="function-name">fontlab.flAbstractVectorNode.rotateBy</span></a> = rotateBy<span class="argspec">(...)</span></dt><dd>
 
@@ -1930,12 +1659,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.round"></a>
 
 ## `round`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.round" href="#-fontlab.flAbstractVectorNode.round"><span class="function-name">fontlab.flAbstractVectorNode.round</span></a> = round<span class="argspec">(...)</span></dt><dd>
 
@@ -1943,12 +1669,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.scaleBy"></a>
 
 ## `scaleBy`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.scaleBy" href="#-fontlab.flAbstractVectorNode.scaleBy"><span class="function-name">fontlab.flAbstractVectorNode.scaleBy</span></a> = scaleBy<span class="argspec">(...)</span></dt><dd>
 
@@ -1956,12 +1679,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.scv"></a>
 
 ## `scv`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.scv</dt>
 <dd>
@@ -1971,12 +1691,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.selected"></a>
 
 ## `selected`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.selected</dt>
 <dd>
@@ -1986,12 +1703,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.setExtraLast"></a>
 
 ## `setExtraLast`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.setExtraLast" href="#-fontlab.flAbstractVectorNode.setExtraLast"><span class="function-name">fontlab.flAbstractVectorNode.setExtraLast</span></a> = setExtraLast<span class="argspec">(...)</span></dt><dd>
 
@@ -1999,12 +1713,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.setFlag"></a>
 
 ## `setFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.setFlag" href="#-fontlab.flAbstractVectorNode.setFlag"><span class="function-name">fontlab.flAbstractVectorNode.setFlag</span></a> = setFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -2012,12 +1723,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.setNextSmooth"></a>
 
 ## `setNextSmooth`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.setNextSmooth" href="#-fontlab.flAbstractVectorNode.setNextSmooth"><span class="function-name">fontlab.flAbstractVectorNode.setNextSmooth</span></a> = setNextSmooth<span class="argspec">(...)</span></dt><dd>
 
@@ -2025,12 +1733,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.setPosition"></a>
 
 ## `setPosition`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.setPosition" href="#-fontlab.flAbstractVectorNode.setPosition"><span class="function-name">fontlab.flAbstractVectorNode.setPosition</span></a> = setPosition<span class="argspec">(...)</span></dt><dd>
 
@@ -2038,12 +1743,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.setPrevSmooth"></a>
 
 ## `setPrevSmooth`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.setPrevSmooth" href="#-fontlab.flAbstractVectorNode.setPrevSmooth"><span class="function-name">fontlab.flAbstractVectorNode.setPrevSmooth</span></a> = setPrevSmooth<span class="argspec">(...)</span></dt><dd>
 
@@ -2051,12 +1753,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.setProperty"></a>
 
 ## `setProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.setProperty" href="#-fontlab.flAbstractVectorNode.setProperty"><span class="function-name">fontlab.flAbstractVectorNode.setProperty</span></a> = setProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -2064,12 +1763,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.setPropertyFloat"></a>
 
 ## `setPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.setPropertyFloat" href="#-fontlab.flAbstractVectorNode.setPropertyFloat"><span class="function-name">fontlab.flAbstractVectorNode.setPropertyFloat</span></a> = setPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -2077,12 +1773,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.setPropertyInt"></a>
 
 ## `setPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.setPropertyInt" href="#-fontlab.flAbstractVectorNode.setPropertyInt"><span class="function-name">fontlab.flAbstractVectorNode.setPropertyInt</span></a> = setPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -2090,12 +1783,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.setSmartAngleEnbl"></a>
 
 ## `setSmartAngleEnbl`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.setSmartAngleEnbl" href="#-fontlab.flAbstractVectorNode.setSmartAngleEnbl"><span class="function-name">fontlab.flAbstractVectorNode.setSmartAngleEnbl</span></a> = setSmartAngleEnbl<span class="argspec">(...)</span></dt><dd>
 
@@ -2103,12 +1793,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.setSmartSharp"></a>
 
 ## `setSmartSharp`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.setSmartSharp" href="#-fontlab.flAbstractVectorNode.setSmartSharp"><span class="function-name">fontlab.flAbstractVectorNode.setSmartSharp</span></a> = setSmartSharp<span class="argspec">(...)</span></dt><dd>
 
@@ -2116,12 +1803,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.skewBy"></a>
 
 ## `skewBy`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.skewBy" href="#-fontlab.flAbstractVectorNode.skewBy"><span class="function-name">fontlab.flAbstractVectorNode.skewBy</span></a> = skewBy<span class="argspec">(...)</span></dt><dd>
 
@@ -2129,12 +1813,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.smartAngleR"></a>
 
 ## `smartAngleR`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.smartAngleR</dt>
 <dd>
@@ -2144,12 +1825,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.smartMove"></a>
 
 ## `smartMove`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.smartMove" href="#-fontlab.flAbstractVectorNode.smartMove"><span class="function-name">fontlab.flAbstractVectorNode.smartMove</span></a> = smartMove<span class="argspec">(...)</span></dt><dd>
 
@@ -2157,12 +1835,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.smartSetXY"></a>
 
 ## `smartSetXY`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.smartSetXY" href="#-fontlab.flAbstractVectorNode.smartSetXY"><span class="function-name">fontlab.flAbstractVectorNode.smartSetXY</span></a> = smartSetXY<span class="argspec">(...)</span></dt><dd>
 
@@ -2170,12 +1845,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.smooth"></a>
 
 ## `smooth`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.smooth</dt>
 <dd>
@@ -2185,12 +1857,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.state"></a>
 
 ## `state`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.state</dt>
 <dd>
@@ -2200,12 +1869,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.storeCoordinates"></a>
 
 ## `storeCoordinates`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.storeCoordinates" href="#-fontlab.flAbstractVectorNode.storeCoordinates"><span class="function-name">fontlab.flAbstractVectorNode.storeCoordinates</span></a> = storeCoordinates<span class="argspec">(...)</span></dt><dd>
 
@@ -2213,12 +1879,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.storeTestParameters"></a>
 
 ## `storeTestParameters`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.storeTestParameters" href="#-fontlab.flAbstractVectorNode.storeTestParameters"><span class="function-name">fontlab.flAbstractVectorNode.storeTestParameters</span></a> = storeTestParameters<span class="argspec">(...)</span></dt><dd>
 
@@ -2226,12 +1889,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.tag"></a>
 
 ## `tag`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.tag" href="#-fontlab.flAbstractVectorNode.tag"><span class="function-name">fontlab.flAbstractVectorNode.tag</span></a> = tag<span class="argspec">(...)</span></dt><dd>
 
@@ -2239,12 +1899,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.transformBy"></a>
 
 ## `transformBy`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.transformBy" href="#-fontlab.flAbstractVectorNode.transformBy"><span class="function-name">fontlab.flAbstractVectorNode.transformBy</span></a> = transformBy<span class="argspec">(...)</span></dt><dd>
 
@@ -2252,12 +1909,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.type"></a>
 
 ## `type`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.type</dt>
 <dd>
@@ -2267,12 +1921,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.update"></a>
 
 ## `update`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.update" href="#-fontlab.flAbstractVectorNode.update"><span class="function-name">fontlab.flAbstractVectorNode.update</span></a> = update<span class="argspec">(...)</span></dt><dd>
 
@@ -2280,12 +1931,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.updateG2"></a>
 
 ## `updateG2`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.updateG2" href="#-fontlab.flAbstractVectorNode.updateG2"><span class="function-name">fontlab.flAbstractVectorNode.updateG2</span></a> = updateG2<span class="argspec">(...)</span></dt><dd>
 
@@ -2293,12 +1941,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.updateSmooth"></a>
 
 ## `updateSmooth`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractVectorNode.updateSmooth" href="#-fontlab.flAbstractVectorNode.updateSmooth"><span class="function-name">fontlab.flAbstractVectorNode.updateSmooth</span></a> = updateSmooth<span class="argspec">(...)</span></dt><dd>
 
@@ -2306,12 +1951,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.x"></a>
 
 ## `x`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.x</dt>
 <dd>
@@ -2321,12 +1963,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractVectorNode.y"></a>
 
 ## `y`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractVectorNode.y</dt>
 <dd>
@@ -2335,4 +1974,3 @@ Constructors:
 
 </dd>
 </dl>
-

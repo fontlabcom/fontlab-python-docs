@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgOtValue"></a>
 
 # `fgOtValue`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgOtValue</span> = <a name="fontgate.fgOtValue" href="#fontgate.fgOtValue">class fgOtValue</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">OT Value representation
 
@@ -20,7 +16,6 @@ Math operation:
   fgOtValue + fgOtValue
   fgOtValue - fgOtValue
   fgOtValue * float</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOtValue-__add__" href="#fgOtValue-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -88,7 +83,7 @@ Math operation:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>coordinate</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>coordinate</dt>
 <dd>
 
 <pre class="doc" markdown="0">(float)</pre>
@@ -110,18 +105,16 @@ Math operation:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgOtValue-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgOtValue.coordinate"></a>
 
 ## `coordinate`
-
 
 <dl class="descriptor"><dt>fontgate.fgOtValue.coordinate</dt>
 <dd>
@@ -131,12 +124,9 @@ Math operation:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgOtValue.deviceTable"></a>
 
 ## `deviceTable`
-
 
 <dl class="descriptor"><dt>fontgate.fgOtValue.deviceTable</dt>
 <dd>
@@ -146,12 +136,9 @@ Math operation:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgOtValue.point_index"></a>
 
 ## `point_index`
-
 
 <dl class="descriptor"><dt>fontgate.fgOtValue.point_index</dt>
 <dd>
@@ -160,4 +147,3 @@ Math operation:
 
 </dd>
 </dl>
-

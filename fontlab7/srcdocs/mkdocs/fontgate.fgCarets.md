@@ -1,15 +1,10 @@
-
-
 <a name="fontgate.fgCarets"></a>
 
 # `fgCarets`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgCarets</span> = <a name="fontgate.fgCarets" href="#fontgate.fgCarets">class fgCarets</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgCaret objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgCarets-__add__" href="#fgCarets-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -123,18 +118,16 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgCarets-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgCarets.append"></a>
 
 ## `append`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCarets.append" href="#-fontgate.fgCarets.append"><span class="function-name">fontgate.fgCarets.append</span></a> = append<span class="argspec">(...)</span></dt><dd>
 
@@ -142,12 +135,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCarets.asList"></a>
 
 ## `asList`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCarets.asList" href="#-fontgate.fgCarets.asList"><span class="function-name">fontgate.fgCarets.asList</span></a> = asList<span class="argspec">(...)</span></dt><dd>
 
@@ -155,12 +145,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCarets.clean"></a>
 
 ## `clean`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCarets.clean" href="#-fontgate.fgCarets.clean"><span class="function-name">fontgate.fgCarets.clean</span></a> = clean<span class="argspec">(...)</span></dt><dd>
 
@@ -168,12 +155,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCarets.del"></a>
 
 ## `del`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCarets.del" href="#-fontgate.fgCarets.del"><span class="function-name">fontgate.fgCarets.del</span></a> = del<span class="argspec">(...)</span></dt><dd>
 
@@ -181,16 +165,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCarets.insert"></a>
 
 ## `insert`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCarets.insert" href="#-fontgate.fgCarets.insert"><span class="function-name">fontgate.fgCarets.insert</span></a> = insert<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">insert(position, item) - insert item into list at specified position</pre>
 
 </dd></dl>
-

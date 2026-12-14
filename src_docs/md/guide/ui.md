@@ -1,6 +1,7 @@
 ---
 this_file: src_docs/md/guide/ui.md
 ---
+
 # Panels and drawing
 
 Fontlabapp provides direct native panel/window discovery, Output text, Preview
@@ -30,7 +31,6 @@ reporter painting also requires actual native paint ordering, per-glyph item
 transforms, clipping and callback-scoped painter lifetime. That expanded Glyport
 integration is pending; a child overlay alone does not prove background painting.
 
-
 ## Keep an owned dialog alive until cleanup
 
 A modeless dialog returns control immediately. Retain it, connect only callbacks
@@ -44,6 +44,7 @@ owner routes `finished` through Close, including Escape/reject. Retain it under
 terminal callbacks. Do not add a second `reject()` override that calls `close()`.
 
 <!-- example: owned-dialog -->
+
 ```python
 from PythonQt import QtGui
 import fontlabapp.core.completion as script_completion
@@ -90,6 +91,7 @@ single value in a temporary INI file, synchronizes it, and reopens the same file
 It never changes the process-wide default format or settings paths.
 
 <!-- example: owned-settings -->
+
 ```python
 from pathlib import Path
 from tempfile import TemporaryDirectory

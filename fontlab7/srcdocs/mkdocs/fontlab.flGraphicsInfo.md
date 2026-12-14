@@ -1,12 +1,8 @@
-
-
 <a name="fontlab.flGraphicsInfo"></a>
 
 # `flGraphicsInfo`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flGraphicsInfo</span> = <a name="fontlab.flGraphicsInfo" href="#fontlab.flGraphicsInfo">class flGraphicsInfo</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flGraphicsInfo representation
 
@@ -14,7 +10,6 @@ Constructors:
   flGraphicsInfo()
   flGraphicsInfo(flObject)
   flGraphicsInfo(flGraphicsInfo)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flGraphicsInfo-__delattr__" href="#flGraphicsInfo-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -217,7 +212,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flGraphicsInfo-cloneObject" href="#flGraphicsInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flGraphicsInfo-cloneObject" href="#flGraphicsInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">flObject <a href="#fontlab.flGraphicsInfo-cloneObject">cloneObject</a>(const flObject&);</pre>
 
@@ -238,7 +233,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -323,7 +318,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flGraphicsInfo-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -331,11 +326,9 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 
-
 <a name="fontlab.flGraphicsInfo.changed"></a>
 
 ## `changed`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.changed" href="#-fontlab.flGraphicsInfo.changed"><span class="function-name">fontlab.flGraphicsInfo.changed</span></a> = changed<span class="argspec">(...)</span></dt><dd>
 
@@ -343,12 +336,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.checkInitHistoryState"></a>
 
 ## `checkInitHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.checkInitHistoryState" href="#-fontlab.flGraphicsInfo.checkInitHistoryState"><span class="function-name">fontlab.flGraphicsInfo.checkInitHistoryState</span></a> = checkInitHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -356,12 +346,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.clearAboveHistory"></a>
 
 ## `clearAboveHistory`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.clearAboveHistory" href="#-fontlab.flGraphicsInfo.clearAboveHistory"><span class="function-name">fontlab.flGraphicsInfo.clearAboveHistory</span></a> = clearAboveHistory<span class="argspec">(...)</span></dt><dd>
 
@@ -369,12 +356,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.clearFlag"></a>
 
 ## `clearFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.clearFlag" href="#-fontlab.flGraphicsInfo.clearFlag"><span class="function-name">fontlab.flGraphicsInfo.clearFlag</span></a> = clearFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -382,12 +366,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.clearFlags"></a>
 
 ## `clearFlags`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.clearFlags" href="#-fontlab.flGraphicsInfo.clearFlags"><span class="function-name">fontlab.flGraphicsInfo.clearFlags</span></a> = clearFlags<span class="argspec">(...)</span></dt><dd>
 
@@ -395,12 +376,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.clone"></a>
 
 ## `clone`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.clone" href="#-fontlab.flGraphicsInfo.clone"><span class="function-name">fontlab.flGraphicsInfo.clone</span></a> = clone<span class="argspec">(...)</span></dt><dd>
 
@@ -408,12 +386,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.cloneObject"></a>
 
 ## `cloneObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.cloneObject" href="#-fontlab.flGraphicsInfo.cloneObject"><span class="function-name">fontlab.flGraphicsInfo.cloneObject</span></a> = cloneObject<span class="argspec">(...)</span></dt><dd>
 
@@ -421,12 +396,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.createHistoryState"></a>
 
 ## `createHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.createHistoryState" href="#-fontlab.flGraphicsInfo.createHistoryState"><span class="function-name">fontlab.flGraphicsInfo.createHistoryState</span></a> = createHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -434,12 +406,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.createObject"></a>
 
 ## `createObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.createObject" href="#-fontlab.flGraphicsInfo.createObject"><span class="function-name">fontlab.flGraphicsInfo.createObject</span></a> = createObject<span class="argspec">(...)</span></dt><dd>
 
@@ -447,12 +416,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.currentHistoryState"></a>
 
 ## `currentHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.currentHistoryState" href="#-fontlab.flGraphicsInfo.currentHistoryState"><span class="function-name">fontlab.flGraphicsInfo.currentHistoryState</span></a> = currentHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -460,12 +426,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.flag"></a>
 
 ## `flag`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.flag" href="#-fontlab.flGraphicsInfo.flag"><span class="function-name">fontlab.flGraphicsInfo.flag</span></a> = flag<span class="argspec">(...)</span></dt><dd>
 
@@ -473,20 +436,15 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.flObjectFlags"></a>
 
 ## `flObjectFlags`
 
-
 <span class="other-name">fontlab.flGraphicsInfo.flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}
-
 
 <a name="fontlab.flGraphicsInfo.getProperties"></a>
 
 ## `getProperties`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.getProperties" href="#-fontlab.flGraphicsInfo.getProperties"><span class="function-name">fontlab.flGraphicsInfo.getProperties</span></a> = getProperties<span class="argspec">(...)</span></dt><dd>
 
@@ -494,12 +452,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.getProperty"></a>
 
 ## `getProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.getProperty" href="#-fontlab.flGraphicsInfo.getProperty"><span class="function-name">fontlab.flGraphicsInfo.getProperty</span></a> = getProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -507,12 +462,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.getPropertyFloat"></a>
 
 ## `getPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.getPropertyFloat" href="#-fontlab.flGraphicsInfo.getPropertyFloat"><span class="function-name">fontlab.flGraphicsInfo.getPropertyFloat</span></a> = getPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -520,12 +472,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.getPropertyInt"></a>
 
 ## `getPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.getPropertyInt" href="#-fontlab.flGraphicsInfo.getPropertyInt"><span class="function-name">fontlab.flGraphicsInfo.getPropertyInt</span></a> = getPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -533,12 +482,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.hasChanges"></a>
 
 ## `hasChanges`
-
 
 <dl class="descriptor"><dt>fontlab.flGraphicsInfo.hasChanges</dt>
 <dd>
@@ -548,12 +494,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.hasHistoryState"></a>
 
 ## `hasHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.hasHistoryState" href="#-fontlab.flGraphicsInfo.hasHistoryState"><span class="function-name">fontlab.flGraphicsInfo.hasHistoryState</span></a> = hasHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -561,12 +504,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.hasHistoryStates"></a>
 
 ## `hasHistoryStates`
-
 
 <dl class="descriptor"><dt>fontlab.flGraphicsInfo.hasHistoryStates</dt>
 <dd>
@@ -576,12 +516,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.haveObject"></a>
 
 ## `haveObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.haveObject" href="#-fontlab.flGraphicsInfo.haveObject"><span class="function-name">fontlab.flGraphicsInfo.haveObject</span></a> = haveObject<span class="argspec">(...)</span></dt><dd>
 
@@ -589,12 +526,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.historyStates"></a>
 
 ## `historyStates`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.historyStates" href="#-fontlab.flGraphicsInfo.historyStates"><span class="function-name">fontlab.flGraphicsInfo.historyStates</span></a> = historyStates<span class="argspec">(...)</span></dt><dd>
 
@@ -602,12 +536,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.id"></a>
 
 ## `id`
-
 
 <dl class="descriptor"><dt>fontlab.flGraphicsInfo.id</dt>
 <dd>
@@ -617,12 +548,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.independedAll"></a>
 
 ## `independedAll`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.independedAll" href="#-fontlab.flGraphicsInfo.independedAll"><span class="function-name">fontlab.flGraphicsInfo.independedAll</span></a> = independedAll<span class="argspec">(...)</span></dt><dd>
 
@@ -630,12 +558,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.initialHistoryState"></a>
 
 ## `initialHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.initialHistoryState" href="#-fontlab.flGraphicsInfo.initialHistoryState"><span class="function-name">fontlab.flGraphicsInfo.initialHistoryState</span></a> = initialHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -643,12 +568,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.instanceType"></a>
 
 ## `instanceType`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.instanceType" href="#-fontlab.flGraphicsInfo.instanceType"><span class="function-name">fontlab.flGraphicsInfo.instanceType</span></a> = instanceType<span class="argspec">(...)</span></dt><dd>
 
@@ -656,12 +578,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.isChanged"></a>
 
 ## `isChanged`
-
 
 <dl class="descriptor"><dt>fontlab.flGraphicsInfo.isChanged</dt>
 <dd>
@@ -671,12 +590,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.isEqual"></a>
 
 ## `isEqual`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.isEqual" href="#-fontlab.flGraphicsInfo.isEqual"><span class="function-name">fontlab.flGraphicsInfo.isEqual</span></a> = isEqual<span class="argspec">(...)</span></dt><dd>
 
@@ -684,12 +600,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.isNull"></a>
 
 ## `isNull`
-
 
 <dl class="descriptor"><dt>fontlab.flGraphicsInfo.isNull</dt>
 <dd>
@@ -699,12 +612,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.isPresent"></a>
 
 ## `isPresent`
-
 
 <dl class="descriptor"><dt>fontlab.flGraphicsInfo.isPresent</dt>
 <dd>
@@ -714,12 +624,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.isReleased"></a>
 
 ## `isReleased`
-
 
 <dl class="descriptor"><dt>fontlab.flGraphicsInfo.isReleased</dt>
 <dd>
@@ -729,12 +636,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.isValid"></a>
 
 ## `isValid`
-
 
 <dl class="descriptor"><dt>fontlab.flGraphicsInfo.isValid</dt>
 <dd>
@@ -744,12 +648,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontlab.flGraphicsInfo.name</dt>
 <dd>
@@ -759,12 +660,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.refCnt"></a>
 
 ## `refCnt`
-
 
 <dl class="descriptor"><dt>fontlab.flGraphicsInfo.refCnt</dt>
 <dd>
@@ -774,12 +672,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.release"></a>
 
 ## `release`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.release" href="#-fontlab.flGraphicsInfo.release"><span class="function-name">fontlab.flGraphicsInfo.release</span></a> = release<span class="argspec">(...)</span></dt><dd>
 
@@ -787,12 +682,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.remove" href="#-fontlab.flGraphicsInfo.remove"><span class="function-name">fontlab.flGraphicsInfo.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -800,12 +692,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.removeChild"></a>
 
 ## `removeChild`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.removeChild" href="#-fontlab.flGraphicsInfo.removeChild"><span class="function-name">fontlab.flGraphicsInfo.removeChild</span></a> = removeChild<span class="argspec">(...)</span></dt><dd>
 
@@ -813,12 +702,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.removeProperty"></a>
 
 ## `removeProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.removeProperty" href="#-fontlab.flGraphicsInfo.removeProperty"><span class="function-name">fontlab.flGraphicsInfo.removeProperty</span></a> = removeProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -826,12 +712,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.restoreHistoryState"></a>
 
 ## `restoreHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.restoreHistoryState" href="#-fontlab.flGraphicsInfo.restoreHistoryState"><span class="function-name">fontlab.flGraphicsInfo.restoreHistoryState</span></a> = restoreHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -839,12 +722,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.setFlag"></a>
 
 ## `setFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.setFlag" href="#-fontlab.flGraphicsInfo.setFlag"><span class="function-name">fontlab.flGraphicsInfo.setFlag</span></a> = setFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -852,12 +732,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.setProperty"></a>
 
 ## `setProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.setProperty" href="#-fontlab.flGraphicsInfo.setProperty"><span class="function-name">fontlab.flGraphicsInfo.setProperty</span></a> = setProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -865,12 +742,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.setPropertyFloat"></a>
 
 ## `setPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.setPropertyFloat" href="#-fontlab.flGraphicsInfo.setPropertyFloat"><span class="function-name">fontlab.flGraphicsInfo.setPropertyFloat</span></a> = setPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -878,12 +752,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.setPropertyInt"></a>
 
 ## `setPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.setPropertyInt" href="#-fontlab.flGraphicsInfo.setPropertyInt"><span class="function-name">fontlab.flGraphicsInfo.setPropertyInt</span></a> = setPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -891,12 +762,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.tag"></a>
 
 ## `tag`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.tag" href="#-fontlab.flGraphicsInfo.tag"><span class="function-name">fontlab.flGraphicsInfo.tag</span></a> = tag<span class="argspec">(...)</span></dt><dd>
 
@@ -904,12 +772,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.transform"></a>
 
 ## `transform`
-
 
 <dl class="descriptor"><dt>fontlab.flGraphicsInfo.transform</dt>
 <dd>
@@ -919,12 +784,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.type"></a>
 
 ## `type`
-
 
 <dl class="descriptor"><dt>fontlab.flGraphicsInfo.type</dt>
 <dd>
@@ -934,16 +796,12 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGraphicsInfo.update"></a>
 
 ## `update`
-
 
 <dl class="function"><dt><a name="-fontlab.flGraphicsInfo.update" href="#-fontlab.flGraphicsInfo.update"><span class="function-name">fontlab.flGraphicsInfo.update</span></a> = update<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">update()</pre>
 
 </dd></dl>
-

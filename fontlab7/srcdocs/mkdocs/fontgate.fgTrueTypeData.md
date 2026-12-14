@@ -1,19 +1,14 @@
-
-
 <a name="fontgate.fgTrueTypeData"></a>
 
 # `fgTrueTypeData`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgTrueTypeData</span> = <a name="fontgate.fgTrueTypeData" href="#fontgate.fgTrueTypeData">class fgTrueTypeData</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">TrueTypeData representation
 
 Constructors:
   fgTrueTypeData() - default
   fgTrueTypeData(fgTrueTypeData) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgTrueTypeData-OK" href="#fgTrueTypeData-OK"><span class="function-name">OK</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -166,7 +161,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>advanceHeight</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>advanceHeight</dt>
 <dd>
 
 <pre class="doc" markdown="0">(int)</pre>
@@ -265,18 +260,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgTrueTypeData-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgTrueTypeData.advanceHeight"></a>
 
 ## `advanceHeight`
-
 
 <dl class="descriptor"><dt>fontgate.fgTrueTypeData.advanceHeight</dt>
 <dd>
@@ -286,12 +279,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.advanceWidth"></a>
 
 ## `advanceWidth`
-
 
 <dl class="descriptor"><dt>fontgate.fgTrueTypeData.advanceWidth</dt>
 <dd>
@@ -301,12 +291,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.bad"></a>
 
 ## `bad`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.bad" href="#-fontgate.fgTrueTypeData.bad"><span class="function-name">fontgate.fgTrueTypeData.bad</span></a> = bad<span class="argspec">(...)</span></dt><dd>
 
@@ -314,12 +301,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.bottomSideBearing"></a>
 
 ## `bottomSideBearing`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.bottomSideBearing" href="#-fontgate.fgTrueTypeData.bottomSideBearing"><span class="function-name">fontgate.fgTrueTypeData.bottomSideBearing</span></a> = bottomSideBearing<span class="argspec">(...)</span></dt><dd>
 
@@ -327,12 +311,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.boundingBox"></a>
 
 ## `boundingBox`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.boundingBox" href="#-fontgate.fgTrueTypeData.boundingBox"><span class="function-name">fontgate.fgTrueTypeData.boundingBox</span></a> = boundingBox<span class="argspec">(...)</span></dt><dd>
 
@@ -340,12 +321,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.clearImports"></a>
 
 ## `clearImports`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.clearImports" href="#-fontgate.fgTrueTypeData.clearImports"><span class="function-name">fontgate.fgTrueTypeData.clearImports</span></a> = clearImports<span class="argspec">(...)</span></dt><dd>
 
@@ -353,12 +331,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.copy"></a>
 
 ## `copy`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.copy" href="#-fontgate.fgTrueTypeData.copy"><span class="function-name">fontgate.fgTrueTypeData.copy</span></a> = copy<span class="argspec">(...)</span></dt><dd>
 
@@ -366,12 +341,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.countPictures"></a>
 
 ## `countPictures`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.countPictures" href="#-fontgate.fgTrueTypeData.countPictures"><span class="function-name">fontgate.fgTrueTypeData.countPictures</span></a> = countPictures<span class="argspec">(...)</span></dt><dd>
 
@@ -379,12 +351,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.empty"></a>
 
 ## `empty`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.empty" href="#-fontgate.fgTrueTypeData.empty"><span class="function-name">fontgate.fgTrueTypeData.empty</span></a> = empty<span class="argspec">(...)</span></dt><dd>
 
@@ -392,12 +361,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.endpoint"></a>
 
 ## `endpoint`
-
 
 <dl class="descriptor"><dt>fontgate.fgTrueTypeData.endpoint</dt>
 <dd>
@@ -407,12 +373,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.getFontGateData"></a>
 
 ## `getFontGateData`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.getFontGateData" href="#-fontgate.fgTrueTypeData.getFontGateData"><span class="function-name">fontgate.fgTrueTypeData.getFontGateData</span></a> = getFontGateData<span class="argspec">(...)</span></dt><dd>
 
@@ -420,12 +383,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.getType"></a>
 
 ## `getType`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.getType" href="#-fontgate.fgTrueTypeData.getType"><span class="function-name">fontgate.fgTrueTypeData.getType</span></a> = getType<span class="argspec">(...)</span></dt><dd>
 
@@ -433,12 +393,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.hasBody"></a>
 
 ## `hasBody`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.hasBody" href="#-fontgate.fgTrueTypeData.hasBody"><span class="function-name">fontgate.fgTrueTypeData.hasBody</span></a> = hasBody<span class="argspec">(...)</span></dt><dd>
 
@@ -446,12 +403,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.hasColors"></a>
 
 ## `hasColors`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.hasColors" href="#-fontgate.fgTrueTypeData.hasColors"><span class="function-name">fontgate.fgTrueTypeData.hasColors</span></a> = hasColors<span class="argspec">(...)</span></dt><dd>
 
@@ -459,12 +413,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.hasHints"></a>
 
 ## `hasHints`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.hasHints" href="#-fontgate.fgTrueTypeData.hasHints"><span class="function-name">fontgate.fgTrueTypeData.hasHints</span></a> = hasHints<span class="argspec">(...)</span></dt><dd>
 
@@ -472,12 +423,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.hasPictures"></a>
 
 ## `hasPictures`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.hasPictures" href="#-fontgate.fgTrueTypeData.hasPictures"><span class="function-name">fontgate.fgTrueTypeData.hasPictures</span></a> = hasPictures<span class="argspec">(...)</span></dt><dd>
 
@@ -485,12 +433,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.hdmx"></a>
 
 ## `hdmx`
-
 
 <dl class="descriptor"><dt>fontgate.fgTrueTypeData.hdmx</dt>
 <dd>
@@ -500,12 +445,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.instructions"></a>
 
 ## `instructions`
-
 
 <dl class="descriptor"><dt>fontgate.fgTrueTypeData.instructions</dt>
 <dd>
@@ -515,12 +457,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.leftSideBearing"></a>
 
 ## `leftSideBearing`
-
 
 <dl class="descriptor"><dt>fontgate.fgTrueTypeData.leftSideBearing</dt>
 <dd>
@@ -530,12 +469,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.modified"></a>
 
 ## `modified`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.modified" href="#-fontgate.fgTrueTypeData.modified"><span class="function-name">fontgate.fgTrueTypeData.modified</span></a> = modified<span class="argspec">(...)</span></dt><dd>
 
@@ -543,12 +479,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.OK"></a>
 
 ## `OK`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.OK" href="#-fontgate.fgTrueTypeData.OK"><span class="function-name">fontgate.fgTrueTypeData.OK</span></a> = OK<span class="argspec">(...)</span></dt><dd>
 
@@ -556,12 +489,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.points"></a>
 
 ## `points`
-
 
 <dl class="descriptor"><dt>fontgate.fgTrueTypeData.points</dt>
 <dd>
@@ -571,12 +501,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.pointsMap"></a>
 
 ## `pointsMap`
-
 
 <dl class="descriptor"><dt>fontgate.fgTrueTypeData.pointsMap</dt>
 <dd>
@@ -586,12 +513,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.rightSideBearing"></a>
 
 ## `rightSideBearing`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.rightSideBearing" href="#-fontgate.fgTrueTypeData.rightSideBearing"><span class="function-name">fontgate.fgTrueTypeData.rightSideBearing</span></a> = rightSideBearing<span class="argspec">(...)</span></dt><dd>
 
@@ -599,12 +523,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.setParent"></a>
 
 ## `setParent`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.setParent" href="#-fontgate.fgTrueTypeData.setParent"><span class="function-name">fontgate.fgTrueTypeData.setParent</span></a> = setParent<span class="argspec">(...)</span></dt><dd>
 
@@ -612,12 +533,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.status"></a>
 
 ## `status`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.status" href="#-fontgate.fgTrueTypeData.status"><span class="function-name">fontgate.fgTrueTypeData.status</span></a> = status<span class="argspec">(...)</span></dt><dd>
 
@@ -625,12 +543,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.topSideBearing"></a>
 
 ## `topSideBearing`
-
 
 <dl class="descriptor"><dt>fontgate.fgTrueTypeData.topSideBearing</dt>
 <dd>
@@ -640,12 +555,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.transform"></a>
 
 ## `transform`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.transform" href="#-fontgate.fgTrueTypeData.transform"><span class="function-name">fontgate.fgTrueTypeData.transform</span></a> = transform<span class="argspec">(...)</span></dt><dd>
 
@@ -653,12 +565,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.updateBoundingBox"></a>
 
 ## `updateBoundingBox`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.updateBoundingBox" href="#-fontgate.fgTrueTypeData.updateBoundingBox"><span class="function-name">fontgate.fgTrueTypeData.updateBoundingBox</span></a> = updateBoundingBox<span class="argspec">(...)</span></dt><dd>
 
@@ -666,12 +575,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.updated"></a>
 
 ## `updated`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.updated" href="#-fontgate.fgTrueTypeData.updated"><span class="function-name">fontgate.fgTrueTypeData.updated</span></a> = updated<span class="argspec">(...)</span></dt><dd>
 
@@ -679,12 +585,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.valid"></a>
 
 ## `valid`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.valid" href="#-fontgate.fgTrueTypeData.valid"><span class="function-name">fontgate.fgTrueTypeData.valid</span></a> = valid<span class="argspec">(...)</span></dt><dd>
 
@@ -692,12 +595,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.xExtent"></a>
 
 ## `xExtent`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.xExtent" href="#-fontgate.fgTrueTypeData.xExtent"><span class="function-name">fontgate.fgTrueTypeData.xExtent</span></a> = xExtent<span class="argspec">(...)</span></dt><dd>
 
@@ -705,12 +605,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.xMax"></a>
 
 ## `xMax`
-
 
 <dl class="descriptor"><dt>fontgate.fgTrueTypeData.xMax</dt>
 <dd>
@@ -720,12 +617,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.xMin"></a>
 
 ## `xMin`
-
 
 <dl class="descriptor"><dt>fontgate.fgTrueTypeData.xMin</dt>
 <dd>
@@ -735,12 +629,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.yExtent"></a>
 
 ## `yExtent`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypeData.yExtent" href="#-fontgate.fgTrueTypeData.yExtent"><span class="function-name">fontgate.fgTrueTypeData.yExtent</span></a> = yExtent<span class="argspec">(...)</span></dt><dd>
 
@@ -748,12 +639,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.yMax"></a>
 
 ## `yMax`
-
 
 <dl class="descriptor"><dt>fontgate.fgTrueTypeData.yMax</dt>
 <dd>
@@ -763,12 +651,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.yMin"></a>
 
 ## `yMin`
-
 
 <dl class="descriptor"><dt>fontgate.fgTrueTypeData.yMin</dt>
 <dd>
@@ -778,12 +663,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgTrueTypeData.yPels"></a>
 
 ## `yPels`
-
 
 <dl class="descriptor"><dt>fontgate.fgTrueTypeData.yPels</dt>
 <dd>
@@ -792,4 +674,3 @@ Constructors:
 
 </dd>
 </dl>
-

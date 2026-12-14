@@ -20,16 +20,11 @@
  * IN THE SOFTWARE.
  */
 
-import ClipboardJS from "clipboard"
-import {
-  Observable,
-  Subject,
-  map,
-  tap
-} from "rxjs"
+import ClipboardJS from "clipboard";
+import { Observable, Subject, map, tap } from "rxjs";
 
-import { translation } from "~/_"
-import { getElement } from "~/browser"
+import { translation } from "~/_";
+import { getElement } from "~/browser";
 
 /* ----------------------------------------------------------------------------
  * Helper types
@@ -39,7 +34,7 @@ import { getElement } from "~/browser"
  * Setup options
  */
 interface SetupOptions {
-  alert$: Subject<string>              /* Alert subject */
+	alert$: Subject<string> /* Alert subject */;
 }
 
 /* ----------------------------------------------------------------------------
@@ -54,13 +49,11 @@ interface SetupOptions {
  * @returns Extracted text
  */
 function extract(el: HTMLElement): string {
-  el.setAttribute("data-md-copying", "")
-  const copy = el.closest("[data-copy]")
-  const text = copy
-    ? copy.getAttribute("data-copy")!
-    : el.innerText
-  el.removeAttribute("data-md-copying")
-  return text.trimEnd()
+	el.setAttribute("data-md-copying", "");
+	const copy = el.closest("[data-copy]");
+	const text = copy ? copy.getAttribute("data-copy")! : el.innerText;
+	el.removeAttribute("data-md-copying");
+	return text.trimEnd();
 }
 
 /* ----------------------------------------------------------------------------
@@ -72,28 +65,22 @@ function extract(el: HTMLElement): string {
  *
  * @param options - Options
  */
-export function setupClipboardJS(
-  { alert$ }: SetupOptions
-): void {
-  if (ClipboardJS.isSupported()) {
-    new Observable<ClipboardJS.Event>(subscriber => {
-      new ClipboardJS("[data-clipboard-target], [data-clipboard-text]", {
-        text: el => (
-          el.getAttribute("data-clipboard-text")! ||
-          extract(getElement(
-            el.getAttribute("data-clipboard-target")!
-          ))
-        )
-      })
-        .on("success", ev => subscriber.next(ev))
-    })
-      .pipe(
-        tap(ev => {
-          const trigger = ev.trigger as HTMLElement
-          trigger.focus()
-        }),
-        map(() => translation("clipboard.copied"))
-      )
-        .subscribe(alert$)
-  }
+export function setupClipboardJS({ alert$ }: SetupOptions): void {
+	if (ClipboardJS.isSupported()) {
+		new Observable<ClipboardJS.Event>((subscriber) => {
+			new ClipboardJS("[data-clipboard-target], [data-clipboard-text]", {
+				text: (el) =>
+					el.getAttribute("data-clipboard-text")! ||
+					extract(getElement(el.getAttribute("data-clipboard-target")!)),
+			}).on("success", (ev) => subscriber.next(ev));
+		})
+			.pipe(
+				tap((ev) => {
+					const trigger = ev.trigger as HTMLElement;
+					trigger.focus();
+				}),
+				map(() => translation("clipboard.copied")),
+			)
+			.subscribe(alert$);
+	}
 }

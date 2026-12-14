@@ -15,7 +15,9 @@ from typing import Any
 NATIVE = {"fontlab", "fontgate", "fontpr", "PythonQt"}
 
 
-def _captured(manifest: dict[str, Any], gap) -> tuple[set[str], dict[str, str], set[str]]:
+def _captured(
+    manifest: dict[str, Any], gap
+) -> tuple[set[str], dict[str, str], set[str]]:
     """Collect captured identities, absent modules and class names; report errors."""
     captured, absent, classes = set(), {}, set()
     for scope, row in sorted(manifest["scopes"].items()):
@@ -32,7 +34,9 @@ def _captured(manifest: dict[str, Any], gap) -> tuple[set[str], dict[str, str], 
         for name, cls in sorted(row["classes"].items()):
             classes.add(name)
             owner = scope + "." + name
-            captured.update(owner + "." + m for m in cls["members"] + cls["constructors"])
+            captured.update(
+                owner + "." + m for m in cls["members"] + cls["constructors"]
+            )
             for error in cls["errors"]:
                 gap("capture-error", owner + "." + error["name"], error=error["error"])
     return captured, absent, classes
@@ -46,14 +50,38 @@ REVIEWED_REDEFINITIONS: dict[str, tuple[tuple[int, ...], str]] = {
         (30, 338),
         "empty placeholder before class Menu; the final value is assigned after it",
     ),
-    "typerig.core.objects.matrix.Table.__eq__": ((77, 180), "upstream defines __eq__ twice; the second wins"),
-    "typerig.core.objects.test_objects.d1": ((405, 407), "upstream test script reassigns a module variable"),
-    "typerig.core.objects.test_objects.d2": ((405, 407), "upstream test script reassigns a module variable"),
-    "typerig.core.objects.test_objects.la": ((89, 575), "upstream test script reassigns a module variable"),
-    "typerig.core.objects.test_objects.lb": ((89, 514, 576), "upstream test script reassigns a module variable"),
-    "typerig.core.objects.test_objects.r": ((65, 67), "upstream test script reassigns a module variable"),
-    "typerig.core.objects.test_objects.t2": ((147, 196), "upstream test script reassigns a module variable"),
-    "typerig.proxy.fl.objects.font.pFont.symbols": ((387, 702), "upstream defines pFont.symbols twice; the second wins"),
+    "typerig.core.objects.matrix.Table.__eq__": (
+        (77, 180),
+        "upstream defines __eq__ twice; the second wins",
+    ),
+    "typerig.core.objects.test_objects.d1": (
+        (405, 407),
+        "upstream test script reassigns a module variable",
+    ),
+    "typerig.core.objects.test_objects.d2": (
+        (405, 407),
+        "upstream test script reassigns a module variable",
+    ),
+    "typerig.core.objects.test_objects.la": (
+        (89, 575),
+        "upstream test script reassigns a module variable",
+    ),
+    "typerig.core.objects.test_objects.lb": (
+        (89, 514, 576),
+        "upstream test script reassigns a module variable",
+    ),
+    "typerig.core.objects.test_objects.r": (
+        (65, 67),
+        "upstream test script reassigns a module variable",
+    ),
+    "typerig.core.objects.test_objects.t2": (
+        (147, 196),
+        "upstream test script reassigns a module variable",
+    ),
+    "typerig.proxy.fl.objects.font.pFont.symbols": (
+        (387, 702),
+        "upstream defines pFont.symbols twice; the second wins",
+    ),
     "typerig.proxy.tr.objects.anchor.trAnchor.y": (
         (78, 82),
         "upstream bug: `def y(self, other)` lacks @y.setter and replaces the property",
@@ -63,7 +91,10 @@ REVIEWED_REDEFINITIONS: dict[str, tuple[tuple[int, ...], str]] = {
 
 # Exact reviewed AST bodies; unchanged lines cannot bless a changed definition.
 REVIEWED_REDEFINITION_HASHES = {
-    "typerig.core.objects.matrix.Table.__eq__": ('3156add7aeedd303cb7a93e269699b339bb79ebc9129b3e7e27e32c3f0ecedfa', '18d85701aa0c6c0551ab850cc55966e9a28512bb0d111cd2a234c794edad3369'),
+    "typerig.core.objects.matrix.Table.__eq__": (
+        "3156add7aeedd303cb7a93e269699b339bb79ebc9129b3e7e27e32c3f0ecedfa",
+        "18d85701aa0c6c0551ab850cc55966e9a28512bb0d111cd2a234c794edad3369",
+    ),
 }
 
 
@@ -100,7 +131,10 @@ def _declaration_reason(
     reviewed = REVIEWED_REDEFINITIONS.get(identifier)
     if reviewed and tuple(sorted(d.get("line") for d in declarations)) == reviewed[0]:
         pinned = REVIEWED_REDEFINITION_HASHES.get(identifier)
-        if pinned is not None and tuple(d.get("declaration_sha256") for d in declarations) != pinned:
+        if (
+            pinned is not None
+            and tuple(d.get("declaration_sha256") for d in declarations) != pinned
+        ):
             return None
         return "reviewed-redefinition: " + reviewed[1]
     return None
@@ -127,7 +161,11 @@ def reconcile(
     ):
         gap("manifest-format", str(manifest.get("producer")))
     if manifest["capture_sha256"] != provenance_capture_sha256:
-        gap("capture-mismatch", manifest["capture_sha256"], provenance=provenance_capture_sha256)
+        gap(
+            "capture-mismatch",
+            manifest["capture_sha256"],
+            provenance=provenance_capture_sha256,
+        )
     captured, absent, classes = _captured(manifest, gap)
     for target in manifest["merge_unmatched"]:
         gap("merge-unmatched", target)
@@ -175,7 +213,9 @@ def reconcile(
             if identity not in symbols and aliases.get(identity) not in symbols:
                 gap("shim-export-unresolved", identity)
     gaps = manifest["enrichment_gaps"]
-    for name in sorted(set(gaps["qt_document_failures"]) | set(gaps["unmatched_native_classes"])):
+    for name in sorted(
+        set(gaps["qt_document_failures"]) | set(gaps["unmatched_native_classes"])
+    ):
         if name not in classes:
             gap("enrichment-gap-not-captured", name)
     return {

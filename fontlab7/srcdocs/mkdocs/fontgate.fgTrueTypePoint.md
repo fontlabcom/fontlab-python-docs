@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgTrueTypePoint"></a>
 
 # `fgTrueTypePoint`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgTrueTypePoint</span> = <a name="fontgate.fgTrueTypePoint" href="#fontgate.fgTrueTypePoint">class fgTrueTypePoint</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">TrueType Point representation
 
@@ -15,7 +11,6 @@ Constructors:
   fgTrueTypePoint(fgTrueTypePoint) - copy
   fgTrueTypePoint(fgPoint)
   fgTrueTypePoint(bool on, int x, int y)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgTrueTypePoint-__add__" href="#fgTrueTypePoint-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -159,7 +154,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>flag</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>flag</dt>
 <dd>
 
 <pre class="doc" markdown="0">(int)</pre>
@@ -181,18 +176,16 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgTrueTypePoint-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgTrueTypePoint.asDict"></a>
 
 ## `asDict`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypePoint.asDict" href="#-fontgate.fgTrueTypePoint.asDict"><span class="function-name">fontgate.fgTrueTypePoint.asDict</span></a> = asDict<span class="argspec">(...)</span></dt><dd>
 
@@ -200,12 +193,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypePoint.assign"></a>
 
 ## `assign`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypePoint.assign" href="#-fontgate.fgTrueTypePoint.assign"><span class="function-name">fontgate.fgTrueTypePoint.assign</span></a> = assign<span class="argspec">(...)</span></dt><dd>
 
@@ -213,12 +203,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypePoint.asTuple"></a>
 
 ## `asTuple`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypePoint.asTuple" href="#-fontgate.fgTrueTypePoint.asTuple"><span class="function-name">fontgate.fgTrueTypePoint.asTuple</span></a> = asTuple<span class="argspec">(...)</span></dt><dd>
 
@@ -226,12 +213,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypePoint.flag"></a>
 
 ## `flag`
-
 
 <dl class="descriptor"><dt>fontgate.fgTrueTypePoint.flag</dt>
 <dd>
@@ -241,12 +225,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgTrueTypePoint.onCurve"></a>
 
 ## `onCurve`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypePoint.onCurve" href="#-fontgate.fgTrueTypePoint.onCurve"><span class="function-name">fontgate.fgTrueTypePoint.onCurve</span></a> = onCurve<span class="argspec">(...)</span></dt><dd>
 
@@ -254,12 +235,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypePoint.repeat"></a>
 
 ## `repeat`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypePoint.repeat" href="#-fontgate.fgTrueTypePoint.repeat"><span class="function-name">fontgate.fgTrueTypePoint.repeat</span></a> = repeat<span class="argspec">(...)</span></dt><dd>
 
@@ -267,12 +245,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypePoint.touched"></a>
 
 ## `touched`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypePoint.touched" href="#-fontgate.fgTrueTypePoint.touched"><span class="function-name">fontgate.fgTrueTypePoint.touched</span></a> = touched<span class="argspec">(...)</span></dt><dd>
 
@@ -280,12 +255,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypePoint.x"></a>
 
 ## `x`
-
 
 <dl class="descriptor"><dt>fontgate.fgTrueTypePoint.x</dt>
 <dd>
@@ -295,12 +267,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgTrueTypePoint.xSame"></a>
 
 ## `xSame`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypePoint.xSame" href="#-fontgate.fgTrueTypePoint.xSame"><span class="function-name">fontgate.fgTrueTypePoint.xSame</span></a> = xSame<span class="argspec">(...)</span></dt><dd>
 
@@ -308,12 +277,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypePoint.xShort"></a>
 
 ## `xShort`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypePoint.xShort" href="#-fontgate.fgTrueTypePoint.xShort"><span class="function-name">fontgate.fgTrueTypePoint.xShort</span></a> = xShort<span class="argspec">(...)</span></dt><dd>
 
@@ -321,12 +287,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypePoint.y"></a>
 
 ## `y`
-
 
 <dl class="descriptor"><dt>fontgate.fgTrueTypePoint.y</dt>
 <dd>
@@ -336,12 +299,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgTrueTypePoint.ySame"></a>
 
 ## `ySame`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypePoint.ySame" href="#-fontgate.fgTrueTypePoint.ySame"><span class="function-name">fontgate.fgTrueTypePoint.ySame</span></a> = ySame<span class="argspec">(...)</span></dt><dd>
 
@@ -349,16 +309,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypePoint.yShort"></a>
 
 ## `yShort`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypePoint.yShort" href="#-fontgate.fgTrueTypePoint.yShort"><span class="function-name">fontgate.fgTrueTypePoint.yShort</span></a> = yShort<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">bool yShort()  or yShort(bool value)</pre>
 
 </dd></dl>
-

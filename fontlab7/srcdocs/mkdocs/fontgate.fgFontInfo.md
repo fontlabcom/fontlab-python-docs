@@ -1,17 +1,12 @@
-
-
 <a name="fontgate.fgFontInfo"></a>
 
 # `fgFontInfo`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgFontInfo</span> = <a name="fontgate.fgFontInfo" href="#fontgate.fgFontInfo">class fgFontInfo</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">FontInfo data
 
 No constructors - it's the direct member of the fgFont object</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgFontInfo-__cmp__" href="#fgFontInfo-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -44,7 +39,7 @@ No constructors - it's the direct member of the fgFont object</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>ascender</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>ascender</dt>
 <dd>
 
 <pre class="doc" markdown="0">Ascender value</pre>
@@ -731,18 +726,16 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgFontInfo-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgFontInfo.ascender"></a>
 
 ## `ascender`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.ascender</dt>
 <dd>
@@ -752,12 +745,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.capHeight"></a>
 
 ## `capHeight`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.capHeight</dt>
 <dd>
@@ -767,12 +757,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.caretOffset"></a>
 
 ## `caretOffset`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.caretOffset</dt>
 <dd>
@@ -782,12 +769,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.copyright"></a>
 
 ## `copyright`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.copyright</dt>
 <dd>
@@ -797,12 +781,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.descender"></a>
 
 ## `descender`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.descender</dt>
 <dd>
@@ -812,12 +793,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.dict"></a>
 
 ## `dict`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.dict</dt>
 <dd>
@@ -827,12 +805,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.familyName"></a>
 
 ## `familyName`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.familyName</dt>
 <dd>
@@ -842,12 +817,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.italicAngle"></a>
 
 ## `italicAngle`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.italicAngle</dt>
 <dd>
@@ -857,12 +829,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.macintoshFONDFamilyID"></a>
 
 ## `macintoshFONDFamilyID`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.macintoshFONDFamilyID</dt>
 <dd>
@@ -872,12 +841,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.macintoshFONDName"></a>
 
 ## `macintoshFONDName`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.macintoshFONDName</dt>
 <dd>
@@ -887,12 +853,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.note"></a>
 
 ## `note`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.note</dt>
 <dd>
@@ -902,12 +865,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeHeadCreated"></a>
 
 ## `openTypeHeadCreated`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeHeadCreated</dt>
 <dd>
@@ -917,12 +877,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeHeadFlags"></a>
 
 ## `openTypeHeadFlags`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeHeadFlags</dt>
 <dd>
@@ -932,12 +889,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeHeadFontDirectionHint"></a>
 
 ## `openTypeHeadFontDirectionHint`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeHeadFontDirectionHint</dt>
 <dd>
@@ -947,12 +901,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeHeadLowestRecPPEM"></a>
 
 ## `openTypeHeadLowestRecPPEM`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeHeadLowestRecPPEM</dt>
 <dd>
@@ -962,12 +913,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeHeadModified"></a>
 
 ## `openTypeHeadModified`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeHeadModified</dt>
 <dd>
@@ -977,12 +925,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeHheaAscender"></a>
 
 ## `openTypeHheaAscender`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeHheaAscender</dt>
 <dd>
@@ -992,12 +937,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeHheaCaretOffset"></a>
 
 ## `openTypeHheaCaretOffset`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeHheaCaretOffset</dt>
 <dd>
@@ -1007,12 +949,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeHheaCaretSlopeRise"></a>
 
 ## `openTypeHheaCaretSlopeRise`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeHheaCaretSlopeRise</dt>
 <dd>
@@ -1022,12 +961,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeHheaCaretSlopeRun"></a>
 
 ## `openTypeHheaCaretSlopeRun`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeHheaCaretSlopeRun</dt>
 <dd>
@@ -1037,12 +973,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeHheaDescender"></a>
 
 ## `openTypeHheaDescender`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeHheaDescender</dt>
 <dd>
@@ -1052,12 +985,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeHheaLineGap"></a>
 
 ## `openTypeHheaLineGap`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeHheaLineGap</dt>
 <dd>
@@ -1067,12 +997,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeNameCompatibleFullName"></a>
 
 ## `openTypeNameCompatibleFullName`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeNameCompatibleFullName</dt>
 <dd>
@@ -1082,12 +1009,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeNameDescription"></a>
 
 ## `openTypeNameDescription`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeNameDescription</dt>
 <dd>
@@ -1097,12 +1021,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeNameDesigner"></a>
 
 ## `openTypeNameDesigner`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeNameDesigner</dt>
 <dd>
@@ -1112,12 +1033,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeNameDesignerURL"></a>
 
 ## `openTypeNameDesignerURL`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeNameDesignerURL</dt>
 <dd>
@@ -1127,12 +1045,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeNameLicense"></a>
 
 ## `openTypeNameLicense`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeNameLicense</dt>
 <dd>
@@ -1142,12 +1057,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeNameLicenseURL"></a>
 
 ## `openTypeNameLicenseURL`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeNameLicenseURL</dt>
 <dd>
@@ -1157,12 +1069,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeNameManufacturer"></a>
 
 ## `openTypeNameManufacturer`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeNameManufacturer</dt>
 <dd>
@@ -1172,12 +1081,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeNameManufacturerURL"></a>
 
 ## `openTypeNameManufacturerURL`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeNameManufacturerURL</dt>
 <dd>
@@ -1187,12 +1093,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeNamePreferredFamilyName"></a>
 
 ## `openTypeNamePreferredFamilyName`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeNamePreferredFamilyName</dt>
 <dd>
@@ -1202,12 +1105,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeNamePreferredSubfamilyName"></a>
 
 ## `openTypeNamePreferredSubfamilyName`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeNamePreferredSubfamilyName</dt>
 <dd>
@@ -1217,12 +1117,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeNameSampleText"></a>
 
 ## `openTypeNameSampleText`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeNameSampleText</dt>
 <dd>
@@ -1232,12 +1129,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeNameUniqueID"></a>
 
 ## `openTypeNameUniqueID`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeNameUniqueID</dt>
 <dd>
@@ -1247,12 +1141,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeNameVersion"></a>
 
 ## `openTypeNameVersion`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeNameVersion</dt>
 <dd>
@@ -1262,12 +1153,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeNameWWSFamilyName"></a>
 
 ## `openTypeNameWWSFamilyName`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeNameWWSFamilyName</dt>
 <dd>
@@ -1277,12 +1165,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeNameWWSSubfamilyName"></a>
 
 ## `openTypeNameWWSSubfamilyName`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeNameWWSSubfamilyName</dt>
 <dd>
@@ -1292,12 +1177,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2CodePageRanges"></a>
 
 ## `openTypeOS2CodePageRanges`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2CodePageRanges</dt>
 <dd>
@@ -1307,12 +1189,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2FamilyClass"></a>
 
 ## `openTypeOS2FamilyClass`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2FamilyClass</dt>
 <dd>
@@ -1322,12 +1201,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2Panose"></a>
 
 ## `openTypeOS2Panose`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2Panose</dt>
 <dd>
@@ -1337,12 +1213,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2Selection"></a>
 
 ## `openTypeOS2Selection`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2Selection</dt>
 <dd>
@@ -1352,12 +1225,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2StrikeoutPosition"></a>
 
 ## `openTypeOS2StrikeoutPosition`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2StrikeoutPosition</dt>
 <dd>
@@ -1367,12 +1237,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2StrikeoutSize"></a>
 
 ## `openTypeOS2StrikeoutSize`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2StrikeoutSize</dt>
 <dd>
@@ -1382,12 +1249,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2SubscriptXOffset"></a>
 
 ## `openTypeOS2SubscriptXOffset`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2SubscriptXOffset</dt>
 <dd>
@@ -1397,12 +1261,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2SubscriptXSize"></a>
 
 ## `openTypeOS2SubscriptXSize`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2SubscriptXSize</dt>
 <dd>
@@ -1412,12 +1273,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2SubscriptYOffset"></a>
 
 ## `openTypeOS2SubscriptYOffset`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2SubscriptYOffset</dt>
 <dd>
@@ -1427,12 +1285,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2SubscriptYSize"></a>
 
 ## `openTypeOS2SubscriptYSize`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2SubscriptYSize</dt>
 <dd>
@@ -1442,12 +1297,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2SuperscriptXOffset"></a>
 
 ## `openTypeOS2SuperscriptXOffset`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2SuperscriptXOffset</dt>
 <dd>
@@ -1457,12 +1309,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2SuperscriptXSize"></a>
 
 ## `openTypeOS2SuperscriptXSize`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2SuperscriptXSize</dt>
 <dd>
@@ -1472,12 +1321,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2SuperscriptYOffset"></a>
 
 ## `openTypeOS2SuperscriptYOffset`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2SuperscriptYOffset</dt>
 <dd>
@@ -1487,12 +1333,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2SuperscriptYSize"></a>
 
 ## `openTypeOS2SuperscriptYSize`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2SuperscriptYSize</dt>
 <dd>
@@ -1502,12 +1345,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2Type"></a>
 
 ## `openTypeOS2Type`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2Type</dt>
 <dd>
@@ -1517,12 +1357,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2TypoAscender"></a>
 
 ## `openTypeOS2TypoAscender`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2TypoAscender</dt>
 <dd>
@@ -1532,12 +1369,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2TypoDescender"></a>
 
 ## `openTypeOS2TypoDescender`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2TypoDescender</dt>
 <dd>
@@ -1547,12 +1381,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2TypoLineGap"></a>
 
 ## `openTypeOS2TypoLineGap`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2TypoLineGap</dt>
 <dd>
@@ -1562,12 +1393,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2UnicodeRanges"></a>
 
 ## `openTypeOS2UnicodeRanges`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2UnicodeRanges</dt>
 <dd>
@@ -1577,12 +1405,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2VendorID"></a>
 
 ## `openTypeOS2VendorID`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2VendorID</dt>
 <dd>
@@ -1592,12 +1417,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2WeightClass"></a>
 
 ## `openTypeOS2WeightClass`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2WeightClass</dt>
 <dd>
@@ -1607,12 +1429,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2WidthClass"></a>
 
 ## `openTypeOS2WidthClass`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2WidthClass</dt>
 <dd>
@@ -1622,12 +1441,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2WinAscent"></a>
 
 ## `openTypeOS2WinAscent`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2WinAscent</dt>
 <dd>
@@ -1637,12 +1453,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeOS2WinDescent"></a>
 
 ## `openTypeOS2WinDescent`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeOS2WinDescent</dt>
 <dd>
@@ -1652,12 +1465,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeVheaCaretOffset"></a>
 
 ## `openTypeVheaCaretOffset`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeVheaCaretOffset</dt>
 <dd>
@@ -1667,12 +1477,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeVheaCaretSlopeRise"></a>
 
 ## `openTypeVheaCaretSlopeRise`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeVheaCaretSlopeRise</dt>
 <dd>
@@ -1682,12 +1489,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeVheaCaretSlopeRun"></a>
 
 ## `openTypeVheaCaretSlopeRun`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeVheaCaretSlopeRun</dt>
 <dd>
@@ -1697,12 +1501,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeVheaVertTypoAscender"></a>
 
 ## `openTypeVheaVertTypoAscender`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeVheaVertTypoAscender</dt>
 <dd>
@@ -1712,12 +1513,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeVheaVertTypoDescender"></a>
 
 ## `openTypeVheaVertTypoDescender`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeVheaVertTypoDescender</dt>
 <dd>
@@ -1727,12 +1525,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.openTypeVheaVertTypoLineGap"></a>
 
 ## `openTypeVheaVertTypoLineGap`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.openTypeVheaVertTypoLineGap</dt>
 <dd>
@@ -1742,12 +1537,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptBlueFuzz"></a>
 
 ## `postscriptBlueFuzz`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptBlueFuzz</dt>
 <dd>
@@ -1757,12 +1549,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptBlueScale"></a>
 
 ## `postscriptBlueScale`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptBlueScale</dt>
 <dd>
@@ -1772,12 +1561,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptBlueShift"></a>
 
 ## `postscriptBlueShift`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptBlueShift</dt>
 <dd>
@@ -1787,12 +1573,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptBlueValues"></a>
 
 ## `postscriptBlueValues`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptBlueValues</dt>
 <dd>
@@ -1802,12 +1585,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptDefaultCharacter"></a>
 
 ## `postscriptDefaultCharacter`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptDefaultCharacter</dt>
 <dd>
@@ -1817,12 +1597,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptDefaultWidthX"></a>
 
 ## `postscriptDefaultWidthX`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptDefaultWidthX</dt>
 <dd>
@@ -1832,12 +1609,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptFamilyBlues"></a>
 
 ## `postscriptFamilyBlues`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptFamilyBlues</dt>
 <dd>
@@ -1847,12 +1621,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptFamilyOtherBlues"></a>
 
 ## `postscriptFamilyOtherBlues`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptFamilyOtherBlues</dt>
 <dd>
@@ -1862,12 +1633,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptFontName"></a>
 
 ## `postscriptFontName`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptFontName</dt>
 <dd>
@@ -1877,12 +1645,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptForceBold"></a>
 
 ## `postscriptForceBold`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptForceBold</dt>
 <dd>
@@ -1892,12 +1657,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptFullName"></a>
 
 ## `postscriptFullName`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptFullName</dt>
 <dd>
@@ -1907,12 +1669,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptIsFixedPitch"></a>
 
 ## `postscriptIsFixedPitch`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptIsFixedPitch</dt>
 <dd>
@@ -1922,12 +1681,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptNominalWidthX"></a>
 
 ## `postscriptNominalWidthX`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptNominalWidthX</dt>
 <dd>
@@ -1937,12 +1693,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptOtherBlues"></a>
 
 ## `postscriptOtherBlues`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptOtherBlues</dt>
 <dd>
@@ -1952,12 +1705,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptSlantAngle"></a>
 
 ## `postscriptSlantAngle`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptSlantAngle</dt>
 <dd>
@@ -1967,12 +1717,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptStemSnapH"></a>
 
 ## `postscriptStemSnapH`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptStemSnapH</dt>
 <dd>
@@ -1982,12 +1729,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptStemSnapV"></a>
 
 ## `postscriptStemSnapV`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptStemSnapV</dt>
 <dd>
@@ -1997,12 +1741,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptUnderlinePosition"></a>
 
 ## `postscriptUnderlinePosition`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptUnderlinePosition</dt>
 <dd>
@@ -2012,12 +1753,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptUnderlineThickness"></a>
 
 ## `postscriptUnderlineThickness`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptUnderlineThickness</dt>
 <dd>
@@ -2027,12 +1765,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptUniqueID"></a>
 
 ## `postscriptUniqueID`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptUniqueID</dt>
 <dd>
@@ -2042,12 +1777,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptWeightName"></a>
 
 ## `postscriptWeightName`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptWeightName</dt>
 <dd>
@@ -2057,12 +1789,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.postscriptWindowsCharacterSet"></a>
 
 ## `postscriptWindowsCharacterSet`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.postscriptWindowsCharacterSet</dt>
 <dd>
@@ -2072,12 +1801,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.styleMapFamilyName"></a>
 
 ## `styleMapFamilyName`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.styleMapFamilyName</dt>
 <dd>
@@ -2087,12 +1813,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.styleMapStyleName"></a>
 
 ## `styleMapStyleName`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.styleMapStyleName</dt>
 <dd>
@@ -2102,12 +1825,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.styleName"></a>
 
 ## `styleName`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.styleName</dt>
 <dd>
@@ -2117,12 +1837,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.trademark"></a>
 
 ## `trademark`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.trademark</dt>
 <dd>
@@ -2132,12 +1849,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.unitsPerEm"></a>
 
 ## `unitsPerEm`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.unitsPerEm</dt>
 <dd>
@@ -2147,12 +1861,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.versionMajor"></a>
 
 ## `versionMajor`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.versionMajor</dt>
 <dd>
@@ -2162,12 +1873,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.versionMinor"></a>
 
 ## `versionMinor`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.versionMinor</dt>
 <dd>
@@ -2177,12 +1885,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.xHeight"></a>
 
 ## `xHeight`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.xHeight</dt>
 <dd>
@@ -2192,12 +1897,9 @@ No constructors - it's the direct member of the fgFont object</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontInfo.year"></a>
 
 ## `year`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontInfo.year</dt>
 <dd>
@@ -2206,4 +1908,3 @@ No constructors - it's the direct member of the fgFont object</pre>
 
 </dd>
 </dl>
-

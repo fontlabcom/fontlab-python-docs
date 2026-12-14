@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgMaster"></a>
 
 # `fgMaster`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgMaster</span> = <a name="fontgate.fgMaster" href="#fontgate.fgMaster">class fgMaster</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Anchor representation
 
@@ -14,7 +10,6 @@ Constructors:
   fgMaster() - default
   fgMaster(fgMaster) - copy
   fgMaster('name') - create with name='name'</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgMaster-__cmp__" href="#fgMaster-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -52,7 +47,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
 <dd>
 
 <pre class="doc" markdown="0">(string) - name</pre>
@@ -74,18 +69,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgMaster-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgMaster.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontgate.fgMaster.name</dt>
 <dd>
@@ -95,12 +88,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgMaster.penColor"></a>
 
 ## `penColor`
-
 
 <dl class="descriptor"><dt>fontgate.fgMaster.penColor</dt>
 <dd>
@@ -110,12 +100,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgMaster.position"></a>
 
 ## `position`
-
 
 <dl class="descriptor"><dt>fontgate.fgMaster.position</dt>
 <dd>
@@ -124,4 +111,3 @@ Constructors:
 
 </dd>
 </dl>
-

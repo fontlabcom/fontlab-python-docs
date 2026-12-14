@@ -1,6 +1,7 @@
 ---
 this_file: DEPENDENCIES.md
 ---
+
 # Documentation build dependencies
 
 ProperDocs1.6.7 builds the site; MaterialX10.1.5 is the tested compatible theme

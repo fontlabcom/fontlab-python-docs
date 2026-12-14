@@ -1,9 +1,6 @@
-
-
 <a name="typerig.core.func"></a>
 
 # `typerig.core.func`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.core.html">core</a>.func (<span class="info">version 0.26.0)</h2> <div class="module">  <div class="docstring">
 

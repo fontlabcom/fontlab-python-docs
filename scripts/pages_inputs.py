@@ -27,8 +27,15 @@ def prepare(store: Path, target: Path) -> None:
             raise ValueError("Private input digest differs")
     data = json.loads((store / NAMES).read_text())
     names = data.get("private_slugs", [])
-    if (data.get("schema_version") != 1 or len(names) != 13 or len(set(names)) != 13
-            or not all(isinstance(name, str) and re.fullmatch(r"fontlabcom/[a-z0-9-]+", name) for name in names)):
+    if (
+        data.get("schema_version") != 1
+        or len(names) != 13
+        or len(set(names)) != 13
+        or not all(
+            isinstance(name, str) and re.fullmatch(r"fontlabcom/[a-z0-9-]+", name)
+            for name in names
+        )
+    ):
         raise ValueError("Private audit inventory differs")
     inputs = target / "inputs"
     inputs.mkdir(parents=True)
@@ -47,7 +54,11 @@ def disposition(report: dict, raw_exit: int) -> None:
     The former plugmix installation-name waiver ended when plugmix became a
     documented package (issue 257); any finding now fails the build.
     """
-    if raw_exit != 0 or report.get("pass") is not True or any(report.get("findings", {}).values()):
+    if (
+        raw_exit != 0
+        or report.get("pass") is not True
+        or any(report.get("findings", {}).values())
+    ):
         raise ValueError("Release audit is not green")
 
 
@@ -57,7 +68,9 @@ def capture(site: Path, workspace: Path, output: Path) -> int:
 
     report = audit(site, workspace=workspace)
     output.write_text(json.dumps(report, indent=2) + "\n")
-    output.with_suffix(".redacted.json").write_text(json.dumps(receipt(report), indent=2) + "\n")
+    output.with_suffix(".redacted.json").write_text(
+        json.dumps(receipt(report), indent=2) + "\n"
+    )
     return 0 if report["pass"] else 1
 
 

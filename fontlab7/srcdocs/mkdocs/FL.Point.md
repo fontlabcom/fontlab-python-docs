@@ -1,12 +1,8 @@
-
-
 <a name="FL.Point"></a>
 
 # `Point`
 
-
 <dt class="class"><h2><span class="class-name">FL.Point</span> = <a name="FL.Point" href="#FL.Point">class Point</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">===============================================
   Point - base class to represent point
@@ -36,7 +32,6 @@ METHODS
   Sub(Point p) - subtracts p coordinates from the current Point
   Mul(float s) - mutiplies Point's position to s value
   Transform(Matrix m) - applies Matrix transformation to the Point (see Matrix().__doc__)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Point-Add" href="#Point-Add"><span class="function-name">Add</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -129,23 +124,21 @@ METHODS
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>x</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>x</dt>
 </dl>
 <dl class="descriptor"><dt>y</dt>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#FL.Point-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="FL.Point.Add"></a>
 
 ## `Add`
-
 
 <dl class="function"><dt><a name="-FL.Point.Add" href="#-FL.Point.Add"><span class="function-name">FL.Point.Add</span></a> = Add<span class="argspec">(...)</span></dt><dd>
 
@@ -153,12 +146,9 @@ METHODS
 
 </dd></dl>
 
-
-
 <a name="FL.Point.Assign"></a>
 
 ## `Assign`
-
 
 <dl class="function"><dt><a name="-FL.Point.Assign" href="#-FL.Point.Assign"><span class="function-name">FL.Point.Assign</span></a> = Assign<span class="argspec">(...)</span></dt><dd>
 
@@ -166,12 +156,9 @@ METHODS
 
 </dd></dl>
 
-
-
 <a name="FL.Point.Mul"></a>
 
 ## `Mul`
-
 
 <dl class="function"><dt><a name="-FL.Point.Mul" href="#-FL.Point.Mul"><span class="function-name">FL.Point.Mul</span></a> = Mul<span class="argspec">(...)</span></dt><dd>
 
@@ -179,12 +166,9 @@ METHODS
 
 </dd></dl>
 
-
-
 <a name="FL.Point.Shift"></a>
 
 ## `Shift`
-
 
 <dl class="function"><dt><a name="-FL.Point.Shift" href="#-FL.Point.Shift"><span class="function-name">FL.Point.Shift</span></a> = Shift<span class="argspec">(...)</span></dt><dd>
 
@@ -192,12 +176,9 @@ METHODS
 
 </dd></dl>
 
-
-
 <a name="FL.Point.Sub"></a>
 
 ## `Sub`
-
 
 <dl class="function"><dt><a name="-FL.Point.Sub" href="#-FL.Point.Sub"><span class="function-name">FL.Point.Sub</span></a> = Sub<span class="argspec">(...)</span></dt><dd>
 
@@ -205,16 +186,12 @@ METHODS
 
 </dd></dl>
 
-
-
 <a name="FL.Point.Transform"></a>
 
 ## `Transform`
-
 
 <dl class="function"><dt><a name="-FL.Point.Transform" href="#-FL.Point.Transform"><span class="function-name">FL.Point.Transform</span></a> = Transform<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">Transform(Matrix m) - applies Matrix transformation to the Point (see Matrix().__doc__)</pre>
 
 </dd></dl>
-

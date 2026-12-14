@@ -1,9 +1,6 @@
-
-
 <a name="typerig.core.objects.matrix"></a>
 
 # `typerig.core.objects.matrix`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.core.html">core</a>.<a href="./typerig.core.objects.html">objects</a>.matrix</h2> <div class="module">  <div class="docstring">
 
@@ -20,9 +17,7 @@
 
 </div>  <div class="modules"><h3>Modules</h3><ul class="list"><li>math</li><li>operator</li><li>random</li></ul></div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name"><a href="./__builtin__.html#list">__builtin__.list</a></span>(<span class="bases">__builtin__.object</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.core.objects.matrix.html#Table">Table</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.core.objects.matrix.html#Square">Square</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.core.objects.matrix.html#Triangular">Triangular</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.core.objects.matrix.html#LowerTri">LowerTri</a></span></li><li><span class="class-name"><a href="./typerig.core.objects.matrix.html#UpperTri">UpperTri</a></span></li></ul></li></ul></li></ul></li><li><span class="class-name"><a href="./typerig.core.objects.matrix.html#Vec">Vec</a></span></li></ul></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="LowerTri" href="#LowerTri">class <span class="class-name">LowerTri</span></a>(<a href="./typerig.core.objects.matrix.html#Triangular">Triangular</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.matrix.html#LowerTri">LowerTri</a></dd><dd><a href="./typerig.core.objects.matrix.html#Triangular">Triangular</a></dd><dd><a href="./typerig.core.objects.matrix.html#Square">Square</a></dd><dd><a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></dd><dd><a href="./typerig.core.objects.matrix.html#Table">Table</a></dd><dd><a href="./__builtin__.html#list">__builtin__.list</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Triangular">Triangular</a></h4><dl class="function"><dt><a name="LowerTri-det" href="#LowerTri-det"><span class="function-name">det</span></a><span class="argspec">(self)</span></dt><dd>
 
@@ -35,7 +30,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Square">Square</a></h4><dl class="function"><dt><a name="LowerTri-__pow__" href="#LowerTri-__pow__"><span class="function-name">__pow__</span></a><span class="argspec">(self, exp)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Square">Square</a></h4><dl class="function"><dt><a name="LowerTri-__pow__" href="#LowerTri-__pow__"><span class="function-name">__pow__</span></a><span class="argspec">(self, exp)</span></dt><dd>
 
 <pre class="doc" markdown="0">Raise a square matrix to an integer power (i.e. A**3 is the same as A.<a href="#LowerTri-mmul">mmul</a>(A.<a href="#LowerTri-mmul">mmul</a>(A))</pre>
 
@@ -57,7 +52,7 @@ while keeping the same eigenvalues as self.</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></h4><dl class="function"><dt><a name="LowerTri-__init__" href="#LowerTri-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, elems)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></h4><dl class="function"><dt><a name="LowerTri-__init__" href="#LowerTri-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, elems)</span></dt><dd>
 
 <pre class="doc" markdown="0">Form a matrix from a <a href="./__builtin__.html#list">list</a> of lists or a <a href="./__builtin__.html#list">list</a> of Vecs</pre>
 
@@ -108,14 +103,14 @@ while keeping the same eigenvalues as self.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></h4><dl class="descriptor"><dt>cols</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></h4><dl class="descriptor"><dt>cols</dt>
 </dl>
 <dl class="descriptor"><dt>rows</dt>
 </dl>
 <dl class="descriptor"><dt>size</dt>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="function"><dt><a name="LowerTri-__abs__" href="#LowerTri-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="function"><dt><a name="LowerTri-__abs__" href="#LowerTri-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -233,7 +228,7 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -248,9 +243,9 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="LowerTri-__contains__" href="#LowerTri-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="LowerTri-__contains__" href="#LowerTri-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#LowerTri-__contains__">__contains__</a>(y) <==> y in x</pre>
 
@@ -399,7 +394,7 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#LowerTri-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
@@ -408,9 +403,7 @@ cmp(x, y) -> -1, 0, 1</pre>
 </dd>
 <dt class="class"><h2><a name="Matrix" href="#Matrix">class <span class="class-name">Matrix</span></a>(<a href="./typerig.core.objects.matrix.html#Table">Table</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></dd><dd><a href="./typerig.core.objects.matrix.html#Table">Table</a></dd><dd><a href="./__builtin__.html#list">__builtin__.list</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Matrix-__init__" href="#Matrix-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, elems)</span></dt><dd>
 
@@ -463,14 +456,14 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>cols</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>cols</dt>
 </dl>
 <dl class="descriptor"><dt>rows</dt>
 </dl>
 <dl class="descriptor"><dt>size</dt>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="function"><dt><a name="Matrix-__abs__" href="#Matrix-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="function"><dt><a name="Matrix-__abs__" href="#Matrix-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -588,7 +581,7 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -603,9 +596,9 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="Matrix-__contains__" href="#Matrix-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="Matrix-__contains__" href="#Matrix-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#Matrix-__contains__">__contains__</a>(y) <==> y in x</pre>
 
@@ -754,7 +747,7 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#Matrix-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
@@ -763,9 +756,7 @@ cmp(x, y) -> -1, 0, 1</pre>
 </dd>
 <dt class="class"><h2><a name="Square" href="#Square">class <span class="class-name">Square</span></a>(<a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.matrix.html#Square">Square</a></dd><dd><a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></dd><dd><a href="./typerig.core.objects.matrix.html#Table">Table</a></dd><dd><a href="./__builtin__.html#list">__builtin__.list</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Square-__pow__" href="#Square-__pow__"><span class="function-name">__pow__</span></a><span class="argspec">(self, exp)</span></dt><dd>
 
@@ -799,7 +790,7 @@ while keeping the same eigenvalues as self.</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></h4><dl class="function"><dt><a name="Square-__init__" href="#Square-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, elems)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></h4><dl class="function"><dt><a name="Square-__init__" href="#Square-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, elems)</span></dt><dd>
 
 <pre class="doc" markdown="0">Form a matrix from a <a href="./__builtin__.html#list">list</a> of lists or a <a href="./__builtin__.html#list">list</a> of Vecs</pre>
 
@@ -850,14 +841,14 @@ while keeping the same eigenvalues as self.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></h4><dl class="descriptor"><dt>cols</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></h4><dl class="descriptor"><dt>cols</dt>
 </dl>
 <dl class="descriptor"><dt>rows</dt>
 </dl>
 <dl class="descriptor"><dt>size</dt>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="function"><dt><a name="Square-__abs__" href="#Square-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="function"><dt><a name="Square-__abs__" href="#Square-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -975,7 +966,7 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -990,9 +981,9 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="Square-__contains__" href="#Square-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="Square-__contains__" href="#Square-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#Square-__contains__">__contains__</a>(y) <==> y in x</pre>
 
@@ -1141,7 +1132,7 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#Square-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
@@ -1150,9 +1141,7 @@ cmp(x, y) -> -1, 0, 1</pre>
 </dd>
 <dt class="class"><h2><a name="Table" href="#Table">class <span class="class-name">Table</span></a>(<a href="./__builtin__.html#list">__builtin__.list</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"># - Classes ------------------------------</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.matrix.html#Table">Table</a></dd><dd><a href="./__builtin__.html#list">__builtin__.list</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Table-__abs__" href="#Table-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
 
@@ -1277,7 +1266,7 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1292,9 +1281,9 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="Table-__contains__" href="#Table-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="Table-__contains__" href="#Table-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#Table-__contains__">__contains__</a>(y) <==> y in x</pre>
 
@@ -1443,7 +1432,7 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#Table-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
@@ -1452,9 +1441,7 @@ cmp(x, y) -> -1, 0, 1</pre>
 </dd>
 <dt class="class"><h2><a name="Triangular" href="#Triangular">class <span class="class-name">Triangular</span></a>(<a href="./typerig.core.objects.matrix.html#Square">Square</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.matrix.html#Triangular">Triangular</a></dd><dd><a href="./typerig.core.objects.matrix.html#Square">Square</a></dd><dd><a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></dd><dd><a href="./typerig.core.objects.matrix.html#Table">Table</a></dd><dd><a href="./__builtin__.html#list">__builtin__.list</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Triangular-det" href="#Triangular-det"><span class="function-name">det</span></a><span class="argspec">(self)</span></dt><dd>
 
@@ -1467,7 +1454,7 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Square">Square</a></h4><dl class="function"><dt><a name="Triangular-__pow__" href="#Triangular-__pow__"><span class="function-name">__pow__</span></a><span class="argspec">(self, exp)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Square">Square</a></h4><dl class="function"><dt><a name="Triangular-__pow__" href="#Triangular-__pow__"><span class="function-name">__pow__</span></a><span class="argspec">(self, exp)</span></dt><dd>
 
 <pre class="doc" markdown="0">Raise a square matrix to an integer power (i.e. A**3 is the same as A.<a href="#Triangular-mmul">mmul</a>(A.<a href="#Triangular-mmul">mmul</a>(A))</pre>
 
@@ -1489,7 +1476,7 @@ while keeping the same eigenvalues as self.</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></h4><dl class="function"><dt><a name="Triangular-__init__" href="#Triangular-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, elems)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></h4><dl class="function"><dt><a name="Triangular-__init__" href="#Triangular-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, elems)</span></dt><dd>
 
 <pre class="doc" markdown="0">Form a matrix from a <a href="./__builtin__.html#list">list</a> of lists or a <a href="./__builtin__.html#list">list</a> of Vecs</pre>
 
@@ -1540,14 +1527,14 @@ while keeping the same eigenvalues as self.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></h4><dl class="descriptor"><dt>cols</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></h4><dl class="descriptor"><dt>cols</dt>
 </dl>
 <dl class="descriptor"><dt>rows</dt>
 </dl>
 <dl class="descriptor"><dt>size</dt>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="function"><dt><a name="Triangular-__abs__" href="#Triangular-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="function"><dt><a name="Triangular-__abs__" href="#Triangular-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -1665,7 +1652,7 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1680,9 +1667,9 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="Triangular-__contains__" href="#Triangular-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="Triangular-__contains__" href="#Triangular-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#Triangular-__contains__">__contains__</a>(y) <==> y in x</pre>
 
@@ -1831,7 +1818,7 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#Triangular-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
@@ -1840,9 +1827,7 @@ cmp(x, y) -> -1, 0, 1</pre>
 </dd>
 <dt class="class"><h2><a name="UpperTri" href="#UpperTri">class <span class="class-name">UpperTri</span></a>(<a href="./typerig.core.objects.matrix.html#Triangular">Triangular</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.matrix.html#UpperTri">UpperTri</a></dd><dd><a href="./typerig.core.objects.matrix.html#Triangular">Triangular</a></dd><dd><a href="./typerig.core.objects.matrix.html#Square">Square</a></dd><dd><a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></dd><dd><a href="./typerig.core.objects.matrix.html#Table">Table</a></dd><dd><a href="./__builtin__.html#list">__builtin__.list</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Triangular">Triangular</a></h4><dl class="function"><dt><a name="UpperTri-det" href="#UpperTri-det"><span class="function-name">det</span></a><span class="argspec">(self)</span></dt><dd>
 
@@ -1855,7 +1840,7 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Square">Square</a></h4><dl class="function"><dt><a name="UpperTri-__pow__" href="#UpperTri-__pow__"><span class="function-name">__pow__</span></a><span class="argspec">(self, exp)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Square">Square</a></h4><dl class="function"><dt><a name="UpperTri-__pow__" href="#UpperTri-__pow__"><span class="function-name">__pow__</span></a><span class="argspec">(self, exp)</span></dt><dd>
 
 <pre class="doc" markdown="0">Raise a square matrix to an integer power (i.e. A**3 is the same as A.<a href="#UpperTri-mmul">mmul</a>(A.<a href="#UpperTri-mmul">mmul</a>(A))</pre>
 
@@ -1877,7 +1862,7 @@ while keeping the same eigenvalues as self.</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></h4><dl class="function"><dt><a name="UpperTri-__init__" href="#UpperTri-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, elems)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></h4><dl class="function"><dt><a name="UpperTri-__init__" href="#UpperTri-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, elems)</span></dt><dd>
 
 <pre class="doc" markdown="0">Form a matrix from a <a href="./__builtin__.html#list">list</a> of lists or a <a href="./__builtin__.html#list">list</a> of Vecs</pre>
 
@@ -1928,14 +1913,14 @@ while keeping the same eigenvalues as self.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></h4><dl class="descriptor"><dt>cols</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></h4><dl class="descriptor"><dt>cols</dt>
 </dl>
 <dl class="descriptor"><dt>rows</dt>
 </dl>
 <dl class="descriptor"><dt>size</dt>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="function"><dt><a name="UpperTri-__abs__" href="#UpperTri-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="function"><dt><a name="UpperTri-__abs__" href="#UpperTri-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -2053,7 +2038,7 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -2068,9 +2053,9 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="UpperTri-__contains__" href="#UpperTri-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="UpperTri-__contains__" href="#UpperTri-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#UpperTri-__contains__">__contains__</a>(y) <==> y in x</pre>
 
@@ -2219,7 +2204,7 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#UpperTri-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
@@ -2228,9 +2213,7 @@ cmp(x, y) -> -1, 0, 1</pre>
 </dd>
 <dt class="class"><h2><a name="Vec" href="#Vec">class <span class="class-name">Vec</span></a>(<a href="./typerig.core.objects.matrix.html#Table">Table</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.matrix.html#Vec">Vec</a></dd><dd><a href="./typerig.core.objects.matrix.html#Table">Table</a></dd><dd><a href="./__builtin__.html#list">__builtin__.list</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Vec-cross" href="#Vec-cross"><span class="function-name">cross</span></a><span class="argspec">(self, otherVec)</span></dt><dd>
 
@@ -2273,7 +2256,7 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="function"><dt><a name="Vec-__abs__" href="#Vec-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="function"><dt><a name="Vec-__abs__" href="#Vec-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -2396,7 +2379,7 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -2411,9 +2394,9 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="Vec-__contains__" href="#Vec-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="Vec-__contains__" href="#Vec-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#Vec-__contains__">__contains__</a>(y) <==> y in x</pre>
 
@@ -2562,7 +2545,7 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#Vec-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
@@ -2654,17 +2637,13 @@ at evenly spaces points or with Chebyshev abscissa spacing (default)</pre>
 </dd></dl>
 </dl></div></div>
 
-
 <a name="typerig.core.objects.matrix.Table"></a>
 
 ## `Table`
 
-
 <dt class="class"><h2><span class="class-name">typerig.core.objects.matrix.Table</span> = <a name="typerig.core.objects.matrix.Table" href="#typerig.core.objects.matrix.Table">class Table</a>(<a href="./__builtin__.html#list">__builtin__.list</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"># - Classes ------------------------------</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.matrix.html#Table">Table</a></dd><dd><a href="./__builtin__.html#list">__builtin__.list</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Table-__abs__" href="#Table-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
 
@@ -2789,7 +2768,7 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -2804,9 +2783,9 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="Table-__contains__" href="#Table-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="Table-__contains__" href="#Table-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#typerig.core.objects.matrix.Table-__contains__">__contains__</a>(y) <==> y in x</pre>
 
@@ -2955,7 +2934,7 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#typerig.core.objects.matrix.Table-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
@@ -2963,11 +2942,9 @@ cmp(x, y) -> -1, 0, 1</pre>
 </dd></dl>
 </dd>
 
-
 <a name="typerig.core.objects.matrix.Table.concat"></a>
 
 ### `__add__`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.Table.concat" href="#-typerig.core.objects.matrix.Table.concat"><span class="function-name">typerig.core.objects.matrix.Table.concat</span></a> = __add__<span class="argspec">(...)</span></dt><dd>
 
@@ -2975,20 +2952,15 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.Table.dim"></a>
 
 ### `dim`
 
-
 <span class="other-name">typerig.core.objects.matrix.Table.dim</span> = 1
-
 
 <a name="typerig.core.objects.matrix.Table.map"></a>
 
 ### `map`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.Table.map" href="#-typerig.core.objects.matrix.Table.map"><span class="function-name">typerig.core.objects.matrix.Table.map</span></a> = map<span class="argspec">(self, op, rhs<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.core.objects.matrix.html#Table">typerig.core.objects.matrix.Table</a> method</span></dt><dd>
 
@@ -2998,18 +2970,13 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.Vec"></a>
 
 ## `Vec`
 
-
 <dt class="class"><h2><span class="class-name">typerig.core.objects.matrix.Vec</span> = <a name="typerig.core.objects.matrix.Vec" href="#typerig.core.objects.matrix.Vec">class Vec</a>(<a href="./typerig.core.objects.matrix.html#Table">Table</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.matrix.html#Vec">Vec</a></dd><dd><a href="./typerig.core.objects.matrix.html#Table">Table</a></dd><dd><a href="./__builtin__.html#list">__builtin__.list</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Vec-cross" href="#Vec-cross"><span class="function-name">cross</span></a><span class="argspec">(self, otherVec)</span></dt><dd>
 
@@ -3052,7 +3019,7 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="function"><dt><a name="Vec-__abs__" href="#Vec-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="function"><dt><a name="Vec-__abs__" href="#Vec-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -3175,7 +3142,7 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -3190,9 +3157,9 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="Vec-__contains__" href="#Vec-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="Vec-__contains__" href="#Vec-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#typerig.core.objects.matrix.Vec-__contains__">__contains__</a>(y) <==> y in x</pre>
 
@@ -3341,7 +3308,7 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#typerig.core.objects.matrix.Vec-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
@@ -3349,11 +3316,9 @@ cmp(x, y) -> -1, 0, 1</pre>
 </dd></dl>
 </dd>
 
-
 <a name="typerig.core.objects.matrix.Vec.cross"></a>
 
 ### `cross`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.Vec.cross" href="#-typerig.core.objects.matrix.Vec.cross"><span class="function-name">typerig.core.objects.matrix.Vec.cross</span></a> = cross<span class="argspec">(self, otherVec)</span><span class="note"> unbound <a href="./typerig.core.objects.matrix.html#Vec">typerig.core.objects.matrix.Vec</a> method</span></dt><dd>
 
@@ -3361,12 +3326,9 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.Vec.house"></a>
 
 ### `house`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.Vec.house" href="#-typerig.core.objects.matrix.Vec.house"><span class="function-name">typerig.core.objects.matrix.Vec.house</span></a> = house<span class="argspec">(self, index)</span><span class="note"> unbound <a href="./typerig.core.objects.matrix.html#Vec">typerig.core.objects.matrix.Vec</a> method</span></dt><dd>
 
@@ -3374,12 +3336,9 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.Vec.polyval"></a>
 
 ### `polyval`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.Vec.polyval" href="#-typerig.core.objects.matrix.Vec.polyval"><span class="function-name">typerig.core.objects.matrix.Vec.polyval</span></a> = polyval<span class="argspec">(self, x)</span><span class="note"> unbound <a href="./typerig.core.objects.matrix.html#Vec">typerig.core.objects.matrix.Vec</a> method</span></dt><dd>
 
@@ -3387,12 +3346,9 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.Vec.ratval"></a>
 
 ### `ratval`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.Vec.ratval" href="#-typerig.core.objects.matrix.Vec.ratval"><span class="function-name">typerig.core.objects.matrix.Vec.ratval</span></a> = ratval<span class="argspec">(self, x)</span><span class="note"> unbound <a href="./typerig.core.objects.matrix.html#Vec">typerig.core.objects.matrix.Vec</a> method</span></dt><dd>
 
@@ -3400,18 +3356,13 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.Matrix"></a>
 
 ## `Matrix`
 
-
 <dt class="class"><h2><span class="class-name">typerig.core.objects.matrix.Matrix</span> = <a name="typerig.core.objects.matrix.Matrix" href="#typerig.core.objects.matrix.Matrix">class Matrix</a>(<a href="./typerig.core.objects.matrix.html#Table">Table</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></dd><dd><a href="./typerig.core.objects.matrix.html#Table">Table</a></dd><dd><a href="./__builtin__.html#list">__builtin__.list</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Matrix-__init__" href="#Matrix-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, elems)</span></dt><dd>
 
@@ -3464,14 +3415,14 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>cols</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>cols</dt>
 </dl>
 <dl class="descriptor"><dt>rows</dt>
 </dl>
 <dl class="descriptor"><dt>size</dt>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="function"><dt><a name="Matrix-__abs__" href="#Matrix-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="function"><dt><a name="Matrix-__abs__" href="#Matrix-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -3589,7 +3540,7 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -3604,9 +3555,9 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="Matrix-__contains__" href="#Matrix-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="Matrix-__contains__" href="#Matrix-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#typerig.core.objects.matrix.Matrix-__contains__">__contains__</a>(y) <==> y in x</pre>
 
@@ -3755,7 +3706,7 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#typerig.core.objects.matrix.Matrix-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
@@ -3763,11 +3714,9 @@ cmp(x, y) -> -1, 0, 1</pre>
 </dd></dl>
 </dd>
 
-
 <a name="typerig.core.objects.matrix.Matrix.tr"></a>
 
 ### `tr`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.Matrix.tr" href="#-typerig.core.objects.matrix.Matrix.tr"><span class="function-name">typerig.core.objects.matrix.Matrix.tr</span></a> = tr<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.core.objects.matrix.html#Matrix">typerig.core.objects.matrix.Matrix</a> method</span></dt><dd>
 
@@ -3775,12 +3724,9 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.Matrix.star"></a>
 
 ### `star`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.Matrix.star" href="#-typerig.core.objects.matrix.Matrix.star"><span class="function-name">typerig.core.objects.matrix.Matrix.star</span></a> = star<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.core.objects.matrix.html#Matrix">typerig.core.objects.matrix.Matrix</a> method</span></dt><dd>
 
@@ -3788,12 +3734,9 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.Matrix.diag"></a>
 
 ### `diag`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.Matrix.diag" href="#-typerig.core.objects.matrix.Matrix.diag"><span class="function-name">typerig.core.objects.matrix.Matrix.diag</span></a> = diag<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.core.objects.matrix.html#Matrix">typerig.core.objects.matrix.Matrix</a> method</span></dt><dd>
 
@@ -3801,12 +3744,9 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.Matrix.mmul"></a>
 
 ### `mmul`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.Matrix.mmul" href="#-typerig.core.objects.matrix.Matrix.mmul"><span class="function-name">typerig.core.objects.matrix.Matrix.mmul</span></a> = mmul<span class="argspec">(self, other)</span><span class="note"> unbound <a href="./typerig.core.objects.matrix.html#Matrix">typerig.core.objects.matrix.Matrix</a> method</span></dt><dd>
 
@@ -3814,12 +3754,9 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.Matrix.augment"></a>
 
 ### `augment`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.Matrix.augment" href="#-typerig.core.objects.matrix.Matrix.augment"><span class="function-name">typerig.core.objects.matrix.Matrix.augment</span></a> = augment<span class="argspec">(self, otherMat)</span><span class="note"> unbound <a href="./typerig.core.objects.matrix.html#Matrix">typerig.core.objects.matrix.Matrix</a> method</span></dt><dd>
 
@@ -3827,12 +3764,9 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.Matrix.qr"></a>
 
 ### `qr`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.Matrix.qr" href="#-typerig.core.objects.matrix.Matrix.qr"><span class="function-name">typerig.core.objects.matrix.Matrix.qr</span></a> = qr<span class="argspec">(self, ROnly<span class="parameter-default">=0</span>)</span><span class="note"> unbound <a href="./typerig.core.objects.matrix.html#Matrix">typerig.core.objects.matrix.Matrix</a> method</span></dt><dd>
 
@@ -3840,12 +3774,9 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.Matrix.solve"></a>
 
 ### `solve`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.Matrix.solve" href="#-typerig.core.objects.matrix.Matrix.solve"><span class="function-name">typerig.core.objects.matrix.Matrix.solve</span></a> = solve<span class="argspec">(self, b)</span><span class="note"> unbound <a href="./typerig.core.objects.matrix.html#Matrix">typerig.core.objects.matrix.Matrix</a> method</span></dt><dd>
 
@@ -3853,18 +3784,13 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.Square"></a>
 
 ## `Square`
 
-
 <dt class="class"><h2><span class="class-name">typerig.core.objects.matrix.Square</span> = <a name="typerig.core.objects.matrix.Square" href="#typerig.core.objects.matrix.Square">class Square</a>(<a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.core.objects.matrix.html#Square">Square</a></dd><dd><a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></dd><dd><a href="./typerig.core.objects.matrix.html#Table">Table</a></dd><dd><a href="./__builtin__.html#list">__builtin__.list</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Square-__pow__" href="#Square-__pow__"><span class="function-name">__pow__</span></a><span class="argspec">(self, exp)</span></dt><dd>
 
@@ -3898,7 +3824,7 @@ while keeping the same eigenvalues as self.</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></h4><dl class="function"><dt><a name="Square-__init__" href="#Square-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, elems)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></h4><dl class="function"><dt><a name="Square-__init__" href="#Square-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, elems)</span></dt><dd>
 
 <pre class="doc" markdown="0">Form a matrix from a list of lists or a list of Vecs</pre>
 
@@ -3949,14 +3875,14 @@ while keeping the same eigenvalues as self.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></h4><dl class="descriptor"><dt>cols</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Matrix">Matrix</a></h4><dl class="descriptor"><dt>cols</dt>
 </dl>
 <dl class="descriptor"><dt>rows</dt>
 </dl>
 <dl class="descriptor"><dt>size</dt>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="function"><dt><a name="Square-__abs__" href="#Square-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="function"><dt><a name="Square-__abs__" href="#Square-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -4074,7 +4000,7 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -4089,9 +4015,9 @@ the larger (i.e. match a scalar to every element in a vector or a vector to a ma
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./typerig.core.objects.matrix.html#Table">Table</a></h4><dl><dt><span class="other-name">dim</span> = 1</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="Square-__contains__" href="#Square-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl class="function"><dt><a name="Square-__contains__" href="#Square-__contains__"><span class="function-name">__contains__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#typerig.core.objects.matrix.Square-__contains__">__contains__</a>(y) <==> y in x</pre>
 
@@ -4240,7 +4166,7 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./__builtin__.html#list">__builtin__.list</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#typerig.core.objects.matrix.Square-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
@@ -4248,11 +4174,9 @@ cmp(x, y) -> -1, 0, 1</pre>
 </dd></dl>
 </dd>
 
-
 <a name="typerig.core.objects.matrix.Square.lu"></a>
 
 ### `lu`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.Square.lu" href="#-typerig.core.objects.matrix.Square.lu"><span class="function-name">typerig.core.objects.matrix.Square.lu</span></a> = lu<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.core.objects.matrix.html#Square">typerig.core.objects.matrix.Square</a> method</span></dt><dd>
 
@@ -4260,12 +4184,9 @@ cmp(x, y) -> -1, 0, 1</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.Square.hessenberg"></a>
 
 ### `hessenberg`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.Square.hessenberg" href="#-typerig.core.objects.matrix.Square.hessenberg"><span class="function-name">typerig.core.objects.matrix.Square.hessenberg</span></a> = hessenberg<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.core.objects.matrix.html#Square">typerig.core.objects.matrix.Square</a> method</span></dt><dd>
 
@@ -4274,12 +4195,9 @@ while keeping the same eigenvalues as self.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.Square.eigs"></a>
 
 ### `eigs`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.Square.eigs" href="#-typerig.core.objects.matrix.Square.eigs"><span class="function-name">typerig.core.objects.matrix.Square.eigs</span></a> = eigs<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.core.objects.matrix.html#Square">typerig.core.objects.matrix.Square</a> method</span></dt><dd>
 
@@ -4287,12 +4205,9 @@ while keeping the same eigenvalues as self.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.Mat"></a>
 
 ## `Mat`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.Mat" href="#-typerig.core.objects.matrix.Mat"><span class="function-name">typerig.core.objects.matrix.Mat</span></a> = Mat<span class="argspec">(elems)</span></dt><dd>
 
@@ -4300,12 +4215,9 @@ while keeping the same eigenvalues as self.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.funToVec"></a>
 
 ## `funToVec`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.funToVec" href="#-typerig.core.objects.matrix.funToVec"><span class="function-name">typerig.core.objects.matrix.funToVec</span></a> = funToVec<span class="argspec">(tgtfun, low<span class="parameter-default">=-1</span>, high<span class="parameter-default">=1</span>, steps<span class="parameter-default">=40</span>, EqualSpacing<span class="parameter-default">=0</span>)</span></dt><dd>
 
@@ -4314,12 +4226,9 @@ at evenly spaces points or with Chebyshev abscissa spacing (default)</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.funfit"></a>
 
 ## `funfit`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.funfit" href="#-typerig.core.objects.matrix.funfit"><span class="function-name">typerig.core.objects.matrix.funfit</span></a> = funfit<span class="argspec">((xvec, yvec), basisfuns)</span></dt><dd>
 
@@ -4327,12 +4236,9 @@ at evenly spaces points or with Chebyshev abscissa spacing (default)</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.polyfit"></a>
 
 ## `polyfit`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.polyfit" href="#-typerig.core.objects.matrix.polyfit"><span class="function-name">typerig.core.objects.matrix.polyfit</span></a> = polyfit<span class="argspec">((xvec, yvec), degree<span class="parameter-default">=2</span>)</span></dt><dd>
 
@@ -4340,12 +4246,9 @@ at evenly spaces points or with Chebyshev abscissa spacing (default)</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.ratfit"></a>
 
 ## `ratfit`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.ratfit" href="#-typerig.core.objects.matrix.ratfit"><span class="function-name">typerig.core.objects.matrix.ratfit</span></a> = ratfit<span class="argspec">((xvec, yvec), degree<span class="parameter-default">=2</span>)</span></dt><dd>
 
@@ -4353,12 +4256,9 @@ at evenly spaces points or with Chebyshev abscissa spacing (default)</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.zeroes"></a>
 
 ## `zeroes`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.zeroes" href="#-typerig.core.objects.matrix.zeroes"><span class="function-name">typerig.core.objects.matrix.zeroes</span></a> = zeroes<span class="argspec">(m<span class="parameter-default">=1</span>, n<span class="parameter-default">=None</span>)</span></dt><dd>
 
@@ -4366,12 +4266,9 @@ at evenly spaces points or with Chebyshev abscissa spacing (default)</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.eye"></a>
 
 ## `eye`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.eye" href="#-typerig.core.objects.matrix.eye"><span class="function-name">typerig.core.objects.matrix.eye</span></a> = eye<span class="argspec">(m<span class="parameter-default">=1</span>, n<span class="parameter-default">=None</span>)</span></dt><dd>
 
@@ -4379,12 +4276,9 @@ at evenly spaces points or with Chebyshev abscissa spacing (default)</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.hilb"></a>
 
 ## `hilb`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.hilb" href="#-typerig.core.objects.matrix.hilb"><span class="function-name">typerig.core.objects.matrix.hilb</span></a> = hilb<span class="argspec">(m<span class="parameter-default">=1</span>, n<span class="parameter-default">=None</span>)</span></dt><dd>
 
@@ -4392,16 +4286,12 @@ at evenly spaces points or with Chebyshev abscissa spacing (default)</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.matrix.rand"></a>
 
 ## `rand`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.matrix.rand" href="#-typerig.core.objects.matrix.rand"><span class="function-name">typerig.core.objects.matrix.rand</span></a> = rand<span class="argspec">(m<span class="parameter-default">=1</span>, n<span class="parameter-default">=None</span>)</span></dt><dd>
 
 <pre class="doc" markdown="0">Random matrix with side length m-by-m or m-by-n</pre>
 
 </dd></dl>
-

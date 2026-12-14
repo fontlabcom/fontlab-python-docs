@@ -1,9 +1,6 @@
-
-
 <a name="typerig.proxy.pens.outlinePen"></a>
 
 # `typerig.proxy.pens.outlinePen`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.proxy.html">proxy</a>.<a href="./typerig.proxy.pens.html">pens</a>.outlinePen (<span class="info">version 0.1.3)</h2> <div class="module">  <div class="docstring">
 
@@ -16,7 +13,6 @@
 # www.typerig.com</pre>
 
 </div>  <div class="modules"><h3>Modules</h3><ul class="list"><li>fontgate</li><li>fontlab</li><li>math</li></ul></div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name"><a href="./fontTools.pens.basePen.html#BasePen">fontTools.pens.basePen.BasePen</a></span>(<span class="bases">fontTools.pens.basePen.DecomposingPen</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.proxy.pens.outlinePen.html#OutlinePen">OutlinePen</a></span></li></ul></li><li><span class="class-name"><a href="./typerig.core.objects.point.html#Point">typerig.core.objects.point.Point</a></span>(<span class="bases">__builtin__.object</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.proxy.pens.outlinePen.html#altPoint">altPoint</a></span></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="OutlinePen" href="#OutlinePen">class <span class="class-name">OutlinePen</span></a>(<a href="./fontTools.pens.basePen.html#BasePen">fontTools.pens.basePen.BasePen</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">OutlinePen (protocol)
 Adapted from: Frederik Berlaen's (Typemytype) outlinerRoboFontExtension
@@ -37,7 +33,6 @@ Returns:
 - getGlyphs(): innerGlyph, outerGlyph, originalGlyph,(fgGlyph)
 - getShapes():  innerShape, outerShape, originalShape (flShape)
 - getContours(): innerContour, outerContour, originalContour (flShape)</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.proxy.pens.outlinePen.html#OutlinePen">OutlinePen</a></dd><dd><a href="./fontTools.pens.basePen.html#BasePen">fontTools.pens.basePen.BasePen</a></dd><dd><a href="./fontTools.pens.basePen.html#DecomposingPen">fontTools.pens.basePen.DecomposingPen</a></dd><dd><a href="./fontTools.pens.basePen.html#LoggingPen">fontTools.pens.basePen.LoggingPen</a></dd><dd><a href="./fontTools.misc.loggingTools.html#LogMixin">fontTools.misc.loggingTools.LogMixin</a></dd><dd><a href="./fontTools.pens.basePen.html#AbstractPen">fontTools.pens.basePen.AbstractPen</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="OutlinePen-__init__" href="#OutlinePen-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, **kwargs)</span></dt><dd>
 
@@ -105,10 +100,10 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">magicCurve</span> = 0.5522847498</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">magicCurve</span> = 0.5522847498</dt></dl>
 <dl><dt><span class="other-name">pointClass</span> = &lt;class 'typerig.proxy.pens.outlinePen.altPoint'&gt;</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./fontTools.pens.basePen.html#BasePen">fontTools.pens.basePen.BasePen</a></h4><dl class="function"><dt><a name="OutlinePen-closePath" href="#OutlinePen-closePath"><span class="function-name">closePath</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./fontTools.pens.basePen.html#BasePen">fontTools.pens.basePen.BasePen</a></h4><dl class="function"><dt><a name="OutlinePen-closePath" href="#OutlinePen-closePath"><span class="function-name">closePath</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -139,15 +134,15 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./fontTools.pens.basePen.html#DecomposingPen">fontTools.pens.basePen.DecomposingPen</a></h4><dl class="function"><dt><a name="OutlinePen-addComponent" href="#OutlinePen-addComponent"><span class="function-name">addComponent</span></a><span class="argspec">(self, glyphName, transformation)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./fontTools.pens.basePen.html#DecomposingPen">fontTools.pens.basePen.DecomposingPen</a></h4><dl class="function"><dt><a name="OutlinePen-addComponent" href="#OutlinePen-addComponent"><span class="function-name">addComponent</span></a><span class="argspec">(self, glyphName, transformation)</span></dt><dd>
 
 <pre class="doc" markdown="0">Transform the points of the base glyph and draw it onto self.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./fontTools.pens.basePen.html#DecomposingPen">fontTools.pens.basePen.DecomposingPen</a></h4><dl><dt><span class="other-name">skipMissingComponents</span> = True</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./fontTools.pens.basePen.html#DecomposingPen">fontTools.pens.basePen.DecomposingPen</a></h4><dl><dt><span class="other-name">skipMissingComponents</span> = True</dt></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./fontTools.misc.loggingTools.html#LogMixin">fontTools.misc.loggingTools.LogMixin</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./fontTools.misc.loggingTools.html#LogMixin">fontTools.misc.loggingTools.LogMixin</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -166,9 +161,7 @@ Returns:
 </dd>
 <dt class="class"><h2><a name="altPoint" href="#altPoint">class <span class="class-name">altPoint</span></a>(<a href="./typerig.core.objects.point.html#Point">typerig.core.objects.point.Point</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"># - Classes ------------------------------</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.proxy.pens.outlinePen.html#altPoint">altPoint</a></dd><dd><a href="./typerig.core.objects.point.html#Point">typerig.core.objects.point.Point</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="altPoint-__eq__" href="#altPoint-__eq__"><span class="function-name">__eq__</span></a><span class="argspec">(self, p)</span></dt><dd>
 
@@ -196,10 +189,10 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>fgPoint</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>fgPoint</dt>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.point.html#Point">typerig.core.objects.point.Point</a></h4><dl class="function"><dt><a name="altPoint-__abs__" href="#altPoint-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.point.html#Point">typerig.core.objects.point.Point</a></h4><dl class="function"><dt><a name="altPoint-__abs__" href="#altPoint-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -300,7 +293,7 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.point.html#Point">typerig.core.objects.point.Point</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.point.html#Point">typerig.core.objects.point.Point</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -330,14 +323,11 @@ Returns:
 </dl>
 </dd></dl></div></div>
 
-
 <a name="typerig.proxy.pens.outlinePen.OutlinePen"></a>
 
 ## `OutlinePen`
 
-
 <dt class="class"><h2><span class="class-name">typerig.proxy.pens.outlinePen.OutlinePen</span> = <a name="typerig.proxy.pens.outlinePen.OutlinePen" href="#typerig.proxy.pens.outlinePen.OutlinePen">class OutlinePen</a>(<a href="./fontTools.pens.basePen.html#BasePen">fontTools.pens.basePen.BasePen</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">OutlinePen (protocol)
 Adapted from: Frederik Berlaen's (Typemytype) outlinerRoboFontExtension
@@ -358,7 +348,6 @@ Returns:
 - getGlyphs(): innerGlyph, outerGlyph, originalGlyph,(fgGlyph)
 - getShapes():  innerShape, outerShape, originalShape (flShape)
 - getContours(): innerContour, outerContour, originalContour (flShape)</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.proxy.pens.outlinePen.html#OutlinePen">OutlinePen</a></dd><dd><a href="./fontTools.pens.basePen.html#BasePen">fontTools.pens.basePen.BasePen</a></dd><dd><a href="./fontTools.pens.basePen.html#DecomposingPen">fontTools.pens.basePen.DecomposingPen</a></dd><dd><a href="./fontTools.pens.basePen.html#LoggingPen">fontTools.pens.basePen.LoggingPen</a></dd><dd><a href="./fontTools.misc.loggingTools.html#LogMixin">fontTools.misc.loggingTools.LogMixin</a></dd><dd><a href="./fontTools.pens.basePen.html#AbstractPen">fontTools.pens.basePen.AbstractPen</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="OutlinePen-__init__" href="#OutlinePen-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, **kwargs)</span></dt><dd>
 
@@ -426,10 +415,10 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">magicCurve</span> = 0.5522847498</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">magicCurve</span> = 0.5522847498</dt></dl>
 <dl><dt><span class="other-name">pointClass</span> = &lt;class 'typerig.proxy.pens.outlinePen.altPoint'&gt;</dt></dl>
 
-  <h4 class="head-methods">Methods from <a href="./fontTools.pens.basePen.html#BasePen">fontTools.pens.basePen.BasePen</a></h4><dl class="function"><dt><a name="OutlinePen-closePath" href="#OutlinePen-closePath"><span class="function-name">closePath</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./fontTools.pens.basePen.html#BasePen">fontTools.pens.basePen.BasePen</a></h4><dl class="function"><dt><a name="OutlinePen-closePath" href="#OutlinePen-closePath"><span class="function-name">closePath</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -460,15 +449,15 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./fontTools.pens.basePen.html#DecomposingPen">fontTools.pens.basePen.DecomposingPen</a></h4><dl class="function"><dt><a name="OutlinePen-addComponent" href="#OutlinePen-addComponent"><span class="function-name">addComponent</span></a><span class="argspec">(self, glyphName, transformation)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./fontTools.pens.basePen.html#DecomposingPen">fontTools.pens.basePen.DecomposingPen</a></h4><dl class="function"><dt><a name="OutlinePen-addComponent" href="#OutlinePen-addComponent"><span class="function-name">addComponent</span></a><span class="argspec">(self, glyphName, transformation)</span></dt><dd>
 
 <pre class="doc" markdown="0">Transform the points of the base glyph and draw it onto self.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./fontTools.pens.basePen.html#DecomposingPen">fontTools.pens.basePen.DecomposingPen</a></h4><dl><dt><span class="other-name">skipMissingComponents</span> = True</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./fontTools.pens.basePen.html#DecomposingPen">fontTools.pens.basePen.DecomposingPen</a></h4><dl><dt><span class="other-name">skipMissingComponents</span> = True</dt></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./fontTools.misc.loggingTools.html#LogMixin">fontTools.misc.loggingTools.LogMixin</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./fontTools.misc.loggingTools.html#LogMixin">fontTools.misc.loggingTools.LogMixin</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -486,10 +475,8 @@ Returns:
 </dl>
 </dd>
 
-
 <a name="typerig.proxy.pens.outlinePen.OutlinePen.magicCurve"></a>
 
 ### `magicCurve`
-
 
 <span class="other-name">typerig.proxy.pens.outlinePen.OutlinePen.magicCurve</span> = 0.5522847498

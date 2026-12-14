@@ -20,7 +20,7 @@
  * IN THE SOFTWARE.
  */
 
-import { h } from "~/utilities"
+import { h } from "~/utilities";
 
 /* ----------------------------------------------------------------------------
  * Helper types
@@ -29,9 +29,7 @@ import { h } from "~/utilities"
 /**
  * Tabbed control type
  */
-type TabbedControlType =
-  | "prev"
-  | "next"
+type TabbedControlType = "prev" | "next";
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -44,13 +42,11 @@ type TabbedControlType =
  *
  * @returns Element
  */
-export function renderTabbedControl(
-  type: TabbedControlType
-): HTMLElement {
-  const classes = `tabbed-control tabbed-control--${type}`
-  return (
-    <div class={classes} hidden>
-      <button class="tabbed-button" tabIndex={-1} aria-hidden="true"></button>
-    </div>
-  )
+export function renderTabbedControl(type: TabbedControlType): HTMLElement {
+	const classes = `tabbed-control tabbed-control--${type}`;
+	return (
+		<div class={classes} hidden>
+			<button class="tabbed-button" tabIndex={-1} aria-hidden="true"></button>
+		</div>
+	);
 }

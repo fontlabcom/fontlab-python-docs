@@ -1,19 +1,14 @@
-
-
 <a name="fontgate.fgOTLayout"></a>
 
 # `fgOTLayout`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgOTLayout</span> = <a name="fontgate.fgOTLayout" href="#fontgate.fgOTLayout">class fgOTLayout</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">OpenType Layout representation
 
 Constructors:
   fgOTLayout(fgDataOwnerData)
   fgOTLayout(fgFont)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgOTLayout-__add__" href="#fgOTLayout-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -137,18 +132,16 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgOTLayout-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgOTLayout.clear"></a>
 
 ## `clear`
-
 
 <dl class="function"><dt><a name="-fontgate.fgOTLayout.clear" href="#-fontgate.fgOTLayout.clear"><span class="function-name">fontgate.fgOTLayout.clear</span></a> = clear<span class="argspec">(...)</span></dt><dd>
 
@@ -156,12 +149,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgOTLayout.get_feature"></a>
 
 ## `get_feature`
-
 
 <dl class="function"><dt><a name="-fontgate.fgOTLayout.get_feature" href="#-fontgate.fgOTLayout.get_feature"><span class="function-name">fontgate.fgOTLayout.get_feature</span></a> = get_feature<span class="argspec">(...)</span></dt><dd>
 
@@ -169,12 +159,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgOTLayout.get_prefix"></a>
 
 ## `get_prefix`
-
 
 <dl class="function"><dt><a name="-fontgate.fgOTLayout.get_prefix" href="#-fontgate.fgOTLayout.get_prefix"><span class="function-name">fontgate.fgOTLayout.get_prefix</span></a> = get_prefix<span class="argspec">(...)</span></dt><dd>
 
@@ -182,12 +169,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgOTLayout.has_key"></a>
 
 ## `has_key`
-
 
 <dl class="function"><dt><a name="-fontgate.fgOTLayout.has_key" href="#-fontgate.fgOTLayout.has_key"><span class="function-name">fontgate.fgOTLayout.has_key</span></a> = has_key<span class="argspec">(...)</span></dt><dd>
 
@@ -195,12 +179,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgOTLayout.keys"></a>
 
 ## `keys`
-
 
 <dl class="function"><dt><a name="-fontgate.fgOTLayout.keys" href="#-fontgate.fgOTLayout.keys"><span class="function-name">fontgate.fgOTLayout.keys</span></a> = keys<span class="argspec">(...)</span></dt><dd>
 
@@ -208,12 +189,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgOTLayout.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontgate.fgOTLayout.remove" href="#-fontgate.fgOTLayout.remove"><span class="function-name">fontgate.fgOTLayout.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -221,12 +199,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgOTLayout.set_feature"></a>
 
 ## `set_feature`
-
 
 <dl class="function"><dt><a name="-fontgate.fgOTLayout.set_feature" href="#-fontgate.fgOTLayout.set_feature"><span class="function-name">fontgate.fgOTLayout.set_feature</span></a> = set_feature<span class="argspec">(...)</span></dt><dd>
 
@@ -234,16 +209,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgOTLayout.set_prefix"></a>
 
 ## `set_prefix`
-
 
 <dl class="function"><dt><a name="-fontgate.fgOTLayout.set_prefix" href="#-fontgate.fgOTLayout.set_prefix"><span class="function-name">fontgate.fgOTLayout.set_prefix</span></a> = set_prefix<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">set_prefix(string new_prefix) - set common part of fea data</pre>
 
 </dd></dl>
-

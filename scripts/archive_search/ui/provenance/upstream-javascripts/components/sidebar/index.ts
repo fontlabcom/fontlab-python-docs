@@ -21,41 +21,41 @@
  */
 
 import {
-  Observable,
-  Subject,
-  animationFrameScheduler,
-  asyncScheduler,
-  auditTime,
-  combineLatest,
-  defer,
-  distinctUntilChanged,
-  endWith,
-  finalize,
-  first,
-  from,
-  fromEvent,
-  ignoreElements,
-  map,
-  mergeMap,
-  observeOn,
-  takeUntil,
-  tap,
-  withLatestFrom
-} from "rxjs"
+	Observable,
+	Subject,
+	animationFrameScheduler,
+	asyncScheduler,
+	auditTime,
+	combineLatest,
+	defer,
+	distinctUntilChanged,
+	endWith,
+	finalize,
+	first,
+	from,
+	fromEvent,
+	ignoreElements,
+	map,
+	mergeMap,
+	observeOn,
+	takeUntil,
+	tap,
+	withLatestFrom,
+} from "rxjs";
 
-import { feature } from "~/_"
+import { feature } from "~/_";
 import {
-  Viewport,
-  getElement,
-  getElementOffset,
-  getElementSize,
-  getElements
-} from "~/browser"
+	Viewport,
+	getElement,
+	getElementOffset,
+	getElementSize,
+	getElements,
+} from "~/browser";
 
-import { Component } from "../_"
-import { Header } from "../header"
-import { Main } from "../main"
-import { mountInlineTooltip2 } from "../tooltip2"
+import { Component } from "../_";
+import { Header } from "../header";
+import { Main } from "../main";
+import { mountInlineTooltip2 } from "../tooltip2";
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -65,8 +65,8 @@ import { mountInlineTooltip2 } from "../tooltip2"
  * Sidebar
  */
 export interface Sidebar {
-  height: number                       // Sidebar height
-  locked: boolean                      // Sidebar is locked
+	height: number; // Sidebar height
+	locked: boolean; // Sidebar is locked
 }
 
 /* ----------------------------------------------------------------------------
@@ -77,17 +77,17 @@ export interface Sidebar {
  * Watch options
  */
 interface WatchOptions {
-  viewport$: Observable<Viewport>      // Viewport observable
-  main$: Observable<Main>              // Main area observable
+	viewport$: Observable<Viewport>; // Viewport observable
+	main$: Observable<Main>; // Main area observable
 }
 
 /**
  * Mount options
  */
 interface MountOptions {
-  viewport$: Observable<Viewport>      // Viewport observable
-  header$: Observable<Header>          // Header observable
-  main$: Observable<Main>              // Main area observable
+	viewport$: Observable<Viewport>; // Viewport observable
+	header$: Observable<Header>; // Header observable
+	main$: Observable<Main>; // Main area observable
 }
 
 /* ----------------------------------------------------------------------------
@@ -108,30 +108,32 @@ interface MountOptions {
  * @returns Sidebar observable
  */
 export function watchSidebar(
-  el: HTMLElement, { viewport$, main$ }: WatchOptions
+	el: HTMLElement,
+	{ viewport$, main$ }: WatchOptions,
 ): Observable<Sidebar> {
-  const parent = el.closest<HTMLElement>(".md-grid")!
-  const adjust =
-    parent.offsetTop -
-    parent.parentElement!.offsetTop
+	const parent = el.closest<HTMLElement>(".md-grid")!;
+	const adjust = parent.offsetTop - parent.parentElement!.offsetTop;
 
-  // Compute the sidebar's available height and if it should be locked
-  return combineLatest([main$, viewport$])
-    .pipe(
-      map(([{ offset, height }, { offset: { y } }]) => {
-        height = height
-          + Math.min(adjust, Math.max(0, y - offset))
-          - adjust
-        return {
-          height,
-          locked: y >= offset + adjust
-        }
-      }),
-      distinctUntilChanged((a, b) => (
-        a.height === b.height &&
-        a.locked === b.locked
-      ))
-    )
+	// Compute the sidebar's available height and if it should be locked
+	return combineLatest([main$, viewport$]).pipe(
+		map(
+			([
+				{ offset, height },
+				{
+					offset: { y },
+				},
+			]) => {
+				height = height + Math.min(adjust, Math.max(0, y - offset)) - adjust;
+				return {
+					height,
+					locked: y >= offset + adjust,
+				};
+			},
+		),
+		distinctUntilChanged(
+			(a, b) => a.height === b.height && a.locked === b.locked,
+		),
+	);
 }
 
 /**
@@ -156,84 +158,79 @@ export function watchSidebar(
  * @returns Sidebar component observable
  */
 export function mountSidebar(
-  el: HTMLElement, { header$, ...options }: MountOptions
+	el: HTMLElement,
+	{ header$, ...options }: MountOptions,
 ): Observable<Component<Sidebar>> {
-  const inner = getElement(".md-sidebar__scrollwrap", el)
-  const { y } = getElementOffset(inner)
-  return defer(() => {
-    const push$ = new Subject<Sidebar>()
-    const done$ = push$.pipe(ignoreElements(), endWith(true))
-    const next$ = push$
-      .pipe(
-        auditTime(0, animationFrameScheduler)
-      )
+	const inner = getElement(".md-sidebar__scrollwrap", el);
+	const { y } = getElementOffset(inner);
+	return defer(() => {
+		const push$ = new Subject<Sidebar>();
+		const done$ = push$.pipe(ignoreElements(), endWith(true));
+		const next$ = push$.pipe(auditTime(0, animationFrameScheduler));
 
-    // Update sidebar height and offset
-    next$.pipe(withLatestFrom(header$))
-      .subscribe({
+		// Update sidebar height and offset
+		next$.pipe(withLatestFrom(header$)).subscribe({
+			// Handle emission
+			next([{ height }, { height: offset }]) {
+				inner.style.height = `${height - 2 * y}px`;
+				el.style.top = `${offset}px`;
+			},
 
-        // Handle emission
-        next([{ height }, { height: offset }]) {
-          inner.style.height = `${height - 2 * y}px`
-          el.style.top       = `${offset}px`
-        },
+			// Handle complete
+			complete() {
+				inner.style.height = "";
+				el.style.top = "";
+			},
+		});
 
-        // Handle complete
-        complete() {
-          inner.style.height = ""
-          el.style.top       = ""
-        }
-      })
+		// Bring active item into view on initial load
+		next$.pipe(first()).subscribe(() => {
+			for (const item of getElements(".md-nav__link--active[href]", el)) {
+				if (!item.clientHeight)
+					// skip invisible toc in left sidebar
+					continue;
+				const container = item.closest<HTMLElement>(".md-sidebar__scrollwrap")!;
+				if (typeof container !== "undefined") {
+					const offset = item.offsetTop - container.offsetTop;
+					const { height } = getElementSize(container);
+					container.scrollTo({
+						top: offset - height / 2,
+					});
+				}
+			}
+		});
 
-    // Bring active item into view on initial load
-    next$.pipe(first())
-      .subscribe(() => {
-        for (const item of getElements(".md-nav__link--active[href]", el)) {
-          if (!item.clientHeight) // skip invisible toc in left sidebar
-            continue
-          const container = item.closest<HTMLElement>(".md-sidebar__scrollwrap")!
-          if (typeof container !== "undefined") {
-            const offset = item.offsetTop - container.offsetTop
-            const { height } = getElementSize(container)
-            container.scrollTo({
-              top: offset - height / 2
-            })
-          }
-        }
-      })
+		// Handle accessibility for expandable items, see https://bit.ly/3jaod9p
+		from(getElements<HTMLLabelElement>("label[tabindex]", el))
+			.pipe(
+				mergeMap((label) =>
+					fromEvent(label, "click").pipe(
+						observeOn(asyncScheduler),
+						map(() => label),
+						takeUntil(done$),
+					),
+				),
+			)
+			.subscribe((label) => {
+				const input = getElement<HTMLInputElement>(`[id="${label.htmlFor}"]`);
+				const nav = getElement(`[aria-labelledby="${label.id}"]`);
+				nav.setAttribute("aria-expanded", `${input.checked}`);
+			});
 
-    // Handle accessibility for expandable items, see https://bit.ly/3jaod9p
-    from(getElements<HTMLLabelElement>("label[tabindex]", el))
-      .pipe(
-        mergeMap(label => fromEvent(label, "click")
-          .pipe(
-            observeOn(asyncScheduler),
-            map(() => label),
-            takeUntil(done$)
-          )
-        )
-      )
-        .subscribe(label => {
-          const input = getElement<HTMLInputElement>(`[id="${label.htmlFor}"]`)
-          const nav = getElement(`[aria-labelledby="${label.id}"]`)
-          nav.setAttribute("aria-expanded", `${input.checked}`)
-        })
+		// Mount abbreviation tooltips
+		if (feature("content.tooltips"))
+			from(getElements("abbr[title]", el))
+				.pipe(
+					mergeMap((child) => mountInlineTooltip2(child, { viewport$ })),
+					takeUntil(done$),
+				)
+				.subscribe();
 
-    // Mount abbreviation tooltips
-    if (feature("content.tooltips"))
-      from(getElements("abbr[title]", el))
-        .pipe(
-          mergeMap(child => mountInlineTooltip2(child, { viewport$ })),
-          takeUntil(done$)
-        )
-          .subscribe()
-
-    // Create and return component
-    return watchSidebar(el, options)
-      .pipe(
-        tap(state => push$.next(state)),
-        finalize(() => push$.complete()),
-        map(state => ({ ref: el, ...state }))
-      )
-  })
+		// Create and return component
+		return watchSidebar(el, options).pipe(
+			tap((state) => push$.next(state)),
+			finalize(() => push$.complete()),
+			map((state) => ({ ref: el, ...state })),
+		);
+	});
 }

@@ -21,31 +21,24 @@
  */
 
 import {
-  EMPTY,
-  Observable,
-  Subject,
-  defer,
-  endWith,
-  finalize,
-  ignoreElements,
-  merge,
-  share,
-  takeUntil
-} from "rxjs"
+	EMPTY,
+	Observable,
+	Subject,
+	defer,
+	endWith,
+	finalize,
+	ignoreElements,
+	merge,
+	share,
+	takeUntil,
+} from "rxjs";
 
-import { configuration } from "~/_"
-import {
-  getElement,
-  getElements,
-  getOptionalElement
-} from "~/browser"
-import { renderAnnotation } from "~/templates"
+import { configuration } from "~/_";
+import { getElement, getElements, getOptionalElement } from "~/browser";
+import { renderAnnotation } from "~/templates";
 
-import { Component } from "../../../_"
-import {
-  Annotation,
-  mountAnnotation
-} from "../_"
+import { Component } from "../../../_";
+import { Annotation, mountAnnotation } from "../_";
 
 /* ----------------------------------------------------------------------------
  * Helper types
@@ -55,8 +48,8 @@ import {
  * Mount options
  */
 interface MountOptions {
-  target$: Observable<HTMLElement>     /* Location target observable */
-  print$: Observable<boolean>          /* Media print observable */
+	target$: Observable<HTMLElement> /* Location target observable */;
+	print$: Observable<boolean> /* Media print observable */;
 }
 
 /* ----------------------------------------------------------------------------
@@ -71,31 +64,28 @@ interface MountOptions {
  * @returns Annotation hosts
  */
 function findHosts(container: HTMLElement): HTMLElement[] {
-  const config = configuration()
-  if (container.tagName !== "CODE")
-    return [container]
+	const config = configuration();
+	if (container.tagName !== "CODE") return [container];
 
-  /* Try to determine language of code block */
-  const selectors = [".c", ".c1", ".cm"]
-  if (config.annotate && typeof config.annotate === "object") {
-    const host = container.closest("[class|=language]")
-    if (host) {
+	/* Try to determine language of code block */
+	const selectors = [".c", ".c1", ".cm"];
+	if (config.annotate && typeof config.annotate === "object") {
+		const host = container.closest("[class|=language]");
+		if (host) {
+			/* Extract language from class name */
+			for (const value of Array.from(host.classList)) {
+				if (!value.startsWith("language-")) continue;
 
-      /* Extract language from class name */
-      for (const value of Array.from(host.classList)) {
-        if (!value.startsWith("language-"))
-          continue
+				/* Obtain additional mappings, if any */
+				const [, language] = value.split("-");
+				if (language in config.annotate)
+					selectors.push(...config.annotate[language]);
+			}
+		}
+	}
 
-        /* Obtain additional mappings, if any */
-        const [, language] = value.split("-")
-        if (language in config.annotate)
-          selectors.push(...config.annotate[language])
-      }
-    }
-  }
-
-  /* Retrieve and return annotation hosts */
-  return getElements(selectors.join(", "), container)
+	/* Retrieve and return annotation hosts */
+	return getElements(selectors.join(", "), container);
 }
 
 /**
@@ -106,37 +96,37 @@ function findHosts(container: HTMLElement): HTMLElement[] {
  * @returns Annotation markers
  */
 function findMarkers(container: HTMLElement): Text[] {
-  const markers: Text[] = []
-  for (const el of findHosts(container)) {
-    const nodes: Text[] = []
+	const markers: Text[] = [];
+	for (const el of findHosts(container)) {
+		const nodes: Text[] = [];
 
-    /* Find all text nodes in current element */
-    const it = document.createNodeIterator(el, NodeFilter.SHOW_TEXT)
-    for (let node = it.nextNode(); node; node = it.nextNode())
-      nodes.push(node as Text)
+		/* Find all text nodes in current element */
+		const it = document.createNodeIterator(el, NodeFilter.SHOW_TEXT);
+		for (let node = it.nextNode(); node; node = it.nextNode())
+			nodes.push(node as Text);
 
-    /* Find all markers in each text node */
-    for (let text of nodes) {
-      let match: RegExpExecArray | null
+		/* Find all markers in each text node */
+		for (let text of nodes) {
+			let match: RegExpExecArray | null;
 
-      /* Split text at marker and add to list */
-      while ((match = /(\(\d+\))(!)?/.exec(text.textContent!))) {
-        const [, id, force] = match
-        if (typeof force === "undefined") {
-          const marker = text.splitText(match.index)
-          text = marker.splitText(id.length)
-          markers.push(marker)
+			/* Split text at marker and add to list */
+			while ((match = /(\(\d+\))(!)?/.exec(text.textContent!))) {
+				const [, id, force] = match;
+				if (typeof force === "undefined") {
+					const marker = text.splitText(match.index);
+					text = marker.splitText(id.length);
+					markers.push(marker);
 
-        /* Replace entire text with marker */
-        } else {
-          text.textContent = id
-          markers.push(text)
-          break
-        }
-      }
-    }
-  }
-  return markers
+					/* Replace entire text with marker */
+				} else {
+					text.textContent = id;
+					markers.push(text);
+					break;
+				}
+			}
+		}
+	}
+	return markers;
 }
 
 /**
@@ -146,7 +136,7 @@ function findMarkers(container: HTMLElement): Text[] {
  * @param target - Target element
  */
 function swap(source: HTMLElement, target: HTMLElement): void {
-  target.append(...Array.from(source.childNodes))
+	target.append(...Array.from(source.childNodes));
 }
 
 /* ----------------------------------------------------------------------------
@@ -168,65 +158,61 @@ function swap(source: HTMLElement, target: HTMLElement): void {
  * @returns Annotation component observable
  */
 export function mountAnnotationList(
-  el: HTMLElement, container: HTMLElement, { target$, print$ }: MountOptions
+	el: HTMLElement,
+	container: HTMLElement,
+	{ target$, print$ }: MountOptions,
 ): Observable<Component<Annotation>> {
+	/* Compute prefix for tooltip anchors */
+	const parent = container.closest("[id]");
+	const prefix = parent?.id;
 
-  /* Compute prefix for tooltip anchors */
-  const parent = container.closest("[id]")
-  const prefix = parent?.id
+	/* Find and replace all markers with empty annotations */
+	const annotations = new Map<string, HTMLElement>();
+	for (const marker of findMarkers(container)) {
+		const [, id] = marker.textContent!.match(/\((\d+)\)/)!;
+		if (getOptionalElement(`:scope > li:nth-child(${id})`, el)) {
+			annotations.set(id, renderAnnotation(id, prefix));
+			marker.replaceWith(annotations.get(id)!);
+		}
+	}
 
-  /* Find and replace all markers with empty annotations */
-  const annotations = new Map<string, HTMLElement>()
-  for (const marker of findMarkers(container)) {
-    const [, id] = marker.textContent!.match(/\((\d+)\)/)!
-    if (getOptionalElement(`:scope > li:nth-child(${id})`, el)) {
-      annotations.set(id, renderAnnotation(id, prefix))
-      marker.replaceWith(annotations.get(id)!)
-    }
-  }
+	/* Keep list if there are no annotations to render */
+	if (annotations.size === 0) return EMPTY;
 
-  /* Keep list if there are no annotations to render */
-  if (annotations.size === 0)
-    return EMPTY
+	/* Mount component on subscription */
+	return defer(() => {
+		const push$ = new Subject();
+		const done$ = push$.pipe(ignoreElements(), endWith(true));
 
-  /* Mount component on subscription */
-  return defer(() => {
-    const push$ = new Subject()
-    const done$ = push$.pipe(ignoreElements(), endWith(true))
+		/* Retrieve container pairs for swapping */
+		const pairs: [HTMLElement, HTMLElement][] = [];
+		for (const [id, annotation] of annotations)
+			pairs.push([
+				getElement(".md-typeset", annotation),
+				getElement(`:scope > li:nth-child(${id})`, el),
+			]);
 
-    /* Retrieve container pairs for swapping */
-    const pairs: [HTMLElement, HTMLElement][] = []
-    for (const [id, annotation] of annotations)
-      pairs.push([
-        getElement(".md-typeset", annotation),
-        getElement(`:scope > li:nth-child(${id})`, el)
-      ])
+		/* Handle print mode - see https://bit.ly/3rgPdpt */
+		print$.pipe(takeUntil(done$)).subscribe((active) => {
+			el.hidden = !active;
 
-    /* Handle print mode - see https://bit.ly/3rgPdpt */
-    print$.pipe(takeUntil(done$))
-      .subscribe(active => {
-        el.hidden = !active
+			/* Add class to discern list element */
+			el.classList.toggle("md-annotation-list", active);
 
-        /* Add class to discern list element */
-        el.classList.toggle("md-annotation-list", active)
+			/* Show annotations in code block or list (print) */
+			for (const [inner, child] of pairs)
+				if (!active) swap(child, inner);
+				else swap(inner, child);
+		});
 
-        /* Show annotations in code block or list (print) */
-        for (const [inner, child] of pairs)
-          if (!active)
-            swap(child, inner)
-          else
-            swap(inner, child)
-      })
-
-    /* Create and return component */
-    return merge(...[...annotations]
-      .map(([, annotation]) => (
-        mountAnnotation(annotation, container, { target$ })
-      ))
-    )
-      .pipe(
-        finalize(() => push$.complete()),
-        share()
-      )
-  })
+		/* Create and return component */
+		return merge(
+			...[...annotations].map(([, annotation]) =>
+				mountAnnotation(annotation, container, { target$ }),
+			),
+		).pipe(
+			finalize(() => push$.complete()),
+			share(),
+		);
+	});
 }

@@ -20,11 +20,8 @@
  * IN THE SOFTWARE.
  */
 
-import { split } from "../_"
-import {
-  Extract,
-  extract
-} from "../extract"
+import { split } from "../_";
+import { Extract, extract } from "../extract";
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -47,90 +44,78 @@ import {
  *
  * @returns Tokens
  */
-export function tokenize(
-  input?: string | string[]
-): lunr.Token[] {
-  const tokens: lunr.Token[] = []
-  if (typeof input === "undefined")
-    return tokens
+export function tokenize(input?: string | string[]): lunr.Token[] {
+	const tokens: lunr.Token[] = [];
+	if (typeof input === "undefined") return tokens;
 
-  /* Tokenize strings one after another */
-  const inputs = Array.isArray(input) ? input : [input]
-  for (let i = 0; i < inputs.length; i++) {
-    const table = lunr.tokenizer.table
-    const total = table.length
+	/* Tokenize strings one after another */
+	const inputs = Array.isArray(input) ? input : [input];
+	for (let i = 0; i < inputs.length; i++) {
+		const table = lunr.tokenizer.table;
+		const total = table.length;
 
-    /* Split string into sections and tokenize content blocks */
-    extract(inputs[i], (block, type, start, end) => {
-      table[block += total] ||= []
-      switch (type) {
+		/* Split string into sections and tokenize content blocks */
+		extract(inputs[i], (block, type, start, end) => {
+			table[(block += total)] ||= [];
+			switch (type) {
+				/* Handle markup */
+				case Extract.TAG_OPEN:
+				case Extract.TAG_CLOSE:
+					table[block].push((start << 12) | ((end - start) << 2) | type);
+					break;
 
-        /* Handle markup */
-        case Extract.TAG_OPEN:
-        case Extract.TAG_CLOSE:
-          table[block].push(
-            start       << 12 |
-            end - start <<  2 |
-            type
-          )
-          break
+				/* Handle text content */
+				case Extract.TEXT:
+					const section = inputs[i].slice(start, end);
+					split(section, lunr.tokenizer.separator, (index, until) => {
+						/**
+						 * Apply segmenter after tokenization. Note that the segmenter will
+						 * also split words at word boundaries, which is not what we want,
+						 * so we need to check if we can somehow mitigate this behavior.
+						 */
+						if (typeof lunr.segmenter !== "undefined") {
+							const subsection = section.slice(index, until);
+							if (/^[MHIK]$/.test(lunr.segmenter.ctype_(subsection))) {
+								const segments = lunr.segmenter.segment(subsection);
+								for (let s = 0, l = 0; s < segments.length; s++) {
+									/* Add block to section */
+									table[block] ||= [];
+									table[block].push(
+										((start + index + l) << 12) |
+											(segments[s].length << 2) |
+											type,
+									);
 
-        /* Handle text content */
-        case Extract.TEXT:
-          const section = inputs[i].slice(start, end)
-          split(section, lunr.tokenizer.separator, (index, until) => {
+									/* Add token with position */
+									tokens.push(
+										new lunr.Token(segments[s].toLowerCase(), {
+											position: (block << 20) | (table[block].length - 1),
+										}),
+									);
 
-            /**
-             * Apply segmenter after tokenization. Note that the segmenter will
-             * also split words at word boundaries, which is not what we want,
-             * so we need to check if we can somehow mitigate this behavior.
-             */
-            if (typeof lunr.segmenter !== "undefined") {
-              const subsection = section.slice(index, until)
-              if (/^[MHIK]$/.test(lunr.segmenter.ctype_(subsection))) {
-                const segments = lunr.segmenter.segment(subsection)
-                for (let s = 0, l = 0; s < segments.length; s++) {
+									/* Keep track of length */
+									l += segments[s].length;
+								}
+								return;
+							}
+						}
 
-                  /* Add block to section */
-                  table[block] ||= []
-                  table[block].push(
-                    start + index + l  << 12 |
-                    segments[s].length <<  2 |
-                    type
-                  )
+						/* Add block to section */
+						table[block].push(
+							((start + index) << 12) | ((until - index) << 2) | type,
+						);
 
-                  /* Add token with position */
-                  tokens.push(new lunr.Token(
-                    segments[s].toLowerCase(), {
-                      position: block << 20 | table[block].length - 1
-                    }
-                  ))
+						/* Add token with position */
+						tokens.push(
+							new lunr.Token(section.slice(index, until).toLowerCase(), {
+								position: (block << 20) | (table[block].length - 1),
+							}),
+						);
+					});
+			}
+		});
+	}
 
-                  /* Keep track of length */
-                  l += segments[s].length
-                }
-                return
-              }
-            }
-
-            /* Add block to section */
-            table[block].push(
-              start + index << 12 |
-              until - index <<  2 |
-              type
-            )
-
-            /* Add token with position */
-            tokens.push(new lunr.Token(
-              section.slice(index, until).toLowerCase(), {
-                position: block << 20 | table[block].length - 1
-              }
-            ))
-          })
-      }
-    })
-  }
-
-  /* Return tokens */
-  return tokens
+	/* Return tokens */
+	return tokens;
 }

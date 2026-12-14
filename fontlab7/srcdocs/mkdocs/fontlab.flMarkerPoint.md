@@ -1,12 +1,8 @@
-
-
 <a name="fontlab.flMarkerPoint"></a>
 
 # `flMarkerPoint`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flMarkerPoint</span> = <a name="fontlab.flMarkerPoint" href="#fontlab.flMarkerPoint">class flMarkerPoint</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flMarkerPoint representation
 
@@ -15,7 +11,6 @@ Constructors:
   flMarkerPoint(flObject)
   flMarkerPoint(flMarkerPoint)
   flMarkerPoint(double marker_pos, uint markerFlags, flSnaps::MarkerKey key)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flMarkerPoint-__delattr__" href="#flMarkerPoint-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -228,7 +223,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flMarkerPoint-cloneObject" href="#flMarkerPoint-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flMarkerPoint-cloneObject" href="#flMarkerPoint-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">flObject <a href="#fontlab.flMarkerPoint-cloneObject">cloneObject</a>(const flObject&);</pre>
 
@@ -254,7 +249,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -367,7 +362,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flMarkerPoint-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -375,11 +370,9 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 
-
 <a name="fontlab.flMarkerPoint.changed"></a>
 
 ## `changed`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.changed" href="#-fontlab.flMarkerPoint.changed"><span class="function-name">fontlab.flMarkerPoint.changed</span></a> = changed<span class="argspec">(...)</span></dt><dd>
 
@@ -387,12 +380,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.checkInitHistoryState"></a>
 
 ## `checkInitHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.checkInitHistoryState" href="#-fontlab.flMarkerPoint.checkInitHistoryState"><span class="function-name">fontlab.flMarkerPoint.checkInitHistoryState</span></a> = checkInitHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -400,12 +390,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.clearAboveHistory"></a>
 
 ## `clearAboveHistory`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.clearAboveHistory" href="#-fontlab.flMarkerPoint.clearAboveHistory"><span class="function-name">fontlab.flMarkerPoint.clearAboveHistory</span></a> = clearAboveHistory<span class="argspec">(...)</span></dt><dd>
 
@@ -413,12 +400,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.clearFlag"></a>
 
 ## `clearFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.clearFlag" href="#-fontlab.flMarkerPoint.clearFlag"><span class="function-name">fontlab.flMarkerPoint.clearFlag</span></a> = clearFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -426,12 +410,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.clearFlags"></a>
 
 ## `clearFlags`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.clearFlags" href="#-fontlab.flMarkerPoint.clearFlags"><span class="function-name">fontlab.flMarkerPoint.clearFlags</span></a> = clearFlags<span class="argspec">(...)</span></dt><dd>
 
@@ -439,12 +420,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.clone"></a>
 
 ## `clone`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.clone" href="#-fontlab.flMarkerPoint.clone"><span class="function-name">fontlab.flMarkerPoint.clone</span></a> = clone<span class="argspec">(...)</span></dt><dd>
 
@@ -452,12 +430,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.cloneObject"></a>
 
 ## `cloneObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.cloneObject" href="#-fontlab.flMarkerPoint.cloneObject"><span class="function-name">fontlab.flMarkerPoint.cloneObject</span></a> = cloneObject<span class="argspec">(...)</span></dt><dd>
 
@@ -465,12 +440,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.createHistoryState"></a>
 
 ## `createHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.createHistoryState" href="#-fontlab.flMarkerPoint.createHistoryState"><span class="function-name">fontlab.flMarkerPoint.createHistoryState</span></a> = createHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -478,12 +450,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.createInstance"></a>
 
 ## `createInstance`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.createInstance" href="#-fontlab.flMarkerPoint.createInstance"><span class="function-name">fontlab.flMarkerPoint.createInstance</span></a> = createInstance<span class="argspec">(...)</span></dt><dd>
 
@@ -491,12 +460,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.createObject"></a>
 
 ## `createObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.createObject" href="#-fontlab.flMarkerPoint.createObject"><span class="function-name">fontlab.flMarkerPoint.createObject</span></a> = createObject<span class="argspec">(...)</span></dt><dd>
 
@@ -504,12 +470,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.currentHistoryState"></a>
 
 ## `currentHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.currentHistoryState" href="#-fontlab.flMarkerPoint.currentHistoryState"><span class="function-name">fontlab.flMarkerPoint.currentHistoryState</span></a> = currentHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -517,12 +480,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.flag"></a>
 
 ## `flag`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.flag" href="#-fontlab.flMarkerPoint.flag"><span class="function-name">fontlab.flMarkerPoint.flag</span></a> = flag<span class="argspec">(...)</span></dt><dd>
 
@@ -530,20 +490,15 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.flObjectFlags"></a>
 
 ## `flObjectFlags`
 
-
 <span class="other-name">fontlab.flMarkerPoint.flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}
-
 
 <a name="fontlab.flMarkerPoint.getProperties"></a>
 
 ## `getProperties`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.getProperties" href="#-fontlab.flMarkerPoint.getProperties"><span class="function-name">fontlab.flMarkerPoint.getProperties</span></a> = getProperties<span class="argspec">(...)</span></dt><dd>
 
@@ -551,12 +506,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.getProperty"></a>
 
 ## `getProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.getProperty" href="#-fontlab.flMarkerPoint.getProperty"><span class="function-name">fontlab.flMarkerPoint.getProperty</span></a> = getProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -564,12 +516,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.getPropertyFloat"></a>
 
 ## `getPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.getPropertyFloat" href="#-fontlab.flMarkerPoint.getPropertyFloat"><span class="function-name">fontlab.flMarkerPoint.getPropertyFloat</span></a> = getPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -577,12 +526,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.getPropertyInt"></a>
 
 ## `getPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.getPropertyInt" href="#-fontlab.flMarkerPoint.getPropertyInt"><span class="function-name">fontlab.flMarkerPoint.getPropertyInt</span></a> = getPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -590,12 +536,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.hasChanges"></a>
 
 ## `hasChanges`
-
 
 <dl class="descriptor"><dt>fontlab.flMarkerPoint.hasChanges</dt>
 <dd>
@@ -605,12 +548,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flMarkerPoint.hasHistoryState"></a>
 
 ## `hasHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.hasHistoryState" href="#-fontlab.flMarkerPoint.hasHistoryState"><span class="function-name">fontlab.flMarkerPoint.hasHistoryState</span></a> = hasHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -618,12 +558,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.hasHistoryStates"></a>
 
 ## `hasHistoryStates`
-
 
 <dl class="descriptor"><dt>fontlab.flMarkerPoint.hasHistoryStates</dt>
 <dd>
@@ -633,12 +570,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flMarkerPoint.haveObject"></a>
 
 ## `haveObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.haveObject" href="#-fontlab.flMarkerPoint.haveObject"><span class="function-name">fontlab.flMarkerPoint.haveObject</span></a> = haveObject<span class="argspec">(...)</span></dt><dd>
 
@@ -646,12 +580,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.historyStates"></a>
 
 ## `historyStates`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.historyStates" href="#-fontlab.flMarkerPoint.historyStates"><span class="function-name">fontlab.flMarkerPoint.historyStates</span></a> = historyStates<span class="argspec">(...)</span></dt><dd>
 
@@ -659,12 +590,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.id"></a>
 
 ## `id`
-
 
 <dl class="descriptor"><dt>fontlab.flMarkerPoint.id</dt>
 <dd>
@@ -674,12 +602,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flMarkerPoint.independedAll"></a>
 
 ## `independedAll`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.independedAll" href="#-fontlab.flMarkerPoint.independedAll"><span class="function-name">fontlab.flMarkerPoint.independedAll</span></a> = independedAll<span class="argspec">(...)</span></dt><dd>
 
@@ -687,12 +612,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.initialHistoryState"></a>
 
 ## `initialHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.initialHistoryState" href="#-fontlab.flMarkerPoint.initialHistoryState"><span class="function-name">fontlab.flMarkerPoint.initialHistoryState</span></a> = initialHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -700,12 +622,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.instanceType"></a>
 
 ## `instanceType`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.instanceType" href="#-fontlab.flMarkerPoint.instanceType"><span class="function-name">fontlab.flMarkerPoint.instanceType</span></a> = instanceType<span class="argspec">(...)</span></dt><dd>
 
@@ -713,12 +632,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.isChanged"></a>
 
 ## `isChanged`
-
 
 <dl class="descriptor"><dt>fontlab.flMarkerPoint.isChanged</dt>
 <dd>
@@ -728,12 +644,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flMarkerPoint.isEqual"></a>
 
 ## `isEqual`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.isEqual" href="#-fontlab.flMarkerPoint.isEqual"><span class="function-name">fontlab.flMarkerPoint.isEqual</span></a> = isEqual<span class="argspec">(...)</span></dt><dd>
 
@@ -741,12 +654,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.isNull"></a>
 
 ## `isNull`
-
 
 <dl class="descriptor"><dt>fontlab.flMarkerPoint.isNull</dt>
 <dd>
@@ -756,12 +666,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flMarkerPoint.isPresent"></a>
 
 ## `isPresent`
-
 
 <dl class="descriptor"><dt>fontlab.flMarkerPoint.isPresent</dt>
 <dd>
@@ -771,12 +678,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flMarkerPoint.isReleased"></a>
 
 ## `isReleased`
-
 
 <dl class="descriptor"><dt>fontlab.flMarkerPoint.isReleased</dt>
 <dd>
@@ -786,12 +690,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flMarkerPoint.isSelected"></a>
 
 ## `isSelected`
-
 
 <dl class="descriptor"><dt>fontlab.flMarkerPoint.isSelected</dt>
 <dd>
@@ -801,12 +702,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flMarkerPoint.isStem"></a>
 
 ## `isStem`
-
 
 <dl class="descriptor"><dt>fontlab.flMarkerPoint.isStem</dt>
 <dd>
@@ -816,12 +714,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flMarkerPoint.isValid"></a>
 
 ## `isValid`
-
 
 <dl class="descriptor"><dt>fontlab.flMarkerPoint.isValid</dt>
 <dd>
@@ -831,12 +726,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flMarkerPoint.key"></a>
 
 ## `key`
-
 
 <dl class="descriptor"><dt>fontlab.flMarkerPoint.key</dt>
 <dd>
@@ -846,12 +738,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flMarkerPoint.markerFlag"></a>
 
 ## `markerFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.markerFlag" href="#-fontlab.flMarkerPoint.markerFlag"><span class="function-name">fontlab.flMarkerPoint.markerFlag</span></a> = markerFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -859,12 +748,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.markerFlags"></a>
 
 ## `markerFlags`
-
 
 <dl class="descriptor"><dt>fontlab.flMarkerPoint.markerFlags</dt>
 <dd>
@@ -874,12 +760,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flMarkerPoint.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontlab.flMarkerPoint.name</dt>
 <dd>
@@ -889,12 +772,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flMarkerPoint.position"></a>
 
 ## `position`
-
 
 <dl class="descriptor"><dt>fontlab.flMarkerPoint.position</dt>
 <dd>
@@ -904,12 +784,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flMarkerPoint.refCnt"></a>
 
 ## `refCnt`
-
 
 <dl class="descriptor"><dt>fontlab.flMarkerPoint.refCnt</dt>
 <dd>
@@ -919,12 +796,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flMarkerPoint.release"></a>
 
 ## `release`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.release" href="#-fontlab.flMarkerPoint.release"><span class="function-name">fontlab.flMarkerPoint.release</span></a> = release<span class="argspec">(...)</span></dt><dd>
 
@@ -932,12 +806,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.remove" href="#-fontlab.flMarkerPoint.remove"><span class="function-name">fontlab.flMarkerPoint.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -945,12 +816,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.removeChild"></a>
 
 ## `removeChild`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.removeChild" href="#-fontlab.flMarkerPoint.removeChild"><span class="function-name">fontlab.flMarkerPoint.removeChild</span></a> = removeChild<span class="argspec">(...)</span></dt><dd>
 
@@ -958,12 +826,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.removeProperty"></a>
 
 ## `removeProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.removeProperty" href="#-fontlab.flMarkerPoint.removeProperty"><span class="function-name">fontlab.flMarkerPoint.removeProperty</span></a> = removeProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -971,12 +836,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.restoreHistoryState"></a>
 
 ## `restoreHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.restoreHistoryState" href="#-fontlab.flMarkerPoint.restoreHistoryState"><span class="function-name">fontlab.flMarkerPoint.restoreHistoryState</span></a> = restoreHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -984,12 +846,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.setFlag"></a>
 
 ## `setFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.setFlag" href="#-fontlab.flMarkerPoint.setFlag"><span class="function-name">fontlab.flMarkerPoint.setFlag</span></a> = setFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -997,12 +856,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.setMarkerFlag"></a>
 
 ## `setMarkerFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.setMarkerFlag" href="#-fontlab.flMarkerPoint.setMarkerFlag"><span class="function-name">fontlab.flMarkerPoint.setMarkerFlag</span></a> = setMarkerFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -1010,12 +866,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.setProperty"></a>
 
 ## `setProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.setProperty" href="#-fontlab.flMarkerPoint.setProperty"><span class="function-name">fontlab.flMarkerPoint.setProperty</span></a> = setProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -1023,12 +876,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.setPropertyFloat"></a>
 
 ## `setPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.setPropertyFloat" href="#-fontlab.flMarkerPoint.setPropertyFloat"><span class="function-name">fontlab.flMarkerPoint.setPropertyFloat</span></a> = setPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -1036,12 +886,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.setPropertyInt"></a>
 
 ## `setPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.setPropertyInt" href="#-fontlab.flMarkerPoint.setPropertyInt"><span class="function-name">fontlab.flMarkerPoint.setPropertyInt</span></a> = setPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -1049,12 +896,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.tag"></a>
 
 ## `tag`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.tag" href="#-fontlab.flMarkerPoint.tag"><span class="function-name">fontlab.flMarkerPoint.tag</span></a> = tag<span class="argspec">(...)</span></dt><dd>
 
@@ -1062,12 +906,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flMarkerPoint.type"></a>
 
 ## `type`
-
 
 <dl class="descriptor"><dt>fontlab.flMarkerPoint.type</dt>
 <dd>
@@ -1077,16 +918,12 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flMarkerPoint.update"></a>
 
 ## `update`
-
 
 <dl class="function"><dt><a name="-fontlab.flMarkerPoint.update" href="#-fontlab.flMarkerPoint.update"><span class="function-name">fontlab.flMarkerPoint.update</span></a> = update<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">update()</pre>
 
 </dd></dl>
-

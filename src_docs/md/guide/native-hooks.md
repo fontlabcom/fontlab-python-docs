@@ -1,6 +1,7 @@
 ---
 this_file: src_docs/md/guide/native-hooks.md
 ---
+
 # Native Python hooks in FontLab 9
 
 FontLab 9 lets Python draw on the Glyph canvas and register its own tools. Both
@@ -8,9 +9,9 @@ hooks live on the host objects, so you need no helper package to use them.
 Plugmix and Glyport wrap them with friendlier APIs.
 
 !!! warning "Host build"
-    These methods exist only in FontLab 9 builds that include the Python
-    scripting hooks. Check `hasattr(flCanvas, "appendPythonPainter")` before
-    relying on them.
+These methods exist only in FontLab 9 builds that include the Python
+scripting hooks. Check `hasattr(flCanvas, "appendPythonPainter")` before
+relying on them.
 
 Everything here runs on the GUI thread. Calling a registration function from
 another thread raises `RuntimeError`.
@@ -104,12 +105,12 @@ need. The tool appears as a checkable action in the Tools list and in the toolba
 `unregisterPythonTool(token)` removes those entries, deactivates the tool if it is
 active, and returns `True` on success.
 
-| Method | Arguments | Called when |
-| --- | --- | --- |
-| `activate`, `deactivate` | none | The tool becomes, or stops being, the main tool. |
-| `mousePressed`, `mouseMoved`, `mouseReleased`, `mouseDoubleClicked` | `(event, canvas)` | A mouse event reaches a canvas of the tool's workspace. |
-| `keyPressed`, `keyReleased` | `(event, canvas)` | A key event reaches such a canvas. |
-| `paint` | `(painter, canvas)` | The canvas paints over the owner. Same rules as a canvas painter. |
+| Method                                                              | Arguments           | Called when                                                       |
+| ------------------------------------------------------------------- | ------------------- | ----------------------------------------------------------------- |
+| `activate`, `deactivate`                                            | none                | The tool becomes, or stops being, the main tool.                  |
+| `mousePressed`, `mouseMoved`, `mouseReleased`, `mouseDoubleClicked` | `(event, canvas)`   | A mouse event reaches a canvas of the tool's workspace.           |
+| `keyPressed`, `keyReleased`                                         | `(event, canvas)`   | A key event reaches such a canvas.                                |
+| `paint`                                                             | `(painter, canvas)` | The canvas paints over the owner. Same rules as a canvas painter. |
 
 **Events.** Mouse methods receive a `QMouseEvent`, key methods a `QKeyEvent`. Both
 are valid only during the call. Return a true value to mark the event as handled;
@@ -126,11 +127,11 @@ callback may safely unregister its own tool.
 
 ## Choosing between the hooks
 
-| Need | Hook |
-| --- | --- |
-| An overlay that is always on, in every tool | Canvas painter |
+| Need                                               | Hook                           |
+| -------------------------------------------------- | ------------------------------ |
+| An overlay that is always on, in every tool        | Canvas painter                 |
 | An overlay or interaction that belongs to one tool | Tool `paint` and mouse methods |
-| A menu or toolbar entry that takes over the canvas | Tool |
+| A menu or toolbar entry that takes over the canvas | Tool                           |
 
 For ready-made reporters, filters and tools see [Plugmix](../packages/plugmix.md);
 Glyport uses the same hooks for Glyphs reporters and tools. Fontlabapp's

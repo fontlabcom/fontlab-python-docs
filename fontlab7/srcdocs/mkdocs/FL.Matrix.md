@@ -1,12 +1,8 @@
-
-
 <a name="FL.Matrix"></a>
 
 # `Matrix`
 
-
 <dt class="class"><h2><span class="class-name">FL.Matrix</span> = <a name="FL.Matrix" href="#FL.Matrix">class Matrix</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">===============================================
   Matrix - class to represent planar transformations
@@ -36,7 +32,6 @@ METHODS
   Sub(Matrix m) - subtracts values of the Matrix m from current matrix
   Mul(float s) - mutiplies Matrix's parameters to s value
   Transform(Matrix m) - applies Matrix m transformation to the current Matrix</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Matrix-Add" href="#Matrix-Add"><span class="function-name">Add</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -119,7 +114,7 @@ METHODS
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>a</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>a</dt>
 </dl>
 <dl class="descriptor"><dt>b</dt>
 </dl>
@@ -132,18 +127,16 @@ METHODS
 <dl class="descriptor"><dt>f</dt>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#FL.Matrix-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="FL.Matrix.Add"></a>
 
 ## `Add`
-
 
 <dl class="function"><dt><a name="-FL.Matrix.Add" href="#-FL.Matrix.Add"><span class="function-name">FL.Matrix.Add</span></a> = Add<span class="argspec">(...)</span></dt><dd>
 
@@ -151,12 +144,9 @@ METHODS
 
 </dd></dl>
 
-
-
 <a name="FL.Matrix.Assign"></a>
 
 ## `Assign`
-
 
 <dl class="function"><dt><a name="-FL.Matrix.Assign" href="#-FL.Matrix.Assign"><span class="function-name">FL.Matrix.Assign</span></a> = Assign<span class="argspec">(...)</span></dt><dd>
 
@@ -164,12 +154,9 @@ METHODS
 
 </dd></dl>
 
-
-
 <a name="FL.Matrix.Mul"></a>
 
 ## `Mul`
-
 
 <dl class="function"><dt><a name="-FL.Matrix.Mul" href="#-FL.Matrix.Mul"><span class="function-name">FL.Matrix.Mul</span></a> = Mul<span class="argspec">(...)</span></dt><dd>
 
@@ -177,12 +164,9 @@ METHODS
 
 </dd></dl>
 
-
-
 <a name="FL.Matrix.Sub"></a>
 
 ## `Sub`
-
 
 <dl class="function"><dt><a name="-FL.Matrix.Sub" href="#-FL.Matrix.Sub"><span class="function-name">FL.Matrix.Sub</span></a> = Sub<span class="argspec">(...)</span></dt><dd>
 
@@ -190,16 +174,12 @@ METHODS
 
 </dd></dl>
 
-
-
 <a name="FL.Matrix.Transform"></a>
 
 ## `Transform`
-
 
 <dl class="function"><dt><a name="-FL.Matrix.Transform" href="#-FL.Matrix.Transform"><span class="function-name">FL.Matrix.Transform</span></a> = Transform<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">Transform(Matrix m) - applies Matrix m transformation to the current Matrix</pre>
 
 </dd></dl>
-

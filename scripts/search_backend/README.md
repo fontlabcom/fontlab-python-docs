@@ -1,6 +1,7 @@
 ---
 this_file: scripts/search_backend/README.md
 ---
+
 # Complete search backend
 
 `build.cjs` reads the full qualified original index and extracts global postings
@@ -65,8 +66,7 @@ MIT attributions. Barrel files only supply source-map-omitted export modules.
 
 Focused tests: `python -m pytest -q tests/test_search_shards.py tests/test_search_backend.py`
 and `node --test scripts/search_backend/tests.cjs`. The full-corpus read-only
-comparison command is `node tests/search_complete_consumer.cjs ORIGINAL_JSON
-COMPLETE_DIRECTORY NAMED_QUERY_JSON REPORT_JSON`. It compares all named targets
+comparison command is `node tests/search_complete_consumer.cjs ORIGINAL_JSON COMPLETE_DIRECTORY NAMED_QUERY_JSON REPORT_JSON`. It compares all named targets
 and complete ordinary/required/prohibited/field/quoted/fuzzy/wildcard result sets.
 The shipped-worker test in `tests/test_search_identities.py` reconstructs all
 original rows after sharding, preserving an independent original-consumer gate.

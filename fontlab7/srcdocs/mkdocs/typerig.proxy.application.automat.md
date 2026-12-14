@@ -1,9 +1,6 @@
-
-
 <a name="typerig.proxy.application.automat"></a>
 
 # `typerig.proxy.application.automat`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.proxy.html">proxy</a>.<a href="./typerig.proxy.application.html">application</a>.automat</h2> <div class="module">  <div class="docstring">
 
@@ -15,9 +12,7 @@
 
 </div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name"><a href="./__builtin__.html#object">__builtin__.object</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.proxy.application.automat.html#Automat">Automat</a></span></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="Automat" href="#Automat">class <span class="class-name">Automat</span></a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Automat-__init__" href="#Automat-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self)</span></dt><dd>
 
@@ -45,7 +40,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>

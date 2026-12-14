@@ -1,12 +1,8 @@
-
-
 <a name="fontlab.flLayer"></a>
 
 # `flLayer`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flLayer</span> = <a name="fontlab.flLayer" href="#fontlab.flLayer">class flLayer</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flLayer representation
 
@@ -15,7 +11,6 @@ Constructors:
   flLayer(flObject)
   flLayer(flGlyph)
   flLayer('title')</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flLayer-__delattr__" href="#flLayer-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -648,7 +643,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flLayer-checkTags" href="#flLayer-checkTags"><span class="function-name">checkTags</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flLayer-checkTags" href="#flLayer-checkTags"><span class="function-name">checkTags</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">bool <a href="#fontlab.flLayer-checkTags">checkTags</a>(QSet<QString> glyph_tags, QString item_tags)</pre>
 
@@ -679,7 +674,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>advanceHeight</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>advanceHeight</dt>
 <dd>
 
 <pre class="doc" markdown="0">double</pre>
@@ -1107,7 +1102,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flLayer-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -1115,11 +1110,9 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 
-
 <a name="fontlab.flLayer.addAnchor"></a>
 
 ## `addAnchor`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.addAnchor" href="#-fontlab.flLayer.addAnchor"><span class="function-name">fontlab.flLayer.addAnchor</span></a> = addAnchor<span class="argspec">(...)</span></dt><dd>
 
@@ -1127,12 +1120,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.addComponent"></a>
 
 ## `addComponent`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.addComponent" href="#-fontlab.flLayer.addComponent"><span class="function-name">fontlab.flLayer.addComponent</span></a> = addComponent<span class="argspec">(...)</span></dt><dd>
 
@@ -1140,12 +1130,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.addShape"></a>
 
 ## `addShape`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.addShape" href="#-fontlab.flLayer.addShape"><span class="function-name">fontlab.flLayer.addShape</span></a> = addShape<span class="argspec">(...)</span></dt><dd>
 
@@ -1153,12 +1140,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.addShapes"></a>
 
 ## `addShapes`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.addShapes" href="#-fontlab.flLayer.addShapes"><span class="function-name">fontlab.flLayer.addShapes</span></a> = addShapes<span class="argspec">(...)</span></dt><dd>
 
@@ -1166,12 +1150,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.advanceHeight"></a>
 
 ## `advanceHeight`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.advanceHeight</dt>
 <dd>
@@ -1181,12 +1162,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.advanceWidth"></a>
 
 ## `advanceWidth`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.advanceWidth</dt>
 <dd>
@@ -1196,12 +1174,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.anchors"></a>
 
 ## `anchors`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.anchors</dt>
 <dd>
@@ -1211,12 +1186,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.appendGuidelines"></a>
 
 ## `appendGuidelines`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.appendGuidelines" href="#-fontlab.flLayer.appendGuidelines"><span class="function-name">fontlab.flLayer.appendGuidelines</span></a> = appendGuidelines<span class="argspec">(...)</span></dt><dd>
 
@@ -1224,12 +1196,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.applyTransform"></a>
 
 ## `applyTransform`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.applyTransform" href="#-fontlab.flLayer.applyTransform"><span class="function-name">fontlab.flLayer.applyTransform</span></a> = applyTransform<span class="argspec">(...)</span></dt><dd>
 
@@ -1237,12 +1206,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.assignFgLayer"></a>
 
 ## `assignFgLayer`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.assignFgLayer" href="#-fontlab.flLayer.assignFgLayer"><span class="function-name">fontlab.flLayer.assignFgLayer</span></a> = assignFgLayer<span class="argspec">(...)</span></dt><dd>
 
@@ -1250,12 +1216,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.assignStyle"></a>
 
 ## `assignStyle`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.assignStyle" href="#-fontlab.flLayer.assignStyle"><span class="function-name">fontlab.flLayer.assignStyle</span></a> = assignStyle<span class="argspec">(...)</span></dt><dd>
 
@@ -1263,12 +1226,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.autohint"></a>
 
 ## `autohint`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.autohint" href="#-fontlab.flLayer.autohint"><span class="function-name">fontlab.flLayer.autohint</span></a> = autohint<span class="argspec">(...)</span></dt><dd>
 
@@ -1276,12 +1236,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.autoLayer"></a>
 
 ## `autoLayer`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.autoLayer</dt>
 <dd>
@@ -1291,12 +1248,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.bindDependencies"></a>
 
 ## `bindDependencies`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.bindDependencies" href="#-fontlab.flLayer.bindDependencies"><span class="function-name">fontlab.flLayer.bindDependencies</span></a> = bindDependencies<span class="argspec">(...)</span></dt><dd>
 
@@ -1304,12 +1258,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.boundingBox"></a>
 
 ## `boundingBox`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.boundingBox</dt>
 <dd>
@@ -1319,12 +1270,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.buildAuto"></a>
 
 ## `buildAuto`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.buildAuto" href="#-fontlab.flLayer.buildAuto"><span class="function-name">fontlab.flLayer.buildAuto</span></a> = buildAuto<span class="argspec">(...)</span></dt><dd>
 
@@ -1332,12 +1280,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.changed"></a>
 
 ## `changed`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.changed" href="#-fontlab.flLayer.changed"><span class="function-name">fontlab.flLayer.changed</span></a> = changed<span class="argspec">(...)</span></dt><dd>
 
@@ -1345,12 +1290,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.checkInitHistoryState"></a>
 
 ## `checkInitHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.checkInitHistoryState" href="#-fontlab.flLayer.checkInitHistoryState"><span class="function-name">fontlab.flLayer.checkInitHistoryState</span></a> = checkInitHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1358,12 +1300,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.checkTags"></a>
 
 ## `checkTags`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.checkTags" href="#-fontlab.flLayer.checkTags"><span class="function-name">fontlab.flLayer.checkTags</span></a> = checkTags<span class="argspec">(...)</span></dt><dd>
 
@@ -1371,12 +1310,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.cleanEmptyShapes"></a>
 
 ## `cleanEmptyShapes`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.cleanEmptyShapes" href="#-fontlab.flLayer.cleanEmptyShapes"><span class="function-name">fontlab.flLayer.cleanEmptyShapes</span></a> = cleanEmptyShapes<span class="argspec">(...)</span></dt><dd>
 
@@ -1384,12 +1320,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.clearAboveHistory"></a>
 
 ## `clearAboveHistory`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.clearAboveHistory" href="#-fontlab.flLayer.clearAboveHistory"><span class="function-name">fontlab.flLayer.clearAboveHistory</span></a> = clearAboveHistory<span class="argspec">(...)</span></dt><dd>
 
@@ -1397,12 +1330,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.clearAnchors"></a>
 
 ## `clearAnchors`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.clearAnchors" href="#-fontlab.flLayer.clearAnchors"><span class="function-name">fontlab.flLayer.clearAnchors</span></a> = clearAnchors<span class="argspec">(...)</span></dt><dd>
 
@@ -1410,12 +1340,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.clearComponents"></a>
 
 ## `clearComponents`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.clearComponents" href="#-fontlab.flLayer.clearComponents"><span class="function-name">fontlab.flLayer.clearComponents</span></a> = clearComponents<span class="argspec">(...)</span></dt><dd>
 
@@ -1423,12 +1350,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.clearFlag"></a>
 
 ## `clearFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.clearFlag" href="#-fontlab.flLayer.clearFlag"><span class="function-name">fontlab.flLayer.clearFlag</span></a> = clearFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -1436,12 +1360,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.clearFlags"></a>
 
 ## `clearFlags`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.clearFlags" href="#-fontlab.flLayer.clearFlags"><span class="function-name">fontlab.flLayer.clearFlags</span></a> = clearFlags<span class="argspec">(...)</span></dt><dd>
 
@@ -1449,12 +1370,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.clone"></a>
 
 ## `clone`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.clone" href="#-fontlab.flLayer.clone"><span class="function-name">fontlab.flLayer.clone</span></a> = clone<span class="argspec">(...)</span></dt><dd>
 
@@ -1462,12 +1380,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.cloneCustom"></a>
 
 ## `cloneCustom`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.cloneCustom" href="#-fontlab.flLayer.cloneCustom"><span class="function-name">fontlab.flLayer.cloneCustom</span></a> = cloneCustom<span class="argspec">(...)</span></dt><dd>
 
@@ -1475,12 +1390,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.cloneObject"></a>
 
 ## `cloneObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.cloneObject" href="#-fontlab.flLayer.cloneObject"><span class="function-name">fontlab.flLayer.cloneObject</span></a> = cloneObject<span class="argspec">(...)</span></dt><dd>
 
@@ -1488,12 +1400,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.compare"></a>
 
 ## `compare`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.compare" href="#-fontlab.flLayer.compare"><span class="function-name">fontlab.flLayer.compare</span></a> = compare<span class="argspec">(...)</span></dt><dd>
 
@@ -1501,12 +1410,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.components"></a>
 
 ## `components`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.components</dt>
 <dd>
@@ -1516,12 +1422,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.componentsCount"></a>
 
 ## `componentsCount`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.componentsCount</dt>
 <dd>
@@ -1531,12 +1434,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.compoundMakeSelected"></a>
 
 ## `compoundMakeSelected`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.compoundMakeSelected" href="#-fontlab.flLayer.compoundMakeSelected"><span class="function-name">fontlab.flLayer.compoundMakeSelected</span></a> = compoundMakeSelected<span class="argspec">(...)</span></dt><dd>
 
@@ -1544,12 +1444,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.compoundMakeSelectedToShapes"></a>
 
 ## `compoundMakeSelectedToShapes`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.compoundMakeSelectedToShapes" href="#-fontlab.flLayer.compoundMakeSelectedToShapes"><span class="function-name">fontlab.flLayer.compoundMakeSelectedToShapes</span></a> = compoundMakeSelectedToShapes<span class="argspec">(...)</span></dt><dd>
 
@@ -1557,12 +1454,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.compoundReleaseSelected"></a>
 
 ## `compoundReleaseSelected`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.compoundReleaseSelected</dt>
 <dd>
@@ -1572,12 +1466,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.contourRect"></a>
 
 ## `contourRect`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.contourRect" href="#-fontlab.flLayer.contourRect"><span class="function-name">fontlab.flLayer.contourRect</span></a> = contourRect<span class="argspec">(...)</span></dt><dd>
 
@@ -1585,12 +1476,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.counterAnchors"></a>
 
 ## `counterAnchors`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.counterAnchors</dt>
 <dd>
@@ -1600,12 +1488,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.createAnchor"></a>
 
 ## `createAnchor`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.createAnchor" href="#-fontlab.flLayer.createAnchor"><span class="function-name">fontlab.flLayer.createAnchor</span></a> = createAnchor<span class="argspec">(...)</span></dt><dd>
 
@@ -1613,12 +1498,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.createHistoryState"></a>
 
 ## `createHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.createHistoryState" href="#-fontlab.flLayer.createHistoryState"><span class="function-name">fontlab.flLayer.createHistoryState</span></a> = createHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1626,12 +1508,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.createObject"></a>
 
 ## `createObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.createObject" href="#-fontlab.flLayer.createObject"><span class="function-name">fontlab.flLayer.createObject</span></a> = createObject<span class="argspec">(...)</span></dt><dd>
 
@@ -1639,12 +1518,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.currentHistoryState"></a>
 
 ## `currentHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.currentHistoryState" href="#-fontlab.flLayer.currentHistoryState"><span class="function-name">fontlab.flLayer.currentHistoryState</span></a> = currentHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1652,12 +1528,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.deactivateAllShapes"></a>
 
 ## `deactivateAllShapes`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.deactivateAllShapes" href="#-fontlab.flLayer.deactivateAllShapes"><span class="function-name">fontlab.flLayer.deactivateAllShapes</span></a> = deactivateAllShapes<span class="argspec">(...)</span></dt><dd>
 
@@ -1665,12 +1538,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.fillFgAnchors"></a>
 
 ## `fillFgAnchors`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.fillFgAnchors" href="#-fontlab.flLayer.fillFgAnchors"><span class="function-name">fontlab.flLayer.fillFgAnchors</span></a> = fillFgAnchors<span class="argspec">(...)</span></dt><dd>
 
@@ -1678,12 +1548,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.fillFgGuides"></a>
 
 ## `fillFgGuides`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.fillFgGuides" href="#-fontlab.flLayer.fillFgGuides"><span class="function-name">fontlab.flLayer.fillFgGuides</span></a> = fillFgGuides<span class="argspec">(...)</span></dt><dd>
 
@@ -1691,12 +1558,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.fillFgHints"></a>
 
 ## `fillFgHints`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.fillFgHints" href="#-fontlab.flLayer.fillFgHints"><span class="function-name">fontlab.flLayer.fillFgHints</span></a> = fillFgHints<span class="argspec">(...)</span></dt><dd>
 
@@ -1704,12 +1568,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.findAnchor"></a>
 
 ## `findAnchor`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.findAnchor" href="#-fontlab.flLayer.findAnchor"><span class="function-name">fontlab.flLayer.findAnchor</span></a> = findAnchor<span class="argspec">(...)</span></dt><dd>
 
@@ -1717,12 +1578,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.findNearestNode"></a>
 
 ## `findNearestNode`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.findNearestNode" href="#-fontlab.flLayer.findNearestNode"><span class="function-name">fontlab.flLayer.findNearestNode</span></a> = findNearestNode<span class="argspec">(...)</span></dt><dd>
 
@@ -1730,12 +1588,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.findNode"></a>
 
 ## `findNode`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.findNode" href="#-fontlab.flLayer.findNode"><span class="function-name">fontlab.flLayer.findNode</span></a> = findNode<span class="argspec">(...)</span></dt><dd>
 
@@ -1743,12 +1598,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.flag"></a>
 
 ## `flag`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.flag" href="#-fontlab.flLayer.flag"><span class="function-name">fontlab.flLayer.flag</span></a> = flag<span class="argspec">(...)</span></dt><dd>
 
@@ -1756,20 +1608,15 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.flObjectFlags"></a>
 
 ## `flObjectFlags`
 
-
 <span class="other-name">fontlab.flLayer.flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}
-
 
 <a name="fontlab.flLayer.getActiveComposite"></a>
 
 ## `getActiveComposite`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.getActiveComposite" href="#-fontlab.flLayer.getActiveComposite"><span class="function-name">fontlab.flLayer.getActiveComposite</span></a> = getActiveComposite<span class="argspec">(...)</span></dt><dd>
 
@@ -1777,12 +1624,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.getActiveShape"></a>
 
 ## `getActiveShape`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.getActiveShape" href="#-fontlab.flLayer.getActiveShape"><span class="function-name">fontlab.flLayer.getActiveShape</span></a> = getActiveShape<span class="argspec">(...)</span></dt><dd>
 
@@ -1790,12 +1634,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.getContours"></a>
 
 ## `getContours`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.getContours" href="#-fontlab.flLayer.getContours"><span class="function-name">fontlab.flLayer.getContours</span></a> = getContours<span class="argspec">(...)</span></dt><dd>
 
@@ -1803,12 +1644,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.getImgLayer"></a>
 
 ## `getImgLayer`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.getImgLayer" href="#-fontlab.flLayer.getImgLayer"><span class="function-name">fontlab.flLayer.getImgLayer</span></a> = getImgLayer<span class="argspec">(...)</span></dt><dd>
 
@@ -1816,12 +1654,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.getMaskLayer"></a>
 
 ## `getMaskLayer`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.getMaskLayer" href="#-fontlab.flLayer.getMaskLayer"><span class="function-name">fontlab.flLayer.getMaskLayer</span></a> = getMaskLayer<span class="argspec">(...)</span></dt><dd>
 
@@ -1829,12 +1664,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.getMasterPosition"></a>
 
 ## `getMasterPosition`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.getMasterPosition" href="#-fontlab.flLayer.getMasterPosition"><span class="function-name">fontlab.flLayer.getMasterPosition</span></a> = getMasterPosition<span class="argspec">(...)</span></dt><dd>
 
@@ -1842,12 +1674,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.getOwnerComposite"></a>
 
 ## `getOwnerComposite`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.getOwnerComposite" href="#-fontlab.flLayer.getOwnerComposite"><span class="function-name">fontlab.flLayer.getOwnerComposite</span></a> = getOwnerComposite<span class="argspec">(...)</span></dt><dd>
 
@@ -1855,12 +1684,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.getProperties"></a>
 
 ## `getProperties`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.getProperties" href="#-fontlab.flLayer.getProperties"><span class="function-name">fontlab.flLayer.getProperties</span></a> = getProperties<span class="argspec">(...)</span></dt><dd>
 
@@ -1868,12 +1694,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.getProperty"></a>
 
 ## `getProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.getProperty" href="#-fontlab.flLayer.getProperty"><span class="function-name">fontlab.flLayer.getProperty</span></a> = getProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -1881,12 +1704,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.getPropertyFloat"></a>
 
 ## `getPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.getPropertyFloat" href="#-fontlab.flLayer.getPropertyFloat"><span class="function-name">fontlab.flLayer.getPropertyFloat</span></a> = getPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -1894,12 +1714,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.getPropertyInt"></a>
 
 ## `getPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.getPropertyInt" href="#-fontlab.flLayer.getPropertyInt"><span class="function-name">fontlab.flLayer.getPropertyInt</span></a> = getPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -1907,12 +1724,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.getSelected"></a>
 
 ## `getSelected`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.getSelected" href="#-fontlab.flLayer.getSelected"><span class="function-name">fontlab.flLayer.getSelected</span></a> = getSelected<span class="argspec">(...)</span></dt><dd>
 
@@ -1920,12 +1734,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.getShapes"></a>
 
 ## `getShapes`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.getShapes" href="#-fontlab.flLayer.getShapes"><span class="function-name">fontlab.flLayer.getShapes</span></a> = getShapes<span class="argspec">(...)</span></dt><dd>
 
@@ -1933,12 +1744,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.getTthCode"></a>
 
 ## `getTthCode`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.getTthCode" href="#-fontlab.flLayer.getTthCode"><span class="function-name">fontlab.flLayer.getTthCode</span></a> = getTthCode<span class="argspec">(...)</span></dt><dd>
 
@@ -1946,12 +1754,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.getTthData"></a>
 
 ## `getTthData`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.getTthData" href="#-fontlab.flLayer.getTthData"><span class="function-name">fontlab.flLayer.getTthData</span></a> = getTthData<span class="argspec">(...)</span></dt><dd>
 
@@ -1959,12 +1764,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.getTthProgram"></a>
 
 ## `getTthProgram`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.getTthProgram" href="#-fontlab.flLayer.getTthProgram"><span class="function-name">fontlab.flLayer.getTthProgram</span></a> = getTthProgram<span class="argspec">(...)</span></dt><dd>
 
@@ -1972,12 +1774,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.glyph"></a>
 
 ## `glyph`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.glyph</dt>
 <dd>
@@ -1987,12 +1786,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.goDown"></a>
 
 ## `goDown`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.goDown" href="#-fontlab.flLayer.goDown"><span class="function-name">fontlab.flLayer.goDown</span></a> = goDown<span class="argspec">(...)</span></dt><dd>
 
@@ -2000,12 +1796,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.goUp"></a>
 
 ## `goUp`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.goUp" href="#-fontlab.flLayer.goUp"><span class="function-name">fontlab.flLayer.goUp</span></a> = goUp<span class="argspec">(...)</span></dt><dd>
 
@@ -2013,12 +1806,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.guidelines"></a>
 
 ## `guidelines`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.guidelines</dt>
 <dd>
@@ -2028,12 +1818,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.hasAdvanceHeight"></a>
 
 ## `hasAdvanceHeight`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.hasAdvanceHeight</dt>
 <dd>
@@ -2043,12 +1830,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.hasAdvanceWidth"></a>
 
 ## `hasAdvanceWidth`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.hasAdvanceWidth</dt>
 <dd>
@@ -2058,12 +1842,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.hasBody"></a>
 
 ## `hasBody`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.hasBody</dt>
 <dd>
@@ -2073,12 +1854,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.hasChanges"></a>
 
 ## `hasChanges`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.hasChanges</dt>
 <dd>
@@ -2088,12 +1866,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.hasComponents"></a>
 
 ## `hasComponents`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.hasComponents</dt>
 <dd>
@@ -2103,12 +1878,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.hasComposites"></a>
 
 ## `hasComposites`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.hasComposites</dt>
 <dd>
@@ -2118,12 +1890,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.hasGuides"></a>
 
 ## `hasGuides`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.hasGuides</dt>
 <dd>
@@ -2133,12 +1902,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.hasHints"></a>
 
 ## `hasHints`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.hasHints</dt>
 <dd>
@@ -2148,12 +1914,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.hasHistoryState"></a>
 
 ## `hasHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.hasHistoryState" href="#-fontlab.flLayer.hasHistoryState"><span class="function-name">fontlab.flLayer.hasHistoryState</span></a> = hasHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -2161,12 +1924,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.hasHistoryStates"></a>
 
 ## `hasHistoryStates`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.hasHistoryStates</dt>
 <dd>
@@ -2176,12 +1936,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.hasNote"></a>
 
 ## `hasNote`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.hasNote</dt>
 <dd>
@@ -2191,12 +1948,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.hasShape"></a>
 
 ## `hasShape`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.hasShape" href="#-fontlab.flLayer.hasShape"><span class="function-name">fontlab.flLayer.hasShape</span></a> = hasShape<span class="argspec">(...)</span></dt><dd>
 
@@ -2204,12 +1958,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.hasShapeData"></a>
 
 ## `hasShapeData`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.hasShapeData" href="#-fontlab.flLayer.hasShapeData"><span class="function-name">fontlab.flLayer.hasShapeData</span></a> = hasShapeData<span class="argspec">(...)</span></dt><dd>
 
@@ -2217,12 +1968,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.hasTTData"></a>
 
 ## `hasTTData`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.hasTTData</dt>
 <dd>
@@ -2232,12 +1980,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.hasTTH"></a>
 
 ## `hasTTH`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.hasTTH</dt>
 <dd>
@@ -2247,12 +1992,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.haveActiveComposite"></a>
 
 ## `haveActiveComposite`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.haveActiveComposite</dt>
 <dd>
@@ -2262,12 +2004,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.haveObject"></a>
 
 ## `haveObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.haveObject" href="#-fontlab.flLayer.haveObject"><span class="function-name">fontlab.flLayer.haveObject</span></a> = haveObject<span class="argspec">(...)</span></dt><dd>
 
@@ -2275,12 +2014,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.haveSelected"></a>
 
 ## `haveSelected`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.haveSelected" href="#-fontlab.flLayer.haveSelected"><span class="function-name">fontlab.flLayer.haveSelected</span></a> = haveSelected<span class="argspec">(...)</span></dt><dd>
 
@@ -2288,12 +2024,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.hints2links"></a>
 
 ## `hints2links`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.hints2links" href="#-fontlab.flLayer.hints2links"><span class="function-name">fontlab.flLayer.hints2links</span></a> = hints2links<span class="argspec">(...)</span></dt><dd>
 
@@ -2301,12 +2034,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.historyStates"></a>
 
 ## `historyStates`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.historyStates" href="#-fontlab.flLayer.historyStates"><span class="function-name">fontlab.flLayer.historyStates</span></a> = historyStates<span class="argspec">(...)</span></dt><dd>
 
@@ -2314,12 +2044,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.id"></a>
 
 ## `id`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.id</dt>
 <dd>
@@ -2329,12 +2056,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.independedAll"></a>
 
 ## `independedAll`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.independedAll" href="#-fontlab.flLayer.independedAll"><span class="function-name">fontlab.flLayer.independedAll</span></a> = independedAll<span class="argspec">(...)</span></dt><dd>
 
@@ -2342,12 +2066,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.initialHistoryState"></a>
 
 ## `initialHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.initialHistoryState" href="#-fontlab.flLayer.initialHistoryState"><span class="function-name">fontlab.flLayer.initialHistoryState</span></a> = initialHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -2355,12 +2076,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.inkBox"></a>
 
 ## `inkBox`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.inkBox" href="#-fontlab.flLayer.inkBox"><span class="function-name">fontlab.flLayer.inkBox</span></a> = inkBox<span class="argspec">(...)</span></dt><dd>
 
@@ -2368,12 +2086,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.insertShape"></a>
 
 ## `insertShape`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.insertShape" href="#-fontlab.flLayer.insertShape"><span class="function-name">fontlab.flLayer.insertShape</span></a> = insertShape<span class="argspec">(...)</span></dt><dd>
 
@@ -2381,12 +2096,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.instanceType"></a>
 
 ## `instanceType`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.instanceType" href="#-fontlab.flLayer.instanceType"><span class="function-name">fontlab.flLayer.instanceType</span></a> = instanceType<span class="argspec">(...)</span></dt><dd>
 
@@ -2394,12 +2106,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.isActive"></a>
 
 ## `isActive`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.isActive</dt>
 <dd>
@@ -2409,12 +2118,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.isAllSelected"></a>
 
 ## `isAllSelected`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.isAllSelected</dt>
 <dd>
@@ -2424,12 +2130,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.isBack"></a>
 
 ## `isBack`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.isBack" href="#-fontlab.flLayer.isBack"><span class="function-name">fontlab.flLayer.isBack</span></a> = isBack<span class="argspec">(...)</span></dt><dd>
 
@@ -2437,12 +2140,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.isBodyLayer"></a>
 
 ## `isBodyLayer`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.isBodyLayer</dt>
 <dd>
@@ -2452,12 +2152,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.isChanged"></a>
 
 ## `isChanged`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.isChanged</dt>
 <dd>
@@ -2467,12 +2164,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.isCompatible"></a>
 
 ## `isCompatible`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.isCompatible" href="#-fontlab.flLayer.isCompatible"><span class="function-name">fontlab.flLayer.isCompatible</span></a> = isCompatible<span class="argspec">(...)</span></dt><dd>
 
@@ -2480,12 +2174,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.isEqual"></a>
 
 ## `isEqual`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.isEqual" href="#-fontlab.flLayer.isEqual"><span class="function-name">fontlab.flLayer.isEqual</span></a> = isEqual<span class="argspec">(...)</span></dt><dd>
 
@@ -2493,12 +2184,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.isFront"></a>
 
 ## `isFront`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.isFront" href="#-fontlab.flLayer.isFront"><span class="function-name">fontlab.flLayer.isFront</span></a> = isFront<span class="argspec">(...)</span></dt><dd>
 
@@ -2506,12 +2194,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.isImg"></a>
 
 ## `isImg`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.isImg</dt>
 <dd>
@@ -2521,12 +2206,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.isImgLayer"></a>
 
 ## `isImgLayer`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.isImgLayer</dt>
 <dd>
@@ -2536,12 +2218,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.isLocked"></a>
 
 ## `isLocked`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.isLocked</dt>
 <dd>
@@ -2551,12 +2230,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.isLockedI"></a>
 
 ## `isLockedI`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.isLockedI</dt>
 <dd>
@@ -2566,12 +2242,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.isMask"></a>
 
 ## `isMask`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.isMask</dt>
 <dd>
@@ -2581,12 +2254,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.isMaskLayer"></a>
 
 ## `isMaskLayer`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.isMaskLayer</dt>
 <dd>
@@ -2596,12 +2266,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.isMasterLayer"></a>
 
 ## `isMasterLayer`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.isMasterLayer</dt>
 <dd>
@@ -2611,12 +2278,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.isNull"></a>
 
 ## `isNull`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.isNull</dt>
 <dd>
@@ -2626,12 +2290,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.isPresent"></a>
 
 ## `isPresent`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.isPresent</dt>
 <dd>
@@ -2641,12 +2302,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.isReleased"></a>
 
 ## `isReleased`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.isReleased</dt>
 <dd>
@@ -2656,12 +2314,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.isService"></a>
 
 ## `isService`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.isService</dt>
 <dd>
@@ -2671,12 +2326,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.isServiceMA"></a>
 
 ## `isServiceMA`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.isServiceMA</dt>
 <dd>
@@ -2686,12 +2338,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.isValid"></a>
 
 ## `isValid`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.isValid</dt>
 <dd>
@@ -2701,12 +2350,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.isVisible"></a>
 
 ## `isVisible`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.isVisible</dt>
 <dd>
@@ -2716,12 +2362,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.isVisibleA"></a>
 
 ## `isVisibleA`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.isVisibleA</dt>
 <dd>
@@ -2731,12 +2374,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.isWireframe"></a>
 
 ## `isWireframe`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.isWireframe</dt>
 <dd>
@@ -2746,12 +2386,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.killAuto"></a>
 
 ## `killAuto`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.killAuto" href="#-fontlab.flLayer.killAuto"><span class="function-name">fontlab.flLayer.killAuto</span></a> = killAuto<span class="argspec">(...)</span></dt><dd>
 
@@ -2759,12 +2396,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.mark"></a>
 
 ## `mark`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.mark</dt>
 <dd>
@@ -2774,12 +2408,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.metricsLeft"></a>
 
 ## `metricsLeft`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.metricsLeft</dt>
 <dd>
@@ -2789,12 +2420,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.metricsRight"></a>
 
 ## `metricsRight`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.metricsRight</dt>
 <dd>
@@ -2804,12 +2432,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.metricsWidth"></a>
 
 ## `metricsWidth`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.metricsWidth</dt>
 <dd>
@@ -2819,12 +2444,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.name</dt>
 <dd>
@@ -2834,12 +2456,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.nodesCount"></a>
 
 ## `nodesCount`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.nodesCount" href="#-fontlab.flLayer.nodesCount"><span class="function-name">fontlab.flLayer.nodesCount</span></a> = nodesCount<span class="argspec">(...)</span></dt><dd>
 
@@ -2847,12 +2466,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.note"></a>
 
 ## `note`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.note</dt>
 <dd>
@@ -2862,12 +2478,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.opacity"></a>
 
 ## `opacity`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.opacity</dt>
 <dd>
@@ -2877,12 +2490,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.prepareTransformationData"></a>
 
 ## `prepareTransformationData`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.prepareTransformationData" href="#-fontlab.flLayer.prepareTransformationData"><span class="function-name">fontlab.flLayer.prepareTransformationData</span></a> = prepareTransformationData<span class="argspec">(...)</span></dt><dd>
 
@@ -2890,12 +2500,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.recipe"></a>
 
 ## `recipe`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.recipe</dt>
 <dd>
@@ -2905,12 +2512,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.refCnt"></a>
 
 ## `refCnt`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.refCnt</dt>
 <dd>
@@ -2920,12 +2524,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.release"></a>
 
 ## `release`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.release" href="#-fontlab.flLayer.release"><span class="function-name">fontlab.flLayer.release</span></a> = release<span class="argspec">(...)</span></dt><dd>
 
@@ -2933,12 +2534,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.remove" href="#-fontlab.flLayer.remove"><span class="function-name">fontlab.flLayer.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -2946,12 +2544,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.removeAllShapes"></a>
 
 ## `removeAllShapes`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.removeAllShapes" href="#-fontlab.flLayer.removeAllShapes"><span class="function-name">fontlab.flLayer.removeAllShapes</span></a> = removeAllShapes<span class="argspec">(...)</span></dt><dd>
 
@@ -2959,12 +2554,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.removeAnchor"></a>
 
 ## `removeAnchor`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.removeAnchor" href="#-fontlab.flLayer.removeAnchor"><span class="function-name">fontlab.flLayer.removeAnchor</span></a> = removeAnchor<span class="argspec">(...)</span></dt><dd>
 
@@ -2972,12 +2564,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.removeChild"></a>
 
 ## `removeChild`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.removeChild" href="#-fontlab.flLayer.removeChild"><span class="function-name">fontlab.flLayer.removeChild</span></a> = removeChild<span class="argspec">(...)</span></dt><dd>
 
@@ -2985,12 +2574,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.removeGuides"></a>
 
 ## `removeGuides`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.removeGuides" href="#-fontlab.flLayer.removeGuides"><span class="function-name">fontlab.flLayer.removeGuides</span></a> = removeGuides<span class="argspec">(...)</span></dt><dd>
 
@@ -2998,12 +2584,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.removeHints"></a>
 
 ## `removeHints`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.removeHints" href="#-fontlab.flLayer.removeHints"><span class="function-name">fontlab.flLayer.removeHints</span></a> = removeHints<span class="argspec">(...)</span></dt><dd>
 
@@ -3011,12 +2594,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.removeProperty"></a>
 
 ## `removeProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.removeProperty" href="#-fontlab.flLayer.removeProperty"><span class="function-name">fontlab.flLayer.removeProperty</span></a> = removeProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -3024,12 +2604,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.removeShape"></a>
 
 ## `removeShape`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.removeShape" href="#-fontlab.flLayer.removeShape"><span class="function-name">fontlab.flLayer.removeShape</span></a> = removeShape<span class="argspec">(...)</span></dt><dd>
 
@@ -3037,12 +2614,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.reorderShapes"></a>
 
 ## `reorderShapes`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.reorderShapes" href="#-fontlab.flLayer.reorderShapes"><span class="function-name">fontlab.flLayer.reorderShapes</span></a> = reorderShapes<span class="argspec">(...)</span></dt><dd>
 
@@ -3050,12 +2624,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.replaceShape"></a>
 
 ## `replaceShape`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.replaceShape" href="#-fontlab.flLayer.replaceShape"><span class="function-name">fontlab.flLayer.replaceShape</span></a> = replaceShape<span class="argspec">(...)</span></dt><dd>
 
@@ -3063,12 +2634,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.resetInkBox"></a>
 
 ## `resetInkBox`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.resetInkBox" href="#-fontlab.flLayer.resetInkBox"><span class="function-name">fontlab.flLayer.resetInkBox</span></a> = resetInkBox<span class="argspec">(...)</span></dt><dd>
 
@@ -3076,12 +2644,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.resetMetricsLeft"></a>
 
 ## `resetMetricsLeft`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.resetMetricsLeft" href="#-fontlab.flLayer.resetMetricsLeft"><span class="function-name">fontlab.flLayer.resetMetricsLeft</span></a> = resetMetricsLeft<span class="argspec">(...)</span></dt><dd>
 
@@ -3089,12 +2654,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.resetMetricsRight"></a>
 
 ## `resetMetricsRight`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.resetMetricsRight" href="#-fontlab.flLayer.resetMetricsRight"><span class="function-name">fontlab.flLayer.resetMetricsRight</span></a> = resetMetricsRight<span class="argspec">(...)</span></dt><dd>
 
@@ -3102,12 +2664,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.resetMetricsWidth"></a>
 
 ## `resetMetricsWidth`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.resetMetricsWidth" href="#-fontlab.flLayer.resetMetricsWidth"><span class="function-name">fontlab.flLayer.resetMetricsWidth</span></a> = resetMetricsWidth<span class="argspec">(...)</span></dt><dd>
 
@@ -3115,12 +2674,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.resetTransformationData"></a>
 
 ## `resetTransformationData`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.resetTransformationData" href="#-fontlab.flLayer.resetTransformationData"><span class="function-name">fontlab.flLayer.resetTransformationData</span></a> = resetTransformationData<span class="argspec">(...)</span></dt><dd>
 
@@ -3128,12 +2684,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.restoreHistoryState"></a>
 
 ## `restoreHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.restoreHistoryState" href="#-fontlab.flLayer.restoreHistoryState"><span class="function-name">fontlab.flLayer.restoreHistoryState</span></a> = restoreHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -3141,12 +2694,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.selectAll"></a>
 
 ## `selectAll`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.selectAll" href="#-fontlab.flLayer.selectAll"><span class="function-name">fontlab.flLayer.selectAll</span></a> = selectAll<span class="argspec">(...)</span></dt><dd>
 
@@ -3154,12 +2704,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.sendToBack"></a>
 
 ## `sendToBack`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.sendToBack" href="#-fontlab.flLayer.sendToBack"><span class="function-name">fontlab.flLayer.sendToBack</span></a> = sendToBack<span class="argspec">(...)</span></dt><dd>
 
@@ -3167,12 +2714,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.sendToFront"></a>
 
 ## `sendToFront`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.sendToFront" href="#-fontlab.flLayer.sendToFront"><span class="function-name">fontlab.flLayer.sendToFront</span></a> = sendToFront<span class="argspec">(...)</span></dt><dd>
 
@@ -3180,12 +2724,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.setActive"></a>
 
 ## `setActive`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.setActive" href="#-fontlab.flLayer.setActive"><span class="function-name">fontlab.flLayer.setActive</span></a> = setActive<span class="argspec">(...)</span></dt><dd>
 
@@ -3193,12 +2734,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.setActiveShape"></a>
 
 ## `setActiveShape`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.setActiveShape" href="#-fontlab.flLayer.setActiveShape"><span class="function-name">fontlab.flLayer.setActiveShape</span></a> = setActiveShape<span class="argspec">(...)</span></dt><dd>
 
@@ -3206,12 +2744,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.setAllShapesSelected"></a>
 
 ## `setAllShapesSelected`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.setAllShapesSelected" href="#-fontlab.flLayer.setAllShapesSelected"><span class="function-name">fontlab.flLayer.setAllShapesSelected</span></a> = setAllShapesSelected<span class="argspec">(...)</span></dt><dd>
 
@@ -3219,12 +2754,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.setFlag"></a>
 
 ## `setFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.setFlag" href="#-fontlab.flLayer.setFlag"><span class="function-name">fontlab.flLayer.setFlag</span></a> = setFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -3232,12 +2764,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.setGlyphComponents"></a>
 
 ## `setGlyphComponents`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.setGlyphComponents" href="#-fontlab.flLayer.setGlyphComponents"><span class="function-name">fontlab.flLayer.setGlyphComponents</span></a> = setGlyphComponents<span class="argspec">(...)</span></dt><dd>
 
@@ -3245,12 +2774,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.setProperty"></a>
 
 ## `setProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.setProperty" href="#-fontlab.flLayer.setProperty"><span class="function-name">fontlab.flLayer.setProperty</span></a> = setProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -3258,12 +2784,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.setPropertyFloat"></a>
 
 ## `setPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.setPropertyFloat" href="#-fontlab.flLayer.setPropertyFloat"><span class="function-name">fontlab.flLayer.setPropertyFloat</span></a> = setPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -3271,12 +2794,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.setPropertyInt"></a>
 
 ## `setPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.setPropertyInt" href="#-fontlab.flLayer.setPropertyInt"><span class="function-name">fontlab.flLayer.setPropertyInt</span></a> = setPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -3284,12 +2804,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.setWireframeColorIx"></a>
 
 ## `setWireframeColorIx`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.setWireframeColorIx" href="#-fontlab.flLayer.setWireframeColorIx"><span class="function-name">fontlab.flLayer.setWireframeColorIx</span></a> = setWireframeColorIx<span class="argspec">(...)</span></dt><dd>
 
@@ -3297,12 +2814,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.shapes"></a>
 
 ## `shapes`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.shapes</dt>
 <dd>
@@ -3312,12 +2826,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.shapesCount"></a>
 
 ## `shapesCount`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.shapesCount</dt>
 <dd>
@@ -3327,12 +2838,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.sortShapes"></a>
 
 ## `sortShapes`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.sortShapes" href="#-fontlab.flLayer.sortShapes"><span class="function-name">fontlab.flLayer.sortShapes</span></a> = sortShapes<span class="argspec">(...)</span></dt><dd>
 
@@ -3340,12 +2848,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.tag"></a>
 
 ## `tag`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.tag" href="#-fontlab.flLayer.tag"><span class="function-name">fontlab.flLayer.tag</span></a> = tag<span class="argspec">(...)</span></dt><dd>
 
@@ -3353,12 +2858,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.takeShapes"></a>
 
 ## `takeShapes`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.takeShapes" href="#-fontlab.flLayer.takeShapes"><span class="function-name">fontlab.flLayer.takeShapes</span></a> = takeShapes<span class="argspec">(...)</span></dt><dd>
 
@@ -3366,12 +2868,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.transferNames"></a>
 
 ## `transferNames`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.transferNames" href="#-fontlab.flLayer.transferNames"><span class="function-name">fontlab.flLayer.transferNames</span></a> = transferNames<span class="argspec">(...)</span></dt><dd>
 
@@ -3379,12 +2878,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.transferTTH"></a>
 
 ## `transferTTH`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.transferTTH" href="#-fontlab.flLayer.transferTTH"><span class="function-name">fontlab.flLayer.transferTTH</span></a> = transferTTH<span class="argspec">(...)</span></dt><dd>
 
@@ -3392,12 +2888,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.transform"></a>
 
 ## `transform`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.transform</dt>
 <dd>
@@ -3407,12 +2900,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.ttData"></a>
 
 ## `ttData`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.ttData</dt>
 <dd>
@@ -3422,12 +2912,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.tthAutohint"></a>
 
 ## `tthAutohint`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.tthAutohint" href="#-fontlab.flLayer.tthAutohint"><span class="function-name">fontlab.flLayer.tthAutohint</span></a> = tthAutohint<span class="argspec">(...)</span></dt><dd>
 
@@ -3435,12 +2922,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.tthFixZones"></a>
 
 ## `tthFixZones`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.tthFixZones" href="#-fontlab.flLayer.tthFixZones"><span class="function-name">fontlab.flLayer.tthFixZones</span></a> = tthFixZones<span class="argspec">(...)</span></dt><dd>
 
@@ -3448,12 +2932,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.tthProgram"></a>
 
 ## `tthProgram`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.tthProgram</dt>
 <dd>
@@ -3463,12 +2944,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.tthReassignStems"></a>
 
 ## `tthReassignStems`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.tthReassignStems" href="#-fontlab.flLayer.tthReassignStems"><span class="function-name">fontlab.flLayer.tthReassignStems</span></a> = tthReassignStems<span class="argspec">(...)</span></dt><dd>
 
@@ -3476,12 +2954,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.tthReassignZones"></a>
 
 ## `tthReassignZones`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.tthReassignZones" href="#-fontlab.flLayer.tthReassignZones"><span class="function-name">fontlab.flLayer.tthReassignZones</span></a> = tthReassignZones<span class="argspec">(...)</span></dt><dd>
 
@@ -3489,12 +2964,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.tthRemoveCommands"></a>
 
 ## `tthRemoveCommands`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.tthRemoveCommands" href="#-fontlab.flLayer.tthRemoveCommands"><span class="function-name">fontlab.flLayer.tthRemoveCommands</span></a> = tthRemoveCommands<span class="argspec">(...)</span></dt><dd>
 
@@ -3502,12 +2974,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.tthRemoveDeltas"></a>
 
 ## `tthRemoveDeltas`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.tthRemoveDeltas" href="#-fontlab.flLayer.tthRemoveDeltas"><span class="function-name">fontlab.flLayer.tthRemoveDeltas</span></a> = tthRemoveDeltas<span class="argspec">(...)</span></dt><dd>
 
@@ -3515,12 +2984,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.type"></a>
 
 ## `type`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.type</dt>
 <dd>
@@ -3530,12 +2996,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flLayer.unselectAllNodes"></a>
 
 ## `unselectAllNodes`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.unselectAllNodes" href="#-fontlab.flLayer.unselectAllNodes"><span class="function-name">fontlab.flLayer.unselectAllNodes</span></a> = unselectAllNodes<span class="argspec">(...)</span></dt><dd>
 
@@ -3543,12 +3006,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.update"></a>
 
 ## `update`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.update" href="#-fontlab.flLayer.update"><span class="function-name">fontlab.flLayer.update</span></a> = update<span class="argspec">(...)</span></dt><dd>
 
@@ -3556,12 +3016,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.updateAnchors"></a>
 
 ## `updateAnchors`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.updateAnchors" href="#-fontlab.flLayer.updateAnchors"><span class="function-name">fontlab.flLayer.updateAnchors</span></a> = updateAnchors<span class="argspec">(...)</span></dt><dd>
 
@@ -3569,12 +3026,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.updateGuidelineNode"></a>
 
 ## `updateGuidelineNode`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayer.updateGuidelineNode" href="#-fontlab.flLayer.updateGuidelineNode"><span class="function-name">fontlab.flLayer.updateGuidelineNode</span></a> = updateGuidelineNode<span class="argspec">(...)</span></dt><dd>
 
@@ -3582,12 +3036,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayer.wireframeColor"></a>
 
 ## `wireframeColor`
-
 
 <dl class="descriptor"><dt>fontlab.flLayer.wireframeColor</dt>
 <dd>
@@ -3596,4 +3047,3 @@ Constructors:
 
 </dd>
 </dl>
-

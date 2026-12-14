@@ -1,17 +1,12 @@
-
-
 <a name="fontlab.flPropertyDouble"></a>
 
 # `flPropertyDouble`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flPropertyDouble</span> = <a name="fontlab.flPropertyDouble" href="#fontlab.flPropertyDouble">class flPropertyDouble</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flPropertyDouble representation
 
 Constructors:</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flPropertyDouble-__delattr__" href="#flPropertyDouble-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -214,7 +209,7 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flPropertyDouble-cloneObject" href="#flPropertyDouble-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flPropertyDouble-cloneObject" href="#flPropertyDouble-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">flObject <a href="#fontlab.flPropertyDouble-cloneObject">cloneObject</a>(const flObject&);</pre>
 
@@ -235,7 +230,7 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>expression</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>expression</dt>
 <dd>
 
 <pre class="doc" markdown="0">flExpression</pre>
@@ -327,7 +322,7 @@ Constructors:</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flPropertyDouble-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -335,11 +330,9 @@ Constructors:</pre>
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 
-
 <a name="fontlab.flPropertyDouble.changed"></a>
 
 ## `changed`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.changed" href="#-fontlab.flPropertyDouble.changed"><span class="function-name">fontlab.flPropertyDouble.changed</span></a> = changed<span class="argspec">(...)</span></dt><dd>
 
@@ -347,12 +340,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.checkInitHistoryState"></a>
 
 ## `checkInitHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.checkInitHistoryState" href="#-fontlab.flPropertyDouble.checkInitHistoryState"><span class="function-name">fontlab.flPropertyDouble.checkInitHistoryState</span></a> = checkInitHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -360,12 +350,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.clearAboveHistory"></a>
 
 ## `clearAboveHistory`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.clearAboveHistory" href="#-fontlab.flPropertyDouble.clearAboveHistory"><span class="function-name">fontlab.flPropertyDouble.clearAboveHistory</span></a> = clearAboveHistory<span class="argspec">(...)</span></dt><dd>
 
@@ -373,12 +360,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.clearFlag"></a>
 
 ## `clearFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.clearFlag" href="#-fontlab.flPropertyDouble.clearFlag"><span class="function-name">fontlab.flPropertyDouble.clearFlag</span></a> = clearFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -386,12 +370,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.clearFlags"></a>
 
 ## `clearFlags`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.clearFlags" href="#-fontlab.flPropertyDouble.clearFlags"><span class="function-name">fontlab.flPropertyDouble.clearFlags</span></a> = clearFlags<span class="argspec">(...)</span></dt><dd>
 
@@ -399,12 +380,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.clone"></a>
 
 ## `clone`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.clone" href="#-fontlab.flPropertyDouble.clone"><span class="function-name">fontlab.flPropertyDouble.clone</span></a> = clone<span class="argspec">(...)</span></dt><dd>
 
@@ -412,12 +390,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.cloneObject"></a>
 
 ## `cloneObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.cloneObject" href="#-fontlab.flPropertyDouble.cloneObject"><span class="function-name">fontlab.flPropertyDouble.cloneObject</span></a> = cloneObject<span class="argspec">(...)</span></dt><dd>
 
@@ -425,12 +400,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.createHistoryState"></a>
 
 ## `createHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.createHistoryState" href="#-fontlab.flPropertyDouble.createHistoryState"><span class="function-name">fontlab.flPropertyDouble.createHistoryState</span></a> = createHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -438,12 +410,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.createObject"></a>
 
 ## `createObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.createObject" href="#-fontlab.flPropertyDouble.createObject"><span class="function-name">fontlab.flPropertyDouble.createObject</span></a> = createObject<span class="argspec">(...)</span></dt><dd>
 
@@ -451,12 +420,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.currentHistoryState"></a>
 
 ## `currentHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.currentHistoryState" href="#-fontlab.flPropertyDouble.currentHistoryState"><span class="function-name">fontlab.flPropertyDouble.currentHistoryState</span></a> = currentHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -464,12 +430,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.expression"></a>
 
 ## `expression`
-
 
 <dl class="descriptor"><dt>fontlab.flPropertyDouble.expression</dt>
 <dd>
@@ -479,12 +442,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPropertyDouble.flag"></a>
 
 ## `flag`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.flag" href="#-fontlab.flPropertyDouble.flag"><span class="function-name">fontlab.flPropertyDouble.flag</span></a> = flag<span class="argspec">(...)</span></dt><dd>
 
@@ -492,20 +452,15 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.flObjectFlags"></a>
 
 ## `flObjectFlags`
 
-
 <span class="other-name">fontlab.flPropertyDouble.flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}
-
 
 <a name="fontlab.flPropertyDouble.getProperties"></a>
 
 ## `getProperties`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.getProperties" href="#-fontlab.flPropertyDouble.getProperties"><span class="function-name">fontlab.flPropertyDouble.getProperties</span></a> = getProperties<span class="argspec">(...)</span></dt><dd>
 
@@ -513,12 +468,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.getProperty"></a>
 
 ## `getProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.getProperty" href="#-fontlab.flPropertyDouble.getProperty"><span class="function-name">fontlab.flPropertyDouble.getProperty</span></a> = getProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -526,12 +478,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.getPropertyFloat"></a>
 
 ## `getPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.getPropertyFloat" href="#-fontlab.flPropertyDouble.getPropertyFloat"><span class="function-name">fontlab.flPropertyDouble.getPropertyFloat</span></a> = getPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -539,12 +488,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.getPropertyInt"></a>
 
 ## `getPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.getPropertyInt" href="#-fontlab.flPropertyDouble.getPropertyInt"><span class="function-name">fontlab.flPropertyDouble.getPropertyInt</span></a> = getPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -552,12 +498,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.hasChanges"></a>
 
 ## `hasChanges`
-
 
 <dl class="descriptor"><dt>fontlab.flPropertyDouble.hasChanges</dt>
 <dd>
@@ -567,12 +510,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPropertyDouble.hasHistoryState"></a>
 
 ## `hasHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.hasHistoryState" href="#-fontlab.flPropertyDouble.hasHistoryState"><span class="function-name">fontlab.flPropertyDouble.hasHistoryState</span></a> = hasHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -580,12 +520,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.hasHistoryStates"></a>
 
 ## `hasHistoryStates`
-
 
 <dl class="descriptor"><dt>fontlab.flPropertyDouble.hasHistoryStates</dt>
 <dd>
@@ -595,12 +532,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPropertyDouble.haveObject"></a>
 
 ## `haveObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.haveObject" href="#-fontlab.flPropertyDouble.haveObject"><span class="function-name">fontlab.flPropertyDouble.haveObject</span></a> = haveObject<span class="argspec">(...)</span></dt><dd>
 
@@ -608,12 +542,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.historyStates"></a>
 
 ## `historyStates`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.historyStates" href="#-fontlab.flPropertyDouble.historyStates"><span class="function-name">fontlab.flPropertyDouble.historyStates</span></a> = historyStates<span class="argspec">(...)</span></dt><dd>
 
@@ -621,12 +552,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.id"></a>
 
 ## `id`
-
 
 <dl class="descriptor"><dt>fontlab.flPropertyDouble.id</dt>
 <dd>
@@ -636,12 +564,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPropertyDouble.independedAll"></a>
 
 ## `independedAll`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.independedAll" href="#-fontlab.flPropertyDouble.independedAll"><span class="function-name">fontlab.flPropertyDouble.independedAll</span></a> = independedAll<span class="argspec">(...)</span></dt><dd>
 
@@ -649,12 +574,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.initialHistoryState"></a>
 
 ## `initialHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.initialHistoryState" href="#-fontlab.flPropertyDouble.initialHistoryState"><span class="function-name">fontlab.flPropertyDouble.initialHistoryState</span></a> = initialHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -662,12 +584,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.instanceType"></a>
 
 ## `instanceType`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.instanceType" href="#-fontlab.flPropertyDouble.instanceType"><span class="function-name">fontlab.flPropertyDouble.instanceType</span></a> = instanceType<span class="argspec">(...)</span></dt><dd>
 
@@ -675,12 +594,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.isChanged"></a>
 
 ## `isChanged`
-
 
 <dl class="descriptor"><dt>fontlab.flPropertyDouble.isChanged</dt>
 <dd>
@@ -690,12 +606,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPropertyDouble.isEqual"></a>
 
 ## `isEqual`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.isEqual" href="#-fontlab.flPropertyDouble.isEqual"><span class="function-name">fontlab.flPropertyDouble.isEqual</span></a> = isEqual<span class="argspec">(...)</span></dt><dd>
 
@@ -703,12 +616,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.isNull"></a>
 
 ## `isNull`
-
 
 <dl class="descriptor"><dt>fontlab.flPropertyDouble.isNull</dt>
 <dd>
@@ -718,12 +628,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPropertyDouble.isPresent"></a>
 
 ## `isPresent`
-
 
 <dl class="descriptor"><dt>fontlab.flPropertyDouble.isPresent</dt>
 <dd>
@@ -733,12 +640,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPropertyDouble.isReleased"></a>
 
 ## `isReleased`
-
 
 <dl class="descriptor"><dt>fontlab.flPropertyDouble.isReleased</dt>
 <dd>
@@ -748,12 +652,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPropertyDouble.isValid"></a>
 
 ## `isValid`
-
 
 <dl class="descriptor"><dt>fontlab.flPropertyDouble.isValid</dt>
 <dd>
@@ -763,12 +664,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPropertyDouble.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontlab.flPropertyDouble.name</dt>
 <dd>
@@ -778,12 +676,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPropertyDouble.refCnt"></a>
 
 ## `refCnt`
-
 
 <dl class="descriptor"><dt>fontlab.flPropertyDouble.refCnt</dt>
 <dd>
@@ -793,12 +688,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPropertyDouble.release"></a>
 
 ## `release`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.release" href="#-fontlab.flPropertyDouble.release"><span class="function-name">fontlab.flPropertyDouble.release</span></a> = release<span class="argspec">(...)</span></dt><dd>
 
@@ -806,12 +698,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.remove" href="#-fontlab.flPropertyDouble.remove"><span class="function-name">fontlab.flPropertyDouble.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -819,12 +708,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.removeChild"></a>
 
 ## `removeChild`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.removeChild" href="#-fontlab.flPropertyDouble.removeChild"><span class="function-name">fontlab.flPropertyDouble.removeChild</span></a> = removeChild<span class="argspec">(...)</span></dt><dd>
 
@@ -832,12 +718,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.removeProperty"></a>
 
 ## `removeProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.removeProperty" href="#-fontlab.flPropertyDouble.removeProperty"><span class="function-name">fontlab.flPropertyDouble.removeProperty</span></a> = removeProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -845,12 +728,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.restoreHistoryState"></a>
 
 ## `restoreHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.restoreHistoryState" href="#-fontlab.flPropertyDouble.restoreHistoryState"><span class="function-name">fontlab.flPropertyDouble.restoreHistoryState</span></a> = restoreHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -858,12 +738,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.setFlag"></a>
 
 ## `setFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.setFlag" href="#-fontlab.flPropertyDouble.setFlag"><span class="function-name">fontlab.flPropertyDouble.setFlag</span></a> = setFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -871,12 +748,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.setProperty"></a>
 
 ## `setProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.setProperty" href="#-fontlab.flPropertyDouble.setProperty"><span class="function-name">fontlab.flPropertyDouble.setProperty</span></a> = setProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -884,12 +758,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.setPropertyFloat"></a>
 
 ## `setPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.setPropertyFloat" href="#-fontlab.flPropertyDouble.setPropertyFloat"><span class="function-name">fontlab.flPropertyDouble.setPropertyFloat</span></a> = setPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -897,12 +768,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.setPropertyInt"></a>
 
 ## `setPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.setPropertyInt" href="#-fontlab.flPropertyDouble.setPropertyInt"><span class="function-name">fontlab.flPropertyDouble.setPropertyInt</span></a> = setPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -910,12 +778,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.tag"></a>
 
 ## `tag`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.tag" href="#-fontlab.flPropertyDouble.tag"><span class="function-name">fontlab.flPropertyDouble.tag</span></a> = tag<span class="argspec">(...)</span></dt><dd>
 
@@ -923,12 +788,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.type"></a>
 
 ## `type`
-
 
 <dl class="descriptor"><dt>fontlab.flPropertyDouble.type</dt>
 <dd>
@@ -938,12 +800,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flPropertyDouble.update"></a>
 
 ## `update`
-
 
 <dl class="function"><dt><a name="-fontlab.flPropertyDouble.update" href="#-fontlab.flPropertyDouble.update"><span class="function-name">fontlab.flPropertyDouble.update</span></a> = update<span class="argspec">(...)</span></dt><dd>
 
@@ -951,12 +810,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flPropertyDouble.value"></a>
 
 ## `value`
-
 
 <dl class="descriptor"><dt>fontlab.flPropertyDouble.value</dt>
 <dd>
@@ -965,4 +821,3 @@ Constructors:</pre>
 
 </dd>
 </dl>
-

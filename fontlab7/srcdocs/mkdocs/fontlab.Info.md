@@ -1,15 +1,10 @@
-
-
 <a name="fontlab.Info"></a>
 
 # `Info`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.Info</span> = <a name="fontlab.Info" href="#fontlab.Info">class Info</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Font Info data</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Info-__delattr__" href="#Info-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -37,7 +32,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>ascender</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>ascender</dt>
 <dd>
 
 <pre class="doc" markdown="0">Ascender value. This should be a integer or float</pre>
@@ -710,18 +705,16 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.Info-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.Info.ascender"></a>
 
 ## `ascender`
-
 
 <dl class="descriptor"><dt>fontlab.Info.ascender</dt>
 <dd>
@@ -731,12 +724,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.capHeight"></a>
 
 ## `capHeight`
-
 
 <dl class="descriptor"><dt>fontlab.Info.capHeight</dt>
 <dd>
@@ -746,12 +736,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.copyright"></a>
 
 ## `copyright`
-
 
 <dl class="descriptor"><dt>fontlab.Info.copyright</dt>
 <dd>
@@ -761,12 +748,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.descender"></a>
 
 ## `descender`
-
 
 <dl class="descriptor"><dt>fontlab.Info.descender</dt>
 <dd>
@@ -776,12 +760,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.familyName"></a>
 
 ## `familyName`
-
 
 <dl class="descriptor"><dt>fontlab.Info.familyName</dt>
 <dd>
@@ -791,12 +772,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.italicAngle"></a>
 
 ## `italicAngle`
-
 
 <dl class="descriptor"><dt>fontlab.Info.italicAngle</dt>
 <dd>
@@ -806,12 +784,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.macintoshFONDFamilyID"></a>
 
 ## `macintoshFONDFamilyID`
-
 
 <dl class="descriptor"><dt>fontlab.Info.macintoshFONDFamilyID</dt>
 <dd>
@@ -821,12 +796,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.macintoshFONDName"></a>
 
 ## `macintoshFONDName`
-
 
 <dl class="descriptor"><dt>fontlab.Info.macintoshFONDName</dt>
 <dd>
@@ -836,12 +808,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.note"></a>
 
 ## `note`
-
 
 <dl class="descriptor"><dt>fontlab.Info.note</dt>
 <dd>
@@ -851,12 +820,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeGaspRangeRecords"></a>
 
 ## `openTypeGaspRangeRecords`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeGaspRangeRecords</dt>
 <dd>
@@ -866,12 +832,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeHeadCreated"></a>
 
 ## `openTypeHeadCreated`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeHeadCreated</dt>
 <dd>
@@ -881,12 +844,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeHeadFlags"></a>
 
 ## `openTypeHeadFlags`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeHeadFlags</dt>
 <dd>
@@ -896,12 +856,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeHeadLowestRecPPEM"></a>
 
 ## `openTypeHeadLowestRecPPEM`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeHeadLowestRecPPEM</dt>
 <dd>
@@ -911,12 +868,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeHheaAscender"></a>
 
 ## `openTypeHheaAscender`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeHheaAscender</dt>
 <dd>
@@ -926,12 +880,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeHheaCaretOffset"></a>
 
 ## `openTypeHheaCaretOffset`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeHheaCaretOffset</dt>
 <dd>
@@ -941,12 +892,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeHheaCaretSlopeRise"></a>
 
 ## `openTypeHheaCaretSlopeRise`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeHheaCaretSlopeRise</dt>
 <dd>
@@ -956,12 +904,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeHheaCaretSlopeRun"></a>
 
 ## `openTypeHheaCaretSlopeRun`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeHheaCaretSlopeRun</dt>
 <dd>
@@ -971,12 +916,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeHheaDescender"></a>
 
 ## `openTypeHheaDescender`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeHheaDescender</dt>
 <dd>
@@ -986,12 +928,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeHheaLineGap"></a>
 
 ## `openTypeHheaLineGap`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeHheaLineGap</dt>
 <dd>
@@ -1001,12 +940,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeNameCompatibleFullName"></a>
 
 ## `openTypeNameCompatibleFullName`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeNameCompatibleFullName</dt>
 <dd>
@@ -1016,12 +952,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeNameDescription"></a>
 
 ## `openTypeNameDescription`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeNameDescription</dt>
 <dd>
@@ -1031,12 +964,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeNameDesigner"></a>
 
 ## `openTypeNameDesigner`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeNameDesigner</dt>
 <dd>
@@ -1046,12 +976,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeNameDesignerURL"></a>
 
 ## `openTypeNameDesignerURL`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeNameDesignerURL</dt>
 <dd>
@@ -1061,12 +988,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeNameLicense"></a>
 
 ## `openTypeNameLicense`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeNameLicense</dt>
 <dd>
@@ -1076,12 +1000,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeNameLicenseURL"></a>
 
 ## `openTypeNameLicenseURL`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeNameLicenseURL</dt>
 <dd>
@@ -1091,12 +1012,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeNameManufacturer"></a>
 
 ## `openTypeNameManufacturer`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeNameManufacturer</dt>
 <dd>
@@ -1106,12 +1024,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeNameManufacturerURL"></a>
 
 ## `openTypeNameManufacturerURL`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeNameManufacturerURL</dt>
 <dd>
@@ -1121,12 +1036,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeNamePreferredFamilyName"></a>
 
 ## `openTypeNamePreferredFamilyName`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeNamePreferredFamilyName</dt>
 <dd>
@@ -1136,12 +1048,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeNamePreferredSubfamilyName"></a>
 
 ## `openTypeNamePreferredSubfamilyName`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeNamePreferredSubfamilyName</dt>
 <dd>
@@ -1151,12 +1060,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeNameRecords"></a>
 
 ## `openTypeNameRecords`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeNameRecords</dt>
 <dd>
@@ -1166,12 +1072,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeNameSampleText"></a>
 
 ## `openTypeNameSampleText`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeNameSampleText</dt>
 <dd>
@@ -1181,12 +1084,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeNameUniqueID"></a>
 
 ## `openTypeNameUniqueID`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeNameUniqueID</dt>
 <dd>
@@ -1196,12 +1096,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeNameVersion"></a>
 
 ## `openTypeNameVersion`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeNameVersion</dt>
 <dd>
@@ -1211,12 +1108,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeNameWWSFamilyName"></a>
 
 ## `openTypeNameWWSFamilyName`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeNameWWSFamilyName</dt>
 <dd>
@@ -1226,12 +1120,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeNameWWSSubfamilyName"></a>
 
 ## `openTypeNameWWSSubfamilyName`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeNameWWSSubfamilyName</dt>
 <dd>
@@ -1241,12 +1132,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2CodePageRanges"></a>
 
 ## `openTypeOS2CodePageRanges`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2CodePageRanges</dt>
 <dd>
@@ -1256,12 +1144,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2FamilyClass"></a>
 
 ## `openTypeOS2FamilyClass`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2FamilyClass</dt>
 <dd>
@@ -1271,12 +1156,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2Panose"></a>
 
 ## `openTypeOS2Panose`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2Panose</dt>
 <dd>
@@ -1286,12 +1168,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2Selection"></a>
 
 ## `openTypeOS2Selection`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2Selection</dt>
 <dd>
@@ -1301,12 +1180,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2StrikeoutPosition"></a>
 
 ## `openTypeOS2StrikeoutPosition`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2StrikeoutPosition</dt>
 <dd>
@@ -1316,12 +1192,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2StrikeoutSize"></a>
 
 ## `openTypeOS2StrikeoutSize`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2StrikeoutSize</dt>
 <dd>
@@ -1331,12 +1204,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2SubscriptXOffset"></a>
 
 ## `openTypeOS2SubscriptXOffset`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2SubscriptXOffset</dt>
 <dd>
@@ -1346,12 +1216,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2SubscriptXSize"></a>
 
 ## `openTypeOS2SubscriptXSize`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2SubscriptXSize</dt>
 <dd>
@@ -1361,12 +1228,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2SubscriptYOffset"></a>
 
 ## `openTypeOS2SubscriptYOffset`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2SubscriptYOffset</dt>
 <dd>
@@ -1376,12 +1240,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2SubscriptYSize"></a>
 
 ## `openTypeOS2SubscriptYSize`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2SubscriptYSize</dt>
 <dd>
@@ -1391,12 +1252,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2SuperscriptXOffset"></a>
 
 ## `openTypeOS2SuperscriptXOffset`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2SuperscriptXOffset</dt>
 <dd>
@@ -1406,12 +1264,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2SuperscriptXSize"></a>
 
 ## `openTypeOS2SuperscriptXSize`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2SuperscriptXSize</dt>
 <dd>
@@ -1421,12 +1276,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2SuperscriptYOffset"></a>
 
 ## `openTypeOS2SuperscriptYOffset`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2SuperscriptYOffset</dt>
 <dd>
@@ -1436,12 +1288,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2SuperscriptYSize"></a>
 
 ## `openTypeOS2SuperscriptYSize`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2SuperscriptYSize</dt>
 <dd>
@@ -1451,12 +1300,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2Type"></a>
 
 ## `openTypeOS2Type`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2Type</dt>
 <dd>
@@ -1466,12 +1312,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2TypoAscender"></a>
 
 ## `openTypeOS2TypoAscender`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2TypoAscender</dt>
 <dd>
@@ -1481,12 +1324,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2TypoDescender"></a>
 
 ## `openTypeOS2TypoDescender`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2TypoDescender</dt>
 <dd>
@@ -1496,12 +1336,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2TypoLineGap"></a>
 
 ## `openTypeOS2TypoLineGap`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2TypoLineGap</dt>
 <dd>
@@ -1511,12 +1348,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2UnicodeRanges"></a>
 
 ## `openTypeOS2UnicodeRanges`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2UnicodeRanges</dt>
 <dd>
@@ -1526,12 +1360,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2VendorID"></a>
 
 ## `openTypeOS2VendorID`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2VendorID</dt>
 <dd>
@@ -1541,12 +1372,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2WeightClass"></a>
 
 ## `openTypeOS2WeightClass`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2WeightClass</dt>
 <dd>
@@ -1556,12 +1384,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2WidthClass"></a>
 
 ## `openTypeOS2WidthClass`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2WidthClass</dt>
 <dd>
@@ -1571,12 +1396,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2WinAscent"></a>
 
 ## `openTypeOS2WinAscent`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2WinAscent</dt>
 <dd>
@@ -1586,12 +1408,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeOS2WinDescent"></a>
 
 ## `openTypeOS2WinDescent`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeOS2WinDescent</dt>
 <dd>
@@ -1601,12 +1420,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeVheaCaretOffset"></a>
 
 ## `openTypeVheaCaretOffset`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeVheaCaretOffset</dt>
 <dd>
@@ -1616,12 +1432,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeVheaCaretSlopeRise"></a>
 
 ## `openTypeVheaCaretSlopeRise`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeVheaCaretSlopeRise</dt>
 <dd>
@@ -1631,12 +1444,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeVheaCaretSlopeRun"></a>
 
 ## `openTypeVheaCaretSlopeRun`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeVheaCaretSlopeRun</dt>
 <dd>
@@ -1646,12 +1456,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeVheaVertTypoAscender"></a>
 
 ## `openTypeVheaVertTypoAscender`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeVheaVertTypoAscender</dt>
 <dd>
@@ -1661,12 +1468,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeVheaVertTypoDescender"></a>
 
 ## `openTypeVheaVertTypoDescender`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeVheaVertTypoDescender</dt>
 <dd>
@@ -1676,12 +1480,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.openTypeVheaVertTypoLineGap"></a>
 
 ## `openTypeVheaVertTypoLineGap`
-
 
 <dl class="descriptor"><dt>fontlab.Info.openTypeVheaVertTypoLineGap</dt>
 <dd>
@@ -1691,12 +1492,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.panose"></a>
 
 ## `panose`
-
 
 <dl class="descriptor"><dt>fontlab.Info.panose</dt>
 <dd>
@@ -1706,12 +1504,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptBlueFuzz"></a>
 
 ## `postscriptBlueFuzz`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptBlueFuzz</dt>
 <dd>
@@ -1721,12 +1516,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptBlueScale"></a>
 
 ## `postscriptBlueScale`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptBlueScale</dt>
 <dd>
@@ -1736,12 +1528,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptBlueShift"></a>
 
 ## `postscriptBlueShift`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptBlueShift</dt>
 <dd>
@@ -1751,12 +1540,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptBlueValues"></a>
 
 ## `postscriptBlueValues`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptBlueValues</dt>
 <dd>
@@ -1766,12 +1552,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptDefaultCharacter"></a>
 
 ## `postscriptDefaultCharacter`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptDefaultCharacter</dt>
 <dd>
@@ -1781,12 +1564,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptDefaultWidthX"></a>
 
 ## `postscriptDefaultWidthX`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptDefaultWidthX</dt>
 <dd>
@@ -1796,12 +1576,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptFamilyBlues"></a>
 
 ## `postscriptFamilyBlues`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptFamilyBlues</dt>
 <dd>
@@ -1811,12 +1588,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptFamilyOtherBlues"></a>
 
 ## `postscriptFamilyOtherBlues`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptFamilyOtherBlues</dt>
 <dd>
@@ -1826,12 +1600,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptFontName"></a>
 
 ## `postscriptFontName`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptFontName</dt>
 <dd>
@@ -1841,12 +1612,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptForceBold"></a>
 
 ## `postscriptForceBold`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptForceBold</dt>
 <dd>
@@ -1856,12 +1624,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptFullName"></a>
 
 ## `postscriptFullName`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptFullName</dt>
 <dd>
@@ -1871,12 +1636,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptIsFixedPitch"></a>
 
 ## `postscriptIsFixedPitch`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptIsFixedPitch</dt>
 <dd>
@@ -1886,12 +1648,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptNominalWidthX"></a>
 
 ## `postscriptNominalWidthX`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptNominalWidthX</dt>
 <dd>
@@ -1901,12 +1660,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptOtherBlues"></a>
 
 ## `postscriptOtherBlues`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptOtherBlues</dt>
 <dd>
@@ -1916,12 +1672,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptStemSnapH"></a>
 
 ## `postscriptStemSnapH`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptStemSnapH</dt>
 <dd>
@@ -1931,12 +1684,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptStemSnapV"></a>
 
 ## `postscriptStemSnapV`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptStemSnapV</dt>
 <dd>
@@ -1946,12 +1696,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptUnderlinePosition"></a>
 
 ## `postscriptUnderlinePosition`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptUnderlinePosition</dt>
 <dd>
@@ -1961,12 +1708,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptUnderlineThickness"></a>
 
 ## `postscriptUnderlineThickness`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptUnderlineThickness</dt>
 <dd>
@@ -1976,12 +1720,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptUniqueID"></a>
 
 ## `postscriptUniqueID`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptUniqueID</dt>
 <dd>
@@ -1991,12 +1732,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptWeightName"></a>
 
 ## `postscriptWeightName`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptWeightName</dt>
 <dd>
@@ -2006,12 +1744,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.postscriptWindowsCharacterSet"></a>
 
 ## `postscriptWindowsCharacterSet`
-
 
 <dl class="descriptor"><dt>fontlab.Info.postscriptWindowsCharacterSet</dt>
 <dd>
@@ -2021,12 +1756,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.styleMapFamilyName"></a>
 
 ## `styleMapFamilyName`
-
 
 <dl class="descriptor"><dt>fontlab.Info.styleMapFamilyName</dt>
 <dd>
@@ -2036,12 +1768,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.styleMapStyleName"></a>
 
 ## `styleMapStyleName`
-
 
 <dl class="descriptor"><dt>fontlab.Info.styleMapStyleName</dt>
 <dd>
@@ -2051,12 +1780,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.styleName"></a>
 
 ## `styleName`
-
 
 <dl class="descriptor"><dt>fontlab.Info.styleName</dt>
 <dd>
@@ -2066,12 +1792,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.trademark"></a>
 
 ## `trademark`
-
 
 <dl class="descriptor"><dt>fontlab.Info.trademark</dt>
 <dd>
@@ -2081,12 +1804,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.unitsPerEm"></a>
 
 ## `unitsPerEm`
-
 
 <dl class="descriptor"><dt>fontlab.Info.unitsPerEm</dt>
 <dd>
@@ -2096,12 +1816,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.versionMajor"></a>
 
 ## `versionMajor`
-
 
 <dl class="descriptor"><dt>fontlab.Info.versionMajor</dt>
 <dd>
@@ -2111,12 +1828,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.versionMinor"></a>
 
 ## `versionMinor`
-
 
 <dl class="descriptor"><dt>fontlab.Info.versionMinor</dt>
 <dd>
@@ -2126,12 +1840,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.xHeight"></a>
 
 ## `xHeight`
-
 
 <dl class="descriptor"><dt>fontlab.Info.xHeight</dt>
 <dd>
@@ -2141,12 +1852,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontlab.Info.year"></a>
 
 ## `year`
-
 
 <dl class="descriptor"><dt>fontlab.Info.year</dt>
 <dd>
@@ -2155,4 +1863,3 @@
 
 </dd>
 </dl>
-

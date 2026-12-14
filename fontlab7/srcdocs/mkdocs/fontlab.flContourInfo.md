@@ -1,12 +1,8 @@
-
-
 <a name="fontlab.flContourInfo"></a>
 
 # `flContourInfo`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flContourInfo</span> = <a name="fontlab.flContourInfo" href="#fontlab.flContourInfo">class flContourInfo</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flContourInfo representation
 
@@ -17,7 +13,6 @@ Constructors:
   flContourInfo(flContour, flShapeInfo)
   flContourInfo(flContour, flContourInfo)
   flContourInfo(flContour, QTransform)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flContourInfo-__delattr__" href="#flContourInfo-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -265,7 +260,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flContourInfo-cloneObject" href="#flContourInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flContourInfo-cloneObject" href="#flContourInfo-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">flObject <a href="#fontlab.flContourInfo-cloneObject">cloneObject</a>(const flObject&);</pre>
 
@@ -291,7 +286,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>contour</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>contour</dt>
 <dd>
 
 <pre class="doc" markdown="0">flContour></pre>
@@ -404,7 +399,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flContourInfo-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -412,11 +407,9 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 
-
 <a name="fontlab.flContourInfo.brectOnCanvas"></a>
 
 ## `brectOnCanvas`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.brectOnCanvas" href="#-fontlab.flContourInfo.brectOnCanvas"><span class="function-name">fontlab.flContourInfo.brectOnCanvas</span></a> = brectOnCanvas<span class="argspec">(...)</span></dt><dd>
 
@@ -424,12 +417,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.changed"></a>
 
 ## `changed`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.changed" href="#-fontlab.flContourInfo.changed"><span class="function-name">fontlab.flContourInfo.changed</span></a> = changed<span class="argspec">(...)</span></dt><dd>
 
@@ -437,12 +427,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.checkInitHistoryState"></a>
 
 ## `checkInitHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.checkInitHistoryState" href="#-fontlab.flContourInfo.checkInitHistoryState"><span class="function-name">fontlab.flContourInfo.checkInitHistoryState</span></a> = checkInitHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -450,12 +437,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.clearAboveHistory"></a>
 
 ## `clearAboveHistory`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.clearAboveHistory" href="#-fontlab.flContourInfo.clearAboveHistory"><span class="function-name">fontlab.flContourInfo.clearAboveHistory</span></a> = clearAboveHistory<span class="argspec">(...)</span></dt><dd>
 
@@ -463,12 +447,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.clearFlag"></a>
 
 ## `clearFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.clearFlag" href="#-fontlab.flContourInfo.clearFlag"><span class="function-name">fontlab.flContourInfo.clearFlag</span></a> = clearFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -476,12 +457,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.clearFlags"></a>
 
 ## `clearFlags`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.clearFlags" href="#-fontlab.flContourInfo.clearFlags"><span class="function-name">fontlab.flContourInfo.clearFlags</span></a> = clearFlags<span class="argspec">(...)</span></dt><dd>
 
@@ -489,12 +467,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.clone"></a>
 
 ## `clone`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.clone" href="#-fontlab.flContourInfo.clone"><span class="function-name">fontlab.flContourInfo.clone</span></a> = clone<span class="argspec">(...)</span></dt><dd>
 
@@ -502,12 +477,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.cloneObject"></a>
 
 ## `cloneObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.cloneObject" href="#-fontlab.flContourInfo.cloneObject"><span class="function-name">fontlab.flContourInfo.cloneObject</span></a> = cloneObject<span class="argspec">(...)</span></dt><dd>
 
@@ -515,12 +487,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.cloneSelected"></a>
 
 ## `cloneSelected`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.cloneSelected" href="#-fontlab.flContourInfo.cloneSelected"><span class="function-name">fontlab.flContourInfo.cloneSelected</span></a> = cloneSelected<span class="argspec">(...)</span></dt><dd>
 
@@ -528,12 +497,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.combine"></a>
 
 ## `combine`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.combine" href="#-fontlab.flContourInfo.combine"><span class="function-name">fontlab.flContourInfo.combine</span></a> = combine<span class="argspec">(...)</span></dt><dd>
 
@@ -541,12 +507,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.contour"></a>
 
 ## `contour`
-
 
 <dl class="descriptor"><dt>fontlab.flContourInfo.contour</dt>
 <dd>
@@ -556,12 +519,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContourInfo.createHistoryState"></a>
 
 ## `createHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.createHistoryState" href="#-fontlab.flContourInfo.createHistoryState"><span class="function-name">fontlab.flContourInfo.createHistoryState</span></a> = createHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -569,12 +529,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.createInstance"></a>
 
 ## `createInstance`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.createInstance" href="#-fontlab.flContourInfo.createInstance"><span class="function-name">fontlab.flContourInfo.createInstance</span></a> = createInstance<span class="argspec">(...)</span></dt><dd>
 
@@ -582,12 +539,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.createObject"></a>
 
 ## `createObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.createObject" href="#-fontlab.flContourInfo.createObject"><span class="function-name">fontlab.flContourInfo.createObject</span></a> = createObject<span class="argspec">(...)</span></dt><dd>
 
@@ -595,12 +549,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.currentHistoryState"></a>
 
 ## `currentHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.currentHistoryState" href="#-fontlab.flContourInfo.currentHistoryState"><span class="function-name">fontlab.flContourInfo.currentHistoryState</span></a> = currentHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -608,12 +559,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.dist"></a>
 
 ## `dist`
-
 
 <dl class="descriptor"><dt>fontlab.flContourInfo.dist</dt>
 <dd>
@@ -623,12 +571,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContourInfo.flag"></a>
 
 ## `flag`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.flag" href="#-fontlab.flContourInfo.flag"><span class="function-name">fontlab.flContourInfo.flag</span></a> = flag<span class="argspec">(...)</span></dt><dd>
 
@@ -636,20 +581,15 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.flObjectFlags"></a>
 
 ## `flObjectFlags`
 
-
 <span class="other-name">fontlab.flContourInfo.flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}
-
 
 <a name="fontlab.flContourInfo.getHitNode"></a>
 
 ## `getHitNode`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.getHitNode" href="#-fontlab.flContourInfo.getHitNode"><span class="function-name">fontlab.flContourInfo.getHitNode</span></a> = getHitNode<span class="argspec">(...)</span></dt><dd>
 
@@ -657,12 +597,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.getNodesInfo"></a>
 
 ## `getNodesInfo`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.getNodesInfo" href="#-fontlab.flContourInfo.getNodesInfo"><span class="function-name">fontlab.flContourInfo.getNodesInfo</span></a> = getNodesInfo<span class="argspec">(...)</span></dt><dd>
 
@@ -670,12 +607,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.getProperties"></a>
 
 ## `getProperties`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.getProperties" href="#-fontlab.flContourInfo.getProperties"><span class="function-name">fontlab.flContourInfo.getProperties</span></a> = getProperties<span class="argspec">(...)</span></dt><dd>
 
@@ -683,12 +617,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.getProperty"></a>
 
 ## `getProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.getProperty" href="#-fontlab.flContourInfo.getProperty"><span class="function-name">fontlab.flContourInfo.getProperty</span></a> = getProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -696,12 +627,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.getPropertyFloat"></a>
 
 ## `getPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.getPropertyFloat" href="#-fontlab.flContourInfo.getPropertyFloat"><span class="function-name">fontlab.flContourInfo.getPropertyFloat</span></a> = getPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -709,12 +637,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.getPropertyInt"></a>
 
 ## `getPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.getPropertyInt" href="#-fontlab.flContourInfo.getPropertyInt"><span class="function-name">fontlab.flContourInfo.getPropertyInt</span></a> = getPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -722,12 +647,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.getUpdateRect"></a>
 
 ## `getUpdateRect`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.getUpdateRect" href="#-fontlab.flContourInfo.getUpdateRect"><span class="function-name">fontlab.flContourInfo.getUpdateRect</span></a> = getUpdateRect<span class="argspec">(...)</span></dt><dd>
 
@@ -735,12 +657,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.glyphInfo"></a>
 
 ## `glyphInfo`
-
 
 <dl class="descriptor"><dt>fontlab.flContourInfo.glyphInfo</dt>
 <dd>
@@ -750,12 +669,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContourInfo.hasChanges"></a>
 
 ## `hasChanges`
-
 
 <dl class="descriptor"><dt>fontlab.flContourInfo.hasChanges</dt>
 <dd>
@@ -765,12 +681,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContourInfo.hasHistoryState"></a>
 
 ## `hasHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.hasHistoryState" href="#-fontlab.flContourInfo.hasHistoryState"><span class="function-name">fontlab.flContourInfo.hasHistoryState</span></a> = hasHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -778,12 +691,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.hasHistoryStates"></a>
 
 ## `hasHistoryStates`
-
 
 <dl class="descriptor"><dt>fontlab.flContourInfo.hasHistoryStates</dt>
 <dd>
@@ -793,12 +703,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContourInfo.haveObject"></a>
 
 ## `haveObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.haveObject" href="#-fontlab.flContourInfo.haveObject"><span class="function-name">fontlab.flContourInfo.haveObject</span></a> = haveObject<span class="argspec">(...)</span></dt><dd>
 
@@ -806,12 +713,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.historyStates"></a>
 
 ## `historyStates`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.historyStates" href="#-fontlab.flContourInfo.historyStates"><span class="function-name">fontlab.flContourInfo.historyStates</span></a> = historyStates<span class="argspec">(...)</span></dt><dd>
 
@@ -819,12 +723,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.id"></a>
 
 ## `id`
-
 
 <dl class="descriptor"><dt>fontlab.flContourInfo.id</dt>
 <dd>
@@ -834,12 +735,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContourInfo.independedAll"></a>
 
 ## `independedAll`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.independedAll" href="#-fontlab.flContourInfo.independedAll"><span class="function-name">fontlab.flContourInfo.independedAll</span></a> = independedAll<span class="argspec">(...)</span></dt><dd>
 
@@ -847,12 +745,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.initialHistoryState"></a>
 
 ## `initialHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.initialHistoryState" href="#-fontlab.flContourInfo.initialHistoryState"><span class="function-name">fontlab.flContourInfo.initialHistoryState</span></a> = initialHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -860,12 +755,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.instanceType"></a>
 
 ## `instanceType`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.instanceType" href="#-fontlab.flContourInfo.instanceType"><span class="function-name">fontlab.flContourInfo.instanceType</span></a> = instanceType<span class="argspec">(...)</span></dt><dd>
 
@@ -873,12 +765,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.isChanged"></a>
 
 ## `isChanged`
-
 
 <dl class="descriptor"><dt>fontlab.flContourInfo.isChanged</dt>
 <dd>
@@ -888,12 +777,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContourInfo.isEqual"></a>
 
 ## `isEqual`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.isEqual" href="#-fontlab.flContourInfo.isEqual"><span class="function-name">fontlab.flContourInfo.isEqual</span></a> = isEqual<span class="argspec">(...)</span></dt><dd>
 
@@ -901,12 +787,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.isNull"></a>
 
 ## `isNull`
-
 
 <dl class="descriptor"><dt>fontlab.flContourInfo.isNull</dt>
 <dd>
@@ -916,12 +799,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContourInfo.isPresent"></a>
 
 ## `isPresent`
-
 
 <dl class="descriptor"><dt>fontlab.flContourInfo.isPresent</dt>
 <dd>
@@ -931,12 +811,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContourInfo.isReleased"></a>
 
 ## `isReleased`
-
 
 <dl class="descriptor"><dt>fontlab.flContourInfo.isReleased</dt>
 <dd>
@@ -946,12 +823,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContourInfo.isValid"></a>
 
 ## `isValid`
-
 
 <dl class="descriptor"><dt>fontlab.flContourInfo.isValid</dt>
 <dd>
@@ -961,12 +835,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContourInfo.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontlab.flContourInfo.name</dt>
 <dd>
@@ -976,12 +847,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContourInfo.paramExT"></a>
 
 ## `paramExT`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.paramExT" href="#-fontlab.flContourInfo.paramExT"><span class="function-name">fontlab.flContourInfo.paramExT</span></a> = paramExT<span class="argspec">(...)</span></dt><dd>
 
@@ -989,12 +857,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.paramT"></a>
 
 ## `paramT`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.paramT" href="#-fontlab.flContourInfo.paramT"><span class="function-name">fontlab.flContourInfo.paramT</span></a> = paramT<span class="argspec">(...)</span></dt><dd>
 
@@ -1002,12 +867,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.refCnt"></a>
 
 ## `refCnt`
-
 
 <dl class="descriptor"><dt>fontlab.flContourInfo.refCnt</dt>
 <dd>
@@ -1017,12 +879,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContourInfo.release"></a>
 
 ## `release`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.release" href="#-fontlab.flContourInfo.release"><span class="function-name">fontlab.flContourInfo.release</span></a> = release<span class="argspec">(...)</span></dt><dd>
 
@@ -1030,12 +889,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.remove" href="#-fontlab.flContourInfo.remove"><span class="function-name">fontlab.flContourInfo.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -1043,12 +899,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.removeChild"></a>
 
 ## `removeChild`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.removeChild" href="#-fontlab.flContourInfo.removeChild"><span class="function-name">fontlab.flContourInfo.removeChild</span></a> = removeChild<span class="argspec">(...)</span></dt><dd>
 
@@ -1056,12 +909,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.removeProperty"></a>
 
 ## `removeProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.removeProperty" href="#-fontlab.flContourInfo.removeProperty"><span class="function-name">fontlab.flContourInfo.removeProperty</span></a> = removeProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -1069,12 +919,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.restoreHistoryState"></a>
 
 ## `restoreHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.restoreHistoryState" href="#-fontlab.flContourInfo.restoreHistoryState"><span class="function-name">fontlab.flContourInfo.restoreHistoryState</span></a> = restoreHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1082,12 +929,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.setExT"></a>
 
 ## `setExT`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.setExT" href="#-fontlab.flContourInfo.setExT"><span class="function-name">fontlab.flContourInfo.setExT</span></a> = setExT<span class="argspec">(...)</span></dt><dd>
 
@@ -1095,12 +939,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.setFlag"></a>
 
 ## `setFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.setFlag" href="#-fontlab.flContourInfo.setFlag"><span class="function-name">fontlab.flContourInfo.setFlag</span></a> = setFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -1108,12 +949,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.setProperty"></a>
 
 ## `setProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.setProperty" href="#-fontlab.flContourInfo.setProperty"><span class="function-name">fontlab.flContourInfo.setProperty</span></a> = setProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -1121,12 +959,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.setPropertyFloat"></a>
 
 ## `setPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.setPropertyFloat" href="#-fontlab.flContourInfo.setPropertyFloat"><span class="function-name">fontlab.flContourInfo.setPropertyFloat</span></a> = setPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -1134,12 +969,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.setPropertyInt"></a>
 
 ## `setPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.setPropertyInt" href="#-fontlab.flContourInfo.setPropertyInt"><span class="function-name">fontlab.flContourInfo.setPropertyInt</span></a> = setPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -1147,12 +979,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.shapeInfo"></a>
 
 ## `shapeInfo`
-
 
 <dl class="descriptor"><dt>fontlab.flContourInfo.shapeInfo</dt>
 <dd>
@@ -1162,12 +991,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContourInfo.tag"></a>
 
 ## `tag`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.tag" href="#-fontlab.flContourInfo.tag"><span class="function-name">fontlab.flContourInfo.tag</span></a> = tag<span class="argspec">(...)</span></dt><dd>
 
@@ -1175,12 +1001,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContourInfo.transform"></a>
 
 ## `transform`
-
 
 <dl class="descriptor"><dt>fontlab.flContourInfo.transform</dt>
 <dd>
@@ -1190,12 +1013,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContourInfo.type"></a>
 
 ## `type`
-
 
 <dl class="descriptor"><dt>fontlab.flContourInfo.type</dt>
 <dd>
@@ -1205,16 +1025,12 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContourInfo.update"></a>
 
 ## `update`
-
 
 <dl class="function"><dt><a name="-fontlab.flContourInfo.update" href="#-fontlab.flContourInfo.update"><span class="function-name">fontlab.flContourInfo.update</span></a> = update<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">update()</pre>
 
 </dd></dl>
-

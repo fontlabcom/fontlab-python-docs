@@ -20,13 +20,7 @@
  * IN THE SOFTWARE.
  */
 
-import {
-  Observable,
-  fromEvent,
-  map,
-  merge,
-  startWith
-} from "rxjs"
+import { Observable, fromEvent, map, merge, startWith } from "rxjs";
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -36,8 +30,8 @@ import {
  * Viewport offset
  */
 export interface ViewportOffset {
-  x: number                            /* Horizontal offset */
-  y: number                            /* Vertical offset */
+	x: number /* Horizontal offset */;
+	y: number /* Vertical offset */;
 }
 
 /* ----------------------------------------------------------------------------
@@ -53,10 +47,10 @@ export interface ViewportOffset {
  * @returns Viewport offset
  */
 export function getViewportOffset(): ViewportOffset {
-  return {
-    x: Math.max(0, scrollX),
-    y: Math.max(0, scrollY)
-  }
+	return {
+		x: Math.max(0, scrollX),
+		y: Math.max(0, scrollY),
+	};
 }
 
 /* ------------------------------------------------------------------------- */
@@ -67,12 +61,8 @@ export function getViewportOffset(): ViewportOffset {
  * @returns Viewport offset observable
  */
 export function watchViewportOffset(): Observable<ViewportOffset> {
-  return merge(
-    fromEvent(window, "scroll", { passive: true }),
-    fromEvent(window, "resize", { passive: true })
-  )
-    .pipe(
-      map(getViewportOffset),
-      startWith(getViewportOffset())
-    )
+	return merge(
+		fromEvent(window, "scroll", { passive: true }),
+		fromEvent(window, "resize", { passive: true }),
+	).pipe(map(getViewportOffset), startWith(getViewportOffset()));
 }

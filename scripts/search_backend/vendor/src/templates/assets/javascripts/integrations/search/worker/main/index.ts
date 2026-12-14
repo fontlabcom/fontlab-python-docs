@@ -20,17 +20,14 @@
  * IN THE SOFTWARE.
  */
 
-import lunr from "lunr"
+import lunr from "lunr";
 
-import { getElement } from "~/browser/element/_"
-import "~/polyfills"
+import { getElement } from "~/browser/element/_";
+import "~/polyfills";
 
-import { Search } from "../../_"
-import { SearchConfig } from "../../config"
-import {
-  SearchMessage,
-  SearchMessageType
-} from "../message"
+import { Search } from "../../_";
+import { SearchConfig } from "../../config";
+import { SearchMessage, SearchMessageType } from "../message";
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -51,7 +48,7 @@ import {
  * @returns Promise resolving with no result
  */
 declare global {
-  function importScripts(...urls: string[]): Promise<void> | void
+	function importScripts(...urls: string[]): Promise<void> | void;
 }
 
 /* ----------------------------------------------------------------------------
@@ -61,7 +58,7 @@ declare global {
 /**
  * Search index
  */
-let index: Search
+let index: Search;
 
 /* ----------------------------------------------------------------------------
  * Helper functions
@@ -82,52 +79,44 @@ let index: Search
  *
  * @returns Promise resolving with no result
  */
-async function setupSearchLanguages(
-  config: SearchConfig
-): Promise<void> {
-  let base = "../lunr"
+async function setupSearchLanguages(config: SearchConfig): Promise<void> {
+	let base = "../lunr";
 
-  /* Detect `iframe-worker` and fix base URL */
-  if (typeof parent !== "undefined" && "IFrameWorker" in parent) {
-    const worker = getElement<HTMLScriptElement>("script[src]")
-    const [path] = worker.src.split("/worker")
+	/* Detect `iframe-worker` and fix base URL */
+	if (typeof parent !== "undefined" && "IFrameWorker" in parent) {
+		const worker = getElement<HTMLScriptElement>("script[src]");
+		const [path] = worker.src.split("/worker");
 
-    /* Prefix base with path */
-    base = base.replace("..", path)
-  }
+		/* Prefix base with path */
+		base = base.replace("..", path);
+	}
 
-  /* Add scripts for languages */
-  const scripts = []
-  for (const lang of config.lang) {
-    switch (lang) {
+	/* Add scripts for languages */
+	const scripts = [];
+	for (const lang of config.lang) {
+		switch (lang) {
+			/* Add segmenter for Japanese */
+			case "ja":
+				scripts.push(`${base}/tinyseg.js`);
+				break;
 
-      /* Add segmenter for Japanese */
-      case "ja":
-        scripts.push(`${base}/tinyseg.js`)
-        break
+			/* Add segmenter for Hindi and Thai */
+			case "hi":
+			case "th":
+				scripts.push(`${base}/wordcut.js`);
+				break;
+		}
 
-      /* Add segmenter for Hindi and Thai */
-      case "hi":
-      case "th":
-        scripts.push(`${base}/wordcut.js`)
-        break
-    }
+		/* Add language support */
+		if (lang !== "en") scripts.push(`${base}/min/lunr.${lang}.min.js`);
+	}
 
-    /* Add language support */
-    if (lang !== "en")
-      scripts.push(`${base}/min/lunr.${lang}.min.js`)
-  }
+	/* Add multi-language support */
+	if (config.lang.length > 1) scripts.push(`${base}/min/lunr.multi.min.js`);
 
-  /* Add multi-language support */
-  if (config.lang.length > 1)
-    scripts.push(`${base}/min/lunr.multi.min.js`)
-
-  /* Load scripts synchronously */
-  if (scripts.length)
-    await importScripts(
-      `${base}/min/lunr.stemmer.support.min.js`,
-      ...scripts
-    )
+	/* Load scripts synchronously */
+	if (scripts.length)
+		await importScripts(`${base}/min/lunr.stemmer.support.min.js`, ...scripts);
 }
 
 /* ----------------------------------------------------------------------------
@@ -141,42 +130,39 @@ async function setupSearchLanguages(
  *
  * @returns Target message
  */
-export async function handler(
-  message: SearchMessage
-): Promise<SearchMessage> {
-  switch (message.type) {
+export async function handler(message: SearchMessage): Promise<SearchMessage> {
+	switch (message.type) {
+		/* Search setup message */
+		case SearchMessageType.SETUP:
+			await setupSearchLanguages(message.data.config);
+			index = new Search(message.data);
+			return {
+				type: SearchMessageType.READY,
+			};
 
-    /* Search setup message */
-    case SearchMessageType.SETUP:
-      await setupSearchLanguages(message.data.config)
-      index = new Search(message.data)
-      return {
-        type: SearchMessageType.READY
-      }
+		/* Search query message */
+		case SearchMessageType.QUERY:
+			const query = message.data;
+			try {
+				return {
+					type: SearchMessageType.RESULT,
+					data: index.search(query),
+				};
 
-    /* Search query message */
-    case SearchMessageType.QUERY:
-      const query = message.data
-      try {
-        return {
-          type: SearchMessageType.RESULT,
-          data: index.search(query)
-        }
+				/* Return empty result in case of error */
+			} catch (err) {
+				console.warn(`Invalid query: ${query} – see https://bit.ly/2s3ChXG`);
+				console.warn(err);
+				return {
+					type: SearchMessageType.RESULT,
+					data: { items: [] },
+				};
+			}
 
-      /* Return empty result in case of error */
-      } catch (err) {
-        console.warn(`Invalid query: ${query} – see https://bit.ly/2s3ChXG`)
-        console.warn(err)
-        return {
-          type: SearchMessageType.RESULT,
-          data: { items: [] }
-        }
-      }
-
-    /* All other messages */
-    default:
-      throw new TypeError("Invalid message type")
-  }
+		/* All other messages */
+		default:
+			throw new TypeError("Invalid message type");
+	}
 }
 
 /* ----------------------------------------------------------------------------
@@ -184,12 +170,12 @@ export async function handler(
  * ------------------------------------------------------------------------- */
 
 /* Expose Lunr.js in global scope, or stemmers won't work */
-self.lunr = lunr
+self.lunr = lunr;
 
 /* Monkey-patch Lunr.js to mitigate https://t.ly/68TLq */
-lunr.utils.warn = console.warn
+lunr.utils.warn = console.warn;
 
 /* Handle messages */
-addEventListener("message", async ev => {
-  postMessage(await handler(ev.data))
-})
+addEventListener("message", async (ev) => {
+	postMessage(await handler(ev.data));
+});

@@ -1,9 +1,6 @@
-
-
 <a name="typerig.core.func.geometry"></a>
 
 # `typerig.core.func.geometry`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.core.html">core</a>.<a href="./typerig.core.func.html">func</a>.geometry (<span class="info">version 0.26.2)</h2> <div class="module">  <div class="docstring">
 
@@ -139,11 +136,9 @@ Returns:
 </dd></dl>
 </dl></div></div>
 
-
 <a name="typerig.core.func.geometry.get_angle"></a>
 
 ## `get_angle`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.geometry.get_angle" href="#-typerig.core.func.geometry.get_angle"><span class="function-name">typerig.core.func.geometry.get_angle</span></a> = get_angle<span class="argspec">(x, y, degrees<span class="parameter-default">=True</span>)</span></dt><dd>
 
@@ -151,12 +146,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.geometry.ccw"></a>
 
 ## `ccw`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.geometry.ccw" href="#-typerig.core.func.geometry.ccw"><span class="function-name">typerig.core.func.geometry.ccw</span></a> = ccw<span class="argspec">(A, B, C)</span></dt><dd>
 
@@ -164,12 +156,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.geometry.intersect"></a>
 
 ## `intersect`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.geometry.intersect" href="#-typerig.core.func.geometry.intersect"><span class="function-name">typerig.core.func.geometry.intersect</span></a> = intersect<span class="argspec">(A, B, C, D)</span></dt><dd>
 
@@ -177,12 +166,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.geometry.point_in_triangle"></a>
 
 ## `point_in_triangle`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.geometry.point_in_triangle" href="#-typerig.core.func.geometry.point_in_triangle"><span class="function-name">typerig.core.func.geometry.point_in_triangle</span></a> = point_in_triangle<span class="argspec">(point, triangle)</span></dt><dd>
 
@@ -196,12 +182,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.geometry.point_in_polygon"></a>
 
 ## `point_in_polygon`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.geometry.point_in_polygon" href="#-typerig.core.func.geometry.point_in_polygon"><span class="function-name">typerig.core.func.geometry.point_in_polygon</span></a> = point_in_polygon<span class="argspec">(point, polygon)</span></dt><dd>
 
@@ -215,12 +198,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.geometry.point_rotate"></a>
 
 ## `point_rotate`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.geometry.point_rotate" href="#-typerig.core.func.geometry.point_rotate"><span class="function-name">typerig.core.func.geometry.point_rotate</span></a> = point_rotate<span class="argspec">(center, point, angle)</span></dt><dd>
 
@@ -234,12 +214,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.geometry.line_slope"></a>
 
 ## `line_slope`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.geometry.line_slope" href="#-typerig.core.func.geometry.line_slope"><span class="function-name">typerig.core.func.geometry.line_slope</span></a> = line_slope<span class="argspec">(p0, p1)</span></dt><dd>
 
@@ -252,12 +229,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.geometry.line_angle"></a>
 
 ## `line_angle`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.geometry.line_angle" href="#-typerig.core.func.geometry.line_angle"><span class="function-name">typerig.core.func.geometry.line_angle</span></a> = line_angle<span class="argspec">(p0, p1, degrees<span class="parameter-default">=True</span>)</span></dt><dd>
 
@@ -271,12 +245,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.geometry.line_y_intercept"></a>
 
 ## `line_y_intercept`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.geometry.line_y_intercept" href="#-typerig.core.func.geometry.line_y_intercept"><span class="function-name">typerig.core.func.geometry.line_y_intercept</span></a> = line_y_intercept<span class="argspec">(p0, p1)</span></dt><dd>
 
@@ -289,12 +260,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.geometry.line_solve_y"></a>
 
 ## `line_solve_y`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.geometry.line_solve_y" href="#-typerig.core.func.geometry.line_solve_y"><span class="function-name">typerig.core.func.geometry.line_solve_y</span></a> = line_solve_y<span class="argspec">(p0, p1, x)</span></dt><dd>
 
@@ -302,12 +270,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.geometry.line_solve_x"></a>
 
 ## `line_solve_x`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.geometry.line_solve_x" href="#-typerig.core.func.geometry.line_solve_x"><span class="function-name">typerig.core.func.geometry.line_solve_x</span></a> = line_solve_x<span class="argspec">(p0, p1, y)</span></dt><dd>
 
@@ -315,12 +280,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.geometry.line_intersect"></a>
 
 ## `line_intersect`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.geometry.line_intersect" href="#-typerig.core.func.geometry.line_intersect"><span class="function-name">typerig.core.func.geometry.line_intersect</span></a> = line_intersect<span class="argspec">(a0, a1, b0, b1)</span></dt><dd>
 
@@ -332,12 +294,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.geometry.checkSmooth"></a>
 
 ## `checkSmooth`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.geometry.checkSmooth" href="#-typerig.core.func.geometry.checkSmooth"><span class="function-name">typerig.core.func.geometry.checkSmooth</span></a> = checkSmooth<span class="argspec">(firstAngle, lastAngle, error<span class="parameter-default">=4</span>)</span></dt><dd>
 
@@ -346,12 +305,9 @@ Adapted from RoboFont pens. (NOTE: To be deleted)</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.geometry.checkInnerOuter"></a>
 
 ## `checkInnerOuter`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.geometry.checkInnerOuter" href="#-typerig.core.func.geometry.checkInnerOuter"><span class="function-name">typerig.core.func.geometry.checkInnerOuter</span></a> = checkInnerOuter<span class="argspec">(firstAngle, lastAngle)</span></dt><dd>
 
@@ -359,4 +315,3 @@ Adapted from RoboFont pens. (NOTE: To be deleted)</pre>
 Adapted from RoboFont pens. (NOTE: To be deleted)</pre>
 
 </dd></dl>
-

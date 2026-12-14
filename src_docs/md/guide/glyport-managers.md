@@ -1,6 +1,7 @@
 ---
 this_file: src_docs/md/guide/glyport-managers.md
 ---
+
 # Select the metadata manager before reading Glyph Info
 
 Use `glyph.glyphInfo` for metadata resolved through that glyph's parent font and
@@ -18,14 +19,14 @@ saved/reopened results, proprietary resource completeness or every Glyphs versio
 
 ## Distinguish manager reads and snapshots
 
-| Operation | Meaning |
-| --- | --- |
-| `font.glyphsInfo()` | Ask the parent document for `valueForKey_("glyphsInfo")`; only nil falls back to the shared manager |
-| `glyph.glyphInfo` | Ask that selected manager for `glyphInfoForGlyph_(glyph)` |
-| `manager.infoFromDataForName_` / `infoFromDataForUnicode_` | Read a canonical raw indexed view, without name synthesis or production filling |
-| `manager.glyphInfoForName_` | Resolve a name in this manager and fill eligible nil production metadata |
-| `copy(info)` / `deepcopy(info)` | Copy the record containers and production cell; component objects remain shallow references |
-| `GSGlyphInfo(glyph)` | Freeze a snapshot of raw glyph getters; this is distinct from the parent-aware property |
+| Operation                                                  | Meaning                                                                                             |
+| ---------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| `font.glyphsInfo()`                                        | Ask the parent document for `valueForKey_("glyphsInfo")`; only nil falls back to the shared manager |
+| `glyph.glyphInfo`                                          | Ask that selected manager for `glyphInfoForGlyph_(glyph)`                                           |
+| `manager.infoFromDataForName_` / `infoFromDataForUnicode_` | Read a canonical raw indexed view, without name synthesis or production filling                     |
+| `manager.glyphInfoForName_`                                | Resolve a name in this manager and fill eligible nil production metadata                            |
+| `copy(info)` / `deepcopy(info)`                            | Copy the record containers and production cell; component objects remain shallow references         |
+| `GSGlyphInfo(glyph)`                                       | Freeze a snapshot of raw glyph getters; this is distinct from the parent-aware property             |
 
 A detached `GSGlyph("A")` has no parent manager. Its `glyphInfo` property refuses;
 the explicit snapshot constructor remains available. An owned manager can also
@@ -129,6 +130,7 @@ old view continues to describe its original record. A returned nil is returned
 as nil; it is not permission to query another font.
 
 <!-- example: glyport-manager-document-selection -->
+
 ```python
 from fontlab_glyport.glyphsapp import GSGlyphsInfo
 
@@ -156,6 +158,7 @@ A local miss can return the shared index's same view. A name fill changes the
 shared record's production cell; copies taken before that fill retain nil.
 
 <!-- example: glyport-manager-raw-copy -->
+
 ```python
 from copy import copy, deepcopy
 from fontlab_glyport.glyphsapp import GSGlyphsInfo
@@ -182,6 +185,7 @@ preserves raw case, group, groupIdx and direction, while the property applies
 the selected record and enabled stored overlays. Neither read refreshes the glyph.
 
 <!-- example: glyport-manager-frozen-constructor -->
+
 ```python
 from fontlab_glyport.errors import UnsupportedCapability
 
@@ -217,6 +221,7 @@ its overlay. Keep-name categories and earlier explicit refusals have their own
 branches; do not infer a universal overlay result from this owned letter case.
 
 <!-- example: glyport-manager-six-overlays -->
+
 ```python
 manager, record = owned_manager()
 exports, font = owned_exports(manager)
@@ -241,6 +246,7 @@ detached direction reset refuses. Raw direction accepts owned integers 0–255;
 bool and arbitrary bridge coercions are outside these scalar setters.
 
 <!-- example: glyport-manager-group-direction-reset -->
+
 ```python
 manager, _ = owned_manager()
 exports, font = owned_exports(manager)
@@ -272,6 +278,7 @@ Outline components and Unicode NFD do not supply those recipes. Description,
 stored production and raw primary/legacy Unicode remain separate contracts.
 
 <!-- example: glyport-manager-public-unknown -->
+
 ```python
 from fontlab_glyport.errors import UnsupportedCapability
 from fontlab_glyport.glyphsapp import GSGlyphsInfo
@@ -296,14 +303,14 @@ factory calls with no profile use Glyphs4; factory profiles must be explicit
 constructs these providers. Do not combine the public Glyphs3 keyword/formatting
 contract with Glyphs4 integer font forwarding.
 
-| Observable detail | Glyphs2 | Glyphs3 | Glyphs4 |
-| --- | --- | --- | --- |
-| Name first keyword | `String` | `name` | `name` |
-| Unicode first keyword | `String` | `String` | `string_or_int` |
-| Integer test | `type(value) is int` | `isinstance(value, int)` | `isinstance(value, int)` |
-| Integer Unicode conversion | `"%04X" % value` | `"%04X" % value` | `f"{value:04X}"` |
-| Integer Name call | instance Unicode method without font keyword | same | instance Unicode method with `font=font`, including None |
-| Explicit-font string Name / direct Unicode | exact font manager | exact font manager | exact font manager |
+| Observable detail                          | Glyphs2                                      | Glyphs3                  | Glyphs4                                                  |
+| ------------------------------------------ | -------------------------------------------- | ------------------------ | -------------------------------------------------------- |
+| Name first keyword                         | `String`                                     | `name`                   | `name`                                                   |
+| Unicode first keyword                      | `String`                                     | `String`                 | `string_or_int`                                          |
+| Integer test                               | `type(value) is int`                         | `isinstance(value, int)` | `isinstance(value, int)`                                 |
+| Integer Unicode conversion                 | `"%04X" % value`                             | `"%04X" % value`         | `f"{value:04X}"`                                         |
+| Integer Name call                          | instance Unicode method without font keyword | same                     | instance Unicode method with `font=font`, including None |
+| Explicit-font string Name / direct Unicode | exact font manager                           | exact font manager       | exact font manager                                       |
 
 An int subclass or bool reaches the Glyphs2 manager unchanged. Glyphs3 percent
 formatting does not call its `__format__`; Glyphs4 f-string formatting does.
@@ -311,6 +318,7 @@ Four is minimum width, not a scalar validator. Negative/huge integers retain
 wrapper spelling. Wrong-version keywords fail ordinary Python binding.
 
 <!-- example: glyport-manager-profile-signatures -->
+
 ```python
 import inspect
 
@@ -338,6 +346,7 @@ received object. This tests the real wrapper before metadata input validation;
 it does not claim arbitrary bridge objects are valid raw Unicode keys.
 
 <!-- example: glyport-manager-profile-format-forward -->
+
 ```python
 class Recorder:
     def glyphInfoForUnicode_(self, value):
@@ -390,6 +399,7 @@ a real backend nor a Qt/application/framework API. Context closure closes the
 owned bridge. Production scripts obtain their provider from the execution host.
 
 <!-- example: glyport-manager-provider-profiles -->
+
 ```python
 from unittest.mock import patch
 import inspect
@@ -453,6 +463,7 @@ nil/zero defaults differ from unknown maintained public data. Reused records can
 remain addressable in dictionaries without being appended again to a row list.
 
 <!-- example: glyport-manager-custom-partial-failure -->
+
 ```python
 from tempfile import TemporaryDirectory
 from types import SimpleNamespace
@@ -491,6 +502,7 @@ Arabic fallback marks and fraction resources remain unavailable when unknown.
 It is a source-order mutation, not a generally repeatable reset or transaction.
 
 <!-- example: glyport-manager-custom-finalize -->
+
 ```python
 from copy import copy
 from tempfile import TemporaryDirectory
@@ -530,6 +542,7 @@ domains remain separate. This example uses a private temporary directory with on
 matching file; it does not assume order among multiple directory entries.
 
 <!-- example: glyport-manager-custom-discovery -->
+
 ```python
 from tempfile import TemporaryDirectory
 from fontlab_glyport.glyphsapp import GSGlyphsInfo
@@ -602,6 +615,7 @@ directories have explicit fixture policies. This qualifies those algorithms,
 that schedule and those inputs only; it supplies no proprietary embedded lists.
 
 <!-- setup: glyport-local-lifecycle -->
+
 ```python
 from contextlib import contextmanager
 from types import SimpleNamespace
@@ -726,6 +740,7 @@ the invented sequential scheduler above. A successful constructor says nothing
 about native resource availability.
 
 <!-- example: glyport-local-connected-constructor -->
+
 ```python
 with owned_lifecycle() as (provider, url, data):
     receiver = GSGlyphsInfo.alloc()
@@ -756,6 +771,7 @@ receive fresh unsigned 32-bit indices and component finalization. Earlier views
 can remain canonical and addressable even when absent from the new row list.
 
 <!-- example: glyport-local-reload-identity -->
+
 ```python
 with owned_lifecycle() as (provider, url, data):
     manager = GSGlyphsInfo.alloc().initWithLocalFile_(url)
@@ -796,6 +812,7 @@ containers untouched; custom parsing can retain completed earlier rows on failur
 Neither scanner is a general XML normalizer or a proprietary GlyphData replacement.
 
 <!-- example: glyport-local-base-custom-fields -->
+
 ```python
 with owned_lifecycle() as (provider, url, data):
     manager = GSGlyphsInfo.alloc().initWithLocalFile_(url)
@@ -830,6 +847,7 @@ loader result with a nonnil error is presented by `loadGlyphInfo`, which then
 continues; an exception has a different control path.
 
 <!-- example: glyport-local-error-slot-boundaries -->
+
 ```python
 with owned_lifecycle() as (provider, url, data):
     manager = GSGlyphsInfo.alloc().initWithLocalFile_(url)
@@ -862,6 +880,7 @@ pending work on an exceptional return. These subclasses inject failures at the
 actual public dispatch boundary; they do not claim a complete alternate loader.
 
 <!-- example: glyport-local-typed-component-recovery -->
+
 ```python
 class MarkedFailure(GSGlyphsInfo):
     def updateComponentsInfos(self):
@@ -877,6 +896,7 @@ with owned_lifecycle() as (provider, url, data):
 ```
 
 <!-- example: glyport-local-exception-keeps-pending -->
+
 ```python
 class OrdinaryFailure(GSGlyphsInfo):
     def updateComponentsInfos(self):
@@ -906,6 +926,7 @@ field reads the current rows separately. A nil field requires an explicit
 collection policy; Python truthiness is not a substitute for Foundation KVC.
 
 <!-- example: glyport-local-summary-current-rows -->
+
 ```python
 from fontlab_glyport.glyphsapp.info_lifecycle import summarize
 
@@ -967,6 +988,7 @@ The summary runs at the intermediate barrier before those rows are appended,
 so its script list need not contain `han`.
 
 <!-- example: glyport-generation-fixed-ranges-profiles -->
+
 ```python
 with owned_lifecycle() as (provider, url, data):
     manager = GSGlyphsInfo.alloc().initWithLocalFile_(None)
@@ -1013,6 +1035,7 @@ a new row while the old encoding still selects the original row. Repeated bank
 entries remain distinct listed records; the last commit wins in both maps.
 
 <!-- example: glyport-generation-collisions -->
+
 ```python
 with owned_lifecycle() as (provider, url, data):
     provider.base.write_text(provider.base.read_text() +
@@ -1044,6 +1067,7 @@ all fixed ranges, but finishes the last submitted job first. It demonstrates a
 second permitted order; it does not model concurrent native queue timing.
 
 <!-- example: glyport-generation-chunk-completion -->
+
 ```python
 class ReverseQueue(OwnedQueue):
     def waitUntilAllOperationsAreFinished(self):
@@ -1079,6 +1103,7 @@ complete operation even though the fixture stores only three syllable targets.
 Unicode NFD supplies an independent scalar oracle, not a proprietary recipe bank.
 
 <!-- example: glyport-generation-hangul-tuples -->
+
 ```python
 import unicodedata
 
@@ -1105,6 +1130,7 @@ does not rerun general component finalization or rebuild unrelated caches.
 The following snapshot checks every existing raw field by identity.
 
 <!-- example: glyport-generation-storage-preservation -->
+
 ```python
 with owned_lifecycle() as (provider, url, data):
     manager = GSGlyphsInfo.alloc().initWithLocalFile_(None)
@@ -1131,6 +1157,7 @@ These direct map assignments are owned source controls; production callers
 should use their qualified loading path.
 
 <!-- example: glyport-generation-hangul-current-index -->
+
 ```python
 with owned_lifecycle() as (provider, url, data):
     manager = GSGlyphsInfo.alloc().initWithLocalFile_(None)
@@ -1161,6 +1188,7 @@ and the unrelated later queue entry remain. The constructor's protected enqueue
 interval does not catch an error raised by a later callback.
 
 <!-- example: glyport-generation-hangul-missing-queued -->
+
 ```python
 class MissingTrailing(GSGlyphsInfo):
     def glyphInfoForUnicode_(self, code):
@@ -1194,6 +1222,7 @@ It does not append any partially collected Chinese rows or drain the remaining
 jobs on unwind. The supplied base rows remain and later work stays queued.
 
 <!-- example: glyport-generation-missing-bank -->
+
 ```python
 from fontlab_glyport.errors import UnsupportedCapability
 

@@ -21,31 +21,31 @@
  */
 
 import {
-  EMPTY,
-  Observable,
-  combineLatest,
-  distinctUntilChanged,
-  filter,
-  map,
-  of,
-  switchMap,
-  zip
-} from "rxjs"
+	EMPTY,
+	Observable,
+	combineLatest,
+	distinctUntilChanged,
+	filter,
+	map,
+	of,
+	switchMap,
+	zip,
+} from "rxjs";
 
-import { feature } from "~/_"
+import { feature } from "~/_";
 import {
-  Viewport,
-  getElements,
-  getOptionalElement,
-  requestHTML,
-  watchElementFocus,
-  watchElementHover
-} from "~/browser"
-import { Sitemap } from "~/integrations"
-import { renderTooltip2 } from "~/templates"
+	Viewport,
+	getElements,
+	getOptionalElement,
+	requestHTML,
+	watchElementFocus,
+	watchElementHover,
+} from "~/browser";
+import { Sitemap } from "~/integrations";
+import { renderTooltip2 } from "~/templates";
 
-import { Component } from "../../_"
-import { mountTooltip2 } from "../../tooltip2"
+import { Component } from "../../_";
+import { mountTooltip2 } from "../../tooltip2";
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -64,10 +64,10 @@ export interface Link {}
  * Dependencies
  */
 interface Dependencies {
-  sitemap$: Observable<Sitemap>        // Sitemap observable
-  viewport$: Observable<Viewport>      // Viewport observable
-  target$: Observable<HTMLElement>     // Location target observable
-  print$: Observable<boolean>          // Media print observable
+	sitemap$: Observable<Sitemap>; // Sitemap observable
+	viewport$: Observable<Viewport>; // Viewport observable
+	target$: Observable<HTMLElement>; // Location target observable
+	print$: Observable<boolean>; // Media print observable
 }
 
 /* ----------------------------------------------------------------------------
@@ -77,7 +77,7 @@ interface Dependencies {
 /**
  * Global sequence number for instant previews
  */
-let sequence = 0
+let sequence = 0;
 
 /* ----------------------------------------------------------------------------
  * Helper functions
@@ -91,20 +91,20 @@ let sequence = 0
  * @returns Elements until next heading
  */
 function extract(headline: HTMLElement): HTMLElement[] {
-  const newHeading = document.createElement("h3")
-  newHeading.innerHTML = headline.innerHTML
-  const els = [newHeading]
+	const newHeading = document.createElement("h3");
+	newHeading.innerHTML = headline.innerHTML;
+	const els = [newHeading];
 
-  //
-  let nextElement = headline.nextElementSibling
-  while (nextElement && !(nextElement instanceof HTMLHeadingElement)) {
-    // @ts-expect-error - fix once instant previews are stable
-    els.push(nextElement as HTMLElement)
-    nextElement = nextElement.nextElementSibling
-  }
+	//
+	let nextElement = headline.nextElementSibling;
+	while (nextElement && !(nextElement instanceof HTMLHeadingElement)) {
+		// @ts-expect-error - fix once instant previews are stable
+		els.push(nextElement as HTMLElement);
+		nextElement = nextElement.nextElementSibling;
+	}
 
-  //
-  return els
+	//
+	return els;
 }
 
 /**
@@ -120,33 +120,30 @@ function extract(headline: HTMLElement): HTMLElement[] {
  *
  * @returns Document observable
  */
-function resolve(
-  document: Document, base: URL | string
-): Observable<Document> {
+function resolve(document: Document, base: URL | string): Observable<Document> {
+	// Replace all links
+	for (const el of getElements("[href], [src]", document))
+		for (const key of ["href", "src"]) {
+			const value = el.getAttribute(key);
+			if (value && !/^(?:[a-z]+:)?\/\//i.test(value)) {
+				// @ts-expect-error - trick: self-assign to resolve URL
+				el[key] = new URL(el.getAttribute(key), base).toString();
+				break;
+			}
+		}
 
-  // Replace all links
-  for (const el of getElements("[href], [src]", document))
-    for (const key of ["href", "src"]) {
-      const value = el.getAttribute(key)
-      if (value && !/^(?:[a-z]+:)?\/\//i.test(value)) {
-        // @ts-expect-error - trick: self-assign to resolve URL
-        el[key] = new URL(el.getAttribute(key), base).toString()
-        break
-      }
-    }
+	// Ensure ids are free of collisions (e.g. content tabs)
+	for (const el of getElements("[name^=__], [for]", document))
+		for (const key of ["id", "for", "name"]) {
+			const value = el.getAttribute(key);
+			if (value) {
+				el.setAttribute(key, `${value}$preview_${sequence}`);
+			}
+		}
 
-  // Ensure ids are free of collisions (e.g. content tabs)
-  for (const el of getElements("[name^=__], [for]", document))
-    for (const key of ["id", "for", "name"]) {
-      const value = el.getAttribute(key)
-      if (value) {
-        el.setAttribute(key, `${value}$preview_${sequence}`)
-      }
-    }
-
-  // Return document observable
-  sequence++
-  return of(document)
+	// Return document observable
+	sequence++;
+	return of(document);
 }
 
 /* ----------------------------------------------------------------------------
@@ -162,80 +159,75 @@ function resolve(
  * @returns Link component observable
  */
 export function mountLink(
-  el: HTMLElement, dependencies: Dependencies
+	el: HTMLElement,
+	dependencies: Dependencies,
 ): Observable<Component<Link>> {
-  const { sitemap$ } = dependencies
-  if (!(el instanceof HTMLAnchorElement))
-    return EMPTY
+	const { sitemap$ } = dependencies;
+	if (!(el instanceof HTMLAnchorElement)) return EMPTY;
 
-  //
-  if (!(
-    feature("navigation.instant.preview") ||
-    el.hasAttribute("data-preview")
-  ))
-    return EMPTY
+	//
+	if (
+		!(feature("navigation.instant.preview") || el.hasAttribute("data-preview"))
+	)
+		return EMPTY;
 
-  // Remove title, as it will overlay the instant preview, and we want to give
-  // instant previews precedence over titles – see https://t.ly/o0_Rk
-  el.removeAttribute("title")
+	// Remove title, as it will overlay the instant preview, and we want to give
+	// instant previews precedence over titles – see https://t.ly/o0_Rk
+	el.removeAttribute("title");
 
-  const active$ =
-    combineLatest([
-      watchElementFocus(el),
-      watchElementHover(el)
-    ])
-      .pipe(
-        map(([focus, hover]) => focus || hover),
-        distinctUntilChanged(),
-        filter(active => active)
-      )
+	const active$ = combineLatest([
+		watchElementFocus(el),
+		watchElementHover(el),
+	]).pipe(
+		map(([focus, hover]) => focus || hover),
+		distinctUntilChanged(),
+		filter((active) => active),
+	);
 
-  // @todo: this is taken from the handle function in instant loading - we
-  // should generalize this once instant loading becomes stable.
-  const elements$ = zip([sitemap$, active$]).pipe(
-    switchMap(([sitemap]) => {
-      const url = new URL(el.href)
-      url.search = url.hash = ""
+	// @todo: this is taken from the handle function in instant loading - we
+	// should generalize this once instant loading becomes stable.
+	const elements$ = zip([sitemap$, active$]).pipe(
+		switchMap(([sitemap]) => {
+			const url = new URL(el.href);
+			url.search = url.hash = "";
 
-      //
-      if (!sitemap.has(`${url}`))
-        return EMPTY
+			//
+			if (!sitemap.has(`${url}`)) return EMPTY;
 
-      //
-      return of(url)
-    }),
-    switchMap(url => requestHTML(url).pipe(
-      switchMap(doc => resolve(doc, url))
-    )),
-    switchMap(doc => {
-      const selector = el.hash
-        ? `article [id="${el.hash.slice(1)}"]`
-        : "article h1"
+			//
+			return of(url);
+		}),
+		switchMap((url) =>
+			requestHTML(url).pipe(switchMap((doc) => resolve(doc, url))),
+		),
+		switchMap((doc) => {
+			const selector = el.hash
+				? `article [id="${el.hash.slice(1)}"]`
+				: "article h1";
 
-      //
-      const target = getOptionalElement(selector, doc)
-      if (typeof target === "undefined")
-        return EMPTY
+			//
+			const target = getOptionalElement(selector, doc);
+			if (typeof target === "undefined") return EMPTY;
 
-      //
-      return of(extract(target))
-    })
-  )
+			//
+			return of(extract(target));
+		}),
+	);
 
-  //
-  return elements$.pipe(
-    switchMap(els => {
-      const content$ = new Observable<HTMLElement>(observer => {
-        const node = renderTooltip2(...els)
-        observer.next(node)
+	//
+	return elements$.pipe(
+		switchMap((els) => {
+			const content$ = new Observable<HTMLElement>((observer) => {
+				const node = renderTooltip2(...els);
+				observer.next(node);
 
-        //
-        document.body.append(node)
-        return () => node.remove()
-      })
+				//
+				document.body.append(node);
+				return () => node.remove();
+			});
 
-      //
-      return mountTooltip2(el, { content$,  ...dependencies })
-    })
-  )
+			//
+			return mountTooltip2(el, { content$, ...dependencies });
+		}),
+	);
 }

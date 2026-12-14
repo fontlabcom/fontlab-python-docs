@@ -1,6 +1,7 @@
 ---
 this_file: src_docs/md/packages/echopy.md
 ---
+
 # Echopy
 
 Echopy makes FontLab's native Python API readable by editors, type checkers and
@@ -116,15 +117,15 @@ Read the declaration and its docstring together. A Python signature can express
 argument order and defaults, but it cannot prove native overload selection or
 implicit conversions.
 
-| Declaration text | How to read it |
-| --- | --- |
-| `value, /` | The recorded parameter is positional-only. |
-| `*, label` | The recorded parameter is keyword-only. |
-| `count=3` | The declaration records a literal default. |
-| `value=...` | The actual default may be omitted; consult the captured documentation rather than passing `...` as a substitute. |
-| `*args, **kwargs` | The declaration is variadic. It may be a fallback for missing or ambiguous metadata; it does not mean every argument is accepted. |
-| `Any` | The declaration does not constrain that type; it is not proof of native compatibility. |
-| `@staticmethod` or `@classmethod` | The declaration records that binding kind. Its absence does not prove that an unknown native descriptor is an instance method. |
+| Declaration text                  | How to read it                                                                                                                    |
+| --------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| `value, /`                        | The recorded parameter is positional-only.                                                                                        |
+| `*, label`                        | The recorded parameter is keyword-only.                                                                                           |
+| `count=3`                         | The declaration records a literal default.                                                                                        |
+| `value=...`                       | The actual default may be omitted; consult the captured documentation rather than passing `...` as a substitute.                  |
+| `*args, **kwargs`                 | The declaration is variadic. It may be a fallback for missing or ambiguous metadata; it does not mean every argument is accepted. |
+| `Any`                             | The declaration does not constrain that type; it is not proof of native compatibility.                                            |
+| `@staticmethod` or `@classmethod` | The declaration records that binding kind. Its absence does not prove that an unknown native descriptor is an instance method.    |
 
 Print the recorded constructor signature and documentation from the installed
 sidecar. This reads text only, so an unsupported constructor is never called:
@@ -211,12 +212,12 @@ runtime providers used by adapted scripts.
 
 Producer-derived shim freshness and native API fidelity are separate checks:
 
-| Check | What it establishes |
-| --- | --- |
-| Regenerate shims against pinned producer files | Declarations match those producer inputs |
-| Compare the generated files and provenance | The generated output is reproducible |
-| Run offline tests | The tested Python behavior works outside FontLab |
-| Run installed artifacts in FontLab | The exercised behavior works on that host build |
+| Check                                          | What it establishes                              |
+| ---------------------------------------------- | ------------------------------------------------ |
+| Regenerate shims against pinned producer files | Declarations match those producer inputs         |
+| Compare the generated files and provenance     | The generated output is reproducible             |
+| Run offline tests                              | The tested Python behavior works outside FontLab |
+| Run installed artifacts in FontLab             | The exercised behavior works on that host build  |
 
 FontLab's menu and panel names (formerly `fontlabapp_shim`) belong to Fontlabapp.
 Regenerating them does not refresh Echopy's capture of FontLab's native modules.
@@ -367,10 +368,10 @@ Unclassified native descriptors keep the existing fallback.
 
 Tested private archive SHA256 values:
 
-| Archive | SHA256 |
-| --- | --- |
-| Wheel | `6f82d7856a52e7befb50c43e08b9786d86300303fff409dcf3bdb7a05f92e5ac` |
-| sdist | `fe8ae224794fae742dfd193775febc2dd8f21d7dcf840af4edfad4e2c4f24bdb` |
+| Archive | SHA256                                                             |
+| ------- | ------------------------------------------------------------------ |
+| Wheel   | `6f82d7856a52e7befb50c43e08b9786d86300303fff409dcf3bdb7a05f92e5ac` |
+| sdist   | `fe8ae224794fae742dfd193775febc2dd8f21d7dcf840af4edfad4e2c4f24bdb` |
 
 A passing fixture demonstrates the metadata pipeline only. It does not establish
 that every native wrapper exposes enough information to classify its methods.
@@ -443,10 +444,10 @@ The example requires the private helper-name preflight artifact. The earlier
 deletion-repair artifact has the same version string but does not reject the
 helper capture. Neither is a published release. Tested archive SHA256 values:
 
-| Archive | SHA256 |
-| --- | --- |
-| Wheel | `2a18dcdcc5aeff7879a24614f27c14ec8cb44109af5db741bef132980d8416c5` |
-| sdist | `fc0a00dd9d196bcaddbf47b3405a895b84db4667efacdf6303bf97d77b5e9df6` |
+| Archive | SHA256                                                             |
+| ------- | ------------------------------------------------------------------ |
+| Wheel   | `2a18dcdcc5aeff7879a24614f27c14ec8cb44109af5db741bef132980d8416c5` |
+| sdist   | `fc0a00dd9d196bcaddbf47b3405a895b84db4667efacdf6303bf97d77b5e9df6` |
 
 ## Read and update a native name through its source alias
 
@@ -534,10 +535,10 @@ earlier alias-only build shares the version `0.2.4.dev6+ga4f2fbf48.d20261101`
 but fails the ordinary-deletion assertion. Tested archives are identified by
 SHA256, not version text alone:
 
-| Archive | SHA256 |
-| --- | --- |
-| Wheel | `d77ba8a507702b53382a3c9c31211ef34ec29ba809b1d1d368d878e2eb072699` |
-| sdist | `1d9f9e6f203aedc513d287838705461bafa94a60fe482c61c108f313cf18b27a` |
+| Archive | SHA256                                                             |
+| ------- | ------------------------------------------------------------------ |
+| Wheel   | `d77ba8a507702b53382a3c9c31211ef34ec29ba809b1d1d368d878e2eb072699` |
+| sdist   | `1d9f9e6f203aedc513d287838705461bafa94a60fe482c61c108f313cf18b27a` |
 
 These checks do not qualify actual native bindings, a regenerated reference site
 or a published release. Existing class aliases in merged facades remain supported;

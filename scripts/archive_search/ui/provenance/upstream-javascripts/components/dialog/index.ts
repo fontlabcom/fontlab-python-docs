@@ -21,21 +21,21 @@
  */
 
 import {
-  Observable,
-  Subject,
-  defer,
-  delay,
-  finalize,
-  map,
-  merge,
-  of,
-  switchMap,
-  tap
-} from "rxjs"
+	Observable,
+	Subject,
+	defer,
+	delay,
+	finalize,
+	map,
+	merge,
+	of,
+	switchMap,
+	tap,
+} from "rxjs";
 
-import { getElement } from "~/browser"
+import { getElement } from "~/browser";
 
-import { Component } from "../_"
+import { Component } from "../_";
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -45,8 +45,8 @@ import { Component } from "../_"
  * Dialog
  */
 export interface Dialog {
-  message: string                      /* Dialog message */
-  active: boolean                      /* Dialog is active */
+	message: string /* Dialog message */;
+	active: boolean /* Dialog is active */;
 }
 
 /* ----------------------------------------------------------------------------
@@ -57,14 +57,14 @@ export interface Dialog {
  * Watch options
  */
 interface WatchOptions {
-  alert$: Subject<string>              /* Alert subject */
+	alert$: Subject<string> /* Alert subject */;
 }
 
 /**
  * Mount options
  */
 interface MountOptions {
-  alert$: Subject<string>              /* Alert subject */
+	alert$: Subject<string> /* Alert subject */;
 }
 
 /* ----------------------------------------------------------------------------
@@ -80,19 +80,16 @@ interface MountOptions {
  * @returns Dialog observable
  */
 export function watchDialog(
-  _el: HTMLElement, { alert$ }: WatchOptions
+	_el: HTMLElement,
+	{ alert$ }: WatchOptions,
 ): Observable<Dialog> {
-  return alert$
-    .pipe(
-      switchMap(message => merge(
-        of(true),
-        of(false).pipe(delay(2000))
-      )
-        .pipe(
-          map(active => ({ message, active }))
-        )
-      )
-    )
+	return alert$.pipe(
+		switchMap((message) =>
+			merge(of(true), of(false).pipe(delay(2000))).pipe(
+				map((active) => ({ message, active })),
+			),
+		),
+	);
 }
 
 /**
@@ -107,22 +104,22 @@ export function watchDialog(
  * @returns Dialog component observable
  */
 export function mountDialog(
-  el: HTMLElement, options: MountOptions
+	el: HTMLElement,
+	options: MountOptions,
 ): Observable<Component<Dialog>> {
-  const inner = getElement(".md-typeset", el)
-  return defer(() => {
-    const push$ = new Subject<Dialog>()
-    push$.subscribe(({ message, active }) => {
-      el.classList.toggle("md-dialog--active", active)
-      inner.textContent = message
-    })
+	const inner = getElement(".md-typeset", el);
+	return defer(() => {
+		const push$ = new Subject<Dialog>();
+		push$.subscribe(({ message, active }) => {
+			el.classList.toggle("md-dialog--active", active);
+			inner.textContent = message;
+		});
 
-    /* Create and return component */
-    return watchDialog(el, options)
-      .pipe(
-        tap(state => push$.next(state)),
-        finalize(() => push$.complete()),
-        map(state => ({ ref: el, ...state }))
-      )
-  })
+		/* Create and return component */
+		return watchDialog(el, options).pipe(
+			tap((state) => push$.next(state)),
+			finalize(() => push$.complete()),
+			map((state) => ({ ref: el, ...state })),
+		);
+	});
 }

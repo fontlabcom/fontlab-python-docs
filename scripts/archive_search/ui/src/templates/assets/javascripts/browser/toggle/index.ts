@@ -20,14 +20,9 @@
  * IN THE SOFTWARE.
  */
 
-import {
-  Observable,
-  fromEvent,
-  map,
-  startWith
-} from "rxjs"
+import { Observable, fromEvent, map, startWith } from "rxjs";
 
-import { getElement } from "../element"
+import { getElement } from "../element";
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -37,9 +32,9 @@ import { getElement } from "../element"
  * Toggle
  */
 export type Toggle =
-  | "drawer"                           // Toggle for drawer
-  | "search"                           // Toggle for search
-  | "toc"                              // Toggle for table of contents
+	| "drawer" // Toggle for drawer
+	| "search" // Toggle for search
+	| "toc"; // Toggle for table of contents
 
 /* ----------------------------------------------------------------------------
  * Data
@@ -49,10 +44,10 @@ export type Toggle =
  * Toggle map
  */
 const toggles: Record<Toggle, HTMLInputElement> = {
-  drawer: getElement("[data-md-toggle=drawer]"),
-  search: getElement("[data-md-toggle=search]"),
-  toc:    getElement("[data-md-toggle=toc]")
-}
+	drawer: getElement("[data-md-toggle=drawer]"),
+	search: getElement("[data-md-toggle=search]"),
+	toc: getElement("[data-md-toggle=toc]"),
+};
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -66,7 +61,7 @@ const toggles: Record<Toggle, HTMLInputElement> = {
  * @returns Toggle value
  */
 export function getToggle(name: Toggle): boolean {
-  return toggles[name].checked
+	return toggles[name].checked;
 }
 
 /**
@@ -81,8 +76,7 @@ export function getToggle(name: Toggle): boolean {
  * @param value - Toggle value
  */
 export function setToggle(name: Toggle, value: boolean): void {
-  if (toggles[name].checked !== value)
-    toggles[name].click()
+	if (toggles[name].checked !== value) toggles[name].click();
 }
 
 // -------------------------------------------------------------------------
@@ -95,10 +89,9 @@ export function setToggle(name: Toggle, value: boolean): void {
  * @returns Toggle value observable
  */
 export function watchToggle(name: Toggle): Observable<boolean> {
-  const el = toggles[name]
-  return fromEvent(el, "change")
-    .pipe(
-      map(() => el.checked),
-      startWith(el.checked)
-    )
+	const el = toggles[name];
+	return fromEvent(el, "change").pipe(
+		map(() => el.checked),
+		startWith(el.checked),
+	);
 }

@@ -20,9 +20,9 @@
  * IN THE SOFTWARE.
  */
 
-import escapeHTML from "escape-html"
+import escapeHTML from "escape-html";
 
-import { SearchConfig } from "../config"
+import { SearchConfig } from "../config";
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -35,7 +35,7 @@ import { SearchConfig } from "../config"
  *
  * @returns Highlighted value
  */
-export type SearchHighlightFn = (value: string) => string
+export type SearchHighlightFn = (value: string) => string;
 
 /**
  * Search highlight factory function
@@ -44,7 +44,7 @@ export type SearchHighlightFn = (value: string) => string
  *
  * @returns Search highlight function
  */
-export type SearchHighlightFactoryFn = (query: string) => SearchHighlightFn
+export type SearchHighlightFactoryFn = (query: string) => SearchHighlightFn;
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -58,37 +58,41 @@ export type SearchHighlightFactoryFn = (query: string) => SearchHighlightFn
  * @returns Search highlight factory function
  */
 export function setupSearchHighlighter(
-  config: SearchConfig
+	config: SearchConfig,
 ): SearchHighlightFactoryFn {
-  // Hack: temporarily remove pure lookaheads and lookbehinds
-  const regex = config.separator.split("|").map(term => {
-    const temp = term.replace(/(\(\?[!=<][^)]+\))/g, "")
-    return temp.length === 0 ? "�" : term
-  })
-    .join("|")
+	// Hack: temporarily remove pure lookaheads and lookbehinds
+	const regex = config.separator
+		.split("|")
+		.map((term) => {
+			const temp = term.replace(/(\(\?[!=<][^)]+\))/g, "");
+			return temp.length === 0 ? "�" : term;
+		})
+		.join("|");
 
-  const separator = new RegExp(regex, "img")
-  const highlight = (_: unknown, data: string, term: string) => {
-    return `${data}<mark data-md-highlight>${term}</mark>`
-  }
+	const separator = new RegExp(regex, "img");
+	const highlight = (_: unknown, data: string, term: string) => {
+		return `${data}<mark data-md-highlight>${term}</mark>`;
+	};
 
-  /* Return factory function */
-  return (query: string) => {
-    query = query
-      .replace(/[\s*+\-:~^]+/g, " ")
-      .replace(/&/g, "&amp;")
-      .trim()
+	/* Return factory function */
+	return (query: string) => {
+		query = query
+			.replace(/[\s*+\-:~^]+/g, " ")
+			.replace(/&/g, "&amp;")
+			.trim();
 
-    /* Create search term match expression */
-    const match = new RegExp(`(^|${config.separator}|)(${
-      query
-        .replace(/[|\\{}()[\]^$+*?.-]/g, "\\$&")
-        .replace(separator, "|")
-    })`, "img")
+		/* Create search term match expression */
+		const match = new RegExp(
+			`(^|${config.separator}|)(${query
+				.replace(/[|\\{}()[\]^$+*?.-]/g, "\\$&")
+				.replace(separator, "|")})`,
+			"img",
+		);
 
-    /* Highlight string value */
-    return value => escapeHTML(value)
-      .replace(match, highlight)
-      .replace(/<\/mark>(\s+)<mark[^>]*>/img, "$1")
-  }
+		/* Highlight string value */
+		return (value) =>
+			escapeHTML(value)
+				.replace(match, highlight)
+				.replace(/<\/mark>(\s+)<mark[^>]*>/gim, "$1");
+	};
 }

@@ -16,7 +16,9 @@ PATCHED = 'e=e+s+o.id+";"}'
 
 def patch_stock_worker(site: Path) -> Path:
     """Rewrite the key in the one stock worker; fail unless it matches exactly once."""
-    workers = sorted((Path(site) / "assets/javascripts/workers").glob("search.*.min.js"))
+    workers = sorted(
+        (Path(site) / "assets/javascripts/workers").glob("search.*.min.js")
+    )
     if len(workers) != 1:
         raise ValueError(f"Expected one stock search worker, found {len(workers)}")
     source = workers[0].read_text(encoding="utf-8")

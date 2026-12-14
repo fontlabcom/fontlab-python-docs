@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgBitmap"></a>
 
 # `fgBitmap`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgBitmap</span> = <a name="fontgate.fgBitmap" href="#fontgate.fgBitmap">class fgBitmap</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Bitmap representation
 
@@ -15,7 +11,6 @@ Constructors:
   fgBitmap(fgBitmap) - make orphan copy of another object
   fgBitmap(width, height, bitsPerPixel)
   fgBitmap(width, height, rowBytes, bitsPerPixel, bytesarray)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgBitmap-__add__" href="#fgBitmap-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -214,7 +209,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bpp</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bpp</dt>
 <dd>
 
 <pre class="doc" markdown="0">bits per pixel</pre>
@@ -257,18 +252,16 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgBitmap-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgBitmap.asDict"></a>
 
 ## `asDict`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmap.asDict" href="#-fontgate.fgBitmap.asDict"><span class="function-name">fontgate.fgBitmap.asDict</span></a> = asDict<span class="argspec">(...)</span></dt><dd>
 
@@ -276,12 +269,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmap.asTuple"></a>
 
 ## `asTuple`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmap.asTuple" href="#-fontgate.fgBitmap.asTuple"><span class="function-name">fontgate.fgBitmap.asTuple</span></a> = asTuple<span class="argspec">(...)</span></dt><dd>
 
@@ -289,12 +279,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmap.bpp"></a>
 
 ## `bpp`
-
 
 <dl class="descriptor"><dt>fontgate.fgBitmap.bpp</dt>
 <dd>
@@ -304,12 +291,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgBitmap.bytes"></a>
 
 ## `bytes`
-
 
 <dl class="descriptor"><dt>fontgate.fgBitmap.bytes</dt>
 <dd>
@@ -319,12 +303,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgBitmap.clear"></a>
 
 ## `clear`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmap.clear" href="#-fontgate.fgBitmap.clear"><span class="function-name">fontgate.fgBitmap.clear</span></a> = clear<span class="argspec">(...)</span></dt><dd>
 
@@ -332,12 +313,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmap.clone"></a>
 
 ## `clone`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmap.clone" href="#-fontgate.fgBitmap.clone"><span class="function-name">fontgate.fgBitmap.clone</span></a> = clone<span class="argspec">(...)</span></dt><dd>
 
@@ -345,12 +323,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmap.copy"></a>
 
 ## `copy`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmap.copy" href="#-fontgate.fgBitmap.copy"><span class="function-name">fontgate.fgBitmap.copy</span></a> = copy<span class="argspec">(...)</span></dt><dd>
 
@@ -358,12 +333,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmap.copyData"></a>
 
 ## `copyData`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmap.copyData" href="#-fontgate.fgBitmap.copyData"><span class="function-name">fontgate.fgBitmap.copyData</span></a> = copyData<span class="argspec">(...)</span></dt><dd>
 
@@ -371,12 +343,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmap.create"></a>
 
 ## `create`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmap.create" href="#-fontgate.fgBitmap.create"><span class="function-name">fontgate.fgBitmap.create</span></a> = create<span class="argspec">(...)</span></dt><dd>
 
@@ -384,12 +353,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmap.data"></a>
 
 ## `data`
-
 
 <dl class="descriptor"><dt>fontgate.fgBitmap.data</dt>
 <dd>
@@ -399,12 +365,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgBitmap.downsample"></a>
 
 ## `downsample`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmap.downsample" href="#-fontgate.fgBitmap.downsample"><span class="function-name">fontgate.fgBitmap.downsample</span></a> = downsample<span class="argspec">(...)</span></dt><dd>
 
@@ -412,12 +375,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmap.empty"></a>
 
 ## `empty`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmap.empty" href="#-fontgate.fgBitmap.empty"><span class="function-name">fontgate.fgBitmap.empty</span></a> = empty<span class="argspec">(...)</span></dt><dd>
 
@@ -425,12 +385,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmap.emptyRow"></a>
 
 ## `emptyRow`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmap.emptyRow" href="#-fontgate.fgBitmap.emptyRow"><span class="function-name">fontgate.fgBitmap.emptyRow</span></a> = emptyRow<span class="argspec">(...)</span></dt><dd>
 
@@ -438,12 +395,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmap.fill"></a>
 
 ## `fill`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmap.fill" href="#-fontgate.fgBitmap.fill"><span class="function-name">fontgate.fgBitmap.fill</span></a> = fill<span class="argspec">(...)</span></dt><dd>
 
@@ -451,12 +405,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmap.flipV"></a>
 
 ## `flipV`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmap.flipV" href="#-fontgate.fgBitmap.flipV"><span class="function-name">fontgate.fgBitmap.flipV</span></a> = flipV<span class="argspec">(...)</span></dt><dd>
 
@@ -464,12 +415,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmap.getPixel"></a>
 
 ## `getPixel`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmap.getPixel" href="#-fontgate.fgBitmap.getPixel"><span class="function-name">fontgate.fgBitmap.getPixel</span></a> = getPixel<span class="argspec">(...)</span></dt><dd>
 
@@ -477,12 +425,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmap.height"></a>
 
 ## `height`
-
 
 <dl class="descriptor"><dt>fontgate.fgBitmap.height</dt>
 <dd>
@@ -492,12 +437,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgBitmap.setPixel"></a>
 
 ## `setPixel`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmap.setPixel" href="#-fontgate.fgBitmap.setPixel"><span class="function-name">fontgate.fgBitmap.setPixel</span></a> = setPixel<span class="argspec">(...)</span></dt><dd>
 
@@ -505,12 +447,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmap.size"></a>
 
 ## `size`
-
 
 <dl class="descriptor"><dt>fontgate.fgBitmap.size</dt>
 <dd>
@@ -520,12 +459,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgBitmap.width"></a>
 
 ## `width`
-
 
 <dl class="descriptor"><dt>fontgate.fgBitmap.width</dt>
 <dd>
@@ -534,4 +470,3 @@ Use  of negative indices is not supported.</pre>
 
 </dd>
 </dl>
-

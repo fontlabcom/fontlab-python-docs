@@ -239,7 +239,9 @@ def test_generate_when_shim_reexports_missing_target_then_build_fails(project):
         builder.generate(update_source_lock=True)
 
 
-def test_content_files_when_finder_writes_metadata_then_it_is_not_generated_input(tmp_path):
+def test_content_files_when_finder_writes_metadata_then_it_is_not_generated_input(
+    tmp_path,
+):
     """Finder's .DS_Store appearing mid-build is not a generated page (final-3, issue 106)."""
     (tmp_path / "reference").mkdir()
     (tmp_path / "reference" / "a.md").write_text("a")
@@ -256,18 +258,26 @@ def test_stage_cleanup_when_finder_writes_metadata_then_build_does_not_fail(tmp_
     assert not list(tmp_path.glob("generation-*"))
 
 
-def test_checkout_roots_when_typerig_repository_then_use_actual_lib_layout(tmp_path, monkeypatch):
+def test_checkout_roots_when_typerig_repository_then_use_actual_lib_layout(
+    tmp_path, monkeypatch
+):
     """Checkout discovery names the actual sibling repository, without a legacy alias."""
     monkeypatch.setattr(builder, "ROOT", tmp_path / "docs")
     monkeypatch.delenv("FONTLAB_API_SOURCE_ROOT", raising=False)
-    root = next(root for root, package in builder.source_roots() if package == "typerig")
+    root = next(
+        root for root, package in builder.source_roots() if package == "typerig"
+    )
     assert root == tmp_path / "TypeRig" / "Lib"
 
 
-def test_artifact_roots_when_explicit_then_typerig_uses_package_directory(tmp_path, monkeypatch):
+def test_artifact_roots_when_explicit_then_typerig_uses_package_directory(
+    tmp_path, monkeypatch
+):
     """Installed artifacts retain their shared package-root contract."""
     monkeypatch.setenv("FONTLAB_API_SOURCE_ROOT", str(tmp_path / "installed"))
-    root = next(root for root, package in builder.source_roots() if package == "typerig")
+    root = next(
+        root for root, package in builder.source_roots() if package == "typerig"
+    )
     assert root == (tmp_path / "installed").resolve()
 
 
@@ -288,17 +298,23 @@ def explicit_generation(project, monkeypatch):
 
 
 def test_generation_config_when_explicit_roots_relocated_then_all_fields_match(
-    explicit_generation, monkeypatch,
+    explicit_generation,
+    monkeypatch,
 ):
     from scripts.build_provenance import digest, generation_manifest
 
     root, source, runtime, expected = explicit_generation
     first = generation_manifest(root, root / ".build")
-    second_root, second_source = root.with_name("second-docs"), source.with_name("second-sources")
+    second_root, second_source = (
+        root.with_name("second-docs"),
+        source.with_name("second-sources"),
+    )
     shutil.copytree(root, second_root)
     shutil.copytree(source, second_source)
     monkeypatch.setattr(builder, "ROOT", second_root)
-    monkeypatch.setattr(builder, "source_roots", lambda: [(second_source, "fontlab_echopy")])
+    monkeypatch.setattr(
+        builder, "source_roots", lambda: [(second_source, "fontlab_echopy")]
+    )
     monkeypatch.setenv("FONTLAB_API_SOURCE_ROOT", str(second_source))
     builder.generate()
     second_runtime = (second_root / ".build/mkdocs.yml").read_bytes()
@@ -306,11 +322,15 @@ def test_generation_config_when_explicit_roots_relocated_then_all_fields_match(
     assert {k: v for k, v in first.items() if k != "config"} == {
         k: v for k, v in second.items() if k != "config"
     }
-    assert first["config"] == second["config"], "Equivalent separately owned explicit roots must be portable"
+    assert first["config"] == second["config"], (
+        "Equivalent separately owned explicit roots must be portable"
+    )
     assert first["config"] == digest(expected.encode())
     assert (root / ".build/mkdocs.yml").read_bytes() == runtime
     assert (second_root / ".build/mkdocs.yml").read_bytes() == second_runtime
-    assert runtime != second_runtime, "Runtime YAML must retain each actual absolute path"
+    assert runtime != second_runtime, (
+        "Runtime YAML must retain each actual absolute path"
+    )
 
 
 @pytest.mark.parametrize(
@@ -319,9 +339,18 @@ def test_generation_config_when_explicit_roots_relocated_then_all_fields_match(
         ("{api}", "<api-source-root>"),
         ("'{api}'", "'<api-source-root>'"),
         ('"{api}"', '"<api-source-root>"'),
-        ("{api}/folder with spaces/tool.py", "<api-source-root>/folder with spaces/tool.py"),
-        ("'{api}/folder with spaces/tool.py'", "'<api-source-root>/folder with spaces/tool.py'"),
-        ('"{api}/folder with spaces/tool.py"', '"<api-source-root>/folder with spaces/tool.py"'),
+        (
+            "{api}/folder with spaces/tool.py",
+            "<api-source-root>/folder with spaces/tool.py",
+        ),
+        (
+            "'{api}/folder with spaces/tool.py'",
+            "'<api-source-root>/folder with spaces/tool.py'",
+        ),
+        (
+            '"{api}/folder with spaces/tool.py"',
+            '"<api-source-root>/folder with spaces/tool.py"',
+        ),
         ("{api}  ", "<api-source-root>  "),
         ('"{api}"  ', '"<api-source-root>"  '),
         ("{api}-extra/tool.py", "{api}-extra/tool.py"),
@@ -335,15 +364,22 @@ def test_generation_config_when_explicit_roots_relocated_then_all_fields_match(
     ],
 )
 def test_generation_config_when_list_path_boundary_then_only_selected_root_changes(
-    explicit_generation, value, logical,
+    explicit_generation,
+    value,
+    logical,
 ):
     from scripts.build_provenance import digest, generation_manifest
 
     root, source, runtime, expected = explicit_generation
-    fields = {"api": str(source), "outside": str(source.parent / "outside"),
-              "escaped": str(source.parent / r"sour\u0063es")}
+    fields = {
+        "api": str(source),
+        "outside": str(source.parent / "outside"),
+        "escaped": str(source.parent / r"sour\u0063es"),
+    }
     before = runtime.decode().replace(f"- {source}\n", f"- {value.format(**fields)}\n")
-    wanted = expected.replace("- <api-source-root>\n", f"- {logical.format(**fields)}\n")
+    wanted = expected.replace(
+        "- <api-source-root>\n", f"- {logical.format(**fields)}\n"
+    )
     path = root / ".build/mkdocs.yml"
     path.write_text(before)
     actual = generation_manifest(root, root / ".build")
@@ -352,10 +388,21 @@ def test_generation_config_when_list_path_boundary_then_only_selected_root_chang
 
 
 @pytest.mark.parametrize("quote", ["", "'", '"'])
-@pytest.mark.parametrize("tail, selected", [("", True), ("/folder with spaces/tool.py", True),
-                                           (" extra/tool.py", False), ("-extra/tool.py", False)])
+@pytest.mark.parametrize(
+    "tail, selected",
+    [
+        ("", True),
+        ("/folder with spaces/tool.py", True),
+        (" extra/tool.py", False),
+        ("-extra/tool.py", False),
+    ],
+)
 def test_generation_config_when_literal_root_contains_spaces_then_full_scalar_boundary_is_used(
-    explicit_generation, monkeypatch, quote, tail, selected,
+    explicit_generation,
+    monkeypatch,
+    quote,
+    tail,
+    selected,
 ):
     from scripts.build_provenance import digest, generation_manifest
 
@@ -369,10 +416,14 @@ def test_generation_config_when_literal_root_contains_spaces_then_full_scalar_bo
     assert before.count(str(spaced)) == 2
     before = before.replace(f"- {spaced}\n", f"- {quote}{spaced}{tail}{quote}\n")
     value = "<api-source-root>" if selected else str(spaced)
-    wanted = expected.replace("- <api-source-root>\n", f"- {quote}{value}{tail}{quote}\n")
+    wanted = expected.replace(
+        "- <api-source-root>\n", f"- {quote}{value}{tail}{quote}\n"
+    )
     path = root / ".build/mkdocs.yml"
     path.write_text(before)
-    assert generation_manifest(root, root / ".build")["config"] == digest(wanted.encode())
+    assert generation_manifest(root, root / ".build")["config"] == digest(
+        wanted.encode()
+    )
     assert path.read_text() == before
 
 
@@ -399,11 +450,15 @@ def test_generation_config_when_semantics_comments_or_tails_change_then_digest_s
         fingerprints.append(actual["config"])
     assert fingerprints[0] != fingerprints[1]
     for marker in ("first", "second"):
-        before = runtime.decode().replace("site_name:", f"site_name: {source}/{marker} #")
+        before = runtime.decode().replace(
+            "site_name:", f"site_name: {source}/{marker} #"
+        )
         wanted = expected.replace("site_name:", f"site_name: {source}/{marker} #")
         path.write_text(before)
         actual = generation_manifest(root, root / ".build")
-        assert actual["config"] == digest(wanted.encode()), "Map-scalar values are semantic, not selected list paths"
+        assert actual["config"] == digest(wanted.encode()), (
+            "Map-scalar values are semantic, not selected list paths"
+        )
         fingerprints.append(actual["config"])
     assert fingerprints[2] != fingerprints[3]
     for marker in ("first", "second"):
@@ -413,7 +468,9 @@ def test_generation_config_when_semantics_comments_or_tails_change_then_digest_s
         wanted = expected.replace(original_tail, changed_tail)
         path.write_text(before)
         actual = generation_manifest(root, root / ".build")
-        assert actual["config"] == digest(wanted.encode()), "Relative extension tails remain fingerprint inputs"
+        assert actual["config"] == digest(wanted.encode()), (
+            "Relative extension tails remain fingerprint inputs"
+        )
         assert path.read_text() == before
         fingerprints.append(actual["config"])
     assert fingerprints[4] != fingerprints[5]
@@ -421,7 +478,9 @@ def test_generation_config_when_semantics_comments_or_tails_change_then_digest_s
 
 @pytest.mark.parametrize("setting", [None, ""])
 def test_generation_config_when_explicit_root_unset_or_empty_then_current_hash_is_retained(
-    explicit_generation, monkeypatch, setting,
+    explicit_generation,
+    monkeypatch,
+    setting,
 ):
     from scripts.build_provenance import digest, generation_manifest
 
@@ -431,12 +490,15 @@ def test_generation_config_when_explicit_root_unset_or_empty_then_current_hash_i
     else:
         monkeypatch.setenv("FONTLAB_API_SOURCE_ROOT", setting)
     actual = generation_manifest(root, root / ".build")
-    assert actual["config"] == digest(runtime.decode().replace(str(root), "<docs-root>").encode())
+    assert actual["config"] == digest(
+        runtime.decode().replace(str(root), "<docs-root>").encode()
+    )
     assert (root / ".build/mkdocs.yml").read_bytes() == runtime
 
 
 def test_source_roots_when_explicit_home_and_parent_components_then_real_resolver_is_used(
-    tmp_path, monkeypatch,
+    tmp_path,
+    monkeypatch,
 ):
     home = tmp_path / "owned home"
     source = home / "api packages"
@@ -450,7 +512,8 @@ def test_source_roots_when_explicit_home_and_parent_components_then_real_resolve
 
 
 def test_generation_config_when_explicit_value_expands_and_resolves_then_generated_root_matches(
-    explicit_generation, monkeypatch,
+    explicit_generation,
+    monkeypatch,
 ):
     from scripts.build_provenance import digest, generation_manifest
 
@@ -458,14 +521,19 @@ def test_generation_config_when_explicit_value_expands_and_resolves_then_generat
     (source.parent / "scratch").mkdir()
     monkeypatch.setenv("HOME", str(source.parent))
     monkeypatch.setenv("FONTLAB_API_SOURCE_ROOT", "~/scratch/../sources")
-    assert generation_manifest(root, root / ".build")["config"] == digest(expected.encode())
+    assert generation_manifest(root, root / ".build")["config"] == digest(
+        expected.encode()
+    )
     assert (root / ".build/mkdocs.yml").read_bytes() == runtime
 
 
 @pytest.mark.parametrize("quote", ["", "'", '"'])
 @pytest.mark.parametrize("tail", ["", "/fontlab_echopy/tooling/griffe_native.py"])
 def test_generation_config_when_separator_root_then_exact_root_and_descendants_match(
-    tmp_path, monkeypatch, quote, tail,
+    tmp_path,
+    monkeypatch,
+    quote,
+    tail,
 ):
     from scripts.build_provenance import digest, generation_manifest
 
@@ -487,11 +555,17 @@ def test_generation_config_when_separator_root_then_exact_root_and_descendants_m
         path.write_text(runtime)
         monkeypatch.setenv("FONTLAB_API_SOURCE_ROOT", api_root)
         manifests.append(generation_manifest(root, stage))
-        assert path.read_text() == runtime, "Fingerprinting must not rewrite runtime YAML"
+        assert path.read_text() == runtime, (
+            "Fingerprinting must not rewrite runtime YAML"
+        )
     first, second = manifests
-    assert first["config"] == digest(expected.encode()), "Ordinary external-root control must match"
+    assert first["config"] == digest(expected.encode()), (
+        "Ordinary external-root control must match"
+    )
     assert {k: v for k, v in first.items() if k != "config"} == {
         k: v for k, v in second.items() if k != "config"
     }
-    assert second["config"] == digest(expected.encode()), "Separator root retains the canonical tail separator"
+    assert second["config"] == digest(expected.encode()), (
+        "Separator root retains the canonical tail separator"
+    )
     assert first["config"] == second["config"]

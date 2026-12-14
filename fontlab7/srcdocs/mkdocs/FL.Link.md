@@ -1,12 +1,8 @@
-
-
 <a name="FL.Link"></a>
 
 # `Link`
 
-
 <dt class="class"><h2><span class="class-name">FL.Link</span> = <a name="FL.Link" href="#FL.Link">class Link</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">===============================================
   Link - class to represent link
@@ -25,7 +21,6 @@ OPERATIONS:
 
 METHODS
   ToHint() - transforms link to Hint (and returns it as a result) using parent as a source of node coordinates. Parent must exist</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Link-ToHint" href="#Link-ToHint"><span class="function-name">ToHint</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -58,7 +53,7 @@ METHODS
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#FL.Link-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 

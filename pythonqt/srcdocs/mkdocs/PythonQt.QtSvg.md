@@ -1,9 +1,6 @@
-
-
 <a name="PythonQt.QtSvg"></a>
 
 # `PythonQt.QtSvg`
-
 
 <h2><a href="./PythonQt.html">PythonQt</a>.QtSvg</h2> <div class="module">  <div class="docstring">
 
@@ -11,9 +8,7 @@
 
 </div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name">PythonQt.PythonQtInstanceWrapper</span>(<span class="bases">__builtin__.object</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./PythonQt.QtSvg.html#QGraphicsSvgItem">QGraphicsSvgItem</a></span></li><li><span class="class-name"><a href="./PythonQt.QtSvg.html#QSvgGenerator">QSvgGenerator</a></span></li><li><span class="class-name"><a href="./PythonQt.QtSvg.html#QSvgRenderer">QSvgRenderer</a></span></li><li><span class="class-name"><a href="./PythonQt.QtSvg.html#QSvgWidget">QSvgWidget</a></span></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="QGraphicsSvgItem" href="#QGraphicsSvgItem">class <span class="class-name">QGraphicsSvgItem</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtSvg.html#QGraphicsSvgItem">QGraphicsSvgItem</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGraphicsSvgItem-__init__" href="#QGraphicsSvgItem-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -21,7 +16,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -36,7 +31,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">CacheMode</span> = &lt;class 'PythonQt.QtGui.CacheMode'&gt;</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">CacheMode</span> = &lt;class 'PythonQt.QtGui.CacheMode'&gt;</dt></dl>
 <dl><dt><span class="other-name">DeviceCoordinateCache</span> = 2</dt></dl>
 <dl><dt><span class="other-name">Extension</span> = &lt;class 'PythonQt.QtGui.Extension'&gt;</dt></dl>
 <dl><dt><span class="other-name">GraphicsItemChange</span> = &lt;class 'PythonQt.QtGui.GraphicsItemChange'&gt;</dt></dl>
@@ -1154,7 +1149,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGraphicsSvgItem-__delattr__" href="#QGraphicsSvgItem-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGraphicsSvgItem-__delattr__" href="#QGraphicsSvgItem-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QGraphicsSvgItem-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -1220,7 +1215,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QGraphicsSvgItem-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -1228,9 +1223,7 @@
 </dd>
 <dt class="class"><h2><a name="QSvgGenerator" href="#QSvgGenerator">class <span class="class-name">QSvgGenerator</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtSvg.html#QSvgGenerator">QSvgGenerator</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QSvgGenerator-__init__" href="#QSvgGenerator-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1238,7 +1231,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1253,7 +1246,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">PaintDeviceMetric</span> = &lt;class 'PythonQt.QtGui.PaintDeviceMetric'&gt;</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">PaintDeviceMetric</span> = &lt;class 'PythonQt.QtGui.PaintDeviceMetric'&gt;</dt></dl>
 <dl><dt><span class="other-name">PdmDepth</span> = 6</dt></dl>
 <dl><dt><span class="other-name">PdmDevicePixelRatio</span> = 11</dt></dl>
 <dl><dt><span class="other-name">PdmDevicePixelRatioScaled</span> = 12</dt></dl>
@@ -1462,7 +1455,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QSvgGenerator-__delattr__" href="#QSvgGenerator-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QSvgGenerator-__delattr__" href="#QSvgGenerator-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QSvgGenerator-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -1528,7 +1521,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QSvgGenerator-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -1536,9 +1529,7 @@
 </dd>
 <dt class="class"><h2><a name="QSvgRenderer" href="#QSvgRenderer">class <span class="class-name">QSvgRenderer</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtSvg.html#QSvgRenderer">QSvgRenderer</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QSvgRenderer-__init__" href="#QSvgRenderer-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1546,7 +1537,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1561,7 +1552,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">animated</span> = &lt;unbound qt slot animated of QSvgRenderer type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">animated</span> = &lt;unbound qt slot animated of QSvgRenderer type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#QSvgRenderer-animated">animated</a>(a) -> bool</pre>
 
@@ -1824,7 +1815,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QSvgRenderer-__delattr__" href="#QSvgRenderer-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QSvgRenderer-__delattr__" href="#QSvgRenderer-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QSvgRenderer-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -1890,7 +1881,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QSvgRenderer-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -1898,9 +1889,7 @@
 </dd>
 <dt class="class"><h2><a name="QSvgWidget" href="#QSvgWidget">class <span class="class-name">QSvgWidget</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtSvg.html#QSvgWidget">QSvgWidget</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QSvgWidget-__init__" href="#QSvgWidget-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -1908,7 +1897,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1923,7 +1912,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
 <dl><dt><span class="other-name">DrawWindowBackground</span> = 1</dt></dl>
 <dl><dt><span class="other-name">IgnoreMask</span> = 4</dt></dl>
 <dl><dt><span class="other-name">PaintDeviceMetric</span> = &lt;class 'PythonQt.QtGui.PaintDeviceMetric'&gt;</dt></dl>
@@ -3253,7 +3242,7 @@
 <dl><dt><span class="other-name">x</span> = None</dt></dl>
 <dl><dt><span class="other-name">y</span> = None</dt></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QSvgWidget-__delattr__" href="#QSvgWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QSvgWidget-__delattr__" href="#QSvgWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QSvgWidget-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -3319,24 +3308,20 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QSvgWidget-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd></dl></div></div>
 
-
 <a name="PythonQt.QtSvg.QGraphicsSvgItem"></a>
 
 ## `QGraphicsSvgItem`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtSvg.QGraphicsSvgItem</span> = <a name="PythonQt.QtSvg.QGraphicsSvgItem" href="#PythonQt.QtSvg.QGraphicsSvgItem">class QGraphicsSvgItem</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtSvg.html#QGraphicsSvgItem">QGraphicsSvgItem</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QGraphicsSvgItem-__init__" href="#QGraphicsSvgItem-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -3344,7 +3329,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -3359,7 +3344,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">CacheMode</span> = &lt;class 'PythonQt.QtGui.CacheMode'&gt;</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">CacheMode</span> = &lt;class 'PythonQt.QtGui.CacheMode'&gt;</dt></dl>
 <dl><dt><span class="other-name">DeviceCoordinateCache</span> = 2</dt></dl>
 <dl><dt><span class="other-name">Extension</span> = &lt;class 'PythonQt.QtGui.Extension'&gt;</dt></dl>
 <dl><dt><span class="other-name">GraphicsItemChange</span> = &lt;class 'PythonQt.QtGui.GraphicsItemChange'&gt;</dt></dl>
@@ -4477,7 +4462,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGraphicsSvgItem-__delattr__" href="#QGraphicsSvgItem-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QGraphicsSvgItem-__delattr__" href="#QGraphicsSvgItem-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtSvg.QGraphicsSvgItem-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -4543,130 +4528,100 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtSvg.QGraphicsSvgItem-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.acceptDrops"></a>
 
 ### `acceptDrops`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.acceptDrops</span> = &lt;unbound qt slot acceptDrops of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.acceptDrops</span> = \<unbound qt slot acceptDrops of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.acceptedMouseButtons"></a>
 
 ### `acceptedMouseButtons`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.acceptedMouseButtons</span> = &lt;unbound qt slot acceptedMouseButtons of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.acceptedMouseButtons</span> = \<unbound qt slot acceptedMouseButtons of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.acceptHoverEvents"></a>
 
 ### `acceptHoverEvents`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.acceptHoverEvents</span> = &lt;unbound qt slot acceptHoverEvents of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.acceptHoverEvents</span> = \<unbound qt slot acceptHoverEvents of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.acceptTouchEvents"></a>
 
 ### `acceptTouchEvents`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.acceptTouchEvents</span> = &lt;unbound qt slot acceptTouchEvents of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.acceptTouchEvents</span> = \<unbound qt slot acceptTouchEvents of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.addToIndex"></a>
 
 ### `addToIndex`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.addToIndex</span> = &lt;unbound qt slot addToIndex of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.addToIndex</span> = \<unbound qt slot addToIndex of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.advance"></a>
 
 ### `advance`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.advance</span> = &lt;unbound qt slot py_q_advance of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.advance</span> = \<unbound qt slot py_q_advance of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.blockSignals</span> = &lt;unbound qt slot blockSignals of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.blockSignals</span> = \<unbound qt slot blockSignals of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.boundingRect"></a>
 
 ### `boundingRect`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.boundingRect</span> = &lt;unbound qt slot py_q_boundingRect of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.boundingRect</span> = \<unbound qt slot py_q_boundingRect of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.boundingRegion"></a>
 
 ### `boundingRegion`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.boundingRegion</span> = &lt;unbound qt slot boundingRegion of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.boundingRegion</span> = \<unbound qt slot boundingRegion of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.boundingRegionGranularity"></a>
 
 ### `boundingRegionGranularity`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.boundingRegionGranularity</span> = &lt;unbound qt slot boundingRegionGranularity of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.boundingRegionGranularity</span> = \<unbound qt slot boundingRegionGranularity of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.cacheMode"></a>
 
 ### `cacheMode`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.cacheMode</span> = &lt;unbound qt slot cacheMode of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.cacheMode</span> = \<unbound qt slot cacheMode of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.childEvent</span> = &lt;unbound qt slot py_q_childEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.childEvent</span> = \<unbound qt slot py_q_childEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.childItems"></a>
 
 ### `childItems`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.childItems</span> = &lt;unbound qt slot childItems of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.childItems</span> = \<unbound qt slot childItems of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.childrenBoundingRect"></a>
 
 ### `childrenBoundingRect`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.childrenBoundingRect</span> = &lt;unbound qt slot childrenBoundingRect of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.childrenBoundingRect</span> = \<unbound qt slot childrenBoundingRect of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtSvg.QGraphicsSvgItem.className" href="#-PythonQt.QtSvg.QGraphicsSvgItem.className"><span class="function-name">PythonQt.QtSvg.QGraphicsSvgItem.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -4674,108 +4629,81 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.clearFocus"></a>
 
 ### `clearFocus`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.clearFocus</span> = &lt;unbound qt slot clearFocus of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.clearFocus</span> = \<unbound qt slot clearFocus of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.clipPath"></a>
 
 ### `clipPath`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.clipPath</span> = &lt;unbound qt slot clipPath of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.clipPath</span> = \<unbound qt slot clipPath of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.collidesWithItem"></a>
 
 ### `collidesWithItem`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.collidesWithItem</span> = &lt;unbound qt slot py_q_collidesWithItem of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.collidesWithItem</span> = \<unbound qt slot py_q_collidesWithItem of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.collidesWithPath"></a>
 
 ### `collidesWithPath`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.collidesWithPath</span> = &lt;unbound qt slot py_q_collidesWithPath of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.collidesWithPath</span> = \<unbound qt slot py_q_collidesWithPath of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.collidingItems"></a>
 
 ### `collidingItems`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.collidingItems</span> = &lt;unbound qt slot collidingItems of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.collidingItems</span> = \<unbound qt slot collidingItems of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.commonAncestorItem"></a>
 
 ### `commonAncestorItem`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.commonAncestorItem</span> = &lt;unbound qt slot commonAncestorItem of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.commonAncestorItem</span> = \<unbound qt slot commonAncestorItem of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.connect</span> = &lt;unbound qt slot connect of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.connect</span> = \<unbound qt slot connect of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.contains"></a>
 
 ### `contains`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.contains</span> = &lt;unbound qt slot py_q_contains of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.contains</span> = \<unbound qt slot py_q_contains of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.contextMenuEvent"></a>
 
 ### `contextMenuEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.contextMenuEvent</span> = &lt;unbound qt slot py_q_contextMenuEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.contextMenuEvent</span> = \<unbound qt slot py_q_contextMenuEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.cursor"></a>
 
 ### `cursor`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.cursor</span> = &lt;unbound qt slot cursor of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.cursor</span> = \<unbound qt slot cursor of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.customEvent</span> = &lt;unbound qt slot py_q_customEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.customEvent</span> = \<unbound qt slot py_q_customEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.data"></a>
 
 ### `data`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.data</span> = &lt;unbound qt slot data of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.data</span> = \<unbound qt slot data of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtSvg.QGraphicsSvgItem.delete" href="#-PythonQt.QtSvg.QGraphicsSvgItem.delete"><span class="function-name">PythonQt.QtSvg.QGraphicsSvgItem.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -4783,268 +4711,201 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.deleteLater</span> = &lt;unbound qt slot deleteLater of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.deleteLater</span> = \<unbound qt slot deleteLater of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.deviceTransform"></a>
 
 ### `deviceTransform`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.deviceTransform</span> = &lt;unbound qt slot deviceTransform of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.deviceTransform</span> = \<unbound qt slot deviceTransform of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.disconnect</span> = &lt;unbound qt slot disconnect of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.disconnect</span> = \<unbound qt slot disconnect of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.dragEnterEvent"></a>
 
 ### `dragEnterEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.dragEnterEvent</span> = &lt;unbound qt slot py_q_dragEnterEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.dragEnterEvent</span> = \<unbound qt slot py_q_dragEnterEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.dragLeaveEvent"></a>
 
 ### `dragLeaveEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.dragLeaveEvent</span> = &lt;unbound qt slot py_q_dragLeaveEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.dragLeaveEvent</span> = \<unbound qt slot py_q_dragLeaveEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.dragMoveEvent"></a>
 
 ### `dragMoveEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.dragMoveEvent</span> = &lt;unbound qt slot py_q_dragMoveEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.dragMoveEvent</span> = \<unbound qt slot py_q_dragMoveEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.dropEvent"></a>
 
 ### `dropEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.dropEvent</span> = &lt;unbound qt slot py_q_dropEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.dropEvent</span> = \<unbound qt slot py_q_dropEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.effectiveOpacity"></a>
 
 ### `effectiveOpacity`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.effectiveOpacity</span> = &lt;unbound qt slot effectiveOpacity of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.effectiveOpacity</span> = \<unbound qt slot effectiveOpacity of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.ensureVisible"></a>
 
 ### `ensureVisible`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.ensureVisible</span> = &lt;unbound qt slot ensureVisible of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.ensureVisible</span> = \<unbound qt slot ensureVisible of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.event"></a>
 
 ### `event`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.event</span> = &lt;unbound qt slot py_q_event of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.event</span> = \<unbound qt slot py_q_event of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.eventFilter</span> = \<unbound qt slot py_q_eventFilter of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.extension"></a>
 
 ### `extension`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.extension</span> = &lt;unbound qt slot py_q_extension of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.extension</span> = \<unbound qt slot py_q_extension of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.filtersChildEvents"></a>
 
 ### `filtersChildEvents`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.filtersChildEvents</span> = &lt;unbound qt slot filtersChildEvents of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.filtersChildEvents</span> = \<unbound qt slot filtersChildEvents of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.findChild</span> = &lt;unbound qt slot findChild of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.findChild</span> = \<unbound qt slot findChild of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.findChildren</span> = &lt;unbound qt slot findChildren of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.findChildren</span> = \<unbound qt slot findChildren of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.flags"></a>
 
 ### `flags`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.flags</span> = &lt;unbound qt slot flags of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.flags</span> = \<unbound qt slot flags of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.focusInEvent"></a>
 
 ### `focusInEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.focusInEvent</span> = &lt;unbound qt slot py_q_focusInEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.focusInEvent</span> = \<unbound qt slot py_q_focusInEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.focusItem"></a>
 
 ### `focusItem`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.focusItem</span> = &lt;unbound qt slot focusItem of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.focusItem</span> = \<unbound qt slot focusItem of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.focusOutEvent"></a>
 
 ### `focusOutEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.focusOutEvent</span> = &lt;unbound qt slot py_q_focusOutEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.focusOutEvent</span> = \<unbound qt slot py_q_focusOutEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.focusProxy"></a>
 
 ### `focusProxy`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.focusProxy</span> = &lt;unbound qt slot focusProxy of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.focusProxy</span> = \<unbound qt slot focusProxy of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.focusScopeItem"></a>
 
 ### `focusScopeItem`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.focusScopeItem</span> = &lt;unbound qt slot focusScopeItem of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.focusScopeItem</span> = \<unbound qt slot focusScopeItem of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.grabGesture"></a>
 
 ### `grabGesture`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.grabGesture</span> = &lt;unbound qt slot grabGesture of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.grabGesture</span> = \<unbound qt slot grabGesture of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.grabKeyboard"></a>
 
 ### `grabKeyboard`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.grabKeyboard</span> = &lt;unbound qt slot grabKeyboard of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.grabKeyboard</span> = \<unbound qt slot grabKeyboard of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.grabMouse"></a>
 
 ### `grabMouse`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.grabMouse</span> = &lt;unbound qt slot grabMouse of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.grabMouse</span> = \<unbound qt slot grabMouse of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.graphicsEffect"></a>
 
 ### `graphicsEffect`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.graphicsEffect</span> = &lt;unbound qt slot graphicsEffect of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.graphicsEffect</span> = \<unbound qt slot graphicsEffect of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.group"></a>
 
 ### `group`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.group</span> = &lt;unbound qt slot group of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.group</span> = \<unbound qt slot group of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.handlesChildEvents"></a>
 
 ### `handlesChildEvents`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.handlesChildEvents</span> = &lt;unbound qt slot handlesChildEvents of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.handlesChildEvents</span> = \<unbound qt slot handlesChildEvents of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.hasCursor"></a>
 
 ### `hasCursor`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.hasCursor</span> = &lt;unbound qt slot hasCursor of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.hasCursor</span> = \<unbound qt slot hasCursor of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.hasFocus"></a>
 
 ### `hasFocus`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.hasFocus</span> = &lt;unbound qt slot hasFocus of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.hasFocus</span> = \<unbound qt slot hasFocus of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtSvg.QGraphicsSvgItem.help" href="#-PythonQt.QtSvg.QGraphicsSvgItem.help"><span class="function-name">PythonQt.QtSvg.QGraphicsSvgItem.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -5052,44 +4913,33 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.hide"></a>
 
 ### `hide`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.hide</span> = &lt;unbound qt slot hide of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.hide</span> = \<unbound qt slot hide of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.hoverEnterEvent"></a>
 
 ### `hoverEnterEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.hoverEnterEvent</span> = &lt;unbound qt slot py_q_hoverEnterEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.hoverEnterEvent</span> = \<unbound qt slot py_q_hoverEnterEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.hoverLeaveEvent"></a>
 
 ### `hoverLeaveEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.hoverLeaveEvent</span> = &lt;unbound qt slot py_q_hoverLeaveEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.hoverLeaveEvent</span> = \<unbound qt slot py_q_hoverLeaveEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.hoverMoveEvent"></a>
 
 ### `hoverMoveEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.hoverMoveEvent</span> = &lt;unbound qt slot py_q_hoverMoveEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.hoverMoveEvent</span> = \<unbound qt slot py_q_hoverMoveEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtSvg.QGraphicsSvgItem.inherits" href="#-PythonQt.QtSvg.QGraphicsSvgItem.inherits"><span class="function-name">PythonQt.QtSvg.QGraphicsSvgItem.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -5097,1114 +4947,835 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.inputMethodEvent"></a>
 
 ### `inputMethodEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.inputMethodEvent</span> = &lt;unbound qt slot py_q_inputMethodEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.inputMethodEvent</span> = \<unbound qt slot py_q_inputMethodEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.inputMethodHints"></a>
 
 ### `inputMethodHints`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.inputMethodHints</span> = &lt;unbound qt slot inputMethodHints of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.inputMethodHints</span> = \<unbound qt slot inputMethodHints of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.inputMethodQuery"></a>
 
 ### `inputMethodQuery`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.inputMethodQuery</span> = &lt;unbound qt slot py_q_inputMethodQuery of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.inputMethodQuery</span> = \<unbound qt slot py_q_inputMethodQuery of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.installEventFilter</span> = &lt;unbound qt slot installEventFilter of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.installEventFilter</span> = \<unbound qt slot installEventFilter of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.installSceneEventFilter"></a>
 
 ### `installSceneEventFilter`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.installSceneEventFilter</span> = &lt;unbound qt slot installSceneEventFilter of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.installSceneEventFilter</span> = \<unbound qt slot installSceneEventFilter of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.isActive"></a>
 
 ### `isActive`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isActive</span> = &lt;unbound qt slot isActive of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isActive</span> = \<unbound qt slot isActive of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.isAncestorOf"></a>
 
 ### `isAncestorOf`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isAncestorOf</span> = &lt;unbound qt slot isAncestorOf of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isAncestorOf</span> = \<unbound qt slot isAncestorOf of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.isBlockedByModalPanel"></a>
 
 ### `isBlockedByModalPanel`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isBlockedByModalPanel</span> = &lt;unbound qt slot isBlockedByModalPanel of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isBlockedByModalPanel</span> = \<unbound qt slot isBlockedByModalPanel of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.isCachingEnabled"></a>
 
 ### `isCachingEnabled`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isCachingEnabled</span> = &lt;unbound qt slot isCachingEnabled of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isCachingEnabled</span> = \<unbound qt slot isCachingEnabled of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.isClipped"></a>
 
 ### `isClipped`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isClipped</span> = &lt;unbound qt slot isClipped of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isClipped</span> = \<unbound qt slot isClipped of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.isEnabled"></a>
 
 ### `isEnabled`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isEnabled</span> = &lt;unbound qt slot isEnabled of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isEnabled</span> = \<unbound qt slot isEnabled of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.isObscured"></a>
 
 ### `isObscured`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isObscured</span> = &lt;unbound qt slot isObscured of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isObscured</span> = \<unbound qt slot isObscured of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.isObscuredBy"></a>
 
 ### `isObscuredBy`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isObscuredBy</span> = &lt;unbound qt slot py_q_isObscuredBy of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isObscuredBy</span> = \<unbound qt slot py_q_isObscuredBy of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.isPanel"></a>
 
 ### `isPanel`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isPanel</span> = &lt;unbound qt slot isPanel of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isPanel</span> = \<unbound qt slot isPanel of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.isSelected"></a>
 
 ### `isSelected`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isSelected</span> = &lt;unbound qt slot isSelected of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isSelected</span> = \<unbound qt slot isSelected of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isSignalConnected</span> = \<unbound qt slot isSignalConnected of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.isUnderMouse"></a>
 
 ### `isUnderMouse`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isUnderMouse</span> = &lt;unbound qt slot isUnderMouse of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isUnderMouse</span> = \<unbound qt slot isUnderMouse of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.isVisible"></a>
 
 ### `isVisible`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isVisible</span> = &lt;unbound qt slot isVisible of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isVisible</span> = \<unbound qt slot isVisible of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.isVisibleTo"></a>
 
 ### `isVisibleTo`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isVisibleTo</span> = &lt;unbound qt slot isVisibleTo of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isVisibleTo</span> = \<unbound qt slot isVisibleTo of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.isWidget"></a>
 
 ### `isWidget`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isWidget</span> = &lt;unbound qt slot isWidget of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isWidget</span> = \<unbound qt slot isWidget of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isWidgetType</span> = &lt;unbound qt slot isWidgetType of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isWidgetType</span> = \<unbound qt slot isWidgetType of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.isWindow"></a>
 
 ### `isWindow`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isWindow</span> = &lt;unbound qt slot isWindow of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isWindow</span> = \<unbound qt slot isWindow of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isWindowType</span> = &lt;unbound qt slot isWindowType of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.isWindowType</span> = \<unbound qt slot isWindowType of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.itemChange"></a>
 
 ### `itemChange`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.itemChange</span> = &lt;unbound qt slot py_q_itemChange of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.itemChange</span> = \<unbound qt slot py_q_itemChange of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.itemTransform"></a>
 
 ### `itemTransform`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.itemTransform</span> = &lt;unbound qt slot itemTransform of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.itemTransform</span> = \<unbound qt slot itemTransform of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.keyPressEvent"></a>
 
 ### `keyPressEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.keyPressEvent</span> = &lt;unbound qt slot py_q_keyPressEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.keyPressEvent</span> = \<unbound qt slot py_q_keyPressEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.keyReleaseEvent"></a>
 
 ### `keyReleaseEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.keyReleaseEvent</span> = &lt;unbound qt slot py_q_keyReleaseEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.keyReleaseEvent</span> = \<unbound qt slot py_q_keyReleaseEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.killTimer</span> = &lt;unbound qt slot killTimer of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.killTimer</span> = \<unbound qt slot killTimer of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.mapFromItem"></a>
 
 ### `mapFromItem`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapFromItem</span> = &lt;unbound qt slot mapFromItem of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapFromItem</span> = \<unbound qt slot mapFromItem of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.mapFromParent"></a>
 
 ### `mapFromParent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapFromParent</span> = &lt;unbound qt slot mapFromParent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapFromParent</span> = \<unbound qt slot mapFromParent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.mapFromScene"></a>
 
 ### `mapFromScene`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapFromScene</span> = &lt;unbound qt slot mapFromScene of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapFromScene</span> = \<unbound qt slot mapFromScene of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.mapRectFromItem"></a>
 
 ### `mapRectFromItem`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapRectFromItem</span> = &lt;unbound qt slot mapRectFromItem of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapRectFromItem</span> = \<unbound qt slot mapRectFromItem of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.mapRectFromParent"></a>
 
 ### `mapRectFromParent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapRectFromParent</span> = &lt;unbound qt slot mapRectFromParent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapRectFromParent</span> = \<unbound qt slot mapRectFromParent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.mapRectFromScene"></a>
 
 ### `mapRectFromScene`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapRectFromScene</span> = &lt;unbound qt slot mapRectFromScene of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapRectFromScene</span> = \<unbound qt slot mapRectFromScene of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.mapRectToItem"></a>
 
 ### `mapRectToItem`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapRectToItem</span> = &lt;unbound qt slot mapRectToItem of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapRectToItem</span> = \<unbound qt slot mapRectToItem of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.mapRectToParent"></a>
 
 ### `mapRectToParent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapRectToParent</span> = &lt;unbound qt slot mapRectToParent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapRectToParent</span> = \<unbound qt slot mapRectToParent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.mapRectToScene"></a>
 
 ### `mapRectToScene`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapRectToScene</span> = &lt;unbound qt slot mapRectToScene of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapRectToScene</span> = \<unbound qt slot mapRectToScene of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.mapToItem"></a>
 
 ### `mapToItem`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapToItem</span> = &lt;unbound qt slot mapToItem of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapToItem</span> = \<unbound qt slot mapToItem of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.mapToParent"></a>
 
 ### `mapToParent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapToParent</span> = &lt;unbound qt slot mapToParent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapToParent</span> = \<unbound qt slot mapToParent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.mapToScene"></a>
 
 ### `mapToScene`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapToScene</span> = &lt;unbound qt slot mapToScene of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mapToScene</span> = \<unbound qt slot mapToScene of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.metaObject</span> = &lt;unbound qt slot metaObject of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.metaObject</span> = \<unbound qt slot metaObject of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.mouseDoubleClickEvent"></a>
 
 ### `mouseDoubleClickEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mouseDoubleClickEvent</span> = &lt;unbound qt slot py_q_mouseDoubleClickEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mouseDoubleClickEvent</span> = \<unbound qt slot py_q_mouseDoubleClickEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.mouseMoveEvent"></a>
 
 ### `mouseMoveEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mouseMoveEvent</span> = &lt;unbound qt slot py_q_mouseMoveEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mouseMoveEvent</span> = \<unbound qt slot py_q_mouseMoveEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.mousePressEvent"></a>
 
 ### `mousePressEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mousePressEvent</span> = &lt;unbound qt slot py_q_mousePressEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mousePressEvent</span> = \<unbound qt slot py_q_mousePressEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.mouseReleaseEvent"></a>
 
 ### `mouseReleaseEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mouseReleaseEvent</span> = &lt;unbound qt slot py_q_mouseReleaseEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.mouseReleaseEvent</span> = \<unbound qt slot py_q_mouseReleaseEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.moveBy"></a>
 
 ### `moveBy`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.moveBy</span> = &lt;unbound qt slot moveBy of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.moveBy</span> = \<unbound qt slot moveBy of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.moveToThread</span> = &lt;unbound qt slot moveToThread of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.moveToThread</span> = \<unbound qt slot moveToThread of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.opaqueArea"></a>
 
 ### `opaqueArea`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.opaqueArea</span> = &lt;unbound qt slot py_q_opaqueArea of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.opaqueArea</span> = \<unbound qt slot py_q_opaqueArea of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.paint"></a>
 
 ### `paint`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.paint</span> = &lt;unbound qt slot py_q_paint of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.paint</span> = \<unbound qt slot py_q_paint of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.panel"></a>
 
 ### `panel`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.panel</span> = &lt;unbound qt slot panel of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.panel</span> = \<unbound qt slot panel of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.panelModality"></a>
 
 ### `panelModality`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.panelModality</span> = &lt;unbound qt slot panelModality of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.panelModality</span> = \<unbound qt slot panelModality of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.parentItem"></a>
 
 ### `parentItem`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.parentItem</span> = &lt;unbound qt slot parentItem of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.parentItem</span> = \<unbound qt slot parentItem of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.parentObject"></a>
 
 ### `parentObject`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.parentObject</span> = &lt;unbound qt slot parentObject of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.parentObject</span> = \<unbound qt slot parentObject of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.parentWidget"></a>
 
 ### `parentWidget`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.parentWidget</span> = &lt;unbound qt slot parentWidget of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.parentWidget</span> = \<unbound qt slot parentWidget of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.prepareGeometryChange"></a>
 
 ### `prepareGeometryChange`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.prepareGeometryChange</span> = &lt;unbound qt slot prepareGeometryChange of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.prepareGeometryChange</span> = \<unbound qt slot prepareGeometryChange of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.property"></a>
 
 ### `property`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.property</span> = &lt;unbound qt slot property of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.property</span> = \<unbound qt slot property of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.removeEventFilter</span> = \<unbound qt slot removeEventFilter of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.removeFromIndex"></a>
 
 ### `removeFromIndex`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.removeFromIndex</span> = &lt;unbound qt slot removeFromIndex of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.removeFromIndex</span> = \<unbound qt slot removeFromIndex of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.removeSceneEventFilter"></a>
 
 ### `removeSceneEventFilter`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.removeSceneEventFilter</span> = &lt;unbound qt slot removeSceneEventFilter of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.removeSceneEventFilter</span> = \<unbound qt slot removeSceneEventFilter of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.renderer"></a>
 
 ### `renderer`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.renderer</span> = &lt;unbound qt slot renderer of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.renderer</span> = \<unbound qt slot renderer of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.resetTransform"></a>
 
 ### `resetTransform`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.resetTransform</span> = &lt;unbound qt slot resetTransform of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.resetTransform</span> = \<unbound qt slot resetTransform of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.scene"></a>
 
 ### `scene`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.scene</span> = &lt;unbound qt slot scene of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.scene</span> = \<unbound qt slot scene of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.sceneBoundingRect"></a>
 
 ### `sceneBoundingRect`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.sceneBoundingRect</span> = &lt;unbound qt slot sceneBoundingRect of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.sceneBoundingRect</span> = \<unbound qt slot sceneBoundingRect of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.sceneEvent"></a>
 
 ### `sceneEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.sceneEvent</span> = &lt;unbound qt slot py_q_sceneEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.sceneEvent</span> = \<unbound qt slot py_q_sceneEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.sceneEventFilter"></a>
 
 ### `sceneEventFilter`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.sceneEventFilter</span> = &lt;unbound qt slot py_q_sceneEventFilter of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.sceneEventFilter</span> = \<unbound qt slot py_q_sceneEventFilter of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.scenePos"></a>
 
 ### `scenePos`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.scenePos</span> = &lt;unbound qt slot scenePos of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.scenePos</span> = \<unbound qt slot scenePos of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.sceneTransform"></a>
 
 ### `sceneTransform`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.sceneTransform</span> = &lt;unbound qt slot sceneTransform of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.sceneTransform</span> = \<unbound qt slot sceneTransform of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.scroll"></a>
 
 ### `scroll`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.scroll</span> = &lt;unbound qt slot scroll of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.scroll</span> = \<unbound qt slot scroll of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.sender</span> = &lt;unbound qt slot sender of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.sender</span> = \<unbound qt slot sender of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setAcceptDrops"></a>
 
 ### `setAcceptDrops`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setAcceptDrops</span> = &lt;unbound qt slot setAcceptDrops of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setAcceptDrops</span> = \<unbound qt slot setAcceptDrops of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setAcceptedMouseButtons"></a>
 
 ### `setAcceptedMouseButtons`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setAcceptedMouseButtons</span> = &lt;unbound qt slot setAcceptedMouseButtons of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setAcceptedMouseButtons</span> = \<unbound qt slot setAcceptedMouseButtons of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setAcceptHoverEvents"></a>
 
 ### `setAcceptHoverEvents`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setAcceptHoverEvents</span> = &lt;unbound qt slot setAcceptHoverEvents of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setAcceptHoverEvents</span> = \<unbound qt slot setAcceptHoverEvents of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setAcceptTouchEvents"></a>
 
 ### `setAcceptTouchEvents`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setAcceptTouchEvents</span> = &lt;unbound qt slot setAcceptTouchEvents of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setAcceptTouchEvents</span> = \<unbound qt slot setAcceptTouchEvents of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setActive"></a>
 
 ### `setActive`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setActive</span> = &lt;unbound qt slot setActive of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setActive</span> = \<unbound qt slot setActive of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setBoundingRegionGranularity"></a>
 
 ### `setBoundingRegionGranularity`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setBoundingRegionGranularity</span> = &lt;unbound qt slot setBoundingRegionGranularity of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setBoundingRegionGranularity</span> = \<unbound qt slot setBoundingRegionGranularity of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setCacheMode"></a>
 
 ### `setCacheMode`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setCacheMode</span> = &lt;unbound qt slot setCacheMode of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setCacheMode</span> = \<unbound qt slot setCacheMode of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setCachingEnabled"></a>
 
 ### `setCachingEnabled`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setCachingEnabled</span> = &lt;unbound qt slot setCachingEnabled of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setCachingEnabled</span> = \<unbound qt slot setCachingEnabled of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setCursor"></a>
 
 ### `setCursor`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setCursor</span> = &lt;unbound qt slot setCursor of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setCursor</span> = \<unbound qt slot setCursor of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setData"></a>
 
 ### `setData`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setData</span> = &lt;unbound qt slot setData of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setData</span> = \<unbound qt slot setData of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setElementId"></a>
 
 ### `setElementId`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setElementId</span> = &lt;unbound qt slot setElementId of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setElementId</span> = \<unbound qt slot setElementId of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setEnabled"></a>
 
 ### `setEnabled`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setEnabled</span> = &lt;unbound qt slot setEnabled of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setEnabled</span> = \<unbound qt slot setEnabled of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setExtension"></a>
 
 ### `setExtension`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setExtension</span> = &lt;unbound qt slot py_q_setExtension of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setExtension</span> = \<unbound qt slot py_q_setExtension of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setFiltersChildEvents"></a>
 
 ### `setFiltersChildEvents`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setFiltersChildEvents</span> = &lt;unbound qt slot setFiltersChildEvents of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setFiltersChildEvents</span> = \<unbound qt slot setFiltersChildEvents of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setFlag"></a>
 
 ### `setFlag`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setFlag</span> = &lt;unbound qt slot setFlag of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setFlag</span> = \<unbound qt slot setFlag of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setFlags"></a>
 
 ### `setFlags`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setFlags</span> = &lt;unbound qt slot setFlags of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setFlags</span> = \<unbound qt slot setFlags of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setFocus"></a>
 
 ### `setFocus`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setFocus</span> = &lt;unbound qt slot setFocus of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setFocus</span> = \<unbound qt slot setFocus of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setFocusProxy"></a>
 
 ### `setFocusProxy`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setFocusProxy</span> = &lt;unbound qt slot setFocusProxy of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setFocusProxy</span> = \<unbound qt slot setFocusProxy of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setGraphicsEffect"></a>
 
 ### `setGraphicsEffect`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setGraphicsEffect</span> = &lt;unbound qt slot setGraphicsEffect of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setGraphicsEffect</span> = \<unbound qt slot setGraphicsEffect of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setGroup"></a>
 
 ### `setGroup`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setGroup</span> = &lt;unbound qt slot setGroup of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setGroup</span> = \<unbound qt slot setGroup of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setHandlesChildEvents"></a>
 
 ### `setHandlesChildEvents`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setHandlesChildEvents</span> = &lt;unbound qt slot setHandlesChildEvents of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setHandlesChildEvents</span> = \<unbound qt slot setHandlesChildEvents of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setInputMethodHints"></a>
 
 ### `setInputMethodHints`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setInputMethodHints</span> = &lt;unbound qt slot setInputMethodHints of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setInputMethodHints</span> = \<unbound qt slot setInputMethodHints of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setMaximumCacheSize"></a>
 
 ### `setMaximumCacheSize`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setMaximumCacheSize</span> = &lt;unbound qt slot setMaximumCacheSize of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setMaximumCacheSize</span> = \<unbound qt slot setMaximumCacheSize of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setObjectName</span> = &lt;unbound qt slot setObjectName of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setObjectName</span> = \<unbound qt slot setObjectName of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setOpacity"></a>
 
 ### `setOpacity`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setOpacity</span> = &lt;unbound qt slot setOpacity of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setOpacity</span> = \<unbound qt slot setOpacity of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setPanelModality"></a>
 
 ### `setPanelModality`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setPanelModality</span> = &lt;unbound qt slot setPanelModality of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setPanelModality</span> = \<unbound qt slot setPanelModality of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setParent</span> = &lt;unbound qt slot setParent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setParent</span> = \<unbound qt slot setParent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setParentItem"></a>
 
 ### `setParentItem`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setParentItem</span> = &lt;unbound qt slot setParentItem of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setParentItem</span> = \<unbound qt slot setParentItem of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setPos"></a>
 
 ### `setPos`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setPos</span> = &lt;unbound qt slot setPos of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setPos</span> = \<unbound qt slot setPos of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setProperty</span> = &lt;unbound qt slot setProperty of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setProperty</span> = \<unbound qt slot setProperty of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setRotation"></a>
 
 ### `setRotation`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setRotation</span> = &lt;unbound qt slot setRotation of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setRotation</span> = \<unbound qt slot setRotation of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setScale"></a>
 
 ### `setScale`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setScale</span> = &lt;unbound qt slot setScale of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setScale</span> = \<unbound qt slot setScale of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setSelected"></a>
 
 ### `setSelected`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setSelected</span> = &lt;unbound qt slot setSelected of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setSelected</span> = \<unbound qt slot setSelected of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setSharedRenderer"></a>
 
 ### `setSharedRenderer`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setSharedRenderer</span> = &lt;unbound qt slot setSharedRenderer of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setSharedRenderer</span> = \<unbound qt slot setSharedRenderer of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setToolTip"></a>
 
 ### `setToolTip`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setToolTip</span> = &lt;unbound qt slot setToolTip of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setToolTip</span> = \<unbound qt slot setToolTip of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setTransform"></a>
 
 ### `setTransform`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setTransform</span> = &lt;unbound qt slot setTransform of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setTransform</span> = \<unbound qt slot setTransform of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setTransformations"></a>
 
 ### `setTransformations`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setTransformations</span> = &lt;unbound qt slot setTransformations of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setTransformations</span> = \<unbound qt slot setTransformations of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setTransformOriginPoint"></a>
 
 ### `setTransformOriginPoint`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setTransformOriginPoint</span> = &lt;unbound qt slot setTransformOriginPoint of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setTransformOriginPoint</span> = \<unbound qt slot setTransformOriginPoint of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setVisible"></a>
 
 ### `setVisible`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setVisible</span> = &lt;unbound qt slot setVisible of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setVisible</span> = \<unbound qt slot setVisible of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setX"></a>
 
 ### `setX`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setX</span> = &lt;unbound qt slot setX of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setX</span> = \<unbound qt slot setX of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setY"></a>
 
 ### `setY`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setY</span> = &lt;unbound qt slot setY of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setY</span> = \<unbound qt slot setY of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.setZValue"></a>
 
 ### `setZValue`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setZValue</span> = &lt;unbound qt slot setZValue of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.setZValue</span> = \<unbound qt slot setZValue of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.shape"></a>
 
 ### `shape`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.shape</span> = &lt;unbound qt slot py_q_shape of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.shape</span> = \<unbound qt slot py_q_shape of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.show"></a>
 
 ### `show`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.show</span> = &lt;unbound qt slot show of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.show</span> = \<unbound qt slot show of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.signalsBlocked</span> = \<unbound qt slot signalsBlocked of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.stackBefore"></a>
 
 ### `stackBefore`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.stackBefore</span> = &lt;unbound qt slot stackBefore of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.stackBefore</span> = \<unbound qt slot stackBefore of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.startTimer</span> = &lt;unbound qt slot startTimer of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.startTimer</span> = \<unbound qt slot startTimer of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.supportsExtension"></a>
 
 ### `supportsExtension`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.supportsExtension</span> = &lt;unbound qt slot py_q_supportsExtension of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.supportsExtension</span> = \<unbound qt slot py_q_supportsExtension of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.thread</span> = &lt;unbound qt slot thread of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.thread</span> = \<unbound qt slot thread of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.timerEvent</span> = \<unbound qt slot py_q_timerEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.toGraphicsObject"></a>
 
 ### `toGraphicsObject`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.toGraphicsObject</span> = &lt;unbound qt slot toGraphicsObject of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.toGraphicsObject</span> = \<unbound qt slot toGraphicsObject of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.toolTip"></a>
 
 ### `toolTip`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.toolTip</span> = &lt;unbound qt slot toolTip of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.toolTip</span> = \<unbound qt slot toolTip of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.topLevelItem"></a>
 
 ### `topLevelItem`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.topLevelItem</span> = &lt;unbound qt slot topLevelItem of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.topLevelItem</span> = \<unbound qt slot topLevelItem of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.topLevelWidget"></a>
 
 ### `topLevelWidget`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.topLevelWidget</span> = &lt;unbound qt slot topLevelWidget of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.topLevelWidget</span> = \<unbound qt slot topLevelWidget of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.tr</span> = &lt;unbound qt slot tr of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.tr</span> = \<unbound qt slot tr of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.transform"></a>
 
 ### `transform`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.transform</span> = &lt;unbound qt slot transform of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.transform</span> = \<unbound qt slot transform of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.transformations"></a>
 
 ### `transformations`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.transformations</span> = &lt;unbound qt slot transformations of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.transformations</span> = \<unbound qt slot transformations of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.type"></a>
 
 ### `type`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.type</span> = &lt;unbound qt slot py_q_type of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.type</span> = \<unbound qt slot py_q_type of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.ungrabGesture"></a>
 
 ### `ungrabGesture`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.ungrabGesture</span> = &lt;unbound qt slot ungrabGesture of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.ungrabGesture</span> = \<unbound qt slot ungrabGesture of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.ungrabKeyboard"></a>
 
 ### `ungrabKeyboard`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.ungrabKeyboard</span> = &lt;unbound qt slot ungrabKeyboard of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.ungrabKeyboard</span> = \<unbound qt slot ungrabKeyboard of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.ungrabMouse"></a>
 
 ### `ungrabMouse`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.ungrabMouse</span> = &lt;unbound qt slot ungrabMouse of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.ungrabMouse</span> = \<unbound qt slot ungrabMouse of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.unsetCursor"></a>
 
 ### `unsetCursor`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.unsetCursor</span> = &lt;unbound qt slot unsetCursor of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.unsetCursor</span> = \<unbound qt slot unsetCursor of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.update"></a>
 
 ### `update`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.update</span> = &lt;unbound qt slot update of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.update</span> = \<unbound qt slot update of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.updateMicroFocus"></a>
 
 ### `updateMicroFocus`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.updateMicroFocus</span> = &lt;unbound qt slot updateMicroFocus of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.updateMicroFocus</span> = \<unbound qt slot updateMicroFocus of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.wheelEvent"></a>
 
 ### `wheelEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.wheelEvent</span> = &lt;unbound qt slot py_q_wheelEvent of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.wheelEvent</span> = \<unbound qt slot py_q_wheelEvent of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.window"></a>
 
 ### `window`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.window</span> = &lt;unbound qt slot window of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.window</span> = \<unbound qt slot window of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QGraphicsSvgItem.zValue"></a>
 
 ### `zValue`
 
-
-<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.zValue</span> = &lt;unbound qt slot zValue of QGraphicsSvgItem type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QGraphicsSvgItem.zValue</span> = \<unbound qt slot zValue of QGraphicsSvgItem type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator"></a>
 
 ## `QSvgGenerator`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtSvg.QSvgGenerator</span> = <a name="PythonQt.QtSvg.QSvgGenerator" href="#PythonQt.QtSvg.QSvgGenerator">class QSvgGenerator</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtSvg.html#QSvgGenerator">QSvgGenerator</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QSvgGenerator-__init__" href="#QSvgGenerator-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -6212,7 +5783,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -6227,7 +5798,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">PaintDeviceMetric</span> = &lt;class 'PythonQt.QtGui.PaintDeviceMetric'&gt;</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">PaintDeviceMetric</span> = &lt;class 'PythonQt.QtGui.PaintDeviceMetric'&gt;</dt></dl>
 <dl><dt><span class="other-name">PdmDepth</span> = 6</dt></dl>
 <dl><dt><span class="other-name">PdmDevicePixelRatio</span> = 11</dt></dl>
 <dl><dt><span class="other-name">PdmDevicePixelRatioScaled</span> = 12</dt></dl>
@@ -6436,7 +6007,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QSvgGenerator-__delattr__" href="#QSvgGenerator-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QSvgGenerator-__delattr__" href="#QSvgGenerator-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtSvg.QSvgGenerator-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -6502,18 +6073,16 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtSvg.QSvgGenerator-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtSvg.QSvgGenerator.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtSvg.QSvgGenerator.className" href="#-PythonQt.QtSvg.QSvgGenerator.className"><span class="function-name">PythonQt.QtSvg.QSvgGenerator.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -6521,20 +6090,15 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtSvg.QSvgGenerator.colorCount"></a>
 
 ### `colorCount`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.colorCount</span> = &lt;unbound qt slot colorCount of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.colorCount</span> = \<unbound qt slot colorCount of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtSvg.QSvgGenerator.delete" href="#-PythonQt.QtSvg.QSvgGenerator.delete"><span class="function-name">PythonQt.QtSvg.QSvgGenerator.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -6542,84 +6106,63 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtSvg.QSvgGenerator.depth"></a>
 
 ### `depth`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.depth</span> = &lt;unbound qt slot depth of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.depth</span> = \<unbound qt slot depth of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.description"></a>
 
 ### `description`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.description</span> = &lt;unbound qt slot description of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.description</span> = \<unbound qt slot description of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.devicePixelRatio"></a>
 
 ### `devicePixelRatio`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.devicePixelRatio</span> = &lt;unbound qt slot devicePixelRatio of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.devicePixelRatio</span> = \<unbound qt slot devicePixelRatio of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.devicePixelRatioF"></a>
 
 ### `devicePixelRatioF`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.devicePixelRatioF</span> = &lt;unbound qt slot devicePixelRatioF of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.devicePixelRatioF</span> = \<unbound qt slot devicePixelRatioF of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.devicePixelRatioFScale"></a>
 
 ### `devicePixelRatioFScale`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.devicePixelRatioFScale</span> = &lt;unbound qt slot static_QPaintDevice_devicePixelRatioFScale of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.devicePixelRatioFScale</span> = \<unbound qt slot static_QPaintDevice_devicePixelRatioFScale of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.devType"></a>
 
 ### `devType`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.devType</span> = &lt;unbound qt slot py_q_devType of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.devType</span> = \<unbound qt slot py_q_devType of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.fileName"></a>
 
 ### `fileName`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.fileName</span> = &lt;unbound qt slot fileName of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.fileName</span> = \<unbound qt slot fileName of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.height"></a>
 
 ### `height`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.height</span> = &lt;unbound qt slot height of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.height</span> = \<unbound qt slot height of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.heightMM"></a>
 
 ### `heightMM`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.heightMM</span> = &lt;unbound qt slot heightMM of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.heightMM</span> = \<unbound qt slot heightMM of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtSvg.QSvgGenerator.help" href="#-PythonQt.QtSvg.QSvgGenerator.help"><span class="function-name">PythonQt.QtSvg.QSvgGenerator.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -6627,12 +6170,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtSvg.QSvgGenerator.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtSvg.QSvgGenerator.inherits" href="#-PythonQt.QtSvg.QSvgGenerator.inherits"><span class="function-name">PythonQt.QtSvg.QSvgGenerator.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -6640,218 +6180,163 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtSvg.QSvgGenerator.initPainter"></a>
 
 ### `initPainter`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.initPainter</span> = &lt;unbound qt slot py_q_initPainter of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.initPainter</span> = \<unbound qt slot py_q_initPainter of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.logicalDpiX"></a>
 
 ### `logicalDpiX`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.logicalDpiX</span> = &lt;unbound qt slot logicalDpiX of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.logicalDpiX</span> = \<unbound qt slot logicalDpiX of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.logicalDpiY"></a>
 
 ### `logicalDpiY`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.logicalDpiY</span> = &lt;unbound qt slot logicalDpiY of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.logicalDpiY</span> = \<unbound qt slot logicalDpiY of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.metric"></a>
 
 ### `metric`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.metric</span> = &lt;unbound qt slot py_q_metric of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.metric</span> = \<unbound qt slot py_q_metric of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.outputDevice"></a>
 
 ### `outputDevice`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.outputDevice</span> = &lt;unbound qt slot outputDevice of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.outputDevice</span> = \<unbound qt slot outputDevice of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.paintEngine"></a>
 
 ### `paintEngine`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.paintEngine</span> = &lt;unbound qt slot py_q_paintEngine of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.paintEngine</span> = \<unbound qt slot py_q_paintEngine of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.paintingActive"></a>
 
 ### `paintingActive`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.paintingActive</span> = &lt;unbound qt slot paintingActive of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.paintingActive</span> = \<unbound qt slot paintingActive of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.physicalDpiX"></a>
 
 ### `physicalDpiX`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.physicalDpiX</span> = &lt;unbound qt slot physicalDpiX of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.physicalDpiX</span> = \<unbound qt slot physicalDpiX of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.physicalDpiY"></a>
 
 ### `physicalDpiY`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.physicalDpiY</span> = &lt;unbound qt slot physicalDpiY of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.physicalDpiY</span> = \<unbound qt slot physicalDpiY of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.redirected"></a>
 
 ### `redirected`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.redirected</span> = &lt;unbound qt slot py_q_redirected of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.redirected</span> = \<unbound qt slot py_q_redirected of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.resolution"></a>
 
 ### `resolution`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.resolution</span> = &lt;unbound qt slot resolution of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.resolution</span> = \<unbound qt slot resolution of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.setDescription"></a>
 
 ### `setDescription`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.setDescription</span> = &lt;unbound qt slot setDescription of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.setDescription</span> = \<unbound qt slot setDescription of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.setFileName"></a>
 
 ### `setFileName`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.setFileName</span> = &lt;unbound qt slot setFileName of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.setFileName</span> = \<unbound qt slot setFileName of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.setOutputDevice"></a>
 
 ### `setOutputDevice`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.setOutputDevice</span> = &lt;unbound qt slot setOutputDevice of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.setOutputDevice</span> = \<unbound qt slot setOutputDevice of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.setResolution"></a>
 
 ### `setResolution`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.setResolution</span> = &lt;unbound qt slot setResolution of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.setResolution</span> = \<unbound qt slot setResolution of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.setSize"></a>
 
 ### `setSize`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.setSize</span> = &lt;unbound qt slot setSize of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.setSize</span> = \<unbound qt slot setSize of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.setTitle"></a>
 
 ### `setTitle`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.setTitle</span> = &lt;unbound qt slot setTitle of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.setTitle</span> = \<unbound qt slot setTitle of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.setViewBox"></a>
 
 ### `setViewBox`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.setViewBox</span> = &lt;unbound qt slot setViewBox of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.setViewBox</span> = \<unbound qt slot setViewBox of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.sharedPainter"></a>
 
 ### `sharedPainter`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.sharedPainter</span> = &lt;unbound qt slot py_q_sharedPainter of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.sharedPainter</span> = \<unbound qt slot py_q_sharedPainter of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.size"></a>
 
 ### `size`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.size</span> = &lt;unbound qt slot size of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.size</span> = \<unbound qt slot size of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.title"></a>
 
 ### `title`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.title</span> = &lt;unbound qt slot title of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.title</span> = \<unbound qt slot title of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.viewBox"></a>
 
 ### `viewBox`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.viewBox</span> = &lt;unbound qt slot viewBox of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.viewBox</span> = \<unbound qt slot viewBox of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.viewBoxF"></a>
 
 ### `viewBoxF`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.viewBoxF</span> = &lt;unbound qt slot viewBoxF of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.viewBoxF</span> = \<unbound qt slot viewBoxF of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.width"></a>
 
 ### `width`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.width</span> = &lt;unbound qt slot width of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.width</span> = \<unbound qt slot width of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgGenerator.widthMM"></a>
 
 ### `widthMM`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgGenerator.widthMM</span> = &lt;unbound qt slot widthMM of QSvgGenerator type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgGenerator.widthMM</span> = \<unbound qt slot widthMM of QSvgGenerator type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer"></a>
 
 ## `QSvgRenderer`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtSvg.QSvgRenderer</span> = <a name="PythonQt.QtSvg.QSvgRenderer" href="#PythonQt.QtSvg.QSvgRenderer">class QSvgRenderer</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtSvg.html#QSvgRenderer">QSvgRenderer</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QSvgRenderer-__init__" href="#QSvgRenderer-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -6859,7 +6344,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -6874,7 +6359,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">animated</span> = &lt;unbound qt slot animated of QSvgRenderer type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">animated</span> = &lt;unbound qt slot animated of QSvgRenderer type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#PythonQt.QtSvg.QSvgRenderer-animated">animated</a>(a) -> bool</pre>
 
@@ -7137,7 +6622,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QSvgRenderer-__delattr__" href="#QSvgRenderer-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QSvgRenderer-__delattr__" href="#QSvgRenderer-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtSvg.QSvgRenderer-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -7203,66 +6688,52 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtSvg.QSvgRenderer-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtSvg.QSvgRenderer.animated"></a>
 
 ### `animated`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.animated</span> = &lt;unbound qt slot animated of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.animated</span> = \<unbound qt slot animated of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.animationDuration"></a>
 
 ### `animationDuration`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.animationDuration</span> = &lt;unbound qt slot animationDuration of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.animationDuration</span> = \<unbound qt slot animationDuration of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.blockSignals</span> = &lt;unbound qt slot blockSignals of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.blockSignals</span> = \<unbound qt slot blockSignals of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.boundsOnElement"></a>
 
 ### `boundsOnElement`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.boundsOnElement</span> = &lt;unbound qt slot boundsOnElement of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.boundsOnElement</span> = \<unbound qt slot boundsOnElement of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.childEvent</span> = &lt;unbound qt slot py_q_childEvent of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.childEvent</span> = \<unbound qt slot py_q_childEvent of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.children"></a>
 
 ### `children`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.children</span> = &lt;unbound qt slot children of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.children</span> = \<unbound qt slot children of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtSvg.QSvgRenderer.className" href="#-PythonQt.QtSvg.QSvgRenderer.className"><span class="function-name">PythonQt.QtSvg.QSvgRenderer.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -7270,36 +6741,27 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtSvg.QSvgRenderer.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.connect</span> = &lt;unbound qt slot connect of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.connect</span> = \<unbound qt slot connect of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.customEvent</span> = &lt;unbound qt slot py_q_customEvent of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.customEvent</span> = \<unbound qt slot py_q_customEvent of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.defaultSize"></a>
 
 ### `defaultSize`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.defaultSize</span> = &lt;unbound qt slot defaultSize of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.defaultSize</span> = \<unbound qt slot defaultSize of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtSvg.QSvgRenderer.delete" href="#-PythonQt.QtSvg.QSvgRenderer.delete"><span class="function-name">PythonQt.QtSvg.QSvgRenderer.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -7307,92 +6769,69 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtSvg.QSvgRenderer.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.deleteLater</span> = &lt;unbound qt slot deleteLater of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.deleteLater</span> = \<unbound qt slot deleteLater of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.disconnect</span> = &lt;unbound qt slot disconnect of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.disconnect</span> = \<unbound qt slot disconnect of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.elementExists"></a>
 
 ### `elementExists`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.elementExists</span> = &lt;unbound qt slot elementExists of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.elementExists</span> = \<unbound qt slot elementExists of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.event"></a>
 
 ### `event`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.event</span> = &lt;unbound qt slot py_q_event of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.event</span> = \<unbound qt slot py_q_event of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.eventFilter</span> = \<unbound qt slot py_q_eventFilter of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.findChild</span> = &lt;unbound qt slot findChild of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.findChild</span> = \<unbound qt slot findChild of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.findChildren</span> = &lt;unbound qt slot findChildren of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.findChildren</span> = \<unbound qt slot findChildren of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtSvg.QSvgRenderer.help" href="#-PythonQt.QtSvg.QSvgRenderer.help"><span class="function-name">PythonQt.QtSvg.QSvgRenderer.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -7400,12 +6839,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtSvg.QSvgRenderer.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtSvg.QSvgRenderer.inherits" href="#-PythonQt.QtSvg.QSvgRenderer.inherits"><span class="function-name">PythonQt.QtSvg.QSvgRenderer.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -7413,242 +6849,181 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtSvg.QSvgRenderer.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.installEventFilter</span> = &lt;unbound qt slot installEventFilter of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.installEventFilter</span> = \<unbound qt slot installEventFilter of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.isSignalConnected</span> = \<unbound qt slot isSignalConnected of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.isValid"></a>
 
 ### `isValid`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.isValid</span> = &lt;unbound qt slot isValid of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.isValid</span> = \<unbound qt slot isValid of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.isWidgetType</span> = &lt;unbound qt slot isWidgetType of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.isWidgetType</span> = \<unbound qt slot isWidgetType of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.isWindowType</span> = &lt;unbound qt slot isWindowType of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.isWindowType</span> = \<unbound qt slot isWindowType of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.killTimer</span> = &lt;unbound qt slot killTimer of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.killTimer</span> = \<unbound qt slot killTimer of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.load"></a>
 
 ### `load`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.load</span> = &lt;unbound qt slot load of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.load</span> = \<unbound qt slot load of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.matrixForElement"></a>
 
 ### `matrixForElement`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.matrixForElement</span> = &lt;unbound qt slot matrixForElement of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.matrixForElement</span> = \<unbound qt slot matrixForElement of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.metaObject</span> = &lt;unbound qt slot metaObject of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.metaObject</span> = \<unbound qt slot metaObject of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.moveToThread</span> = &lt;unbound qt slot moveToThread of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.moveToThread</span> = \<unbound qt slot moveToThread of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.parent"></a>
 
 ### `parent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.parent</span> = &lt;unbound qt slot parent of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.parent</span> = \<unbound qt slot parent of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.property"></a>
 
 ### `property`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.property</span> = &lt;unbound qt slot property of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.property</span> = \<unbound qt slot property of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.removeEventFilter</span> = \<unbound qt slot removeEventFilter of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.render"></a>
 
 ### `render`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.render</span> = &lt;unbound qt slot render of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.render</span> = \<unbound qt slot render of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.sender</span> = &lt;unbound qt slot sender of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.sender</span> = \<unbound qt slot sender of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.setCurrentFrame"></a>
 
 ### `setCurrentFrame`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.setCurrentFrame</span> = &lt;unbound qt slot setCurrentFrame of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.setCurrentFrame</span> = \<unbound qt slot setCurrentFrame of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.setFramesPerSecond"></a>
 
 ### `setFramesPerSecond`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.setFramesPerSecond</span> = &lt;unbound qt slot setFramesPerSecond of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.setFramesPerSecond</span> = \<unbound qt slot setFramesPerSecond of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.setObjectName</span> = &lt;unbound qt slot setObjectName of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.setObjectName</span> = \<unbound qt slot setObjectName of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.setParent</span> = &lt;unbound qt slot setParent of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.setParent</span> = \<unbound qt slot setParent of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.setProperty</span> = &lt;unbound qt slot setProperty of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.setProperty</span> = \<unbound qt slot setProperty of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.setViewBox"></a>
 
 ### `setViewBox`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.setViewBox</span> = &lt;unbound qt slot setViewBox of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.setViewBox</span> = \<unbound qt slot setViewBox of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.signalsBlocked</span> = \<unbound qt slot signalsBlocked of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.startTimer</span> = &lt;unbound qt slot startTimer of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.startTimer</span> = \<unbound qt slot startTimer of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.thread</span> = &lt;unbound qt slot thread of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.thread</span> = \<unbound qt slot thread of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.timerEvent</span> = \<unbound qt slot py_q_timerEvent of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.tr</span> = &lt;unbound qt slot tr of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.tr</span> = \<unbound qt slot tr of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgRenderer.viewBoxF"></a>
 
 ### `viewBoxF`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgRenderer.viewBoxF</span> = &lt;unbound qt slot viewBoxF of QSvgRenderer type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgRenderer.viewBoxF</span> = \<unbound qt slot viewBoxF of QSvgRenderer type>
 
 <a name="PythonQt.QtSvg.QSvgWidget"></a>
 
 ## `QSvgWidget`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtSvg.QSvgWidget</span> = <a name="PythonQt.QtSvg.QSvgWidget" href="#PythonQt.QtSvg.QSvgWidget">class QSvgWidget</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtSvg.html#QSvgWidget">QSvgWidget</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QSvgWidget-__init__" href="#QSvgWidget-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -7656,7 +7031,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -7671,7 +7046,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
 <dl><dt><span class="other-name">DrawWindowBackground</span> = 1</dt></dl>
 <dl><dt><span class="other-name">IgnoreMask</span> = 4</dt></dl>
 <dl><dt><span class="other-name">PaintDeviceMetric</span> = &lt;class 'PythonQt.QtGui.PaintDeviceMetric'&gt;</dt></dl>
@@ -9001,7 +8376,7 @@
 <dl><dt><span class="other-name">x</span> = None</dt></dl>
 <dl><dt><span class="other-name">y</span> = None</dt></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QSvgWidget-__delattr__" href="#QSvgWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QSvgWidget-__delattr__" href="#QSvgWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtSvg.QSvgWidget-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -9067,122 +8442,94 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtSvg.QSvgWidget-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtSvg.QSvgWidget.actionEvent"></a>
 
 ### `actionEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.actionEvent</span> = &lt;unbound qt slot py_q_actionEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.actionEvent</span> = \<unbound qt slot py_q_actionEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.actions"></a>
 
 ### `actions`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.actions</span> = &lt;unbound qt slot actions of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.actions</span> = \<unbound qt slot actions of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.activateWindow"></a>
 
 ### `activateWindow`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.activateWindow</span> = &lt;unbound qt slot activateWindow of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.activateWindow</span> = \<unbound qt slot activateWindow of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.addAction"></a>
 
 ### `addAction`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.addAction</span> = &lt;unbound qt slot addAction of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.addAction</span> = \<unbound qt slot addAction of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.addActions"></a>
 
 ### `addActions`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.addActions</span> = &lt;unbound qt slot addActions of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.addActions</span> = \<unbound qt slot addActions of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.adjustSize"></a>
 
 ### `adjustSize`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.adjustSize</span> = &lt;unbound qt slot adjustSize of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.adjustSize</span> = \<unbound qt slot adjustSize of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.backgroundRole"></a>
 
 ### `backgroundRole`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.backgroundRole</span> = &lt;unbound qt slot backgroundRole of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.backgroundRole</span> = \<unbound qt slot backgroundRole of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.backingStore"></a>
 
 ### `backingStore`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.backingStore</span> = &lt;unbound qt slot backingStore of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.backingStore</span> = \<unbound qt slot backingStore of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.blockSignals</span> = &lt;unbound qt slot blockSignals of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.blockSignals</span> = \<unbound qt slot blockSignals of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.changeEvent"></a>
 
 ### `changeEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.changeEvent</span> = &lt;unbound qt slot py_q_changeEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.changeEvent</span> = \<unbound qt slot py_q_changeEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.childAt"></a>
 
 ### `childAt`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.childAt</span> = &lt;unbound qt slot childAt of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.childAt</span> = \<unbound qt slot childAt of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.childEvent</span> = &lt;unbound qt slot py_q_childEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.childEvent</span> = \<unbound qt slot py_q_childEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.children"></a>
 
 ### `children`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.children</span> = &lt;unbound qt slot children of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.children</span> = \<unbound qt slot children of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtSvg.QSvgWidget.className" href="#-PythonQt.QtSvg.QSvgWidget.className"><span class="function-name">PythonQt.QtSvg.QSvgWidget.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -9190,108 +8537,81 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtSvg.QSvgWidget.clearFocus"></a>
 
 ### `clearFocus`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.clearFocus</span> = &lt;unbound qt slot clearFocus of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.clearFocus</span> = \<unbound qt slot clearFocus of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.clearMask"></a>
 
 ### `clearMask`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.clearMask</span> = &lt;unbound qt slot clearMask of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.clearMask</span> = \<unbound qt slot clearMask of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.close"></a>
 
 ### `close`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.close</span> = &lt;unbound qt slot close of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.close</span> = \<unbound qt slot close of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.closeEvent"></a>
 
 ### `closeEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.closeEvent</span> = &lt;unbound qt slot py_q_closeEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.closeEvent</span> = \<unbound qt slot py_q_closeEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.colorCount"></a>
 
 ### `colorCount`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.colorCount</span> = &lt;unbound qt slot colorCount of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.colorCount</span> = \<unbound qt slot colorCount of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.connect</span> = &lt;unbound qt slot connect of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.connect</span> = \<unbound qt slot connect of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.contentsMargins"></a>
 
 ### `contentsMargins`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.contentsMargins</span> = &lt;unbound qt slot contentsMargins of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.contentsMargins</span> = \<unbound qt slot contentsMargins of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.contentsRect"></a>
 
 ### `contentsRect`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.contentsRect</span> = &lt;unbound qt slot contentsRect of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.contentsRect</span> = \<unbound qt slot contentsRect of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.contextMenuEvent"></a>
 
 ### `contextMenuEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.contextMenuEvent</span> = &lt;unbound qt slot py_q_contextMenuEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.contextMenuEvent</span> = \<unbound qt slot py_q_contextMenuEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.createWindowContainer"></a>
 
 ### `createWindowContainer`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.createWindowContainer</span> = &lt;unbound qt slot static_QWidget_createWindowContainer of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.createWindowContainer</span> = \<unbound qt slot static_QWidget_createWindowContainer of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.createWinId"></a>
 
 ### `createWinId`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.createWinId</span> = &lt;unbound qt slot createWinId of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.createWinId</span> = \<unbound qt slot createWinId of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.customEvent</span> = &lt;unbound qt slot py_q_customEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.customEvent</span> = \<unbound qt slot py_q_customEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtSvg.QSvgWidget.delete" href="#-PythonQt.QtSvg.QSvgWidget.delete"><span class="function-name">PythonQt.QtSvg.QSvgWidget.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -9299,348 +8619,261 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtSvg.QSvgWidget.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.deleteLater</span> = &lt;unbound qt slot deleteLater of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.deleteLater</span> = \<unbound qt slot deleteLater of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.depth"></a>
 
 ### `depth`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.depth</span> = &lt;unbound qt slot depth of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.depth</span> = \<unbound qt slot depth of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.destroy"></a>
 
 ### `destroy`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.destroy</span> = &lt;unbound qt slot destroy of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.destroy</span> = \<unbound qt slot destroy of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.devicePixelRatio"></a>
 
 ### `devicePixelRatio`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.devicePixelRatio</span> = &lt;unbound qt slot devicePixelRatio of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.devicePixelRatio</span> = \<unbound qt slot devicePixelRatio of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.devicePixelRatioF"></a>
 
 ### `devicePixelRatioF`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.devicePixelRatioF</span> = &lt;unbound qt slot devicePixelRatioF of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.devicePixelRatioF</span> = \<unbound qt slot devicePixelRatioF of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.devicePixelRatioFScale"></a>
 
 ### `devicePixelRatioFScale`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.devicePixelRatioFScale</span> = &lt;unbound qt slot static_QPaintDevice_devicePixelRatioFScale of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.devicePixelRatioFScale</span> = \<unbound qt slot static_QPaintDevice_devicePixelRatioFScale of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.devType"></a>
 
 ### `devType`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.devType</span> = &lt;unbound qt slot py_q_devType of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.devType</span> = \<unbound qt slot py_q_devType of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.disconnect</span> = &lt;unbound qt slot disconnect of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.disconnect</span> = \<unbound qt slot disconnect of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.dragEnterEvent"></a>
 
 ### `dragEnterEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.dragEnterEvent</span> = &lt;unbound qt slot py_q_dragEnterEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.dragEnterEvent</span> = \<unbound qt slot py_q_dragEnterEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.dragLeaveEvent"></a>
 
 ### `dragLeaveEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.dragLeaveEvent</span> = &lt;unbound qt slot py_q_dragLeaveEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.dragLeaveEvent</span> = \<unbound qt slot py_q_dragLeaveEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.dragMoveEvent"></a>
 
 ### `dragMoveEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.dragMoveEvent</span> = &lt;unbound qt slot py_q_dragMoveEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.dragMoveEvent</span> = \<unbound qt slot py_q_dragMoveEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.dropEvent"></a>
 
 ### `dropEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.dropEvent</span> = &lt;unbound qt slot py_q_dropEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.dropEvent</span> = \<unbound qt slot py_q_dropEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.effectiveWinId"></a>
 
 ### `effectiveWinId`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.effectiveWinId</span> = &lt;unbound qt slot effectiveWinId of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.effectiveWinId</span> = \<unbound qt slot effectiveWinId of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.ensurePolished"></a>
 
 ### `ensurePolished`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.ensurePolished</span> = &lt;unbound qt slot ensurePolished of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.ensurePolished</span> = \<unbound qt slot ensurePolished of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.enterEvent"></a>
 
 ### `enterEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.enterEvent</span> = &lt;unbound qt slot py_q_enterEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.enterEvent</span> = \<unbound qt slot py_q_enterEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.event"></a>
 
 ### `event`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.event</span> = &lt;unbound qt slot py_q_event of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.event</span> = \<unbound qt slot py_q_event of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.eventFilter</span> = \<unbound qt slot py_q_eventFilter of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.findChild</span> = &lt;unbound qt slot findChild of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.findChild</span> = \<unbound qt slot findChild of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.findChildren</span> = &lt;unbound qt slot findChildren of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.findChildren</span> = \<unbound qt slot findChildren of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.focusInEvent"></a>
 
 ### `focusInEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.focusInEvent</span> = &lt;unbound qt slot py_q_focusInEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.focusInEvent</span> = \<unbound qt slot py_q_focusInEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.focusNextChild"></a>
 
 ### `focusNextChild`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.focusNextChild</span> = &lt;unbound qt slot focusNextChild of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.focusNextChild</span> = \<unbound qt slot focusNextChild of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.focusNextPrevChild"></a>
 
 ### `focusNextPrevChild`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.focusNextPrevChild</span> = &lt;unbound qt slot py_q_focusNextPrevChild of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.focusNextPrevChild</span> = \<unbound qt slot py_q_focusNextPrevChild of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.focusOutEvent"></a>
 
 ### `focusOutEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.focusOutEvent</span> = &lt;unbound qt slot py_q_focusOutEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.focusOutEvent</span> = \<unbound qt slot py_q_focusOutEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.focusPreviousChild"></a>
 
 ### `focusPreviousChild`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.focusPreviousChild</span> = &lt;unbound qt slot focusPreviousChild of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.focusPreviousChild</span> = \<unbound qt slot focusPreviousChild of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.focusProxy"></a>
 
 ### `focusProxy`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.focusProxy</span> = &lt;unbound qt slot focusProxy of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.focusProxy</span> = \<unbound qt slot focusProxy of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.focusWidget"></a>
 
 ### `focusWidget`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.focusWidget</span> = &lt;unbound qt slot focusWidget of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.focusWidget</span> = \<unbound qt slot focusWidget of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.foregroundRole"></a>
 
 ### `foregroundRole`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.foregroundRole</span> = &lt;unbound qt slot foregroundRole of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.foregroundRole</span> = \<unbound qt slot foregroundRole of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.grab"></a>
 
 ### `grab`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.grab</span> = &lt;unbound qt slot grab of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.grab</span> = \<unbound qt slot grab of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.grabGesture"></a>
 
 ### `grabGesture`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.grabGesture</span> = &lt;unbound qt slot grabGesture of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.grabGesture</span> = \<unbound qt slot grabGesture of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.grabKeyboard"></a>
 
 ### `grabKeyboard`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.grabKeyboard</span> = &lt;unbound qt slot grabKeyboard of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.grabKeyboard</span> = \<unbound qt slot grabKeyboard of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.grabMouse"></a>
 
 ### `grabMouse`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.grabMouse</span> = &lt;unbound qt slot grabMouse of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.grabMouse</span> = \<unbound qt slot grabMouse of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.grabShortcut"></a>
 
 ### `grabShortcut`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.grabShortcut</span> = &lt;unbound qt slot grabShortcut of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.grabShortcut</span> = \<unbound qt slot grabShortcut of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.graphicsEffect"></a>
 
 ### `graphicsEffect`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.graphicsEffect</span> = &lt;unbound qt slot graphicsEffect of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.graphicsEffect</span> = \<unbound qt slot graphicsEffect of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.graphicsProxyWidget"></a>
 
 ### `graphicsProxyWidget`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.graphicsProxyWidget</span> = &lt;unbound qt slot graphicsProxyWidget of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.graphicsProxyWidget</span> = \<unbound qt slot graphicsProxyWidget of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.hasFocus"></a>
 
 ### `hasFocus`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.hasFocus</span> = &lt;unbound qt slot hasFocus of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.hasFocus</span> = \<unbound qt slot hasFocus of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.hasHeightForWidth"></a>
 
 ### `hasHeightForWidth`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.hasHeightForWidth</span> = &lt;unbound qt slot py_q_hasHeightForWidth of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.hasHeightForWidth</span> = \<unbound qt slot py_q_hasHeightForWidth of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.hasMouseTracking"></a>
 
 ### `hasMouseTracking`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.hasMouseTracking</span> = &lt;unbound qt slot hasMouseTracking of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.hasMouseTracking</span> = \<unbound qt slot hasMouseTracking of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.heightForWidth"></a>
 
 ### `heightForWidth`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.heightForWidth</span> = &lt;unbound qt slot py_q_heightForWidth of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.heightForWidth</span> = \<unbound qt slot py_q_heightForWidth of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.heightMM"></a>
 
 ### `heightMM`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.heightMM</span> = &lt;unbound qt slot heightMM of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.heightMM</span> = \<unbound qt slot heightMM of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtSvg.QSvgWidget.help" href="#-PythonQt.QtSvg.QSvgWidget.help"><span class="function-name">PythonQt.QtSvg.QSvgWidget.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -9648,28 +8881,21 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtSvg.QSvgWidget.hide"></a>
 
 ### `hide`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.hide</span> = &lt;unbound qt slot hide of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.hide</span> = \<unbound qt slot hide of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.hideEvent"></a>
 
 ### `hideEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.hideEvent</span> = &lt;unbound qt slot py_q_hideEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.hideEvent</span> = \<unbound qt slot py_q_hideEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtSvg.QSvgWidget.inherits" href="#-PythonQt.QtSvg.QSvgWidget.inherits"><span class="function-name">PythonQt.QtSvg.QSvgWidget.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -9677,1411 +8903,1058 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtSvg.QSvgWidget.initPainter"></a>
 
 ### `initPainter`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.initPainter</span> = &lt;unbound qt slot py_q_initPainter of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.initPainter</span> = \<unbound qt slot py_q_initPainter of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.inputMethodEvent"></a>
 
 ### `inputMethodEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.inputMethodEvent</span> = &lt;unbound qt slot py_q_inputMethodEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.inputMethodEvent</span> = \<unbound qt slot py_q_inputMethodEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.inputMethodQuery"></a>
 
 ### `inputMethodQuery`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.inputMethodQuery</span> = &lt;unbound qt slot py_q_inputMethodQuery of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.inputMethodQuery</span> = \<unbound qt slot py_q_inputMethodQuery of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.insertAction"></a>
 
 ### `insertAction`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.insertAction</span> = &lt;unbound qt slot insertAction of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.insertAction</span> = \<unbound qt slot insertAction of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.insertActions"></a>
 
 ### `insertActions`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.insertActions</span> = &lt;unbound qt slot insertActions of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.insertActions</span> = \<unbound qt slot insertActions of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.installEventFilter</span> = &lt;unbound qt slot installEventFilter of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.installEventFilter</span> = \<unbound qt slot installEventFilter of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.isAncestorOf"></a>
 
 ### `isAncestorOf`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.isAncestorOf</span> = &lt;unbound qt slot isAncestorOf of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.isAncestorOf</span> = \<unbound qt slot isAncestorOf of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.isEnabled"></a>
 
 ### `isEnabled`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.isEnabled</span> = &lt;unbound qt slot isEnabled of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.isEnabled</span> = \<unbound qt slot isEnabled of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.isEnabledTo"></a>
 
 ### `isEnabledTo`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.isEnabledTo</span> = &lt;unbound qt slot isEnabledTo of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.isEnabledTo</span> = \<unbound qt slot isEnabledTo of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.isFullScreen"></a>
 
 ### `isFullScreen`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.isFullScreen</span> = &lt;unbound qt slot isFullScreen of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.isFullScreen</span> = \<unbound qt slot isFullScreen of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.isHidden"></a>
 
 ### `isHidden`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.isHidden</span> = &lt;unbound qt slot isHidden of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.isHidden</span> = \<unbound qt slot isHidden of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.isLeftToRight"></a>
 
 ### `isLeftToRight`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.isLeftToRight</span> = &lt;unbound qt slot isLeftToRight of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.isLeftToRight</span> = \<unbound qt slot isLeftToRight of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.isMaximized"></a>
 
 ### `isMaximized`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.isMaximized</span> = &lt;unbound qt slot isMaximized of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.isMaximized</span> = \<unbound qt slot isMaximized of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.isMinimized"></a>
 
 ### `isMinimized`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.isMinimized</span> = &lt;unbound qt slot isMinimized of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.isMinimized</span> = \<unbound qt slot isMinimized of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.isModal"></a>
 
 ### `isModal`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.isModal</span> = &lt;unbound qt slot isModal of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.isModal</span> = \<unbound qt slot isModal of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.isRightToLeft"></a>
 
 ### `isRightToLeft`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.isRightToLeft</span> = &lt;unbound qt slot isRightToLeft of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.isRightToLeft</span> = \<unbound qt slot isRightToLeft of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.isSignalConnected</span> = \<unbound qt slot isSignalConnected of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.isVisible"></a>
 
 ### `isVisible`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.isVisible</span> = &lt;unbound qt slot isVisible of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.isVisible</span> = \<unbound qt slot isVisible of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.isVisibleTo"></a>
 
 ### `isVisibleTo`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.isVisibleTo</span> = &lt;unbound qt slot isVisibleTo of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.isVisibleTo</span> = \<unbound qt slot isVisibleTo of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.isWidgetType</span> = &lt;unbound qt slot isWidgetType of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.isWidgetType</span> = \<unbound qt slot isWidgetType of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.isWindow"></a>
 
 ### `isWindow`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.isWindow</span> = &lt;unbound qt slot isWindow of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.isWindow</span> = \<unbound qt slot isWindow of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.isWindowModified"></a>
 
 ### `isWindowModified`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.isWindowModified</span> = &lt;unbound qt slot isWindowModified of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.isWindowModified</span> = \<unbound qt slot isWindowModified of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.isWindowType</span> = &lt;unbound qt slot isWindowType of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.isWindowType</span> = \<unbound qt slot isWindowType of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.keyboardGrabber"></a>
 
 ### `keyboardGrabber`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.keyboardGrabber</span> = &lt;unbound qt slot static_QWidget_keyboardGrabber of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.keyboardGrabber</span> = \<unbound qt slot static_QWidget_keyboardGrabber of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.keyPressEvent"></a>
 
 ### `keyPressEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.keyPressEvent</span> = &lt;unbound qt slot py_q_keyPressEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.keyPressEvent</span> = \<unbound qt slot py_q_keyPressEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.keyReleaseEvent"></a>
 
 ### `keyReleaseEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.keyReleaseEvent</span> = &lt;unbound qt slot py_q_keyReleaseEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.keyReleaseEvent</span> = \<unbound qt slot py_q_keyReleaseEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.killTimer</span> = &lt;unbound qt slot killTimer of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.killTimer</span> = \<unbound qt slot killTimer of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.layout"></a>
 
 ### `layout`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.layout</span> = &lt;unbound qt slot layout of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.layout</span> = \<unbound qt slot layout of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.leaveEvent"></a>
 
 ### `leaveEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.leaveEvent</span> = &lt;unbound qt slot py_q_leaveEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.leaveEvent</span> = \<unbound qt slot py_q_leaveEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.load"></a>
 
 ### `load`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.load</span> = &lt;unbound qt slot load of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.load</span> = \<unbound qt slot load of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.logicalDpiX"></a>
 
 ### `logicalDpiX`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.logicalDpiX</span> = &lt;unbound qt slot logicalDpiX of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.logicalDpiX</span> = \<unbound qt slot logicalDpiX of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.logicalDpiY"></a>
 
 ### `logicalDpiY`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.logicalDpiY</span> = &lt;unbound qt slot logicalDpiY of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.logicalDpiY</span> = \<unbound qt slot logicalDpiY of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.lower"></a>
 
 ### `lower`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.lower</span> = &lt;unbound qt slot lower of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.lower</span> = \<unbound qt slot lower of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.mapFrom"></a>
 
 ### `mapFrom`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.mapFrom</span> = &lt;unbound qt slot mapFrom of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.mapFrom</span> = \<unbound qt slot mapFrom of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.mapFromGlobal"></a>
 
 ### `mapFromGlobal`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.mapFromGlobal</span> = &lt;unbound qt slot mapFromGlobal of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.mapFromGlobal</span> = \<unbound qt slot mapFromGlobal of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.mapFromParent"></a>
 
 ### `mapFromParent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.mapFromParent</span> = &lt;unbound qt slot mapFromParent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.mapFromParent</span> = \<unbound qt slot mapFromParent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.mapTo"></a>
 
 ### `mapTo`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.mapTo</span> = &lt;unbound qt slot mapTo of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.mapTo</span> = \<unbound qt slot mapTo of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.mapToGlobal"></a>
 
 ### `mapToGlobal`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.mapToGlobal</span> = &lt;unbound qt slot mapToGlobal of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.mapToGlobal</span> = \<unbound qt slot mapToGlobal of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.mapToParent"></a>
 
 ### `mapToParent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.mapToParent</span> = &lt;unbound qt slot mapToParent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.mapToParent</span> = \<unbound qt slot mapToParent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.mask"></a>
 
 ### `mask`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.mask</span> = &lt;unbound qt slot mask of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.mask</span> = \<unbound qt slot mask of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.metaObject</span> = &lt;unbound qt slot metaObject of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.metaObject</span> = \<unbound qt slot metaObject of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.metric"></a>
 
 ### `metric`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.metric</span> = &lt;unbound qt slot py_q_metric of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.metric</span> = \<unbound qt slot py_q_metric of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.mouseDoubleClickEvent"></a>
 
 ### `mouseDoubleClickEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.mouseDoubleClickEvent</span> = &lt;unbound qt slot py_q_mouseDoubleClickEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.mouseDoubleClickEvent</span> = \<unbound qt slot py_q_mouseDoubleClickEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.mouseGrabber"></a>
 
 ### `mouseGrabber`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.mouseGrabber</span> = &lt;unbound qt slot static_QWidget_mouseGrabber of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.mouseGrabber</span> = \<unbound qt slot static_QWidget_mouseGrabber of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.mouseMoveEvent"></a>
 
 ### `mouseMoveEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.mouseMoveEvent</span> = &lt;unbound qt slot py_q_mouseMoveEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.mouseMoveEvent</span> = \<unbound qt slot py_q_mouseMoveEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.mousePressEvent"></a>
 
 ### `mousePressEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.mousePressEvent</span> = &lt;unbound qt slot py_q_mousePressEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.mousePressEvent</span> = \<unbound qt slot py_q_mousePressEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.mouseReleaseEvent"></a>
 
 ### `mouseReleaseEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.mouseReleaseEvent</span> = &lt;unbound qt slot py_q_mouseReleaseEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.mouseReleaseEvent</span> = \<unbound qt slot py_q_mouseReleaseEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.move"></a>
 
 ### `move`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.move</span> = &lt;unbound qt slot move of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.move</span> = \<unbound qt slot move of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.moveEvent"></a>
 
 ### `moveEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.moveEvent</span> = &lt;unbound qt slot py_q_moveEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.moveEvent</span> = \<unbound qt slot py_q_moveEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.moveToThread</span> = &lt;unbound qt slot moveToThread of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.moveToThread</span> = \<unbound qt slot moveToThread of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.nativeEvent"></a>
 
 ### `nativeEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.nativeEvent</span> = &lt;unbound qt slot py_q_nativeEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.nativeEvent</span> = \<unbound qt slot py_q_nativeEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.nativeParentWidget"></a>
 
 ### `nativeParentWidget`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.nativeParentWidget</span> = &lt;unbound qt slot nativeParentWidget of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.nativeParentWidget</span> = \<unbound qt slot nativeParentWidget of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.nextInFocusChain"></a>
 
 ### `nextInFocusChain`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.nextInFocusChain</span> = &lt;unbound qt slot nextInFocusChain of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.nextInFocusChain</span> = \<unbound qt slot nextInFocusChain of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.overrideWindowFlags"></a>
 
 ### `overrideWindowFlags`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.overrideWindowFlags</span> = &lt;unbound qt slot overrideWindowFlags of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.overrideWindowFlags</span> = \<unbound qt slot overrideWindowFlags of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.overrideWindowState"></a>
 
 ### `overrideWindowState`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.overrideWindowState</span> = &lt;unbound qt slot overrideWindowState of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.overrideWindowState</span> = \<unbound qt slot overrideWindowState of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.paintEngine"></a>
 
 ### `paintEngine`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.paintEngine</span> = &lt;unbound qt slot py_q_paintEngine of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.paintEngine</span> = \<unbound qt slot py_q_paintEngine of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.paintEvent"></a>
 
 ### `paintEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.paintEvent</span> = &lt;unbound qt slot py_q_paintEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.paintEvent</span> = \<unbound qt slot py_q_paintEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.paintingActive"></a>
 
 ### `paintingActive`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.paintingActive</span> = &lt;unbound qt slot paintingActive of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.paintingActive</span> = \<unbound qt slot paintingActive of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.parent"></a>
 
 ### `parent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.parent</span> = &lt;unbound qt slot parent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.parent</span> = \<unbound qt slot parent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.parentWidget"></a>
 
 ### `parentWidget`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.parentWidget</span> = &lt;unbound qt slot parentWidget of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.parentWidget</span> = \<unbound qt slot parentWidget of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.physicalDpiX"></a>
 
 ### `physicalDpiX`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.physicalDpiX</span> = &lt;unbound qt slot physicalDpiX of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.physicalDpiX</span> = \<unbound qt slot physicalDpiX of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.physicalDpiY"></a>
 
 ### `physicalDpiY`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.physicalDpiY</span> = &lt;unbound qt slot physicalDpiY of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.physicalDpiY</span> = \<unbound qt slot physicalDpiY of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.previousInFocusChain"></a>
 
 ### `previousInFocusChain`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.previousInFocusChain</span> = &lt;unbound qt slot previousInFocusChain of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.previousInFocusChain</span> = \<unbound qt slot previousInFocusChain of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.property"></a>
 
 ### `property`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.property</span> = &lt;unbound qt slot property of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.property</span> = \<unbound qt slot property of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.raise"></a>
 
 ### `raise`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.raise</span> = &lt;unbound qt slot raise of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.raise</span> = \<unbound qt slot raise of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.redirected"></a>
 
 ### `redirected`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.redirected</span> = &lt;unbound qt slot py_q_redirected of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.redirected</span> = \<unbound qt slot py_q_redirected of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.releaseKeyboard"></a>
 
 ### `releaseKeyboard`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.releaseKeyboard</span> = &lt;unbound qt slot releaseKeyboard of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.releaseKeyboard</span> = \<unbound qt slot releaseKeyboard of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.releaseMouse"></a>
 
 ### `releaseMouse`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.releaseMouse</span> = &lt;unbound qt slot releaseMouse of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.releaseMouse</span> = \<unbound qt slot releaseMouse of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.releaseShortcut"></a>
 
 ### `releaseShortcut`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.releaseShortcut</span> = &lt;unbound qt slot releaseShortcut of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.releaseShortcut</span> = \<unbound qt slot releaseShortcut of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.removeAction"></a>
 
 ### `removeAction`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.removeAction</span> = &lt;unbound qt slot removeAction of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.removeAction</span> = \<unbound qt slot removeAction of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.removeEventFilter</span> = \<unbound qt slot removeEventFilter of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.render"></a>
 
 ### `render`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.render</span> = &lt;unbound qt slot render of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.render</span> = \<unbound qt slot render of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.renderer"></a>
 
 ### `renderer`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.renderer</span> = &lt;unbound qt slot renderer of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.renderer</span> = \<unbound qt slot renderer of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.repaint"></a>
 
 ### `repaint`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.repaint</span> = &lt;unbound qt slot repaint of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.repaint</span> = \<unbound qt slot repaint of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.resize"></a>
 
 ### `resize`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.resize</span> = &lt;unbound qt slot resize of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.resize</span> = \<unbound qt slot resize of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.resizeEvent"></a>
 
 ### `resizeEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.resizeEvent</span> = &lt;unbound qt slot py_q_resizeEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.resizeEvent</span> = \<unbound qt slot py_q_resizeEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.restoreGeometry"></a>
 
 ### `restoreGeometry`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.restoreGeometry</span> = &lt;unbound qt slot restoreGeometry of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.restoreGeometry</span> = \<unbound qt slot restoreGeometry of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.saveGeometry"></a>
 
 ### `saveGeometry`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.saveGeometry</span> = &lt;unbound qt slot saveGeometry of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.saveGeometry</span> = \<unbound qt slot saveGeometry of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.scroll"></a>
 
 ### `scroll`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.scroll</span> = &lt;unbound qt slot scroll of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.scroll</span> = \<unbound qt slot scroll of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.sender</span> = &lt;unbound qt slot sender of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.sender</span> = \<unbound qt slot sender of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setAcceptDrops"></a>
 
 ### `setAcceptDrops`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setAcceptDrops</span> = &lt;unbound qt slot setAcceptDrops of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setAcceptDrops</span> = \<unbound qt slot setAcceptDrops of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setAccessibleDescription"></a>
 
 ### `setAccessibleDescription`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setAccessibleDescription</span> = &lt;unbound qt slot setAccessibleDescription of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setAccessibleDescription</span> = \<unbound qt slot setAccessibleDescription of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setAccessibleName"></a>
 
 ### `setAccessibleName`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setAccessibleName</span> = &lt;unbound qt slot setAccessibleName of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setAccessibleName</span> = \<unbound qt slot setAccessibleName of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setAttribute"></a>
 
 ### `setAttribute`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setAttribute</span> = &lt;unbound qt slot setAttribute of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setAttribute</span> = \<unbound qt slot setAttribute of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setAutoFillBackground"></a>
 
 ### `setAutoFillBackground`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setAutoFillBackground</span> = &lt;unbound qt slot setAutoFillBackground of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setAutoFillBackground</span> = \<unbound qt slot setAutoFillBackground of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setBackgroundRole"></a>
 
 ### `setBackgroundRole`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setBackgroundRole</span> = &lt;unbound qt slot setBackgroundRole of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setBackgroundRole</span> = \<unbound qt slot setBackgroundRole of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setBaseSize"></a>
 
 ### `setBaseSize`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setBaseSize</span> = &lt;unbound qt slot setBaseSize of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setBaseSize</span> = \<unbound qt slot setBaseSize of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setContentsMargins"></a>
 
 ### `setContentsMargins`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setContentsMargins</span> = &lt;unbound qt slot setContentsMargins of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setContentsMargins</span> = \<unbound qt slot setContentsMargins of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setContextMenuPolicy"></a>
 
 ### `setContextMenuPolicy`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setContextMenuPolicy</span> = &lt;unbound qt slot setContextMenuPolicy of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setContextMenuPolicy</span> = \<unbound qt slot setContextMenuPolicy of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setCursor"></a>
 
 ### `setCursor`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setCursor</span> = &lt;unbound qt slot setCursor of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setCursor</span> = \<unbound qt slot setCursor of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setDisabled"></a>
 
 ### `setDisabled`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setDisabled</span> = &lt;unbound qt slot setDisabled of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setDisabled</span> = \<unbound qt slot setDisabled of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setEnabled"></a>
 
 ### `setEnabled`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setEnabled</span> = &lt;unbound qt slot setEnabled of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setEnabled</span> = \<unbound qt slot setEnabled of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setFixedHeight"></a>
 
 ### `setFixedHeight`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setFixedHeight</span> = &lt;unbound qt slot setFixedHeight of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setFixedHeight</span> = \<unbound qt slot setFixedHeight of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setFixedSize"></a>
 
 ### `setFixedSize`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setFixedSize</span> = &lt;unbound qt slot setFixedSize of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setFixedSize</span> = \<unbound qt slot setFixedSize of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setFixedWidth"></a>
 
 ### `setFixedWidth`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setFixedWidth</span> = &lt;unbound qt slot setFixedWidth of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setFixedWidth</span> = \<unbound qt slot setFixedWidth of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setFocus"></a>
 
 ### `setFocus`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setFocus</span> = &lt;unbound qt slot setFocus of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setFocus</span> = \<unbound qt slot setFocus of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setFocusPolicy"></a>
 
 ### `setFocusPolicy`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setFocusPolicy</span> = &lt;unbound qt slot setFocusPolicy of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setFocusPolicy</span> = \<unbound qt slot setFocusPolicy of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setFocusProxy"></a>
 
 ### `setFocusProxy`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setFocusProxy</span> = &lt;unbound qt slot setFocusProxy of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setFocusProxy</span> = \<unbound qt slot setFocusProxy of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setFont"></a>
 
 ### `setFont`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setFont</span> = &lt;unbound qt slot setFont of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setFont</span> = \<unbound qt slot setFont of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setForegroundRole"></a>
 
 ### `setForegroundRole`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setForegroundRole</span> = &lt;unbound qt slot setForegroundRole of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setForegroundRole</span> = \<unbound qt slot setForegroundRole of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setGeometry"></a>
 
 ### `setGeometry`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setGeometry</span> = &lt;unbound qt slot setGeometry of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setGeometry</span> = \<unbound qt slot setGeometry of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setGraphicsEffect"></a>
 
 ### `setGraphicsEffect`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setGraphicsEffect</span> = &lt;unbound qt slot setGraphicsEffect of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setGraphicsEffect</span> = \<unbound qt slot setGraphicsEffect of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setHidden"></a>
 
 ### `setHidden`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setHidden</span> = &lt;unbound qt slot setHidden of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setHidden</span> = \<unbound qt slot setHidden of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setInputMethodHints"></a>
 
 ### `setInputMethodHints`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setInputMethodHints</span> = &lt;unbound qt slot setInputMethodHints of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setInputMethodHints</span> = \<unbound qt slot setInputMethodHints of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setLayout"></a>
 
 ### `setLayout`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setLayout</span> = &lt;unbound qt slot setLayout of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setLayout</span> = \<unbound qt slot setLayout of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setLayoutDirection"></a>
 
 ### `setLayoutDirection`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setLayoutDirection</span> = &lt;unbound qt slot setLayoutDirection of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setLayoutDirection</span> = \<unbound qt slot setLayoutDirection of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setLocale"></a>
 
 ### `setLocale`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setLocale</span> = &lt;unbound qt slot setLocale of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setLocale</span> = \<unbound qt slot setLocale of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setMask"></a>
 
 ### `setMask`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setMask</span> = &lt;unbound qt slot setMask of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setMask</span> = \<unbound qt slot setMask of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setMaximumHeight"></a>
 
 ### `setMaximumHeight`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setMaximumHeight</span> = &lt;unbound qt slot setMaximumHeight of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setMaximumHeight</span> = \<unbound qt slot setMaximumHeight of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setMaximumSize"></a>
 
 ### `setMaximumSize`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setMaximumSize</span> = &lt;unbound qt slot setMaximumSize of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setMaximumSize</span> = \<unbound qt slot setMaximumSize of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setMaximumWidth"></a>
 
 ### `setMaximumWidth`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setMaximumWidth</span> = &lt;unbound qt slot setMaximumWidth of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setMaximumWidth</span> = \<unbound qt slot setMaximumWidth of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setMinimumHeight"></a>
 
 ### `setMinimumHeight`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setMinimumHeight</span> = &lt;unbound qt slot setMinimumHeight of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setMinimumHeight</span> = \<unbound qt slot setMinimumHeight of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setMinimumSize"></a>
 
 ### `setMinimumSize`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setMinimumSize</span> = &lt;unbound qt slot setMinimumSize of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setMinimumSize</span> = \<unbound qt slot setMinimumSize of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setMinimumWidth"></a>
 
 ### `setMinimumWidth`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setMinimumWidth</span> = &lt;unbound qt slot setMinimumWidth of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setMinimumWidth</span> = \<unbound qt slot setMinimumWidth of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setMouseTracking"></a>
 
 ### `setMouseTracking`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setMouseTracking</span> = &lt;unbound qt slot setMouseTracking of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setMouseTracking</span> = \<unbound qt slot setMouseTracking of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setObjectName</span> = &lt;unbound qt slot setObjectName of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setObjectName</span> = \<unbound qt slot setObjectName of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setPalette"></a>
 
 ### `setPalette`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setPalette</span> = &lt;unbound qt slot setPalette of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setPalette</span> = \<unbound qt slot setPalette of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setParent</span> = &lt;unbound qt slot setParent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setParent</span> = \<unbound qt slot setParent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setProperty</span> = &lt;unbound qt slot setProperty of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setProperty</span> = \<unbound qt slot setProperty of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setShortcutAutoRepeat"></a>
 
 ### `setShortcutAutoRepeat`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setShortcutAutoRepeat</span> = &lt;unbound qt slot setShortcutAutoRepeat of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setShortcutAutoRepeat</span> = \<unbound qt slot setShortcutAutoRepeat of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setShortcutEnabled"></a>
 
 ### `setShortcutEnabled`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setShortcutEnabled</span> = &lt;unbound qt slot setShortcutEnabled of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setShortcutEnabled</span> = \<unbound qt slot setShortcutEnabled of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setSizeIncrement"></a>
 
 ### `setSizeIncrement`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setSizeIncrement</span> = &lt;unbound qt slot setSizeIncrement of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setSizeIncrement</span> = \<unbound qt slot setSizeIncrement of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setSizePolicy"></a>
 
 ### `setSizePolicy`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setSizePolicy</span> = &lt;unbound qt slot setSizePolicy of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setSizePolicy</span> = \<unbound qt slot setSizePolicy of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setStatusTip"></a>
 
 ### `setStatusTip`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setStatusTip</span> = &lt;unbound qt slot setStatusTip of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setStatusTip</span> = \<unbound qt slot setStatusTip of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setStyle"></a>
 
 ### `setStyle`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setStyle</span> = &lt;unbound qt slot setStyle of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setStyle</span> = \<unbound qt slot setStyle of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setStyleSheet"></a>
 
 ### `setStyleSheet`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setStyleSheet</span> = &lt;unbound qt slot setStyleSheet of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setStyleSheet</span> = \<unbound qt slot setStyleSheet of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setTabOrder"></a>
 
 ### `setTabOrder`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setTabOrder</span> = &lt;unbound qt slot static_QWidget_setTabOrder of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setTabOrder</span> = \<unbound qt slot static_QWidget_setTabOrder of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setToolTip"></a>
 
 ### `setToolTip`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setToolTip</span> = &lt;unbound qt slot setToolTip of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setToolTip</span> = \<unbound qt slot setToolTip of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setToolTipDuration"></a>
 
 ### `setToolTipDuration`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setToolTipDuration</span> = &lt;unbound qt slot setToolTipDuration of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setToolTipDuration</span> = \<unbound qt slot setToolTipDuration of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setUpdatesEnabled"></a>
 
 ### `setUpdatesEnabled`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setUpdatesEnabled</span> = &lt;unbound qt slot setUpdatesEnabled of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setUpdatesEnabled</span> = \<unbound qt slot setUpdatesEnabled of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setVisible"></a>
 
 ### `setVisible`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setVisible</span> = &lt;unbound qt slot py_q_setVisible of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setVisible</span> = \<unbound qt slot py_q_setVisible of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setWhatsThis"></a>
 
 ### `setWhatsThis`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWhatsThis</span> = &lt;unbound qt slot setWhatsThis of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWhatsThis</span> = \<unbound qt slot setWhatsThis of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setWindowFilePath"></a>
 
 ### `setWindowFilePath`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWindowFilePath</span> = &lt;unbound qt slot setWindowFilePath of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWindowFilePath</span> = \<unbound qt slot setWindowFilePath of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setWindowFlags"></a>
 
 ### `setWindowFlags`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWindowFlags</span> = &lt;unbound qt slot setWindowFlags of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWindowFlags</span> = \<unbound qt slot setWindowFlags of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setWindowIcon"></a>
 
 ### `setWindowIcon`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWindowIcon</span> = &lt;unbound qt slot setWindowIcon of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWindowIcon</span> = \<unbound qt slot setWindowIcon of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setWindowIconText"></a>
 
 ### `setWindowIconText`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWindowIconText</span> = &lt;unbound qt slot setWindowIconText of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWindowIconText</span> = \<unbound qt slot setWindowIconText of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setWindowModality"></a>
 
 ### `setWindowModality`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWindowModality</span> = &lt;unbound qt slot setWindowModality of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWindowModality</span> = \<unbound qt slot setWindowModality of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setWindowModified"></a>
 
 ### `setWindowModified`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWindowModified</span> = &lt;unbound qt slot setWindowModified of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWindowModified</span> = \<unbound qt slot setWindowModified of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setWindowOpacity"></a>
 
 ### `setWindowOpacity`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWindowOpacity</span> = &lt;unbound qt slot setWindowOpacity of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWindowOpacity</span> = \<unbound qt slot setWindowOpacity of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setWindowRole"></a>
 
 ### `setWindowRole`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWindowRole</span> = &lt;unbound qt slot setWindowRole of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWindowRole</span> = \<unbound qt slot setWindowRole of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setWindowState"></a>
 
 ### `setWindowState`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWindowState</span> = &lt;unbound qt slot setWindowState of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWindowState</span> = \<unbound qt slot setWindowState of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.setWindowTitle"></a>
 
 ### `setWindowTitle`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWindowTitle</span> = &lt;unbound qt slot setWindowTitle of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.setWindowTitle</span> = \<unbound qt slot setWindowTitle of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.sharedPainter"></a>
 
 ### `sharedPainter`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.sharedPainter</span> = &lt;unbound qt slot py_q_sharedPainter of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.sharedPainter</span> = \<unbound qt slot py_q_sharedPainter of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.show"></a>
 
 ### `show`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.show</span> = &lt;unbound qt slot show of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.show</span> = \<unbound qt slot show of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.showEvent"></a>
 
 ### `showEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.showEvent</span> = &lt;unbound qt slot py_q_showEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.showEvent</span> = \<unbound qt slot py_q_showEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.showFullScreen"></a>
 
 ### `showFullScreen`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.showFullScreen</span> = &lt;unbound qt slot showFullScreen of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.showFullScreen</span> = \<unbound qt slot showFullScreen of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.showMaximized"></a>
 
 ### `showMaximized`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.showMaximized</span> = &lt;unbound qt slot showMaximized of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.showMaximized</span> = \<unbound qt slot showMaximized of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.showMinimized"></a>
 
 ### `showMinimized`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.showMinimized</span> = &lt;unbound qt slot showMinimized of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.showMinimized</span> = \<unbound qt slot showMinimized of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.showNormal"></a>
 
 ### `showNormal`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.showNormal</span> = &lt;unbound qt slot showNormal of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.showNormal</span> = \<unbound qt slot showNormal of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.signalsBlocked</span> = \<unbound qt slot signalsBlocked of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.stackUnder"></a>
 
 ### `stackUnder`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.stackUnder</span> = &lt;unbound qt slot stackUnder of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.stackUnder</span> = \<unbound qt slot stackUnder of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.startTimer</span> = &lt;unbound qt slot startTimer of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.startTimer</span> = \<unbound qt slot startTimer of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.style"></a>
 
 ### `style`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.style</span> = &lt;unbound qt slot style of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.style</span> = \<unbound qt slot style of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.tabletEvent"></a>
 
 ### `tabletEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.tabletEvent</span> = &lt;unbound qt slot py_q_tabletEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.tabletEvent</span> = \<unbound qt slot py_q_tabletEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.testAttribute"></a>
 
 ### `testAttribute`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.testAttribute</span> = &lt;unbound qt slot testAttribute of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.testAttribute</span> = \<unbound qt slot testAttribute of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.thread</span> = &lt;unbound qt slot thread of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.thread</span> = \<unbound qt slot thread of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.timerEvent</span> = \<unbound qt slot py_q_timerEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.tr</span> = &lt;unbound qt slot tr of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.tr</span> = \<unbound qt slot tr of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.underMouse"></a>
 
 ### `underMouse`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.underMouse</span> = &lt;unbound qt slot underMouse of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.underMouse</span> = \<unbound qt slot underMouse of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.ungrabGesture"></a>
 
 ### `ungrabGesture`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.ungrabGesture</span> = &lt;unbound qt slot ungrabGesture of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.ungrabGesture</span> = \<unbound qt slot ungrabGesture of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.unsetCursor"></a>
 
 ### `unsetCursor`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.unsetCursor</span> = &lt;unbound qt slot unsetCursor of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.unsetCursor</span> = \<unbound qt slot unsetCursor of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.unsetLayoutDirection"></a>
 
 ### `unsetLayoutDirection`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.unsetLayoutDirection</span> = &lt;unbound qt slot unsetLayoutDirection of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.unsetLayoutDirection</span> = \<unbound qt slot unsetLayoutDirection of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.unsetLocale"></a>
 
 ### `unsetLocale`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.unsetLocale</span> = &lt;unbound qt slot unsetLocale of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.unsetLocale</span> = \<unbound qt slot unsetLocale of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.update"></a>
 
 ### `update`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.update</span> = &lt;unbound qt slot update of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.update</span> = \<unbound qt slot update of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.updateGeometry"></a>
 
 ### `updateGeometry`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.updateGeometry</span> = &lt;unbound qt slot updateGeometry of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.updateGeometry</span> = \<unbound qt slot updateGeometry of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.visibleRegion"></a>
 
 ### `visibleRegion`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.visibleRegion</span> = &lt;unbound qt slot visibleRegion of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.visibleRegion</span> = \<unbound qt slot visibleRegion of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.wheelEvent"></a>
 
 ### `wheelEvent`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.wheelEvent</span> = &lt;unbound qt slot py_q_wheelEvent of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.wheelEvent</span> = \<unbound qt slot py_q_wheelEvent of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.widthMM"></a>
 
 ### `widthMM`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.widthMM</span> = &lt;unbound qt slot widthMM of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.widthMM</span> = \<unbound qt slot widthMM of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.window"></a>
 
 ### `window`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.window</span> = &lt;unbound qt slot window of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.window</span> = \<unbound qt slot window of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.windowFlags"></a>
 
 ### `windowFlags`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.windowFlags</span> = &lt;unbound qt slot windowFlags of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.windowFlags</span> = \<unbound qt slot windowFlags of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.windowHandle"></a>
 
 ### `windowHandle`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.windowHandle</span> = &lt;unbound qt slot windowHandle of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.windowHandle</span> = \<unbound qt slot windowHandle of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.windowRole"></a>
 
 ### `windowRole`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.windowRole</span> = &lt;unbound qt slot windowRole of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.windowRole</span> = \<unbound qt slot windowRole of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.windowState"></a>
 
 ### `windowState`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.windowState</span> = &lt;unbound qt slot windowState of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.windowState</span> = \<unbound qt slot windowState of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.windowType"></a>
 
 ### `windowType`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.windowType</span> = &lt;unbound qt slot windowType of QSvgWidget type&gt;
-
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.windowType</span> = \<unbound qt slot windowType of QSvgWidget type>
 
 <a name="PythonQt.QtSvg.QSvgWidget.winId"></a>
 
 ### `winId`
 
-
-<span class="other-name">PythonQt.QtSvg.QSvgWidget.winId</span> = &lt;unbound qt slot winId of QSvgWidget type&gt;
+<span class="other-name">PythonQt.QtSvg.QSvgWidget.winId</span> = \<unbound qt slot winId of QSvgWidget type>

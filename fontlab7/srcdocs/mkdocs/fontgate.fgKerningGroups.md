@@ -1,18 +1,13 @@
-
-
 <a name="fontgate.fgKerningGroups"></a>
 
 # `fgKerningGroups`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgKerningGroups</span> = <a name="fontgate.fgKerningGroups" href="#fontgate.fgKerningGroups">class fgKerningGroups</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Dictionary of kerning groups
 
 Constructors:
   fgKerningGroups(fgDataOwnerData) - default</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgKerningGroups-__cmp__" href="#fgKerningGroups-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -105,18 +100,16 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgKerningGroups-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgKerningGroups.asDict"></a>
 
 ## `asDict`
-
 
 <dl class="function"><dt><a name="-fontgate.fgKerningGroups.asDict" href="#-fontgate.fgKerningGroups.asDict"><span class="function-name">fontgate.fgKerningGroups.asDict</span></a> = asDict<span class="argspec">(...)</span></dt><dd>
 
@@ -124,12 +117,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgKerningGroups.clear"></a>
 
 ## `clear`
-
 
 <dl class="function"><dt><a name="-fontgate.fgKerningGroups.clear" href="#-fontgate.fgKerningGroups.clear"><span class="function-name">fontgate.fgKerningGroups.clear</span></a> = clear<span class="argspec">(...)</span></dt><dd>
 
@@ -137,12 +127,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgKerningGroups.has_key"></a>
 
 ## `has_key`
-
 
 <dl class="function"><dt><a name="-fontgate.fgKerningGroups.has_key" href="#-fontgate.fgKerningGroups.has_key"><span class="function-name">fontgate.fgKerningGroups.has_key</span></a> = has_key<span class="argspec">(...)</span></dt><dd>
 
@@ -150,12 +137,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgKerningGroups.items"></a>
 
 ## `items`
-
 
 <dl class="function"><dt><a name="-fontgate.fgKerningGroups.items" href="#-fontgate.fgKerningGroups.items"><span class="function-name">fontgate.fgKerningGroups.items</span></a> = items<span class="argspec">(...)</span></dt><dd>
 
@@ -163,12 +147,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgKerningGroups.keys"></a>
 
 ## `keys`
-
 
 <dl class="function"><dt><a name="-fontgate.fgKerningGroups.keys" href="#-fontgate.fgKerningGroups.keys"><span class="function-name">fontgate.fgKerningGroups.keys</span></a> = keys<span class="argspec">(...)</span></dt><dd>
 
@@ -176,12 +157,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgKerningGroups.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontgate.fgKerningGroups.remove" href="#-fontgate.fgKerningGroups.remove"><span class="function-name">fontgate.fgKerningGroups.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -189,12 +167,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgKerningGroups.rename"></a>
 
 ## `rename`
-
 
 <dl class="function"><dt><a name="-fontgate.fgKerningGroups.rename" href="#-fontgate.fgKerningGroups.rename"><span class="function-name">fontgate.fgKerningGroups.rename</span></a> = rename<span class="argspec">(...)</span></dt><dd>
 
@@ -202,16 +177,12 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgKerningGroups.values"></a>
 
 ## `values`
-
 
 <dl class="function"><dt><a name="-fontgate.fgKerningGroups.values" href="#-fontgate.fgKerningGroups.values"><span class="function-name">fontgate.fgKerningGroups.values</span></a> = values<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">list ( tuple( list('glyphName'), mode ) ) values()</pre>
 
 </dd></dl>
-

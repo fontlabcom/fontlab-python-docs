@@ -1,12 +1,8 @@
-
-
 <a name="fontlab.flContour"></a>
 
 # `flContour`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flContour</span> = <a name="fontlab.flContour" href="#fontlab.flContour">class flContour</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flContour representation
 
@@ -20,7 +16,6 @@ Constructors:
   flContour(list(QPointF)[, flNode::NodeType=flNode::On[, bool closed=false]])
   flContour(QRectF)
   flContour(QLineF)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flContour-__delattr__" href="#flContour-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -858,7 +853,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flContour-cloneObject" href="#flContour-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flContour-cloneObject" href="#flContour-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">flObject <a href="#fontlab.flContour-cloneObject">cloneObject</a>(const flObject&);</pre>
 
@@ -879,7 +874,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bounds</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bounds</dt>
 <dd>
 
 <pre class="doc" markdown="0">The bounds of the contour as tuple (xMin, yMin, xMax, yMax) or None</pre>
@@ -1111,7 +1106,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">FigureType</span> = {'figureEllipse': 1, 'figureRectangle': 2}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">FigureType</span> = {'figureEllipse': 1, 'figureRectangle': 2}</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flContour-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
@@ -1120,11 +1115,9 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 
-
 <a name="fontlab.flContour.add"></a>
 
 ## `add`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.add" href="#-fontlab.flContour.add"><span class="function-name">fontlab.flContour.add</span></a> = add<span class="argspec">(...)</span></dt><dd>
 
@@ -1132,12 +1125,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.addInterval"></a>
 
 ## `addInterval`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.addInterval" href="#-fontlab.flContour.addInterval"><span class="function-name">fontlab.flContour.addInterval</span></a> = addInterval<span class="argspec">(...)</span></dt><dd>
 
@@ -1145,12 +1135,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.addMarker"></a>
 
 ## `addMarker`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.addMarker" href="#-fontlab.flContour.addMarker"><span class="function-name">fontlab.flContour.addMarker</span></a> = addMarker<span class="argspec">(...)</span></dt><dd>
 
@@ -1158,12 +1145,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.addMarkers"></a>
 
 ## `addMarkers`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.addMarkers" href="#-fontlab.flContour.addMarkers"><span class="function-name">fontlab.flContour.addMarkers</span></a> = addMarkers<span class="argspec">(...)</span></dt><dd>
 
@@ -1171,12 +1155,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.append"></a>
 
 ## `append`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.append" href="#-fontlab.flContour.append"><span class="function-name">fontlab.flContour.append</span></a> = append<span class="argspec">(...)</span></dt><dd>
 
@@ -1184,12 +1165,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.appendMapped"></a>
 
 ## `appendMapped`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.appendMapped" href="#-fontlab.flContour.appendMapped"><span class="function-name">fontlab.flContour.appendMapped</span></a> = appendMapped<span class="argspec">(...)</span></dt><dd>
 
@@ -1197,12 +1175,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.appendMarkers"></a>
 
 ## `appendMarkers`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.appendMarkers" href="#-fontlab.flContour.appendMarkers"><span class="function-name">fontlab.flContour.appendMarkers</span></a> = appendMarkers<span class="argspec">(...)</span></dt><dd>
 
@@ -1210,12 +1185,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.applyTransform"></a>
 
 ## `applyTransform`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.applyTransform" href="#-fontlab.flContour.applyTransform"><span class="function-name">fontlab.flContour.applyTransform</span></a> = applyTransform<span class="argspec">(...)</span></dt><dd>
 
@@ -1223,12 +1195,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.assign"></a>
 
 ## `assign`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.assign" href="#-fontlab.flContour.assign"><span class="function-name">fontlab.flContour.assign</span></a> = assign<span class="argspec">(...)</span></dt><dd>
 
@@ -1236,12 +1205,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.assignOwner"></a>
 
 ## `assignOwner`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.assignOwner" href="#-fontlab.flContour.assignOwner"><span class="function-name">fontlab.flContour.assignOwner</span></a> = assignOwner<span class="argspec">(...)</span></dt><dd>
 
@@ -1249,12 +1215,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.at"></a>
 
 ## `at`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.at" href="#-fontlab.flContour.at"><span class="function-name">fontlab.flContour.at</span></a> = at<span class="argspec">(...)</span></dt><dd>
 
@@ -1262,12 +1225,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.autoG2"></a>
 
 ## `autoG2`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.autoG2" href="#-fontlab.flContour.autoG2"><span class="function-name">fontlab.flContour.autoG2</span></a> = autoG2<span class="argspec">(...)</span></dt><dd>
 
@@ -1275,12 +1235,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.beautify"></a>
 
 ## `beautify`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.beautify" href="#-fontlab.flContour.beautify"><span class="function-name">fontlab.flContour.beautify</span></a> = beautify<span class="argspec">(...)</span></dt><dd>
 
@@ -1288,12 +1245,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.bindDependencies"></a>
 
 ## `bindDependencies`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.bindDependencies" href="#-fontlab.flContour.bindDependencies"><span class="function-name">fontlab.flContour.bindDependencies</span></a> = bindDependencies<span class="argspec">(...)</span></dt><dd>
 
@@ -1301,12 +1255,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.boundingBox"></a>
 
 ## `boundingBox`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.boundingBox" href="#-fontlab.flContour.boundingBox"><span class="function-name">fontlab.flContour.boundingBox</span></a> = boundingBox<span class="argspec">(...)</span></dt><dd>
 
@@ -1314,12 +1265,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.bounds"></a>
 
 ## `bounds`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.bounds</dt>
 <dd>
@@ -1329,12 +1277,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.breakContour"></a>
 
 ## `breakContour`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.breakContour" href="#-fontlab.flContour.breakContour"><span class="function-name">fontlab.flContour.breakContour</span></a> = breakContour<span class="argspec">(...)</span></dt><dd>
 
@@ -1342,12 +1287,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.breakContourExpanded"></a>
 
 ## `breakContourExpanded`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.breakContourExpanded" href="#-fontlab.flContour.breakContourExpanded"><span class="function-name">fontlab.flContour.breakContourExpanded</span></a> = breakContourExpanded<span class="argspec">(...)</span></dt><dd>
 
@@ -1355,12 +1297,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.calculate"></a>
 
 ## `calculate`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.calculate" href="#-fontlab.flContour.calculate"><span class="function-name">fontlab.flContour.calculate</span></a> = calculate<span class="argspec">(...)</span></dt><dd>
 
@@ -1368,12 +1307,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.changed"></a>
 
 ## `changed`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.changed" href="#-fontlab.flContour.changed"><span class="function-name">fontlab.flContour.changed</span></a> = changed<span class="argspec">(...)</span></dt><dd>
 
@@ -1381,12 +1317,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.checkFa"></a>
 
 ## `checkFa`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.checkFa" href="#-fontlab.flContour.checkFa"><span class="function-name">fontlab.flContour.checkFa</span></a> = checkFa<span class="argspec">(...)</span></dt><dd>
 
@@ -1394,12 +1327,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.checkInitHistoryState"></a>
 
 ## `checkInitHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.checkInitHistoryState" href="#-fontlab.flContour.checkInitHistoryState"><span class="function-name">fontlab.flContour.checkInitHistoryState</span></a> = checkInitHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1407,12 +1337,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.checkSmooth"></a>
 
 ## `checkSmooth`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.checkSmooth" href="#-fontlab.flContour.checkSmooth"><span class="function-name">fontlab.flContour.checkSmooth</span></a> = checkSmooth<span class="argspec">(...)</span></dt><dd>
 
@@ -1420,12 +1347,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.clearAboveHistory"></a>
 
 ## `clearAboveHistory`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.clearAboveHistory" href="#-fontlab.flContour.clearAboveHistory"><span class="function-name">fontlab.flContour.clearAboveHistory</span></a> = clearAboveHistory<span class="argspec">(...)</span></dt><dd>
 
@@ -1433,12 +1357,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.clearFlag"></a>
 
 ## `clearFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.clearFlag" href="#-fontlab.flContour.clearFlag"><span class="function-name">fontlab.flContour.clearFlag</span></a> = clearFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -1446,12 +1367,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.clearFlags"></a>
 
 ## `clearFlags`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.clearFlags" href="#-fontlab.flContour.clearFlags"><span class="function-name">fontlab.flContour.clearFlags</span></a> = clearFlags<span class="argspec">(...)</span></dt><dd>
 
@@ -1459,12 +1377,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.clearIntervals"></a>
 
 ## `clearIntervals`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.clearIntervals" href="#-fontlab.flContour.clearIntervals"><span class="function-name">fontlab.flContour.clearIntervals</span></a> = clearIntervals<span class="argspec">(...)</span></dt><dd>
 
@@ -1472,12 +1387,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.clearMarkers"></a>
 
 ## `clearMarkers`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.clearMarkers" href="#-fontlab.flContour.clearMarkers"><span class="function-name">fontlab.flContour.clearMarkers</span></a> = clearMarkers<span class="argspec">(...)</span></dt><dd>
 
@@ -1485,12 +1397,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.clearNodes"></a>
 
 ## `clearNodes`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.clearNodes" href="#-fontlab.flContour.clearNodes"><span class="function-name">fontlab.flContour.clearNodes</span></a> = clearNodes<span class="argspec">(...)</span></dt><dd>
 
@@ -1498,12 +1407,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.clockwise"></a>
 
 ## `clockwise`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.clockwise</dt>
 <dd>
@@ -1513,12 +1419,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.clone"></a>
 
 ## `clone`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.clone" href="#-fontlab.flContour.clone"><span class="function-name">fontlab.flContour.clone</span></a> = clone<span class="argspec">(...)</span></dt><dd>
 
@@ -1526,12 +1429,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.cloneMapped"></a>
 
 ## `cloneMapped`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.cloneMapped" href="#-fontlab.flContour.cloneMapped"><span class="function-name">fontlab.flContour.cloneMapped</span></a> = cloneMapped<span class="argspec">(...)</span></dt><dd>
 
@@ -1539,12 +1439,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.cloneMappedByT"></a>
 
 ## `cloneMappedByT`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.cloneMappedByT" href="#-fontlab.flContour.cloneMappedByT"><span class="function-name">fontlab.flContour.cloneMappedByT</span></a> = cloneMappedByT<span class="argspec">(...)</span></dt><dd>
 
@@ -1552,12 +1449,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.cloneObject"></a>
 
 ## `cloneObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.cloneObject" href="#-fontlab.flContour.cloneObject"><span class="function-name">fontlab.flContour.cloneObject</span></a> = cloneObject<span class="argspec">(...)</span></dt><dd>
 
@@ -1565,12 +1459,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.cloneSelected"></a>
 
 ## `cloneSelected`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.cloneSelected" href="#-fontlab.flContour.cloneSelected"><span class="function-name">fontlab.flContour.cloneSelected</span></a> = cloneSelected<span class="argspec">(...)</span></dt><dd>
 
@@ -1578,12 +1469,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.closed"></a>
 
 ## `closed`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.closed</dt>
 <dd>
@@ -1593,12 +1481,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.closedT0"></a>
 
 ## `closedT0`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.closedT0</dt>
 <dd>
@@ -1608,12 +1493,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.closedT1"></a>
 
 ## `closedT1`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.closedT1</dt>
 <dd>
@@ -1623,12 +1505,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.compare"></a>
 
 ## `compare`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.compare" href="#-fontlab.flContour.compare"><span class="function-name">fontlab.flContour.compare</span></a> = compare<span class="argspec">(...)</span></dt><dd>
 
@@ -1636,12 +1515,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.contains"></a>
 
 ## `contains`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.contains" href="#-fontlab.flContour.contains"><span class="function-name">fontlab.flContour.contains</span></a> = contains<span class="argspec">(...)</span></dt><dd>
 
@@ -1649,12 +1525,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.convertClToT"></a>
 
 ## `convertClToT`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.convertClToT" href="#-fontlab.flContour.convertClToT"><span class="function-name">fontlab.flContour.convertClToT</span></a> = convertClToT<span class="argspec">(...)</span></dt><dd>
 
@@ -1662,12 +1535,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.convertExToCl"></a>
 
 ## `convertExToCl`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.convertExToCl" href="#-fontlab.flContour.convertExToCl"><span class="function-name">fontlab.flContour.convertExToCl</span></a> = convertExToCl<span class="argspec">(...)</span></dt><dd>
 
@@ -1675,12 +1545,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.convertExToT"></a>
 
 ## `convertExToT`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.convertExToT" href="#-fontlab.flContour.convertExToT"><span class="function-name">fontlab.flContour.convertExToT</span></a> = convertExToT<span class="argspec">(...)</span></dt><dd>
 
@@ -1688,12 +1555,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.convertToFgContour"></a>
 
 ## `convertToFgContour`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.convertToFgContour" href="#-fontlab.flContour.convertToFgContour"><span class="function-name">fontlab.flContour.convertToFgContour</span></a> = convertToFgContour<span class="argspec">(...)</span></dt><dd>
 
@@ -1701,12 +1565,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.convertTtoCl"></a>
 
 ## `convertTtoCl`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.convertTtoCl" href="#-fontlab.flContour.convertTtoCl"><span class="function-name">fontlab.flContour.convertTtoCl</span></a> = convertTtoCl<span class="argspec">(...)</span></dt><dd>
 
@@ -1714,12 +1575,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.convertTtoEx"></a>
 
 ## `convertTtoEx`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.convertTtoEx" href="#-fontlab.flContour.convertTtoEx"><span class="function-name">fontlab.flContour.convertTtoEx</span></a> = convertTtoEx<span class="argspec">(...)</span></dt><dd>
 
@@ -1727,12 +1585,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.convertTTtoCurve"></a>
 
 ## `convertTTtoCurve`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.convertTTtoCurve" href="#-fontlab.flContour.convertTTtoCurve"><span class="function-name">fontlab.flContour.convertTTtoCurve</span></a> = convertTTtoCurve<span class="argspec">(...)</span></dt><dd>
 
@@ -1740,12 +1595,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.createHistoryState"></a>
 
 ## `createHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.createHistoryState" href="#-fontlab.flContour.createHistoryState"><span class="function-name">fontlab.flContour.createHistoryState</span></a> = createHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1753,12 +1605,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.createObject"></a>
 
 ## `createObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.createObject" href="#-fontlab.flContour.createObject"><span class="function-name">fontlab.flContour.createObject</span></a> = createObject<span class="argspec">(...)</span></dt><dd>
 
@@ -1766,12 +1615,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.currentHistoryState"></a>
 
 ## `currentHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.currentHistoryState" href="#-fontlab.flContour.currentHistoryState"><span class="function-name">fontlab.flContour.currentHistoryState</span></a> = currentHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1779,12 +1625,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.curvature"></a>
 
 ## `curvature`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.curvature" href="#-fontlab.flContour.curvature"><span class="function-name">fontlab.flContour.curvature</span></a> = curvature<span class="argspec">(...)</span></dt><dd>
 
@@ -1792,12 +1635,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.derivative"></a>
 
 ## `derivative`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.derivative" href="#-fontlab.flContour.derivative"><span class="function-name">fontlab.flContour.derivative</span></a> = derivative<span class="argspec">(...)</span></dt><dd>
 
@@ -1805,12 +1645,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.distanceBetween"></a>
 
 ## `distanceBetween`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.distanceBetween" href="#-fontlab.flContour.distanceBetween"><span class="function-name">fontlab.flContour.distanceBetween</span></a> = distanceBetween<span class="argspec">(...)</span></dt><dd>
 
@@ -1818,12 +1655,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.draw"></a>
 
 ## `draw`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.draw" href="#-fontlab.flContour.draw"><span class="function-name">fontlab.flContour.draw</span></a> = draw<span class="argspec">(...)</span></dt><dd>
 
@@ -1831,12 +1665,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.drawPoints"></a>
 
 ## `drawPoints`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.drawPoints" href="#-fontlab.flContour.drawPoints"><span class="function-name">fontlab.flContour.drawPoints</span></a> = drawPoints<span class="argspec">(...)</span></dt><dd>
 
@@ -1844,12 +1675,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.extrapolateFirst"></a>
 
 ## `extrapolateFirst`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.extrapolateFirst" href="#-fontlab.flContour.extrapolateFirst"><span class="function-name">fontlab.flContour.extrapolateFirst</span></a> = extrapolateFirst<span class="argspec">(...)</span></dt><dd>
 
@@ -1857,12 +1685,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.extrapolateLast"></a>
 
 ## `extrapolateLast`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.extrapolateLast" href="#-fontlab.flContour.extrapolateLast"><span class="function-name">fontlab.flContour.extrapolateLast</span></a> = extrapolateLast<span class="argspec">(...)</span></dt><dd>
 
@@ -1870,12 +1695,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.fastAppend"></a>
 
 ## `fastAppend`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.fastAppend" href="#-fontlab.flContour.fastAppend"><span class="function-name">fontlab.flContour.fastAppend</span></a> = fastAppend<span class="argspec">(...)</span></dt><dd>
 
@@ -1883,12 +1705,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.fastClone"></a>
 
 ## `fastClone`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.fastClone" href="#-fontlab.flContour.fastClone"><span class="function-name">fontlab.flContour.fastClone</span></a> = fastClone<span class="argspec">(...)</span></dt><dd>
 
@@ -1896,12 +1715,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.fastCloneByT"></a>
 
 ## `fastCloneByT`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.fastCloneByT" href="#-fontlab.flContour.fastCloneByT"><span class="function-name">fontlab.flContour.fastCloneByT</span></a> = fastCloneByT<span class="argspec">(...)</span></dt><dd>
 
@@ -1909,20 +1725,15 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.FigureType"></a>
 
 ## `FigureType`
 
-
 <span class="other-name">fontlab.flContour.FigureType</span> = {'figureEllipse': 1, 'figureRectangle': 2}
-
 
 <a name="fontlab.flContour.find"></a>
 
 ## `find`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.find" href="#-fontlab.flContour.find"><span class="function-name">fontlab.flContour.find</span></a> = find<span class="argspec">(...)</span></dt><dd>
 
@@ -1930,12 +1741,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.findNearest"></a>
 
 ## `findNearest`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.findNearest" href="#-fontlab.flContour.findNearest"><span class="function-name">fontlab.flContour.findNearest</span></a> = findNearest<span class="argspec">(...)</span></dt><dd>
 
@@ -1943,12 +1751,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.findNearestNode"></a>
 
 ## `findNearestNode`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.findNearestNode" href="#-fontlab.flContour.findNearestNode"><span class="function-name">fontlab.flContour.findNearestNode</span></a> = findNearestNode<span class="argspec">(...)</span></dt><dd>
 
@@ -1956,12 +1761,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.findNearestOn"></a>
 
 ## `findNearestOn`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.findNearestOn" href="#-fontlab.flContour.findNearestOn"><span class="function-name">fontlab.flContour.findNearestOn</span></a> = findNearestOn<span class="argspec">(...)</span></dt><dd>
 
@@ -1969,12 +1771,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.findNode"></a>
 
 ## `findNode`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.findNode" href="#-fontlab.flContour.findNode"><span class="function-name">fontlab.flContour.findNode</span></a> = findNode<span class="argspec">(...)</span></dt><dd>
 
@@ -1982,12 +1781,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.first"></a>
 
 ## `first`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.first</dt>
 <dd>
@@ -1997,12 +1793,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.flag"></a>
 
 ## `flag`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.flag" href="#-fontlab.flContour.flag"><span class="function-name">fontlab.flContour.flag</span></a> = flag<span class="argspec">(...)</span></dt><dd>
 
@@ -2010,20 +1803,15 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.flObjectFlags"></a>
 
 ## `flObjectFlags`
 
-
 <span class="other-name">fontlab.flContour.flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}
-
 
 <a name="fontlab.flContour.font"></a>
 
 ## `font`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.font</dt>
 <dd>
@@ -2033,12 +1821,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.getBoundedT"></a>
 
 ## `getBoundedT`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getBoundedT" href="#-fontlab.flContour.getBoundedT"><span class="function-name">fontlab.flContour.getBoundedT</span></a> = getBoundedT<span class="argspec">(...)</span></dt><dd>
 
@@ -2046,12 +1831,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getChangesRect"></a>
 
 ## `getChangesRect`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getChangesRect" href="#-fontlab.flContour.getChangesRect"><span class="function-name">fontlab.flContour.getChangesRect</span></a> = getChangesRect<span class="argspec">(...)</span></dt><dd>
 
@@ -2059,12 +1841,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getFirstPoint"></a>
 
 ## `getFirstPoint`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getFirstPoint" href="#-fontlab.flContour.getFirstPoint"><span class="function-name">fontlab.flContour.getFirstPoint</span></a> = getFirstPoint<span class="argspec">(...)</span></dt><dd>
 
@@ -2072,12 +1851,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getIntervals"></a>
 
 ## `getIntervals`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getIntervals" href="#-fontlab.flContour.getIntervals"><span class="function-name">fontlab.flContour.getIntervals</span></a> = getIntervals<span class="argspec">(...)</span></dt><dd>
 
@@ -2085,12 +1861,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getLastPoint"></a>
 
 ## `getLastPoint`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getLastPoint" href="#-fontlab.flContour.getLastPoint"><span class="function-name">fontlab.flContour.getLastPoint</span></a> = getLastPoint<span class="argspec">(...)</span></dt><dd>
 
@@ -2098,12 +1871,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getLength"></a>
 
 ## `getLength`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getLength" href="#-fontlab.flContour.getLength"><span class="function-name">fontlab.flContour.getLength</span></a> = getLength<span class="argspec">(...)</span></dt><dd>
 
@@ -2111,12 +1881,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getLengthSquareBRect"></a>
 
 ## `getLengthSquareBRect`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getLengthSquareBRect" href="#-fontlab.flContour.getLengthSquareBRect"><span class="function-name">fontlab.flContour.getLengthSquareBRect</span></a> = getLengthSquareBRect<span class="argspec">(...)</span></dt><dd>
 
@@ -2124,12 +1891,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getNext"></a>
 
 ## `getNext`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getNext" href="#-fontlab.flContour.getNext"><span class="function-name">fontlab.flContour.getNext</span></a> = getNext<span class="argspec">(...)</span></dt><dd>
 
@@ -2137,12 +1901,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getNextT"></a>
 
 ## `getNextT`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getNextT" href="#-fontlab.flContour.getNextT"><span class="function-name">fontlab.flContour.getNextT</span></a> = getNextT<span class="argspec">(...)</span></dt><dd>
 
@@ -2150,12 +1911,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getNodeAt"></a>
 
 ## `getNodeAt`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getNodeAt" href="#-fontlab.flContour.getNodeAt"><span class="function-name">fontlab.flContour.getNodeAt</span></a> = getNodeAt<span class="argspec">(...)</span></dt><dd>
 
@@ -2163,12 +1921,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getPoint"></a>
 
 ## `getPoint`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getPoint" href="#-fontlab.flContour.getPoint"><span class="function-name">fontlab.flContour.getPoint</span></a> = getPoint<span class="argspec">(...)</span></dt><dd>
 
@@ -2176,12 +1931,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getPrev"></a>
 
 ## `getPrev`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getPrev" href="#-fontlab.flContour.getPrev"><span class="function-name">fontlab.flContour.getPrev</span></a> = getPrev<span class="argspec">(...)</span></dt><dd>
 
@@ -2189,12 +1941,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getPrevT"></a>
 
 ## `getPrevT`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getPrevT" href="#-fontlab.flContour.getPrevT"><span class="function-name">fontlab.flContour.getPrevT</span></a> = getPrevT<span class="argspec">(...)</span></dt><dd>
 
@@ -2202,12 +1951,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getProperties"></a>
 
 ## `getProperties`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getProperties" href="#-fontlab.flContour.getProperties"><span class="function-name">fontlab.flContour.getProperties</span></a> = getProperties<span class="argspec">(...)</span></dt><dd>
 
@@ -2215,12 +1961,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getProperty"></a>
 
 ## `getProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getProperty" href="#-fontlab.flContour.getProperty"><span class="function-name">fontlab.flContour.getProperty</span></a> = getProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -2228,12 +1971,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getPropertyFloat"></a>
 
 ## `getPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getPropertyFloat" href="#-fontlab.flContour.getPropertyFloat"><span class="function-name">fontlab.flContour.getPropertyFloat</span></a> = getPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -2241,12 +1981,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getPropertyInt"></a>
 
 ## `getPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getPropertyInt" href="#-fontlab.flContour.getPropertyInt"><span class="function-name">fontlab.flContour.getPropertyInt</span></a> = getPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -2254,12 +1991,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getSegment"></a>
 
 ## `getSegment`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getSegment" href="#-fontlab.flContour.getSegment"><span class="function-name">fontlab.flContour.getSegment</span></a> = getSegment<span class="argspec">(...)</span></dt><dd>
 
@@ -2267,12 +2001,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getSelectedBoundingBox"></a>
 
 ## `getSelectedBoundingBox`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getSelectedBoundingBox" href="#-fontlab.flContour.getSelectedBoundingBox"><span class="function-name">fontlab.flContour.getSelectedBoundingBox</span></a> = getSelectedBoundingBox<span class="argspec">(...)</span></dt><dd>
 
@@ -2280,12 +2011,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getSelectedNodes"></a>
 
 ## `getSelectedNodes`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getSelectedNodes" href="#-fontlab.flContour.getSelectedNodes"><span class="function-name">fontlab.flContour.getSelectedNodes</span></a> = getSelectedNodes<span class="argspec">(...)</span></dt><dd>
 
@@ -2293,12 +2021,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getSideOf"></a>
 
 ## `getSideOf`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getSideOf" href="#-fontlab.flContour.getSideOf"><span class="function-name">fontlab.flContour.getSideOf</span></a> = getSideOf<span class="argspec">(...)</span></dt><dd>
 
@@ -2306,12 +2031,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getSquare"></a>
 
 ## `getSquare`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getSquare" href="#-fontlab.flContour.getSquare"><span class="function-name">fontlab.flContour.getSquare</span></a> = getSquare<span class="argspec">(...)</span></dt><dd>
 
@@ -2319,12 +2041,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getT"></a>
 
 ## `getT`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getT" href="#-fontlab.flContour.getT"><span class="function-name">fontlab.flContour.getT</span></a> = getT<span class="argspec">(...)</span></dt><dd>
 
@@ -2332,12 +2051,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.getUpdateRect"></a>
 
 ## `getUpdateRect`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.getUpdateRect" href="#-fontlab.flContour.getUpdateRect"><span class="function-name">fontlab.flContour.getUpdateRect</span></a> = getUpdateRect<span class="argspec">(...)</span></dt><dd>
 
@@ -2345,12 +2061,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.glyph"></a>
 
 ## `glyph`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.glyph</dt>
 <dd>
@@ -2360,12 +2073,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.hasChanges"></a>
 
 ## `hasChanges`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.hasChanges</dt>
 <dd>
@@ -2375,12 +2085,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.hasCorners"></a>
 
 ## `hasCorners`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.hasCorners</dt>
 <dd>
@@ -2390,12 +2097,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.hasHistoryState"></a>
 
 ## `hasHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.hasHistoryState" href="#-fontlab.flContour.hasHistoryState"><span class="function-name">fontlab.flContour.hasHistoryState</span></a> = hasHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -2403,12 +2107,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.hasHistoryStates"></a>
 
 ## `hasHistoryStates`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.hasHistoryStates</dt>
 <dd>
@@ -2418,12 +2119,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.hasIntersPoints"></a>
 
 ## `hasIntersPoints`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.hasIntersPoints" href="#-fontlab.flContour.hasIntersPoints"><span class="function-name">fontlab.flContour.hasIntersPoints</span></a> = hasIntersPoints<span class="argspec">(...)</span></dt><dd>
 
@@ -2431,12 +2129,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.hasSelected"></a>
 
 ## `hasSelected`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.hasSelected" href="#-fontlab.flContour.hasSelected"><span class="function-name">fontlab.flContour.hasSelected</span></a> = hasSelected<span class="argspec">(...)</span></dt><dd>
 
@@ -2444,12 +2139,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.hasSmartAngle"></a>
 
 ## `hasSmartAngle`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.hasSmartAngle</dt>
 <dd>
@@ -2459,12 +2151,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.haveObject"></a>
 
 ## `haveObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.haveObject" href="#-fontlab.flContour.haveObject"><span class="function-name">fontlab.flContour.haveObject</span></a> = haveObject<span class="argspec">(...)</span></dt><dd>
 
@@ -2472,12 +2161,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.historyStates"></a>
 
 ## `historyStates`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.historyStates" href="#-fontlab.flContour.historyStates"><span class="function-name">fontlab.flContour.historyStates</span></a> = historyStates<span class="argspec">(...)</span></dt><dd>
 
@@ -2485,12 +2171,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.id"></a>
 
 ## `id`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.id</dt>
 <dd>
@@ -2500,12 +2183,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.improve"></a>
 
 ## `improve`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.improve" href="#-fontlab.flContour.improve"><span class="function-name">fontlab.flContour.improve</span></a> = improve<span class="argspec">(...)</span></dt><dd>
 
@@ -2513,12 +2193,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.indentParamT"></a>
 
 ## `indentParamT`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.indentParamT" href="#-fontlab.flContour.indentParamT"><span class="function-name">fontlab.flContour.indentParamT</span></a> = indentParamT<span class="argspec">(...)</span></dt><dd>
 
@@ -2526,12 +2203,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.independedAll"></a>
 
 ## `independedAll`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.independedAll" href="#-fontlab.flContour.independedAll"><span class="function-name">fontlab.flContour.independedAll</span></a> = independedAll<span class="argspec">(...)</span></dt><dd>
 
@@ -2539,12 +2213,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.initialHistoryState"></a>
 
 ## `initialHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.initialHistoryState" href="#-fontlab.flContour.initialHistoryState"><span class="function-name">fontlab.flContour.initialHistoryState</span></a> = initialHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -2552,12 +2223,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.inkBox"></a>
 
 ## `inkBox`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.inkBox" href="#-fontlab.flContour.inkBox"><span class="function-name">fontlab.flContour.inkBox</span></a> = inkBox<span class="argspec">(...)</span></dt><dd>
 
@@ -2565,12 +2233,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.insert"></a>
 
 ## `insert`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.insert" href="#-fontlab.flContour.insert"><span class="function-name">fontlab.flContour.insert</span></a> = insert<span class="argspec">(...)</span></dt><dd>
 
@@ -2578,12 +2243,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.insertNodeTo"></a>
 
 ## `insertNodeTo`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.insertNodeTo" href="#-fontlab.flContour.insertNodeTo"><span class="function-name">fontlab.flContour.insertNodeTo</span></a> = insertNodeTo<span class="argspec">(...)</span></dt><dd>
 
@@ -2591,12 +2253,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.insertSafeNodeTo"></a>
 
 ## `insertSafeNodeTo`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.insertSafeNodeTo" href="#-fontlab.flContour.insertSafeNodeTo"><span class="function-name">fontlab.flContour.insertSafeNodeTo</span></a> = insertSafeNodeTo<span class="argspec">(...)</span></dt><dd>
 
@@ -2604,12 +2263,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.instanceType"></a>
 
 ## `instanceType`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.instanceType" href="#-fontlab.flContour.instanceType"><span class="function-name">fontlab.flContour.instanceType</span></a> = instanceType<span class="argspec">(...)</span></dt><dd>
 
@@ -2617,12 +2273,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.intervals"></a>
 
 ## `intervals`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.intervals" href="#-fontlab.flContour.intervals"><span class="function-name">fontlab.flContour.intervals</span></a> = intervals<span class="argspec">(...)</span></dt><dd>
 
@@ -2630,12 +2283,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.isAllNodesSelected"></a>
 
 ## `isAllNodesSelected`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.isAllNodesSelected" href="#-fontlab.flContour.isAllNodesSelected"><span class="function-name">fontlab.flContour.isAllNodesSelected</span></a> = isAllNodesSelected<span class="argspec">(...)</span></dt><dd>
 
@@ -2643,12 +2293,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.isChanged"></a>
 
 ## `isChanged`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.isChanged</dt>
 <dd>
@@ -2658,12 +2305,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.isCompatible"></a>
 
 ## `isCompatible`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.isCompatible" href="#-fontlab.flContour.isCompatible"><span class="function-name">fontlab.flContour.isCompatible</span></a> = isCompatible<span class="argspec">(...)</span></dt><dd>
 
@@ -2671,12 +2315,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.isComplete"></a>
 
 ## `isComplete`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.isComplete</dt>
 <dd>
@@ -2686,12 +2327,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.isEqual"></a>
 
 ## `isEqual`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.isEqual" href="#-fontlab.flContour.isEqual"><span class="function-name">fontlab.flContour.isEqual</span></a> = isEqual<span class="argspec">(...)</span></dt><dd>
 
@@ -2699,12 +2337,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.isFirst"></a>
 
 ## `isFirst`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.isFirst" href="#-fontlab.flContour.isFirst"><span class="function-name">fontlab.flContour.isFirst</span></a> = isFirst<span class="argspec">(...)</span></dt><dd>
 
@@ -2712,12 +2347,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.isLast"></a>
 
 ## `isLast`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.isLast" href="#-fontlab.flContour.isLast"><span class="function-name">fontlab.flContour.isLast</span></a> = isLast<span class="argspec">(...)</span></dt><dd>
 
@@ -2725,12 +2357,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.isNull"></a>
 
 ## `isNull`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.isNull</dt>
 <dd>
@@ -2740,12 +2369,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.isPresent"></a>
 
 ## `isPresent`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.isPresent</dt>
 <dd>
@@ -2755,12 +2381,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.isReleased"></a>
 
 ## `isReleased`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.isReleased</dt>
 <dd>
@@ -2770,12 +2393,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.isSelected"></a>
 
 ## `isSelected`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.isSelected" href="#-fontlab.flContour.isSelected"><span class="function-name">fontlab.flContour.isSelected</span></a> = isSelected<span class="argspec">(...)</span></dt><dd>
 
@@ -2783,12 +2403,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.isTT"></a>
 
 ## `isTT`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.isTT</dt>
 <dd>
@@ -2798,12 +2415,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.isValid"></a>
 
 ## `isValid`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.isValid</dt>
 <dd>
@@ -2813,12 +2427,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.last"></a>
 
 ## `last`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.last</dt>
 <dd>
@@ -2828,12 +2439,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.layer"></a>
 
 ## `layer`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.layer</dt>
 <dd>
@@ -2843,12 +2451,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.mapParamT"></a>
 
 ## `mapParamT`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.mapParamT" href="#-fontlab.flContour.mapParamT"><span class="function-name">fontlab.flContour.mapParamT</span></a> = mapParamT<span class="argspec">(...)</span></dt><dd>
 
@@ -2856,12 +2461,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.markers"></a>
 
 ## `markers`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.markers" href="#-fontlab.flContour.markers"><span class="function-name">fontlab.flContour.markers</span></a> = markers<span class="argspec">(...)</span></dt><dd>
 
@@ -2869,12 +2471,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.move"></a>
 
 ## `move`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.move" href="#-fontlab.flContour.move"><span class="function-name">fontlab.flContour.move</span></a> = move<span class="argspec">(...)</span></dt><dd>
 
@@ -2882,12 +2481,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.name</dt>
 <dd>
@@ -2897,12 +2493,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.nodes"></a>
 
 ## `nodes`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.nodes" href="#-fontlab.flContour.nodes"><span class="function-name">fontlab.flContour.nodes</span></a> = nodes<span class="argspec">(...)</span></dt><dd>
 
@@ -2910,12 +2503,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.nodesCount"></a>
 
 ## `nodesCount`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.nodesCount</dt>
 <dd>
@@ -2925,12 +2515,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.normalAt"></a>
 
 ## `normalAt`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.normalAt" href="#-fontlab.flContour.normalAt"><span class="function-name">fontlab.flContour.normalAt</span></a> = normalAt<span class="argspec">(...)</span></dt><dd>
 
@@ -2938,12 +2525,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.normalizeExT"></a>
 
 ## `normalizeExT`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.normalizeExT" href="#-fontlab.flContour.normalizeExT"><span class="function-name">fontlab.flContour.normalizeExT</span></a> = normalizeExT<span class="argspec">(...)</span></dt><dd>
 
@@ -2951,12 +2535,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.normalPoint"></a>
 
 ## `normalPoint`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.normalPoint" href="#-fontlab.flContour.normalPoint"><span class="function-name">fontlab.flContour.normalPoint</span></a> = normalPoint<span class="argspec">(...)</span></dt><dd>
 
@@ -2964,12 +2545,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.paramsClosed"></a>
 
 ## `paramsClosed`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.paramsClosed</dt>
 <dd>
@@ -2979,12 +2557,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.paramT0"></a>
 
 ## `paramT0`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.paramT0</dt>
 <dd>
@@ -2994,12 +2569,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.paramT1"></a>
 
 ## `paramT1`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.paramT1</dt>
 <dd>
@@ -3009,12 +2581,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.path"></a>
 
 ## `path`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.path" href="#-fontlab.flContour.path"><span class="function-name">fontlab.flContour.path</span></a> = path<span class="argspec">(...)</span></dt><dd>
 
@@ -3022,12 +2591,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.pointf"></a>
 
 ## `pointf`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.pointf" href="#-fontlab.flContour.pointf"><span class="function-name">fontlab.flContour.pointf</span></a> = pointf<span class="argspec">(...)</span></dt><dd>
 
@@ -3035,12 +2601,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.pointInside"></a>
 
 ## `pointInside`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.pointInside" href="#-fontlab.flContour.pointInside"><span class="function-name">fontlab.flContour.pointInside</span></a> = pointInside<span class="argspec">(...)</span></dt><dd>
 
@@ -3048,12 +2611,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.prevLast"></a>
 
 ## `prevLast`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.prevLast</dt>
 <dd>
@@ -3063,12 +2623,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.refCnt"></a>
 
 ## `refCnt`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.refCnt</dt>
 <dd>
@@ -3078,12 +2635,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.release"></a>
 
 ## `release`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.release" href="#-fontlab.flContour.release"><span class="function-name">fontlab.flContour.release</span></a> = release<span class="argspec">(...)</span></dt><dd>
 
@@ -3091,12 +2645,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.remove" href="#-fontlab.flContour.remove"><span class="function-name">fontlab.flContour.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -3104,12 +2655,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.removeAt"></a>
 
 ## `removeAt`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.removeAt" href="#-fontlab.flContour.removeAt"><span class="function-name">fontlab.flContour.removeAt</span></a> = removeAt<span class="argspec">(...)</span></dt><dd>
 
@@ -3117,12 +2665,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.removeChild"></a>
 
 ## `removeChild`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.removeChild" href="#-fontlab.flContour.removeChild"><span class="function-name">fontlab.flContour.removeChild</span></a> = removeChild<span class="argspec">(...)</span></dt><dd>
 
@@ -3130,12 +2675,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.removeLast"></a>
 
 ## `removeLast`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.removeLast" href="#-fontlab.flContour.removeLast"><span class="function-name">fontlab.flContour.removeLast</span></a> = removeLast<span class="argspec">(...)</span></dt><dd>
 
@@ -3143,12 +2685,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.removeMarker"></a>
 
 ## `removeMarker`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.removeMarker" href="#-fontlab.flContour.removeMarker"><span class="function-name">fontlab.flContour.removeMarker</span></a> = removeMarker<span class="argspec">(...)</span></dt><dd>
 
@@ -3156,12 +2695,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.removeNodesBetween"></a>
 
 ## `removeNodesBetween`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.removeNodesBetween" href="#-fontlab.flContour.removeNodesBetween"><span class="function-name">fontlab.flContour.removeNodesBetween</span></a> = removeNodesBetween<span class="argspec">(...)</span></dt><dd>
 
@@ -3169,12 +2705,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.removeOne"></a>
 
 ## `removeOne`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.removeOne" href="#-fontlab.flContour.removeOne"><span class="function-name">fontlab.flContour.removeOne</span></a> = removeOne<span class="argspec">(...)</span></dt><dd>
 
@@ -3182,12 +2715,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.removeProperty"></a>
 
 ## `removeProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.removeProperty" href="#-fontlab.flContour.removeProperty"><span class="function-name">fontlab.flContour.removeProperty</span></a> = removeProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -3195,12 +2725,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.replace"></a>
 
 ## `replace`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.replace" href="#-fontlab.flContour.replace"><span class="function-name">fontlab.flContour.replace</span></a> = replace<span class="argspec">(...)</span></dt><dd>
 
@@ -3208,12 +2735,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.restoreHistoryState"></a>
 
 ## `restoreHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.restoreHistoryState" href="#-fontlab.flContour.restoreHistoryState"><span class="function-name">fontlab.flContour.restoreHistoryState</span></a> = restoreHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -3221,12 +2745,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.reverse"></a>
 
 ## `reverse`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.reverse" href="#-fontlab.flContour.reverse"><span class="function-name">fontlab.flContour.reverse</span></a> = reverse<span class="argspec">(...)</span></dt><dd>
 
@@ -3234,12 +2755,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.reversed"></a>
 
 ## `reversed`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.reversed</dt>
 <dd>
@@ -3249,12 +2767,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.secondDerivative"></a>
 
 ## `secondDerivative`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.secondDerivative" href="#-fontlab.flContour.secondDerivative"><span class="function-name">fontlab.flContour.secondDerivative</span></a> = secondDerivative<span class="argspec">(...)</span></dt><dd>
 
@@ -3262,12 +2777,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.segment"></a>
 
 ## `segment`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.segment" href="#-fontlab.flContour.segment"><span class="function-name">fontlab.flContour.segment</span></a> = segment<span class="argspec">(...)</span></dt><dd>
 
@@ -3275,12 +2787,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.segments"></a>
 
 ## `segments`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.segments" href="#-fontlab.flContour.segments"><span class="function-name">fontlab.flContour.segments</span></a> = segments<span class="argspec">(...)</span></dt><dd>
 
@@ -3288,12 +2797,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.selectedPath"></a>
 
 ## `selectedPath`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.selectedPath" href="#-fontlab.flContour.selectedPath"><span class="function-name">fontlab.flContour.selectedPath</span></a> = selectedPath<span class="argspec">(...)</span></dt><dd>
 
@@ -3301,12 +2807,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.selection"></a>
 
 ## `selection`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.selection</dt>
 <dd>
@@ -3316,12 +2819,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.selectionChanged"></a>
 
 ## `selectionChanged`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.selectionChanged" href="#-fontlab.flContour.selectionChanged"><span class="function-name">fontlab.flContour.selectionChanged</span></a> = selectionChanged<span class="argspec">(...)</span></dt><dd>
 
@@ -3329,12 +2829,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.setFlag"></a>
 
 ## `setFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.setFlag" href="#-fontlab.flContour.setFlag"><span class="function-name">fontlab.flContour.setFlag</span></a> = setFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -3342,12 +2839,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.setNext"></a>
 
 ## `setNext`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.setNext" href="#-fontlab.flContour.setNext"><span class="function-name">fontlab.flContour.setNext</span></a> = setNext<span class="argspec">(...)</span></dt><dd>
 
@@ -3355,12 +2849,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.setPoint"></a>
 
 ## `setPoint`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.setPoint" href="#-fontlab.flContour.setPoint"><span class="function-name">fontlab.flContour.setPoint</span></a> = setPoint<span class="argspec">(...)</span></dt><dd>
 
@@ -3368,12 +2859,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.setPrev"></a>
 
 ## `setPrev`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.setPrev" href="#-fontlab.flContour.setPrev"><span class="function-name">fontlab.flContour.setPrev</span></a> = setPrev<span class="argspec">(...)</span></dt><dd>
 
@@ -3381,12 +2869,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.setProperty"></a>
 
 ## `setProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.setProperty" href="#-fontlab.flContour.setProperty"><span class="function-name">fontlab.flContour.setProperty</span></a> = setProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -3394,12 +2879,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.setPropertyFloat"></a>
 
 ## `setPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.setPropertyFloat" href="#-fontlab.flContour.setPropertyFloat"><span class="function-name">fontlab.flContour.setPropertyFloat</span></a> = setPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -3407,12 +2889,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.setPropertyInt"></a>
 
 ## `setPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.setPropertyInt" href="#-fontlab.flContour.setPropertyInt"><span class="function-name">fontlab.flContour.setPropertyInt</span></a> = setPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -3420,12 +2899,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.setSelectedNodes"></a>
 
 ## `setSelectedNodes`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.setSelectedNodes" href="#-fontlab.flContour.setSelectedNodes"><span class="function-name">fontlab.flContour.setSelectedNodes</span></a> = setSelectedNodes<span class="argspec">(...)</span></dt><dd>
 
@@ -3433,12 +2909,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.setStartPoint"></a>
 
 ## `setStartPoint`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.setStartPoint" href="#-fontlab.flContour.setStartPoint"><span class="function-name">fontlab.flContour.setStartPoint</span></a> = setStartPoint<span class="argspec">(...)</span></dt><dd>
 
@@ -3446,12 +2919,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.simplify"></a>
 
 ## `simplify`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.simplify" href="#-fontlab.flContour.simplify"><span class="function-name">fontlab.flContour.simplify</span></a> = simplify<span class="argspec">(...)</span></dt><dd>
 
@@ -3459,12 +2929,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.tag"></a>
 
 ## `tag`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.tag" href="#-fontlab.flContour.tag"><span class="function-name">fontlab.flContour.tag</span></a> = tag<span class="argspec">(...)</span></dt><dd>
 
@@ -3472,12 +2939,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.takeNodes"></a>
 
 ## `takeNodes`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.takeNodes" href="#-fontlab.flContour.takeNodes"><span class="function-name">fontlab.flContour.takeNodes</span></a> = takeNodes<span class="argspec">(...)</span></dt><dd>
 
@@ -3485,12 +2949,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.tangent"></a>
 
 ## `tangent`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.tangent" href="#-fontlab.flContour.tangent"><span class="function-name">fontlab.flContour.tangent</span></a> = tangent<span class="argspec">(...)</span></dt><dd>
 
@@ -3498,12 +2959,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.toBeziers"></a>
 
 ## `toBeziers`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.toBeziers" href="#-fontlab.flContour.toBeziers"><span class="function-name">fontlab.flContour.toBeziers</span></a> = toBeziers<span class="argspec">(...)</span></dt><dd>
 
@@ -3511,12 +2969,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.toSplines"></a>
 
 ## `toSplines`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.toSplines" href="#-fontlab.flContour.toSplines"><span class="function-name">fontlab.flContour.toSplines</span></a> = toSplines<span class="argspec">(...)</span></dt><dd>
 
@@ -3524,12 +2979,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.transform"></a>
 
 ## `transform`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.transform</dt>
 <dd>
@@ -3539,12 +2991,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.type"></a>
 
 ## `type`
-
 
 <dl class="descriptor"><dt>fontlab.flContour.type</dt>
 <dd>
@@ -3554,12 +3003,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flContour.unselectAll"></a>
 
 ## `unselectAll`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.unselectAll" href="#-fontlab.flContour.unselectAll"><span class="function-name">fontlab.flContour.unselectAll</span></a> = unselectAll<span class="argspec">(...)</span></dt><dd>
 
@@ -3567,12 +3013,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.unselectedPath"></a>
 
 ## `unselectedPath`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.unselectedPath" href="#-fontlab.flContour.unselectedPath"><span class="function-name">fontlab.flContour.unselectedPath</span></a> = unselectedPath<span class="argspec">(...)</span></dt><dd>
 
@@ -3580,12 +3023,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.update"></a>
 
 ## `update`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.update" href="#-fontlab.flContour.update"><span class="function-name">fontlab.flContour.update</span></a> = update<span class="argspec">(...)</span></dt><dd>
 
@@ -3593,12 +3033,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.updateG2"></a>
 
 ## `updateG2`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.updateG2" href="#-fontlab.flContour.updateG2"><span class="function-name">fontlab.flContour.updateG2</span></a> = updateG2<span class="argspec">(...)</span></dt><dd>
 
@@ -3606,12 +3043,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.updateHobby"></a>
 
 ## `updateHobby`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.updateHobby" href="#-fontlab.flContour.updateHobby"><span class="function-name">fontlab.flContour.updateHobby</span></a> = updateHobby<span class="argspec">(...)</span></dt><dd>
 
@@ -3619,12 +3053,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.updateIndices"></a>
 
 ## `updateIndices`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.updateIndices" href="#-fontlab.flContour.updateIndices"><span class="function-name">fontlab.flContour.updateIndices</span></a> = updateIndices<span class="argspec">(...)</span></dt><dd>
 
@@ -3632,12 +3063,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.validatedT"></a>
 
 ## `validatedT`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.validatedT" href="#-fontlab.flContour.validatedT"><span class="function-name">fontlab.flContour.validatedT</span></a> = validatedT<span class="argspec">(...)</span></dt><dd>
 
@@ -3645,12 +3073,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.validateExT"></a>
 
 ## `validateExT`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.validateExT" href="#-fontlab.flContour.validateExT"><span class="function-name">fontlab.flContour.validateExT</span></a> = validateExT<span class="argspec">(...)</span></dt><dd>
 
@@ -3658,12 +3083,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.validateIndex"></a>
 
 ## `validateIndex`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.validateIndex" href="#-fontlab.flContour.validateIndex"><span class="function-name">fontlab.flContour.validateIndex</span></a> = validateIndex<span class="argspec">(...)</span></dt><dd>
 
@@ -3671,12 +3093,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.validateSmartR"></a>
 
 ## `validateSmartR`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.validateSmartR" href="#-fontlab.flContour.validateSmartR"><span class="function-name">fontlab.flContour.validateSmartR</span></a> = validateSmartR<span class="argspec">(...)</span></dt><dd>
 
@@ -3684,12 +3103,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.validateT"></a>
 
 ## `validateT`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.validateT" href="#-fontlab.flContour.validateT"><span class="function-name">fontlab.flContour.validateT</span></a> = validateT<span class="argspec">(...)</span></dt><dd>
 
@@ -3697,16 +3113,12 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flContour.verifySmooth"></a>
 
 ## `verifySmooth`
-
 
 <dl class="function"><dt><a name="-fontlab.flContour.verifySmooth" href="#-fontlab.flContour.verifySmooth"><span class="function-name">fontlab.flContour.verifySmooth</span></a> = verifySmooth<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">verifySmooth()</pre>
 
 </dd></dl>
-

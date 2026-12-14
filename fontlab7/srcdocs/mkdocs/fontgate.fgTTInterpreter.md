@@ -1,19 +1,14 @@
-
-
 <a name="fontgate.fgTTInterpreter"></a>
 
 # `fgTTInterpreter`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgTTInterpreter</span> = <a name="fontgate.fgTTInterpreter" href="#fontgate.fgTTInterpreter">class fgTTInterpreter</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">TTInterpreter representation
 
 Constructors:
   fgTTInterpreter() - default
   fgTTInterpreter(fgTTInterpreter) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgTTInterpreter-__delattr__" href="#fgTTInterpreter-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -46,7 +41,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgTTInterpreter-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 

@@ -1,17 +1,12 @@
-
-
 <a name="fontlab.FaBasicPtr"></a>
 
 # `FaBasicPtr`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.FaBasicPtr</span> = <a name="fontlab.FaBasicPtr" href="#fontlab.FaBasicPtr">class FaBasicPtr</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">FaBasicPtr representation
 
 Constructors:</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="FaBasicPtr-__delattr__" href="#FaBasicPtr-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -44,7 +39,7 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>canBeFixed</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>canBeFixed</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -108,18 +103,16 @@ Constructors:</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.FaBasicPtr-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.FaBasicPtr.canBeFixed"></a>
 
 ## `canBeFixed`
-
 
 <dl class="descriptor"><dt>fontlab.FaBasicPtr.canBeFixed</dt>
 <dd>
@@ -129,12 +122,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.FaBasicPtr.contour"></a>
 
 ## `contour`
-
 
 <dl class="descriptor"><dt>fontlab.FaBasicPtr.contour</dt>
 <dd>
@@ -144,12 +134,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.FaBasicPtr.fix"></a>
 
 ## `fix`
-
 
 <dl class="function"><dt><a name="-fontlab.FaBasicPtr.fix" href="#-fontlab.FaBasicPtr.fix"><span class="function-name">fontlab.FaBasicPtr.fix</span></a> = fix<span class="argspec">(...)</span></dt><dd>
 
@@ -157,12 +144,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.FaBasicPtr.id"></a>
 
 ## `id`
-
 
 <dl class="descriptor"><dt>fontlab.FaBasicPtr.id</dt>
 <dd>
@@ -172,12 +156,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.FaBasicPtr.location"></a>
 
 ## `location`
-
 
 <dl class="descriptor"><dt>fontlab.FaBasicPtr.location</dt>
 <dd>
@@ -187,12 +168,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.FaBasicPtr.nodeIndex"></a>
 
 ## `nodeIndex`
-
 
 <dl class="descriptor"><dt>fontlab.FaBasicPtr.nodeIndex</dt>
 <dd>
@@ -202,12 +180,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.FaBasicPtr.priority"></a>
 
 ## `priority`
-
 
 <dl class="descriptor"><dt>fontlab.FaBasicPtr.priority</dt>
 <dd>
@@ -217,12 +192,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.FaBasicPtr.report"></a>
 
 ## `report`
-
 
 <dl class="descriptor"><dt>fontlab.FaBasicPtr.report</dt>
 <dd>
@@ -232,12 +204,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.FaBasicPtr.title"></a>
 
 ## `title`
-
 
 <dl class="descriptor"><dt>fontlab.FaBasicPtr.title</dt>
 <dd>
@@ -247,12 +216,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.FaBasicPtr.vector"></a>
 
 ## `vector`
-
 
 <dl class="descriptor"><dt>fontlab.FaBasicPtr.vector</dt>
 <dd>
@@ -261,4 +227,3 @@ Constructors:</pre>
 
 </dd>
 </dl>
-

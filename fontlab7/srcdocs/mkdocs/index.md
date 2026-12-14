@@ -1,4 +1,3 @@
-
 # FontLab 7 Python API
 
 Version: 2020-08-09
@@ -26,7 +25,6 @@ Some functionality is in `fontgate`, some in `fontlab`, but `typerig` abstracts 
 
 - [`fontlab`](fontlab.md): the API docs for the `fontlab` package
 - [`fontgate`](fontgate.md): the API docs for the `fontgate` package
-
 
 ## `FL`
 

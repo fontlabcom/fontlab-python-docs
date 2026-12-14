@@ -30,6 +30,7 @@ dictionary names. The collector unions both sources, removes duplicates and
 dunder names, and sorts the result. It records names and types rather than values.
 
 <!-- example: echopy-discovery-hidden-names -->
+
 ```python
 from types import ModuleType
 from fontlab_echopy.tooling.capture import namespace
@@ -59,6 +60,7 @@ on leaving the context. Empty seeds keep the experiment entirely within those
 owned objects; they do not model every actual PythonQt namespace.
 
 <!-- example: echopy-discovery-registry -->
+
 ```python
 import sys
 from types import ModuleType
@@ -89,6 +91,7 @@ copied into the error record. The following import hook is an owned experiment,
 not a substitute implementation of discovery.
 
 <!-- example: echopy-discovery-dependency -->
+
 ```python
 from types import ModuleType
 from unittest.mock import patch
@@ -114,6 +117,7 @@ trace deadline can disable its execution guard. A failed root getter is recorded
 once and is not retried by child discovery.
 
 <!-- example: echopy-discovery-deadline -->
+
 ```python
 from fontlab_echopy.tooling.capture import namespace
 
@@ -137,6 +141,7 @@ sidecar. It never instantiates its API class or calls its operation. Its zero
 missing-name count is meaningful only for this explicit owned scope.
 
 <!-- example: echopy-discovery-pipeline -->
+
 ```python
 import ast
 import sys

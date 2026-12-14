@@ -1,6 +1,7 @@
 ---
 this_file: src_docs/md/guide/glyport-unicode.md
 ---
+
 # Global Unicode Glyph Info
 
 Use `Glyphs.glyphInfoForUnicode(string_or_int, font=None)` in the default Glyphs4
@@ -38,6 +39,7 @@ recipe; an unknown `components` source now refuses instead of publishing NFD as
 that recipe. The example checks that public refusal, then verifies a known owned recipe.
 
 <!-- example: glyport-unicode-keyword-snapshot -->
+
 ```python
 from fontlab_glyport.errors import UnsupportedCapability
 from types import SimpleNamespace
@@ -81,6 +83,7 @@ not validate scalar range. The example selects the real Glyphs3 profile to retai
 assertions. The new guide also exercises Glyphs2 and Glyphs4.
 
 <!-- example: glyport-unicode-integer-format -->
+
 ```python
 from types import SimpleNamespace
 from fontlab_glyport.glyphsapp import GSApplication
@@ -114,6 +117,7 @@ manager's actual result/error now propagates. The explicit Glyphs3 example below
 checking real string-name font delegation and its access-error propagation.
 
 <!-- example: glyport-unicode-name-dispatch -->
+
 ```python
 from types import SimpleNamespace
 from fontlab_glyport.errors import UnsupportedCapability
@@ -163,6 +167,7 @@ payload types retain `.inputType` refusal. The example exercises conversion and 
 manager payload checks; it does not manufacture a blanket local-data refusal.
 
 <!-- example: glyport-unicode-error-order -->
+
 ```python
 from types import SimpleNamespace
 from fontlab_glyport.errors import UnsupportedCapability
@@ -231,6 +236,7 @@ same record set in every resource/version. Synthesis applies only after a true
 combined-index miss.
 
 <!-- example: glyport-unicode-primary-legacy -->
+
 ```python
 from types import SimpleNamespace
 from fontlab_glyport.glyphsapp import GSApplication
@@ -271,6 +277,7 @@ lone surrogate returns None at the earlier length gate; valid surrogate pairs
 are not rejected as malformed. Literal ASCII `D800` is accepted synthesis text.
 
 <!-- example: glyport-unicode-utf16-gates -->
+
 ```python
 from types import SimpleNamespace
 from fontlab_glyport.errors import UnsupportedCapability
@@ -319,6 +326,7 @@ when its uppercase UTF16 length is 1–7. A longer valid record has `unicode=Non
 No encoding is assigned to a font by reading one of these snapshots.
 
 <!-- example: glyport-unicode-raw-parser -->
+
 ```python
 from types import SimpleNamespace
 from fontlab_glyport.glyphsapp import GSApplication
@@ -350,22 +358,23 @@ covers `[start, start + count)`. They describe retained source, not current Unic
 Script data:
 
 | Start | Count | Start | Count |
-| --- | --- | --- | --- |
-| 2E80 | 1A | 2E9B | 59 |
-| 2F00 | D6 | 3005 | 1 |
-| 3007 | 1 | 3021 | 9 |
-| 3038 | 3 | 303B | 1 |
-| 3400 | 19B6 | 4E00 | 51CD |
-| F900 | 16E | FA70 | 6A |
-| 2F800 | 21E | 20000 | A6D7 |
-| 2A700 | 1035 | 2B740 | DE |
-| 2B820 | 1682 | 2CEB0 | 1D31 |
-| 30000 | 134B | 1F200 | 100 |
+| ----- | ----- | ----- | ----- |
+| 2E80  | 1A    | 2E9B  | 59    |
+| 2F00  | D6    | 3005  | 1     |
+| 3007  | 1     | 3021  | 9     |
+| 3038  | 3     | 303B  | 1     |
+| 3400  | 19B6  | 4E00  | 51CD  |
+| F900  | 16E   | FA70  | 6A    |
+| 2F800 | 21E   | 20000 | A6D7  |
+| 2A700 | 1035  | 2B740 | DE    |
+| 2B820 | 1682  | 2CEB0 | 1D31  |
+| 30000 | 134B  | 1F200 | 100   |
 
 The seven-digit spellings below force a combined-index miss so the historical
 classification can be observed independently of canonical maintained entries.
 
 <!-- example: glyport-unicode-historical-classification -->
+
 ```python
 from types import SimpleNamespace
 from fontlab_glyport.glyphsapp import GSApplication

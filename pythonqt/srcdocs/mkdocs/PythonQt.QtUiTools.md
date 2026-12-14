@@ -1,9 +1,6 @@
-
-
 <a name="PythonQt.QtUiTools"></a>
 
 # `PythonQt.QtUiTools`
-
 
 <h2><a href="./PythonQt.html">PythonQt</a>.QtUiTools</h2> <div class="module">  <div class="docstring">
 
@@ -11,9 +8,7 @@
 
 </div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name">PythonQt.PythonQtInstanceWrapper</span>(<span class="bases">__builtin__.object</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./PythonQt.QtUiTools.html#QUiLoader">QUiLoader</a></span></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="QUiLoader" href="#QUiLoader">class <span class="class-name">QUiLoader</span></a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtUiTools.html#QUiLoader">QUiLoader</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QUiLoader-__init__" href="#QUiLoader-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -21,7 +16,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -36,7 +31,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">addPluginPath</span> = &lt;unbound qt slot addPluginPath of QUiLoader type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">addPluginPath</span> = &lt;unbound qt slot addPluginPath of QUiLoader type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#QUiLoader-addPluginPath">addPluginPath</a>(a, b)</pre>
 
@@ -315,7 +310,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QUiLoader-__delattr__" href="#QUiLoader-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QUiLoader-__delattr__" href="#QUiLoader-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#QUiLoader-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -381,24 +376,20 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#QUiLoader-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd></dl></div></div>
 
-
 <a name="PythonQt.QtUiTools.QUiLoader"></a>
 
 ## `QUiLoader`
 
-
 <dt class="class"><h2><span class="class-name">PythonQt.QtUiTools.QUiLoader</span> = <a name="PythonQt.QtUiTools.QUiLoader" href="#PythonQt.QtUiTools.QUiLoader">class QUiLoader</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./PythonQt.QtUiTools.html#QUiLoader">QUiLoader</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="QUiLoader-__init__" href="#QUiLoader-__init__"><span class="function-name">__init__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -406,7 +397,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -421,7 +412,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">addPluginPath</span> = &lt;unbound qt slot addPluginPath of QUiLoader type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">addPluginPath</span> = &lt;unbound qt slot addPluginPath of QUiLoader type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#PythonQt.QtUiTools.QUiLoader-addPluginPath">addPluginPath</a>(a, b)</pre>
 
@@ -700,7 +691,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QUiLoader-__delattr__" href="#QUiLoader-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="QUiLoader-__delattr__" href="#QUiLoader-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#PythonQt.QtUiTools.QUiLoader-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -766,66 +757,52 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#PythonQt.QtUiTools.QUiLoader-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="PythonQt.QtUiTools.QUiLoader.addPluginPath"></a>
 
 ### `addPluginPath`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.addPluginPath</span> = &lt;unbound qt slot addPluginPath of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.addPluginPath</span> = \<unbound qt slot addPluginPath of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.availableLayouts"></a>
 
 ### `availableLayouts`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.availableLayouts</span> = &lt;unbound qt slot availableLayouts of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.availableLayouts</span> = \<unbound qt slot availableLayouts of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.availableWidgets"></a>
 
 ### `availableWidgets`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.availableWidgets</span> = &lt;unbound qt slot availableWidgets of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.availableWidgets</span> = \<unbound qt slot availableWidgets of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.blockSignals</span> = &lt;unbound qt slot blockSignals of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.blockSignals</span> = \<unbound qt slot blockSignals of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.childEvent</span> = &lt;unbound qt slot py_q_childEvent of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.childEvent</span> = \<unbound qt slot py_q_childEvent of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.children"></a>
 
 ### `children`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.children</span> = &lt;unbound qt slot children of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.children</span> = \<unbound qt slot children of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtUiTools.QUiLoader.className" href="#-PythonQt.QtUiTools.QUiLoader.className"><span class="function-name">PythonQt.QtUiTools.QUiLoader.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -833,68 +810,51 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtUiTools.QUiLoader.clearPluginPaths"></a>
 
 ### `clearPluginPaths`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.clearPluginPaths</span> = &lt;unbound qt slot clearPluginPaths of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.clearPluginPaths</span> = \<unbound qt slot clearPluginPaths of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.connect</span> = &lt;unbound qt slot connect of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.connect</span> = \<unbound qt slot connect of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.createAction"></a>
 
 ### `createAction`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.createAction</span> = &lt;unbound qt slot py_q_createAction of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.createAction</span> = \<unbound qt slot py_q_createAction of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.createActionGroup"></a>
 
 ### `createActionGroup`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.createActionGroup</span> = &lt;unbound qt slot py_q_createActionGroup of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.createActionGroup</span> = \<unbound qt slot py_q_createActionGroup of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.createLayout"></a>
 
 ### `createLayout`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.createLayout</span> = &lt;unbound qt slot py_q_createLayout of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.createLayout</span> = \<unbound qt slot py_q_createLayout of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.createWidget"></a>
 
 ### `createWidget`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.createWidget</span> = &lt;unbound qt slot py_q_createWidget of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.createWidget</span> = \<unbound qt slot py_q_createWidget of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.customEvent</span> = &lt;unbound qt slot py_q_customEvent of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.customEvent</span> = \<unbound qt slot py_q_customEvent of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtUiTools.QUiLoader.delete" href="#-PythonQt.QtUiTools.QUiLoader.delete"><span class="function-name">PythonQt.QtUiTools.QUiLoader.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -902,92 +862,69 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtUiTools.QUiLoader.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.deleteLater</span> = &lt;unbound qt slot deleteLater of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.deleteLater</span> = \<unbound qt slot deleteLater of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.disconnect</span> = &lt;unbound qt slot disconnect of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.disconnect</span> = \<unbound qt slot disconnect of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.errorString"></a>
 
 ### `errorString`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.errorString</span> = &lt;unbound qt slot errorString of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.errorString</span> = \<unbound qt slot errorString of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.event"></a>
 
 ### `event`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.event</span> = &lt;unbound qt slot py_q_event of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.event</span> = \<unbound qt slot py_q_event of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.eventFilter</span> = \<unbound qt slot py_q_eventFilter of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.findChild</span> = &lt;unbound qt slot findChild of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.findChild</span> = \<unbound qt slot findChild of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.findChildren</span> = &lt;unbound qt slot findChildren of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.findChildren</span> = \<unbound qt slot findChildren of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtUiTools.QUiLoader.help" href="#-PythonQt.QtUiTools.QUiLoader.help"><span class="function-name">PythonQt.QtUiTools.QUiLoader.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -995,12 +932,9 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtUiTools.QUiLoader.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-PythonQt.QtUiTools.QUiLoader.inherits" href="#-PythonQt.QtUiTools.QUiLoader.inherits"><span class="function-name">PythonQt.QtUiTools.QUiLoader.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -1008,227 +942,170 @@
 
 </dd></dl>
 
-
-
 <a name="PythonQt.QtUiTools.QUiLoader.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.installEventFilter</span> = &lt;unbound qt slot installEventFilter of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.installEventFilter</span> = \<unbound qt slot installEventFilter of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.isLanguageChangeEnabled"></a>
 
 ### `isLanguageChangeEnabled`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.isLanguageChangeEnabled</span> = &lt;unbound qt slot isLanguageChangeEnabled of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.isLanguageChangeEnabled</span> = \<unbound qt slot isLanguageChangeEnabled of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.isSignalConnected</span> = \<unbound qt slot isSignalConnected of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.isTranslationEnabled"></a>
 
 ### `isTranslationEnabled`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.isTranslationEnabled</span> = &lt;unbound qt slot isTranslationEnabled of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.isTranslationEnabled</span> = \<unbound qt slot isTranslationEnabled of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.isWidgetType</span> = &lt;unbound qt slot isWidgetType of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.isWidgetType</span> = \<unbound qt slot isWidgetType of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.isWindowType</span> = &lt;unbound qt slot isWindowType of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.isWindowType</span> = \<unbound qt slot isWindowType of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.killTimer</span> = &lt;unbound qt slot killTimer of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.killTimer</span> = \<unbound qt slot killTimer of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.load"></a>
 
 ### `load`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.load</span> = &lt;unbound qt slot load of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.load</span> = \<unbound qt slot load of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.metaObject</span> = &lt;unbound qt slot metaObject of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.metaObject</span> = \<unbound qt slot metaObject of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.moveToThread</span> = &lt;unbound qt slot moveToThread of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.moveToThread</span> = \<unbound qt slot moveToThread of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.parent"></a>
 
 ### `parent`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.parent</span> = &lt;unbound qt slot parent of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.parent</span> = \<unbound qt slot parent of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.pluginPaths"></a>
 
 ### `pluginPaths`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.pluginPaths</span> = &lt;unbound qt slot pluginPaths of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.pluginPaths</span> = \<unbound qt slot pluginPaths of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.property"></a>
 
 ### `property`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.property</span> = &lt;unbound qt slot property of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.property</span> = \<unbound qt slot property of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.removeEventFilter</span> = \<unbound qt slot removeEventFilter of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.sender</span> = &lt;unbound qt slot sender of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.sender</span> = \<unbound qt slot sender of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.setLanguageChangeEnabled"></a>
 
 ### `setLanguageChangeEnabled`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.setLanguageChangeEnabled</span> = &lt;unbound qt slot setLanguageChangeEnabled of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.setLanguageChangeEnabled</span> = \<unbound qt slot setLanguageChangeEnabled of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.setObjectName</span> = &lt;unbound qt slot setObjectName of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.setObjectName</span> = \<unbound qt slot setObjectName of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.setParent</span> = &lt;unbound qt slot setParent of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.setParent</span> = \<unbound qt slot setParent of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.setProperty</span> = &lt;unbound qt slot setProperty of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.setProperty</span> = \<unbound qt slot setProperty of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.setTranslationEnabled"></a>
 
 ### `setTranslationEnabled`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.setTranslationEnabled</span> = &lt;unbound qt slot setTranslationEnabled of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.setTranslationEnabled</span> = \<unbound qt slot setTranslationEnabled of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.setWorkingDirectory"></a>
 
 ### `setWorkingDirectory`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.setWorkingDirectory</span> = &lt;unbound qt slot setWorkingDirectory of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.setWorkingDirectory</span> = \<unbound qt slot setWorkingDirectory of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.signalsBlocked</span> = \<unbound qt slot signalsBlocked of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.startTimer</span> = &lt;unbound qt slot startTimer of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.startTimer</span> = \<unbound qt slot startTimer of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.thread</span> = &lt;unbound qt slot thread of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.thread</span> = \<unbound qt slot thread of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.timerEvent</span> = \<unbound qt slot py_q_timerEvent of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.tr</span> = &lt;unbound qt slot tr of QUiLoader type&gt;
-
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.tr</span> = \<unbound qt slot tr of QUiLoader type>
 
 <a name="PythonQt.QtUiTools.QUiLoader.workingDirectory"></a>
 
 ### `workingDirectory`
 
-
-<span class="other-name">PythonQt.QtUiTools.QUiLoader.workingDirectory</span> = &lt;unbound qt slot workingDirectory of QUiLoader type&gt;
+<span class="other-name">PythonQt.QtUiTools.QUiLoader.workingDirectory</span> = \<unbound qt slot workingDirectory of QUiLoader type>

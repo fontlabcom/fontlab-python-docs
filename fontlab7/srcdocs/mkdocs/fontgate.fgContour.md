@@ -1,19 +1,14 @@
-
-
 <a name="fontgate.fgContour"></a>
 
 # `fgContour`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgContour</span> = <a name="fontgate.fgContour" href="#fontgate.fgContour">class fgContour</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Contour representation
 
 Constructors:
   fgContour() - default
   fgContour(fgContour) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgContour-__add__" href="#fgContour-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -242,7 +237,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
 <dd>
 
 <pre class="doc" markdown="0">(string) name of contour</pre>
@@ -264,18 +259,16 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgContour-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgContour.appendNode"></a>
 
 ## `appendNode`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.appendNode" href="#-fontgate.fgContour.appendNode"><span class="function-name">fontgate.fgContour.appendNode</span></a> = appendNode<span class="argspec">(...)</span></dt><dd>
 
@@ -283,12 +276,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.area"></a>
 
 ## `area`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.area" href="#-fontgate.fgContour.area"><span class="function-name">fontgate.fgContour.area</span></a> = area<span class="argspec">(...)</span></dt><dd>
 
@@ -296,12 +286,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.autoClose"></a>
 
 ## `autoClose`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.autoClose" href="#-fontgate.fgContour.autoClose"><span class="function-name">fontgate.fgContour.autoClose</span></a> = autoClose<span class="argspec">(...)</span></dt><dd>
 
@@ -309,12 +296,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.autoInterpolated"></a>
 
 ## `autoInterpolated`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.autoInterpolated" href="#-fontgate.fgContour.autoInterpolated"><span class="function-name">fontgate.fgContour.autoInterpolated</span></a> = autoInterpolated<span class="argspec">(...)</span></dt><dd>
 
@@ -322,12 +306,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.autoSmooth"></a>
 
 ## `autoSmooth`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.autoSmooth" href="#-fontgate.fgContour.autoSmooth"><span class="function-name">fontgate.fgContour.autoSmooth</span></a> = autoSmooth<span class="argspec">(...)</span></dt><dd>
 
@@ -335,12 +316,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.boundingBox"></a>
 
 ## `boundingBox`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.boundingBox" href="#-fontgate.fgContour.boundingBox"><span class="function-name">fontgate.fgContour.boundingBox</span></a> = boundingBox<span class="argspec">(...)</span></dt><dd>
 
@@ -348,12 +326,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.clear"></a>
 
 ## `clear`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.clear" href="#-fontgate.fgContour.clear"><span class="function-name">fontgate.fgContour.clear</span></a> = clear<span class="argspec">(...)</span></dt><dd>
 
@@ -361,12 +336,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.contains"></a>
 
 ## `contains`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.contains" href="#-fontgate.fgContour.contains"><span class="function-name">fontgate.fgContour.contains</span></a> = contains<span class="argspec">(...)</span></dt><dd>
 
@@ -374,12 +346,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.containsCurvePoint"></a>
 
 ## `containsCurvePoint`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.containsCurvePoint" href="#-fontgate.fgContour.containsCurvePoint"><span class="function-name">fontgate.fgContour.containsCurvePoint</span></a> = containsCurvePoint<span class="argspec">(...)</span></dt><dd>
 
@@ -387,12 +356,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.containsOffPoint"></a>
 
 ## `containsOffPoint`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.containsOffPoint" href="#-fontgate.fgContour.containsOffPoint"><span class="function-name">fontgate.fgContour.containsOffPoint</span></a> = containsOffPoint<span class="argspec">(...)</span></dt><dd>
 
@@ -400,12 +366,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.countNodes"></a>
 
 ## `countNodes`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.countNodes" href="#-fontgate.fgContour.countNodes"><span class="function-name">fontgate.fgContour.countNodes</span></a> = countNodes<span class="argspec">(...)</span></dt><dd>
 
@@ -413,12 +376,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.deleteNode"></a>
 
 ## `deleteNode`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.deleteNode" href="#-fontgate.fgContour.deleteNode"><span class="function-name">fontgate.fgContour.deleteNode</span></a> = deleteNode<span class="argspec">(...)</span></dt><dd>
 
@@ -426,12 +386,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.draw"></a>
 
 ## `draw`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.draw" href="#-fontgate.fgContour.draw"><span class="function-name">fontgate.fgContour.draw</span></a> = draw<span class="argspec">(...)</span></dt><dd>
 
@@ -439,12 +396,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.drawPoints"></a>
 
 ## `drawPoints`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.drawPoints" href="#-fontgate.fgContour.drawPoints"><span class="function-name">fontgate.fgContour.drawPoints</span></a> = drawPoints<span class="argspec">(...)</span></dt><dd>
 
@@ -452,12 +406,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.empty"></a>
 
 ## `empty`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.empty" href="#-fontgate.fgContour.empty"><span class="function-name">fontgate.fgContour.empty</span></a> = empty<span class="argspec">(...)</span></dt><dd>
 
@@ -465,12 +416,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.filterOnPoints"></a>
 
 ## `filterOnPoints`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.filterOnPoints" href="#-fontgate.fgContour.filterOnPoints"><span class="function-name">fontgate.fgContour.filterOnPoints</span></a> = filterOnPoints<span class="argspec">(...)</span></dt><dd>
 
@@ -478,12 +426,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.getNode"></a>
 
 ## `getNode`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.getNode" href="#-fontgate.fgContour.getNode"><span class="function-name">fontgate.fgContour.getNode</span></a> = getNode<span class="argspec">(...)</span></dt><dd>
 
@@ -491,12 +436,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.getNodes"></a>
 
 ## `getNodes`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.getNodes" href="#-fontgate.fgContour.getNodes"><span class="function-name">fontgate.fgContour.getNodes</span></a> = getNodes<span class="argspec">(...)</span></dt><dd>
 
@@ -504,12 +446,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.getUFONodesList"></a>
 
 ## `getUFONodesList`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.getUFONodesList" href="#-fontgate.fgContour.getUFONodesList"><span class="function-name">fontgate.fgContour.getUFONodesList</span></a> = getUFONodesList<span class="argspec">(...)</span></dt><dd>
 
@@ -517,12 +456,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.insertNode"></a>
 
 ## `insertNode`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.insertNode" href="#-fontgate.fgContour.insertNode"><span class="function-name">fontgate.fgContour.insertNode</span></a> = insertNode<span class="argspec">(...)</span></dt><dd>
 
@@ -530,12 +466,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.isCompatible"></a>
 
 ## `isCompatible`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.isCompatible" href="#-fontgate.fgContour.isCompatible"><span class="function-name">fontgate.fgContour.isCompatible</span></a> = isCompatible<span class="argspec">(...)</span></dt><dd>
 
@@ -543,12 +476,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.length"></a>
 
 ## `length`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.length" href="#-fontgate.fgContour.length"><span class="function-name">fontgate.fgContour.length</span></a> = length<span class="argspec">(...)</span></dt><dd>
 
@@ -556,12 +486,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.midPoint"></a>
 
 ## `midPoint`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.midPoint" href="#-fontgate.fgContour.midPoint"><span class="function-name">fontgate.fgContour.midPoint</span></a> = midPoint<span class="argspec">(...)</span></dt><dd>
 
@@ -569,12 +496,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontgate.fgContour.name</dt>
 <dd>
@@ -584,12 +508,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgContour.nodes"></a>
 
 ## `nodes`
-
 
 <dl class="descriptor"><dt>fontgate.fgContour.nodes</dt>
 <dd>
@@ -599,12 +520,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgContour.open"></a>
 
 ## `open`
-
 
 <dl class="descriptor"><dt>fontgate.fgContour.open</dt>
 <dd>
@@ -614,12 +532,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgContour.reverse"></a>
 
 ## `reverse`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.reverse" href="#-fontgate.fgContour.reverse"><span class="function-name">fontgate.fgContour.reverse</span></a> = reverse<span class="argspec">(...)</span></dt><dd>
 
@@ -627,12 +542,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.toCurves"></a>
 
 ## `toCurves`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.toCurves" href="#-fontgate.fgContour.toCurves"><span class="function-name">fontgate.fgContour.toCurves</span></a> = toCurves<span class="argspec">(...)</span></dt><dd>
 
@@ -640,12 +552,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.toShortSplines"></a>
 
 ## `toShortSplines`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.toShortSplines" href="#-fontgate.fgContour.toShortSplines"><span class="function-name">fontgate.fgContour.toShortSplines</span></a> = toShortSplines<span class="argspec">(...)</span></dt><dd>
 
@@ -653,16 +562,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgContour.transform"></a>
 
 ## `transform`
-
 
 <dl class="function"><dt><a name="-fontgate.fgContour.transform" href="#-fontgate.fgContour.transform"><span class="function-name">fontgate.fgContour.transform</span></a> = transform<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">fgContour transform(fgMatrix)</pre>
 
 </dd></dl>
-

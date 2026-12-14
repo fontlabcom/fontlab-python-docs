@@ -1,15 +1,10 @@
-
-
 <a name="fontgate.fgTrueTypePoints"></a>
 
 # `fgTrueTypePoints`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgTrueTypePoints</span> = <a name="fontgate.fgTrueTypePoints" href="#fontgate.fgTrueTypePoints">class fgTrueTypePoints</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgTrueTypePoint objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgTrueTypePoints-__add__" href="#fgTrueTypePoints-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -123,18 +118,16 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgTrueTypePoints-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgTrueTypePoints.append"></a>
 
 ## `append`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypePoints.append" href="#-fontgate.fgTrueTypePoints.append"><span class="function-name">fontgate.fgTrueTypePoints.append</span></a> = append<span class="argspec">(...)</span></dt><dd>
 
@@ -142,12 +135,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypePoints.asList"></a>
 
 ## `asList`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypePoints.asList" href="#-fontgate.fgTrueTypePoints.asList"><span class="function-name">fontgate.fgTrueTypePoints.asList</span></a> = asList<span class="argspec">(...)</span></dt><dd>
 
@@ -155,12 +145,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypePoints.clean"></a>
 
 ## `clean`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypePoints.clean" href="#-fontgate.fgTrueTypePoints.clean"><span class="function-name">fontgate.fgTrueTypePoints.clean</span></a> = clean<span class="argspec">(...)</span></dt><dd>
 
@@ -168,12 +155,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypePoints.del"></a>
 
 ## `del`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypePoints.del" href="#-fontgate.fgTrueTypePoints.del"><span class="function-name">fontgate.fgTrueTypePoints.del</span></a> = del<span class="argspec">(...)</span></dt><dd>
 
@@ -181,16 +165,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgTrueTypePoints.insert"></a>
 
 ## `insert`
-
 
 <dl class="function"><dt><a name="-fontgate.fgTrueTypePoints.insert" href="#-fontgate.fgTrueTypePoints.insert"><span class="function-name">fontgate.fgTrueTypePoints.insert</span></a> = insert<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">insert(position, item) - insert item into list at specified position</pre>
 
 </dd></dl>
-

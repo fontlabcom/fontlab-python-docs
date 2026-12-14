@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgShape"></a>
 
 # `fgShape`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgShape</span> = <a name="fontgate.fgShape" href="#fontgate.fgShape">class fgShape</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Shape representation
 
@@ -20,7 +16,6 @@ Math Operations:
   fgShape + fgShape
   fgShape - fgShape
   fgShape * float</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgShape-__add__" href="#fgShape-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -188,7 +183,7 @@ Math Operations:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
 <dd>
 
 <pre class="doc" markdown="0">(float)</pre>
@@ -273,18 +268,16 @@ Math Operations:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgShape-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgShape.addContour"></a>
 
 ## `addContour`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.addContour" href="#-fontgate.fgShape.addContour"><span class="function-name">fontgate.fgShape.addContour</span></a> = addContour<span class="argspec">(...)</span></dt><dd>
 
@@ -292,12 +285,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.addShape"></a>
 
 ## `addShape`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.addShape" href="#-fontgate.fgShape.addShape"><span class="function-name">fontgate.fgShape.addShape</span></a> = addShape<span class="argspec">(...)</span></dt><dd>
 
@@ -305,12 +295,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.angle"></a>
 
 ## `angle`
-
 
 <dl class="descriptor"><dt>fontgate.fgShape.angle</dt>
 <dd>
@@ -320,12 +307,9 @@ Math Operations:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgShape.applyTransform"></a>
 
 ## `applyTransform`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.applyTransform" href="#-fontgate.fgShape.applyTransform"><span class="function-name">fontgate.fgShape.applyTransform</span></a> = applyTransform<span class="argspec">(...)</span></dt><dd>
 
@@ -333,12 +317,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.area"></a>
 
 ## `area`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.area" href="#-fontgate.fgShape.area"><span class="function-name">fontgate.fgShape.area</span></a> = area<span class="argspec">(...)</span></dt><dd>
 
@@ -346,12 +327,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.assignStyle"></a>
 
 ## `assignStyle`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.assignStyle" href="#-fontgate.fgShape.assignStyle"><span class="function-name">fontgate.fgShape.assignStyle</span></a> = assignStyle<span class="argspec">(...)</span></dt><dd>
 
@@ -359,12 +337,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.autoInterpolated"></a>
 
 ## `autoInterpolated`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.autoInterpolated" href="#-fontgate.fgShape.autoInterpolated"><span class="function-name">fontgate.fgShape.autoInterpolated</span></a> = autoInterpolated<span class="argspec">(...)</span></dt><dd>
 
@@ -372,12 +347,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.autoSmooth"></a>
 
 ## `autoSmooth`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.autoSmooth" href="#-fontgate.fgShape.autoSmooth"><span class="function-name">fontgate.fgShape.autoSmooth</span></a> = autoSmooth<span class="argspec">(...)</span></dt><dd>
 
@@ -385,12 +357,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.body"></a>
 
 ## `body`
-
 
 <dl class="descriptor"><dt>fontgate.fgShape.body</dt>
 <dd>
@@ -400,12 +369,9 @@ Math Operations:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgShape.boundingBox"></a>
 
 ## `boundingBox`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.boundingBox" href="#-fontgate.fgShape.boundingBox"><span class="function-name">fontgate.fgShape.boundingBox</span></a> = boundingBox<span class="argspec">(...)</span></dt><dd>
 
@@ -413,12 +379,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.calligraphic"></a>
 
 ## `calligraphic`
-
 
 <dl class="descriptor"><dt>fontgate.fgShape.calligraphic</dt>
 <dd>
@@ -428,12 +391,9 @@ Math Operations:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgShape.cap_type"></a>
 
 ## `cap_type`
-
 
 <dl class="descriptor"><dt>fontgate.fgShape.cap_type</dt>
 <dd>
@@ -443,12 +403,9 @@ Math Operations:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgShape.checkContours"></a>
 
 ## `checkContours`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.checkContours" href="#-fontgate.fgShape.checkContours"><span class="function-name">fontgate.fgShape.checkContours</span></a> = checkContours<span class="argspec">(...)</span></dt><dd>
 
@@ -456,12 +413,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.containsOffPoint"></a>
 
 ## `containsOffPoint`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.containsOffPoint" href="#-fontgate.fgShape.containsOffPoint"><span class="function-name">fontgate.fgShape.containsOffPoint</span></a> = containsOffPoint<span class="argspec">(...)</span></dt><dd>
 
@@ -469,12 +423,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.contours"></a>
 
 ## `contours`
-
 
 <dl class="descriptor"><dt>fontgate.fgShape.contours</dt>
 <dd>
@@ -484,12 +435,9 @@ Math Operations:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgShape.countContours"></a>
 
 ## `countContours`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.countContours" href="#-fontgate.fgShape.countContours"><span class="function-name">fontgate.fgShape.countContours</span></a> = countContours<span class="argspec">(...)</span></dt><dd>
 
@@ -497,12 +445,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.countNodes"></a>
 
 ## `countNodes`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.countNodes" href="#-fontgate.fgShape.countNodes"><span class="function-name">fontgate.fgShape.countNodes</span></a> = countNodes<span class="argspec">(...)</span></dt><dd>
 
@@ -510,12 +455,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.excludeShape"></a>
 
 ## `excludeShape`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.excludeShape" href="#-fontgate.fgShape.excludeShape"><span class="function-name">fontgate.fgShape.excludeShape</span></a> = excludeShape<span class="argspec">(...)</span></dt><dd>
 
@@ -523,12 +465,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.hasBody"></a>
 
 ## `hasBody`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.hasBody" href="#-fontgate.fgShape.hasBody"><span class="function-name">fontgate.fgShape.hasBody</span></a> = hasBody<span class="argspec">(...)</span></dt><dd>
 
@@ -536,12 +475,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.hasContours"></a>
 
 ## `hasContours`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.hasContours" href="#-fontgate.fgShape.hasContours"><span class="function-name">fontgate.fgShape.hasContours</span></a> = hasContours<span class="argspec">(...)</span></dt><dd>
 
@@ -549,12 +485,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.isCompatible"></a>
 
 ## `isCompatible`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.isCompatible" href="#-fontgate.fgShape.isCompatible"><span class="function-name">fontgate.fgShape.isCompatible</span></a> = isCompatible<span class="argspec">(...)</span></dt><dd>
 
@@ -562,12 +495,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.join_type"></a>
 
 ## `join_type`
-
 
 <dl class="descriptor"><dt>fontgate.fgShape.join_type</dt>
 <dd>
@@ -577,12 +507,9 @@ Math Operations:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgShape.matrix"></a>
 
 ## `matrix`
-
 
 <dl class="descriptor"><dt>fontgate.fgShape.matrix</dt>
 <dd>
@@ -592,12 +519,9 @@ Math Operations:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgShape.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontgate.fgShape.name</dt>
 <dd>
@@ -607,12 +531,9 @@ Math Operations:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgShape.opacity"></a>
 
 ## `opacity`
-
 
 <dl class="descriptor"><dt>fontgate.fgShape.opacity</dt>
 <dd>
@@ -622,12 +543,9 @@ Math Operations:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgShape.pen"></a>
 
 ## `pen`
-
 
 <dl class="descriptor"><dt>fontgate.fgShape.pen</dt>
 <dd>
@@ -637,12 +555,9 @@ Math Operations:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgShape.picture"></a>
 
 ## `picture`
-
 
 <dl class="descriptor"><dt>fontgate.fgShape.picture</dt>
 <dd>
@@ -652,12 +567,9 @@ Math Operations:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgShape.removeOverlap"></a>
 
 ## `removeOverlap`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.removeOverlap" href="#-fontgate.fgShape.removeOverlap"><span class="function-name">fontgate.fgShape.removeOverlap</span></a> = removeOverlap<span class="argspec">(...)</span></dt><dd>
 
@@ -665,12 +577,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.reverse"></a>
 
 ## `reverse`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.reverse" href="#-fontgate.fgShape.reverse"><span class="function-name">fontgate.fgShape.reverse</span></a> = reverse<span class="argspec">(...)</span></dt><dd>
 
@@ -678,12 +587,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.sortContours"></a>
 
 ## `sortContours`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.sortContours" href="#-fontgate.fgShape.sortContours"><span class="function-name">fontgate.fgShape.sortContours</span></a> = sortContours<span class="argspec">(...)</span></dt><dd>
 
@@ -691,12 +597,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.subtractShape"></a>
 
 ## `subtractShape`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.subtractShape" href="#-fontgate.fgShape.subtractShape"><span class="function-name">fontgate.fgShape.subtractShape</span></a> = subtractShape<span class="argspec">(...)</span></dt><dd>
 
@@ -704,12 +607,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.transform"></a>
 
 ## `transform`
-
 
 <dl class="function"><dt><a name="-fontgate.fgShape.transform" href="#-fontgate.fgShape.transform"><span class="function-name">fontgate.fgShape.transform</span></a> = transform<span class="argspec">(...)</span></dt><dd>
 
@@ -717,12 +617,9 @@ Math Operations:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgShape.width"></a>
 
 ## `width`
-
 
 <dl class="descriptor"><dt>fontgate.fgShape.width</dt>
 <dd>
@@ -731,4 +628,3 @@ Math Operations:
 
 </dd>
 </dl>
-

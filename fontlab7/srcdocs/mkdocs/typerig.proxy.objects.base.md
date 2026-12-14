@@ -1,9 +1,6 @@
-
-
 <a name="typerig.proxy.objects.base"></a>
 
 # `typerig.proxy.objects.base`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.proxy.html">proxy</a>.<a href="./typerig.proxy.objects.html">objects</a>.base (<span class="info">version 0.26.0)</h2> <div class="module">  <div class="docstring">
 
@@ -16,9 +13,7 @@
 
 </div>  <div class="modules"><h3>Modules</h3><ul class="list"><li>fontgate</li><li>fontlab</li><li>math</li><li>PythonQt</li><li>random</li><li>typerig.core.objects</li></ul></div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name"><a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a></span>(<span class="bases">__builtin__.object</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.proxy.objects.base.html#Curve">Curve</a></span></li></ul></li><li><span class="class-name"><a href="./typerig.core.objects.line.html#Line">typerig.core.objects.line.Line</a></span>(<span class="bases">__builtin__.object</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.proxy.objects.base.html#Line">Line</a></span></li></ul></li><li><span class="class-name"><a href="./typerig.core.objects.line.html#Vector">typerig.core.objects.line.Vector</a></span>(<span class="bases">typerig.core.objects.line.Line</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.proxy.objects.base.html#Vector">Vector</a></span></li></ul></li><li><span class="class-name"><a href="./typerig.core.objects.point.html#Point">typerig.core.objects.point.Point</a></span>(<span class="bases">__builtin__.object</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.proxy.objects.base.html#Coord">Coord</a></span></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="Coord" href="#Coord">class <span class="class-name">Coord</span></a>(<a href="./typerig.core.objects.point.html#Point">typerig.core.objects.point.Point</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"># - FL Proxy model -------------------------------------------</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.proxy.objects.base.html#Coord">Coord</a></dd><dd><a href="./typerig.core.objects.point.html#Point">typerig.core.objects.point.Point</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Coord-__init__" href="#Coord-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *argv)</span></dt><dd>
 
@@ -41,7 +36,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.point.html#Point">typerig.core.objects.point.Point</a></h4><dl class="function"><dt><a name="Coord-__abs__" href="#Coord-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.point.html#Point">typerig.core.objects.point.Point</a></h4><dl class="function"><dt><a name="Coord-__abs__" href="#Coord-__abs__"><span class="function-name">__abs__</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -137,7 +132,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.point.html#Point">typerig.core.objects.point.Point</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.point.html#Point">typerig.core.objects.point.Point</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -168,9 +163,7 @@
 </dd>
 <dt class="class"><h2><a name="Curve" href="#Curve">class <span class="class-name">Curve</span></a>(<a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.proxy.objects.base.html#Curve">Curve</a></dd><dd><a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Curve-__init__" href="#Curve-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *argv)</span></dt><dd>
 
@@ -178,7 +171,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a></h4><dl class="function"><dt><a name="Curve-__repr__" href="#Curve-__repr__"><span class="function-name">__repr__</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a></h4><dl class="function"><dt><a name="Curve-__repr__" href="#Curve-__repr__"><span class="function-name">__repr__</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -296,7 +289,7 @@ Based on modified Andres Torresi implementation of Eduardo Tunni's method for co
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -331,9 +324,7 @@ Based on modified Andres Torresi implementation of Eduardo Tunni's method for co
 </dd>
 <dt class="class"><h2><a name="Line" href="#Line">class <span class="class-name">Line</span></a>(<a href="./typerig.core.objects.line.html#Line">typerig.core.objects.line.Line</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.proxy.objects.base.html#Line">Line</a></dd><dd><a href="./typerig.core.objects.line.html#Line">typerig.core.objects.line.Line</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Line-__init__" href="#Line-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *argv)</span></dt><dd>
 
@@ -351,7 +342,7 @@ Based on modified Andres Torresi implementation of Eduardo Tunni's method for co
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.line.html#Line">typerig.core.objects.line.Line</a></h4><dl class="function"><dt><a name="Line-__add__" href="#Line-__add__"><span class="function-name">__add__</span></a><span class="argspec">(self, other)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.line.html#Line">typerig.core.objects.line.Line</a></h4><dl class="function"><dt><a name="Line-__add__" href="#Line-__add__"><span class="function-name">__add__</span></a><span class="argspec">(self, other)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -438,7 +429,7 @@ Returns (None, None) if lines do not intersect.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.line.html#Line">typerig.core.objects.line.Line</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.line.html#Line">typerig.core.objects.line.Line</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -488,9 +479,7 @@ Returns (None, None) if lines do not intersect.</pre>
 </dd>
 <dt class="class"><h2><a name="Vector" href="#Vector">class <span class="class-name">Vector</span></a>(<a href="./typerig.core.objects.line.html#Vector">typerig.core.objects.line.Vector</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.proxy.objects.base.html#Vector">Vector</a></dd><dd><a href="./typerig.core.objects.line.html#Vector">typerig.core.objects.line.Vector</a></dd><dd><a href="./typerig.core.objects.line.html#Line">typerig.core.objects.line.Line</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Vector-__init__" href="#Vector-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *argv)</span></dt><dd>
 
@@ -508,7 +497,7 @@ Returns (None, None) if lines do not intersect.</pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.line.html#Vector">typerig.core.objects.line.Vector</a></h4><dl class="function"><dt><a name="Vector-__repr__" href="#Vector-__repr__"><span class="function-name">__repr__</span></a><span class="argspec">(self)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.line.html#Vector">typerig.core.objects.line.Vector</a></h4><dl class="function"><dt><a name="Vector-__repr__" href="#Vector-__repr__"><span class="function-name">__repr__</span></a><span class="argspec">(self)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -524,7 +513,7 @@ Returns (None, None) if lines do not intersect.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.line.html#Vector">typerig.core.objects.line.Vector</a></h4><dl class="descriptor"><dt>angle</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.line.html#Vector">typerig.core.objects.line.Vector</a></h4><dl class="descriptor"><dt>angle</dt>
 </dl>
 <dl class="descriptor"><dt>slope</dt>
 </dl>
@@ -533,7 +522,7 @@ Returns (None, None) if lines do not intersect.</pre>
 <dl class="descriptor"><dt>y</dt>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.line.html#Line">typerig.core.objects.line.Line</a></h4><dl class="function"><dt><a name="Vector-__add__" href="#Vector-__add__"><span class="function-name">__add__</span></a><span class="argspec">(self, other)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.line.html#Line">typerig.core.objects.line.Line</a></h4><dl class="function"><dt><a name="Vector-__add__" href="#Vector-__add__"><span class="function-name">__add__</span></a><span class="argspec">(self, other)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -615,7 +604,7 @@ Returns (None, None) if lines do not intersect.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.line.html#Line">typerig.core.objects.line.Line</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.line.html#Line">typerig.core.objects.line.Line</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>

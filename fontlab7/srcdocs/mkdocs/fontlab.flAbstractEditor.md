@@ -1,19 +1,14 @@
-
-
 <a name="fontlab.flAbstractEditor"></a>
 
 # `flAbstractEditor`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flAbstractEditor</span> = <a name="fontlab.flAbstractEditor" href="#fontlab.flAbstractEditor">class flAbstractEditor</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flAbstractEditor representation
 
 Constructors:
   flAbstractEditor()
   flAbstractEditor(flObject)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flAbstractEditor-__delattr__" href="#flAbstractEditor-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -226,7 +221,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flAbstractEditor-cloneObject" href="#flAbstractEditor-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flAbstractEditor-cloneObject" href="#flAbstractEditor-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">flObject <a href="#fontlab.flAbstractEditor-cloneObject">cloneObject</a>(const flObject&);</pre>
 
@@ -247,7 +242,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>hasChanges</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool</pre>
@@ -332,7 +327,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flAbstractEditor-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -340,11 +335,9 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 
-
 <a name="fontlab.flAbstractEditor.activate"></a>
 
 ## `activate`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.activate" href="#-fontlab.flAbstractEditor.activate"><span class="function-name">fontlab.flAbstractEditor.activate</span></a> = activate<span class="argspec">(...)</span></dt><dd>
 
@@ -352,12 +345,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.changed"></a>
 
 ## `changed`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.changed" href="#-fontlab.flAbstractEditor.changed"><span class="function-name">fontlab.flAbstractEditor.changed</span></a> = changed<span class="argspec">(...)</span></dt><dd>
 
@@ -365,12 +355,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.checkInitHistoryState"></a>
 
 ## `checkInitHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.checkInitHistoryState" href="#-fontlab.flAbstractEditor.checkInitHistoryState"><span class="function-name">fontlab.flAbstractEditor.checkInitHistoryState</span></a> = checkInitHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -378,12 +365,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.clearAboveHistory"></a>
 
 ## `clearAboveHistory`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.clearAboveHistory" href="#-fontlab.flAbstractEditor.clearAboveHistory"><span class="function-name">fontlab.flAbstractEditor.clearAboveHistory</span></a> = clearAboveHistory<span class="argspec">(...)</span></dt><dd>
 
@@ -391,12 +375,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.clearFlag"></a>
 
 ## `clearFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.clearFlag" href="#-fontlab.flAbstractEditor.clearFlag"><span class="function-name">fontlab.flAbstractEditor.clearFlag</span></a> = clearFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -404,12 +385,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.clearFlags"></a>
 
 ## `clearFlags`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.clearFlags" href="#-fontlab.flAbstractEditor.clearFlags"><span class="function-name">fontlab.flAbstractEditor.clearFlags</span></a> = clearFlags<span class="argspec">(...)</span></dt><dd>
 
@@ -417,12 +395,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.clone"></a>
 
 ## `clone`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.clone" href="#-fontlab.flAbstractEditor.clone"><span class="function-name">fontlab.flAbstractEditor.clone</span></a> = clone<span class="argspec">(...)</span></dt><dd>
 
@@ -430,12 +405,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.cloneObject"></a>
 
 ## `cloneObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.cloneObject" href="#-fontlab.flAbstractEditor.cloneObject"><span class="function-name">fontlab.flAbstractEditor.cloneObject</span></a> = cloneObject<span class="argspec">(...)</span></dt><dd>
 
@@ -443,12 +415,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.createHistoryState"></a>
 
 ## `createHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.createHistoryState" href="#-fontlab.flAbstractEditor.createHistoryState"><span class="function-name">fontlab.flAbstractEditor.createHistoryState</span></a> = createHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -456,12 +425,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.createObject"></a>
 
 ## `createObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.createObject" href="#-fontlab.flAbstractEditor.createObject"><span class="function-name">fontlab.flAbstractEditor.createObject</span></a> = createObject<span class="argspec">(...)</span></dt><dd>
 
@@ -469,12 +435,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.currentHistoryState"></a>
 
 ## `currentHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.currentHistoryState" href="#-fontlab.flAbstractEditor.currentHistoryState"><span class="function-name">fontlab.flAbstractEditor.currentHistoryState</span></a> = currentHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -482,12 +445,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.deactivate"></a>
 
 ## `deactivate`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.deactivate" href="#-fontlab.flAbstractEditor.deactivate"><span class="function-name">fontlab.flAbstractEditor.deactivate</span></a> = deactivate<span class="argspec">(...)</span></dt><dd>
 
@@ -495,12 +455,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.flag"></a>
 
 ## `flag`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.flag" href="#-fontlab.flAbstractEditor.flag"><span class="function-name">fontlab.flAbstractEditor.flag</span></a> = flag<span class="argspec">(...)</span></dt><dd>
 
@@ -508,20 +465,15 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.flObjectFlags"></a>
 
 ## `flObjectFlags`
 
-
 <span class="other-name">fontlab.flAbstractEditor.flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}
-
 
 <a name="fontlab.flAbstractEditor.getProperties"></a>
 
 ## `getProperties`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.getProperties" href="#-fontlab.flAbstractEditor.getProperties"><span class="function-name">fontlab.flAbstractEditor.getProperties</span></a> = getProperties<span class="argspec">(...)</span></dt><dd>
 
@@ -529,12 +481,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.getProperty"></a>
 
 ## `getProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.getProperty" href="#-fontlab.flAbstractEditor.getProperty"><span class="function-name">fontlab.flAbstractEditor.getProperty</span></a> = getProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -542,12 +491,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.getPropertyFloat"></a>
 
 ## `getPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.getPropertyFloat" href="#-fontlab.flAbstractEditor.getPropertyFloat"><span class="function-name">fontlab.flAbstractEditor.getPropertyFloat</span></a> = getPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -555,12 +501,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.getPropertyInt"></a>
 
 ## `getPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.getPropertyInt" href="#-fontlab.flAbstractEditor.getPropertyInt"><span class="function-name">fontlab.flAbstractEditor.getPropertyInt</span></a> = getPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -568,12 +511,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.hasChanges"></a>
 
 ## `hasChanges`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractEditor.hasChanges</dt>
 <dd>
@@ -583,12 +523,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractEditor.hasHistoryState"></a>
 
 ## `hasHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.hasHistoryState" href="#-fontlab.flAbstractEditor.hasHistoryState"><span class="function-name">fontlab.flAbstractEditor.hasHistoryState</span></a> = hasHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -596,12 +533,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.hasHistoryStates"></a>
 
 ## `hasHistoryStates`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractEditor.hasHistoryStates</dt>
 <dd>
@@ -611,12 +545,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractEditor.haveObject"></a>
 
 ## `haveObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.haveObject" href="#-fontlab.flAbstractEditor.haveObject"><span class="function-name">fontlab.flAbstractEditor.haveObject</span></a> = haveObject<span class="argspec">(...)</span></dt><dd>
 
@@ -624,12 +555,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.historyStates"></a>
 
 ## `historyStates`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.historyStates" href="#-fontlab.flAbstractEditor.historyStates"><span class="function-name">fontlab.flAbstractEditor.historyStates</span></a> = historyStates<span class="argspec">(...)</span></dt><dd>
 
@@ -637,12 +565,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.id"></a>
 
 ## `id`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractEditor.id</dt>
 <dd>
@@ -652,12 +577,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractEditor.independedAll"></a>
 
 ## `independedAll`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.independedAll" href="#-fontlab.flAbstractEditor.independedAll"><span class="function-name">fontlab.flAbstractEditor.independedAll</span></a> = independedAll<span class="argspec">(...)</span></dt><dd>
 
@@ -665,12 +587,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.initialHistoryState"></a>
 
 ## `initialHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.initialHistoryState" href="#-fontlab.flAbstractEditor.initialHistoryState"><span class="function-name">fontlab.flAbstractEditor.initialHistoryState</span></a> = initialHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -678,12 +597,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.instanceType"></a>
 
 ## `instanceType`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.instanceType" href="#-fontlab.flAbstractEditor.instanceType"><span class="function-name">fontlab.flAbstractEditor.instanceType</span></a> = instanceType<span class="argspec">(...)</span></dt><dd>
 
@@ -691,12 +607,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.isChanged"></a>
 
 ## `isChanged`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractEditor.isChanged</dt>
 <dd>
@@ -706,12 +619,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractEditor.isEqual"></a>
 
 ## `isEqual`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.isEqual" href="#-fontlab.flAbstractEditor.isEqual"><span class="function-name">fontlab.flAbstractEditor.isEqual</span></a> = isEqual<span class="argspec">(...)</span></dt><dd>
 
@@ -719,12 +629,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.isNull"></a>
 
 ## `isNull`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractEditor.isNull</dt>
 <dd>
@@ -734,12 +641,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractEditor.isPresent"></a>
 
 ## `isPresent`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractEditor.isPresent</dt>
 <dd>
@@ -749,12 +653,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractEditor.isReleased"></a>
 
 ## `isReleased`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractEditor.isReleased</dt>
 <dd>
@@ -764,12 +665,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractEditor.isValid"></a>
 
 ## `isValid`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractEditor.isValid</dt>
 <dd>
@@ -779,12 +677,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractEditor.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractEditor.name</dt>
 <dd>
@@ -794,12 +689,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractEditor.refCnt"></a>
 
 ## `refCnt`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractEditor.refCnt</dt>
 <dd>
@@ -809,12 +701,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractEditor.release"></a>
 
 ## `release`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.release" href="#-fontlab.flAbstractEditor.release"><span class="function-name">fontlab.flAbstractEditor.release</span></a> = release<span class="argspec">(...)</span></dt><dd>
 
@@ -822,12 +711,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.remove" href="#-fontlab.flAbstractEditor.remove"><span class="function-name">fontlab.flAbstractEditor.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -835,12 +721,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.removeChild"></a>
 
 ## `removeChild`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.removeChild" href="#-fontlab.flAbstractEditor.removeChild"><span class="function-name">fontlab.flAbstractEditor.removeChild</span></a> = removeChild<span class="argspec">(...)</span></dt><dd>
 
@@ -848,12 +731,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.removeProperty"></a>
 
 ## `removeProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.removeProperty" href="#-fontlab.flAbstractEditor.removeProperty"><span class="function-name">fontlab.flAbstractEditor.removeProperty</span></a> = removeProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -861,12 +741,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.restoreHistoryState"></a>
 
 ## `restoreHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.restoreHistoryState" href="#-fontlab.flAbstractEditor.restoreHistoryState"><span class="function-name">fontlab.flAbstractEditor.restoreHistoryState</span></a> = restoreHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -874,12 +751,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.setFlag"></a>
 
 ## `setFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.setFlag" href="#-fontlab.flAbstractEditor.setFlag"><span class="function-name">fontlab.flAbstractEditor.setFlag</span></a> = setFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -887,12 +761,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.setProperty"></a>
 
 ## `setProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.setProperty" href="#-fontlab.flAbstractEditor.setProperty"><span class="function-name">fontlab.flAbstractEditor.setProperty</span></a> = setProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -900,12 +771,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.setPropertyFloat"></a>
 
 ## `setPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.setPropertyFloat" href="#-fontlab.flAbstractEditor.setPropertyFloat"><span class="function-name">fontlab.flAbstractEditor.setPropertyFloat</span></a> = setPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -913,12 +781,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.setPropertyInt"></a>
 
 ## `setPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.setPropertyInt" href="#-fontlab.flAbstractEditor.setPropertyInt"><span class="function-name">fontlab.flAbstractEditor.setPropertyInt</span></a> = setPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -926,12 +791,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.tag"></a>
 
 ## `tag`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.tag" href="#-fontlab.flAbstractEditor.tag"><span class="function-name">fontlab.flAbstractEditor.tag</span></a> = tag<span class="argspec">(...)</span></dt><dd>
 
@@ -939,12 +801,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.type"></a>
 
 ## `type`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractEditor.type</dt>
 <dd>
@@ -954,12 +813,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flAbstractEditor.update"></a>
 
 ## `update`
-
 
 <dl class="function"><dt><a name="-fontlab.flAbstractEditor.update" href="#-fontlab.flAbstractEditor.update"><span class="function-name">fontlab.flAbstractEditor.update</span></a> = update<span class="argspec">(...)</span></dt><dd>
 
@@ -967,12 +823,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flAbstractEditor.widget"></a>
 
 ## `widget`
-
 
 <dl class="descriptor"><dt>fontlab.flAbstractEditor.widget</dt>
 <dd>
@@ -981,4 +834,3 @@ Constructors:
 
 </dd>
 </dl>
-

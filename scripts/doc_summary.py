@@ -20,7 +20,16 @@ _PLACEHOLDER = re.compile(
     r"|\S+ object|Call an MCP tool by name)\.?$",
     re.IGNORECASE,
 )
-_STRUCTURAL = ("Constructors:", "Native bases:", "Source:", "#", "```", "|", ">>>", "**")
+_STRUCTURAL = (
+    "Constructors:",
+    "Native bases:",
+    "Source:",
+    "#",
+    "```",
+    "|",
+    ">>>",
+    "**",
+)
 _SUPPLEMENTAL = "Supplemental documentation:"
 _FL_BANNER = re.compile(r"^\s*=+\s*$")
 _DASH_LEAD = re.compile(r"^\s*[\w.]+(?:\([^)]*\))?\s+-\s+")
@@ -41,7 +50,9 @@ def is_placeholder(text: str) -> bool:
 def _paragraphs(doc: str) -> list[str]:
     doc = _FENCE.sub("\n\n", doc)
     lines = [line for line in doc.splitlines() if not _FL_BANNER.match(line)]
-    return [part.strip() for part in re.split(r"\n\s*\n", "\n".join(lines)) if part.strip()]
+    return [
+        part.strip() for part in re.split(r"\n\s*\n", "\n".join(lines)) if part.strip()
+    ]
 
 
 def _lead(paragraph: str) -> str:
@@ -52,7 +63,11 @@ def _lead(paragraph: str) -> str:
     if not lines:
         return ""
     lines[0] = _DASH_LEAD.sub("", lines[0], count=1)
-    if len(lines) > 1 and not lines[0].endswith((".", "!", "?", ",", ";", ":")) and lines[1][:1].isupper():
+    if (
+        len(lines) > 1
+        and not lines[0].endswith((".", "!", "?", ",", ";", ":"))
+        and lines[1][:1].isupper()
+    ):
         lines = [lines[0] + "."]
     return " ".join(" ".join(lines).split())
 
@@ -62,7 +77,11 @@ def summary(doc: str | None) -> str:
     for paragraph in _paragraphs(doc or ""):
         if paragraph.startswith(_SUPPLEMENTAL):
             paragraph = paragraph.removeprefix(_SUPPLEMENTAL).strip()
-        if not paragraph or paragraph.startswith(_STRUCTURAL) or paragraph.startswith("- "):
+        if (
+            not paragraph
+            or paragraph.startswith(_STRUCTURAL)
+            or paragraph.startswith("- ")
+        ):
             continue
         text = _lead(paragraph)
         if not text or " " not in text or is_placeholder(text) or text.endswith(":"):
@@ -100,7 +119,14 @@ def overview(doc: str | None) -> str:
     return "\n\n".join(kept)
 
 
-_CODE_ENTITIES = {"|": "&#124;", "*": "&#42;", "_": "&#95;", "`": "&#96;", "[": "&#91;", "]": "&#93;"}
+_CODE_ENTITIES = {
+    "|": "&#124;",
+    "*": "&#42;",
+    "_": "&#95;",
+    "`": "&#96;",
+    "[": "&#91;",
+    "]": "&#93;",
+}
 
 
 def code(text: str) -> str:

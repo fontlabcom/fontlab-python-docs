@@ -1,18 +1,13 @@
-
-
 <a name="fontlab.flModel"></a>
 
 # `flModel`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flModel</span> = <a name="fontlab.flModel" href="#fontlab.flModel">class flModel</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flModel representation
 
 Constructors:
 None, static only methods</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flModel-__delattr__" href="#flModel-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -40,7 +35,7 @@ None, static only methods</pre>
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flModel-createObject" href="#flModel-createObject"><span class="function-name">createObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flModel-createObject" href="#flModel-createObject"><span class="function-name">createObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">flObject/Nothing <a href="#fontlab.flModel-createObject">createObject</a>(int type)</pre>
 
@@ -81,7 +76,7 @@ None, static only methods</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">ModelType</span> = {'Anchor': 185, 'AnchorNode': 186, 'AnchorNodeToGuidelineCoords': 187, 'AutoShape': 55, 'Bezier': 48, 'Container': 8, 'Contour': 47, 'ContourInfo': 181, 'Controls': 14, 'Edge': 101, ...}</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">ModelType</span> = {'Anchor': 185, 'AnchorNode': 186, 'AnchorNodeToGuidelineCoords': 187, 'AutoShape': 55, 'Bezier': 48, 'Container': 8, 'Contour': 47, 'ContourInfo': 181, 'Controls': 14, 'Edge': 101, ...}</dt></dl>
 <dl><dt><span class="other-name">ObjectParameter</span> = {'prmBrush': 2, 'prmPen': 3, 'prmStructure': 0, 'prmTransform': 1}</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
@@ -90,11 +85,9 @@ None, static only methods</pre>
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.flModel.createObject"></a>
 
 ## `createObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flModel.createObject" href="#-fontlab.flModel.createObject"><span class="function-name">fontlab.flModel.createObject</span></a> = createObject<span class="argspec">(...)</span></dt><dd>
 
@@ -102,12 +95,9 @@ None, static only methods</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flModel.getClassMask"></a>
 
 ## `getClassMask`
-
 
 <dl class="function"><dt><a name="-fontlab.flModel.getClassMask" href="#-fontlab.flModel.getClassMask"><span class="function-name">fontlab.flModel.getClassMask</span></a> = getClassMask<span class="argspec">(...)</span></dt><dd>
 
@@ -115,12 +105,9 @@ None, static only methods</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flModel.instance"></a>
 
 ## `instance`
-
 
 <dl class="function"><dt><a name="-fontlab.flModel.instance" href="#-fontlab.flModel.instance"><span class="function-name">fontlab.flModel.instance</span></a> = instance<span class="argspec">(...)</span></dt><dd>
 
@@ -128,12 +115,9 @@ None, static only methods</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flModel.isClassMask"></a>
 
 ## `isClassMask`
-
 
 <dl class="function"><dt><a name="-fontlab.flModel.isClassMask" href="#-fontlab.flModel.isClassMask"><span class="function-name">fontlab.flModel.isClassMask</span></a> = isClassMask<span class="argspec">(...)</span></dt><dd>
 
@@ -141,20 +125,15 @@ None, static only methods</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flModel.ModelType"></a>
 
 ## `ModelType`
 
-
 <span class="other-name">fontlab.flModel.ModelType</span> = {'Anchor': 185, 'AnchorNode': 186, 'AnchorNodeToGuidelineCoords': 187, 'AutoShape': 55, 'Bezier': 48, 'Container': 8, 'Contour': 47, 'ContourInfo': 181, 'Controls': 14, 'Edge': 101, ...}
-
 
 <a name="fontlab.flModel.notifyGlyphChanged"></a>
 
 ## `notifyGlyphChanged`
-
 
 <dl class="function"><dt><a name="-fontlab.flModel.notifyGlyphChanged" href="#-fontlab.flModel.notifyGlyphChanged"><span class="function-name">fontlab.flModel.notifyGlyphChanged</span></a> = notifyGlyphChanged<span class="argspec">(...)</span></dt><dd>
 
@@ -162,12 +141,9 @@ None, static only methods</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flModel.notifyGlyphsChanged"></a>
 
 ## `notifyGlyphsChanged`
-
 
 <dl class="function"><dt><a name="-fontlab.flModel.notifyGlyphsChanged" href="#-fontlab.flModel.notifyGlyphsChanged"><span class="function-name">fontlab.flModel.notifyGlyphsChanged</span></a> = notifyGlyphsChanged<span class="argspec">(...)</span></dt><dd>
 
@@ -175,12 +151,9 @@ None, static only methods</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flModel.notifyGlyphUpdate"></a>
 
 ## `notifyGlyphUpdate`
-
 
 <dl class="function"><dt><a name="-fontlab.flModel.notifyGlyphUpdate" href="#-fontlab.flModel.notifyGlyphUpdate"><span class="function-name">fontlab.flModel.notifyGlyphUpdate</span></a> = notifyGlyphUpdate<span class="argspec">(...)</span></dt><dd>
 
@@ -188,24 +161,18 @@ None, static only methods</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flModel.ObjectParameter"></a>
 
 ## `ObjectParameter`
 
-
 <span class="other-name">fontlab.flModel.ObjectParameter</span> = {'prmBrush': 2, 'prmPen': 3, 'prmStructure': 0, 'prmTransform': 1}
-
 
 <a name="fontlab.flModel.typeToStr"></a>
 
 ## `typeToStr`
-
 
 <dl class="function"><dt><a name="-fontlab.flModel.typeToStr" href="#-fontlab.flModel.typeToStr"><span class="function-name">fontlab.flModel.typeToStr</span></a> = typeToStr<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">QString typeToStr(int type | flObject)</pre>
 
 </dd></dl>
-

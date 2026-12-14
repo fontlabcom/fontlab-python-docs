@@ -1,12 +1,8 @@
-
-
 <a name="FL.Glyph"></a>
 
 # `Glyph`
 
-
 <dt class="class"><h2><span class="class-name">FL.Glyph</span> = <a name="FL.Glyph" href="#FL.Glyph">class Glyph</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">===============================================
   Glyph - class to represent glyph
@@ -142,7 +138,6 @@ METHODS
          SaveEPS(string filename) | (string filename, layer) - writes layer into the EPS file named filename
          LoadEPS(string filename) - reads EPS from filename and returns Glyph object. Use Assign method to replace current glyph with the loaded outline
   R([Point], float force)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Glyph-Add" href="#Glyph-Add"><span class="function-name">Add</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -556,7 +551,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#FL.Glyph-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 

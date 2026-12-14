@@ -1,15 +1,10 @@
-
-
 <a name="fontgate.fgExtMapUShortToShort"></a>
 
 # `fgExtMapUShortToShort`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgExtMapUShortToShort</span> = <a name="fontgate.fgExtMapUShortToShort" href="#fontgate.fgExtMapUShortToShort">class fgExtMapUShortToShort</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgExtMapUShortToShort dictionary</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgExtMapUShortToShort-__cmp__" href="#fgExtMapUShortToShort-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -87,7 +82,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgExtMapUShortToShort-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 

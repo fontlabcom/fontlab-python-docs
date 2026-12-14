@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgCurve"></a>
 
 # `fgCurve`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgCurve</span> = <a name="fontgate.fgCurve" href="#fontgate.fgCurve">class fgCurve</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Curve representation
 
@@ -19,7 +15,6 @@ Constructors:
   fgCurve( fgPoint, fgPoint, fgPoint )
   fgCurve( fgPoint, fgPoint, fgPoint, fgPoint )
   fgCurve( fgCurve, float t0, float t1 )</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgCurve-__cmp__" href="#fgCurve-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -177,7 +172,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>q0</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>q0</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgPoint)</pre>
@@ -206,18 +201,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgCurve-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgCurve.asDict"></a>
 
 ## `asDict`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.asDict" href="#-fontgate.fgCurve.asDict"><span class="function-name">fontgate.fgCurve.asDict</span></a> = asDict<span class="argspec">(...)</span></dt><dd>
 
@@ -225,12 +218,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.asTuple"></a>
 
 ## `asTuple`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.asTuple" href="#-fontgate.fgCurve.asTuple"><span class="function-name">fontgate.fgCurve.asTuple</span></a> = asTuple<span class="argspec">(...)</span></dt><dd>
 
@@ -238,12 +228,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.bbox"></a>
 
 ## `bbox`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.bbox" href="#-fontgate.fgCurve.bbox"><span class="function-name">fontgate.fgCurve.bbox</span></a> = bbox<span class="argspec">(...)</span></dt><dd>
 
@@ -251,12 +238,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.check"></a>
 
 ## `check`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.check" href="#-fontgate.fgCurve.check"><span class="function-name">fontgate.fgCurve.check</span></a> = check<span class="argspec">(...)</span></dt><dd>
 
@@ -264,12 +248,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.coefficients"></a>
 
 ## `coefficients`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.coefficients" href="#-fontgate.fgCurve.coefficients"><span class="function-name">fontgate.fgCurve.coefficients</span></a> = coefficients<span class="argspec">(...)</span></dt><dd>
 
@@ -277,12 +258,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.curvature"></a>
 
 ## `curvature`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.curvature" href="#-fontgate.fgCurve.curvature"><span class="function-name">fontgate.fgCurve.curvature</span></a> = curvature<span class="argspec">(...)</span></dt><dd>
 
@@ -290,12 +268,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.d1"></a>
 
 ## `d1`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.d1" href="#-fontgate.fgCurve.d1"><span class="function-name">fontgate.fgCurve.d1</span></a> = d1<span class="argspec">(...)</span></dt><dd>
 
@@ -303,12 +278,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.d2"></a>
 
 ## `d2`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.d2" href="#-fontgate.fgCurve.d2"><span class="function-name">fontgate.fgCurve.d2</span></a> = d2<span class="argspec">(...)</span></dt><dd>
 
@@ -316,12 +288,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.direction"></a>
 
 ## `direction`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.direction" href="#-fontgate.fgCurve.direction"><span class="function-name">fontgate.fgCurve.direction</span></a> = direction<span class="argspec">(...)</span></dt><dd>
 
@@ -329,12 +298,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.eseg"></a>
 
 ## `eseg`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.eseg" href="#-fontgate.fgCurve.eseg"><span class="function-name">fontgate.fgCurve.eseg</span></a> = eseg<span class="argspec">(...)</span></dt><dd>
 
@@ -342,12 +308,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.flat"></a>
 
 ## `flat`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.flat" href="#-fontgate.fgCurve.flat"><span class="function-name">fontgate.fgCurve.flat</span></a> = flat<span class="argspec">(...)</span></dt><dd>
 
@@ -355,12 +318,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.getExtrema"></a>
 
 ## `getExtrema`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.getExtrema" href="#-fontgate.fgCurve.getExtrema"><span class="function-name">fontgate.fgCurve.getExtrema</span></a> = getExtrema<span class="argspec">(...)</span></dt><dd>
 
@@ -368,12 +328,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.getInflection"></a>
 
 ## `getInflection`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.getInflection" href="#-fontgate.fgCurve.getInflection"><span class="function-name">fontgate.fgCurve.getInflection</span></a> = getInflection<span class="argspec">(...)</span></dt><dd>
 
@@ -381,12 +338,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.hasExtrema"></a>
 
 ## `hasExtrema`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.hasExtrema" href="#-fontgate.fgCurve.hasExtrema"><span class="function-name">fontgate.fgCurve.hasExtrema</span></a> = hasExtrema<span class="argspec">(...)</span></dt><dd>
 
@@ -394,12 +348,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.isConvex"></a>
 
 ## `isConvex`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.isConvex" href="#-fontgate.fgCurve.isConvex"><span class="function-name">fontgate.fgCurve.isConvex</span></a> = isConvex<span class="argspec">(...)</span></dt><dd>
 
@@ -407,12 +358,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.len"></a>
 
 ## `len`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.len" href="#-fontgate.fgCurve.len"><span class="function-name">fontgate.fgCurve.len</span></a> = len<span class="argspec">(...)</span></dt><dd>
 
@@ -420,12 +368,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.maximumDeviation"></a>
 
 ## `maximumDeviation`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.maximumDeviation" href="#-fontgate.fgCurve.maximumDeviation"><span class="function-name">fontgate.fgCurve.maximumDeviation</span></a> = maximumDeviation<span class="argspec">(...)</span></dt><dd>
 
@@ -433,12 +378,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.merge"></a>
 
 ## `merge`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.merge" href="#-fontgate.fgCurve.merge"><span class="function-name">fontgate.fgCurve.merge</span></a> = merge<span class="argspec">(...)</span></dt><dd>
 
@@ -446,12 +388,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.point"></a>
 
 ## `point`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.point" href="#-fontgate.fgCurve.point"><span class="function-name">fontgate.fgCurve.point</span></a> = point<span class="argspec">(...)</span></dt><dd>
 
@@ -459,12 +398,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.q0"></a>
 
 ## `q0`
-
 
 <dl class="descriptor"><dt>fontgate.fgCurve.q0</dt>
 <dd>
@@ -474,12 +410,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgCurve.q1"></a>
 
 ## `q1`
-
 
 <dl class="descriptor"><dt>fontgate.fgCurve.q1</dt>
 <dd>
@@ -489,12 +422,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgCurve.q2"></a>
 
 ## `q2`
-
 
 <dl class="descriptor"><dt>fontgate.fgCurve.q2</dt>
 <dd>
@@ -504,12 +434,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgCurve.q3"></a>
 
 ## `q3`
-
 
 <dl class="descriptor"><dt>fontgate.fgCurve.q3</dt>
 <dd>
@@ -519,12 +446,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgCurve.quickLen"></a>
 
 ## `quickLen`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.quickLen" href="#-fontgate.fgCurve.quickLen"><span class="function-name">fontgate.fgCurve.quickLen</span></a> = quickLen<span class="argspec">(...)</span></dt><dd>
 
@@ -532,12 +456,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.render"></a>
 
 ## `render`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.render" href="#-fontgate.fgCurve.render"><span class="function-name">fontgate.fgCurve.render</span></a> = render<span class="argspec">(...)</span></dt><dd>
 
@@ -545,12 +466,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.seg"></a>
 
 ## `seg`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.seg" href="#-fontgate.fgCurve.seg"><span class="function-name">fontgate.fgCurve.seg</span></a> = seg<span class="argspec">(...)</span></dt><dd>
 
@@ -558,12 +476,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.sseg"></a>
 
 ## `sseg`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.sseg" href="#-fontgate.fgCurve.sseg"><span class="function-name">fontgate.fgCurve.sseg</span></a> = sseg<span class="argspec">(...)</span></dt><dd>
 
@@ -571,16 +486,12 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgCurve.time"></a>
 
 ## `time`
-
 
 <dl class="function"><dt><a name="-fontgate.fgCurve.time" href="#-fontgate.fgCurve.time"><span class="function-name">fontgate.fgCurve.time</span></a> = time<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">float time(fgPoint[, int quality[, [float min_dist] ]])</pre>
 
 </dd></dl>
-

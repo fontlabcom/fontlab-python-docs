@@ -1,9 +1,6 @@
-
-
 <a name="typerig.core.objects.cubicbezier"></a>
 
 # `typerig.core.objects.cubicbezier`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.core.html">core</a>.<a href="./typerig.core.objects.html">objects</a>.cubicbezier (<span class="info">version 0.26.6)</h2> <div class="module">  <div class="docstring">
 
@@ -16,9 +13,7 @@
 
 </div>  <div class="modules"><h3>Modules</h3><ul class="list"><li>math</li></ul></div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name"><a href="./__builtin__.html#object">__builtin__.object</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.core.objects.cubicbezier.html#CubicBezier">CubicBezier</a></span></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="CubicBezier" href="#CubicBezier">class <span class="class-name">CubicBezier</span></a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"># - Classes -----------------------------</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="CubicBezier-__init__" href="#CubicBezier-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *argv)</span></dt><dd>
 
@@ -143,7 +138,7 @@ Based on modified Andres Torresi implementation of Eduardo Tunni's method for co
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -177,17 +172,13 @@ Based on modified Andres Torresi implementation of Eduardo Tunni's method for co
 </dl>
 </dd></dl></div></div>
 
-
 <a name="typerig.core.objects.cubicbezier.CubicBezier"></a>
 
 ## `CubicBezier`
 
-
 <dt class="class"><h2><span class="class-name">typerig.core.objects.cubicbezier.CubicBezier</span> = <a name="typerig.core.objects.cubicbezier.CubicBezier" href="#typerig.core.objects.cubicbezier.CubicBezier">class CubicBezier</a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"># - Classes -----------------------------</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="CubicBezier-__init__" href="#CubicBezier-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *argv)</span></dt><dd>
 
@@ -312,7 +303,7 @@ Based on modified Andres Torresi implementation of Eduardo Tunni's method for co
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -346,11 +337,9 @@ Based on modified Andres Torresi implementation of Eduardo Tunni's method for co
 </dl>
 </dd>
 
-
 <a name="typerig.core.objects.cubicbezier.CubicBezier.solve_point"></a>
 
 ### `solve_point`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.cubicbezier.CubicBezier.solve_point" href="#-typerig.core.objects.cubicbezier.CubicBezier.solve_point"><span class="function-name">typerig.core.objects.cubicbezier.CubicBezier.solve_point</span></a> = solve_point<span class="argspec">(self, time)</span><span class="note"> unbound <a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a> method</span></dt><dd>
 
@@ -358,12 +347,9 @@ Based on modified Andres Torresi implementation of Eduardo Tunni's method for co
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.cubicbezier.CubicBezier.solve_derivative"></a>
 
 ### `solve_derivative`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.cubicbezier.CubicBezier.solve_derivative" href="#-typerig.core.objects.cubicbezier.CubicBezier.solve_derivative"><span class="function-name">typerig.core.objects.cubicbezier.CubicBezier.solve_derivative</span></a> = solve_derivative<span class="argspec">(self, time)</span><span class="note"> unbound <a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a> method</span></dt><dd>
 
@@ -371,12 +357,9 @@ Based on modified Andres Torresi implementation of Eduardo Tunni's method for co
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.cubicbezier.CubicBezier.solve_curvature"></a>
 
 ### `solve_curvature`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.cubicbezier.CubicBezier.solve_curvature" href="#-typerig.core.objects.cubicbezier.CubicBezier.solve_curvature"><span class="function-name">typerig.core.objects.cubicbezier.CubicBezier.solve_curvature</span></a> = solve_curvature<span class="argspec">(self, time)</span><span class="note"> unbound <a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a> method</span></dt><dd>
 
@@ -384,12 +367,9 @@ Based on modified Andres Torresi implementation of Eduardo Tunni's method for co
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.cubicbezier.CubicBezier.solve_slice"></a>
 
 ### `solve_slice`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.cubicbezier.CubicBezier.solve_slice" href="#-typerig.core.objects.cubicbezier.CubicBezier.solve_slice"><span class="function-name">typerig.core.objects.cubicbezier.CubicBezier.solve_slice</span></a> = solve_slice<span class="argspec">(self, time)</span><span class="note"> unbound <a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a> method</span></dt><dd>
 
@@ -398,12 +378,9 @@ Output: list [(Start), (Start_BCP_out), (Slice_BCP_in), (Slice), (Slice_BCP_out)
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.cubicbezier.CubicBezier.solve_distance_start"></a>
 
 ### `solve_distance_start`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.cubicbezier.CubicBezier.solve_distance_start" href="#-typerig.core.objects.cubicbezier.CubicBezier.solve_distance_start"><span class="function-name">typerig.core.objects.cubicbezier.CubicBezier.solve_distance_start</span></a> = solve_distance_start<span class="argspec">(self, distance, timeStep<span class="parameter-default">=0.01</span>)</span><span class="note"> unbound <a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a> method</span></dt><dd>
 
@@ -412,12 +389,9 @@ Probing is executed withing timeStep in range from 0 to 1. The finer the step th
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.cubicbezier.CubicBezier.solve_distance_end"></a>
 
 ### `solve_distance_end`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.cubicbezier.CubicBezier.solve_distance_end" href="#-typerig.core.objects.cubicbezier.CubicBezier.solve_distance_end"><span class="function-name">typerig.core.objects.cubicbezier.CubicBezier.solve_distance_end</span></a> = solve_distance_end<span class="argspec">(self, distance, timeStep<span class="parameter-default">=0.01</span>)</span><span class="note"> unbound <a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a> method</span></dt><dd>
 
@@ -426,12 +400,9 @@ Probing is executed withing timeStep in range from 0 to 1. The finer the step th
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.cubicbezier.CubicBezier.solve_extremes"></a>
 
 ### `solve_extremes`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.cubicbezier.CubicBezier.solve_extremes" href="#-typerig.core.objects.cubicbezier.CubicBezier.solve_extremes"><span class="function-name">typerig.core.objects.cubicbezier.CubicBezier.solve_extremes</span></a> = solve_extremes<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a> method</span></dt><dd>
 
@@ -439,12 +410,9 @@ Probing is executed withing timeStep in range from 0 to 1. The finer the step th
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.cubicbezier.CubicBezier.solve_parallel"></a>
 
 ### `solve_parallel`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.cubicbezier.CubicBezier.solve_parallel" href="#-typerig.core.objects.cubicbezier.CubicBezier.solve_parallel"><span class="function-name">typerig.core.objects.cubicbezier.CubicBezier.solve_parallel</span></a> = solve_parallel<span class="argspec">(self, vector, fullOutput<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a> method</span></dt><dd>
 
@@ -463,12 +431,9 @@ returns 0.0 <= t <= 1.0 or None
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.cubicbezier.CubicBezier.solve_proportional_handles"></a>
 
 ### `solve_proportional_handles`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.cubicbezier.CubicBezier.solve_proportional_handles" href="#-typerig.core.objects.cubicbezier.CubicBezier.solve_proportional_handles"><span class="function-name">typerig.core.objects.cubicbezier.CubicBezier.solve_proportional_handles</span></a> = solve_proportional_handles<span class="argspec">(self, proportion<span class="parameter-default">=0.3</span>)</span><span class="note"> unbound <a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a> method</span></dt><dd>
 
@@ -476,12 +441,9 @@ returns 0.0 <= t <= 1.0 or None
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.cubicbezier.CubicBezier.solve_handle_distance_from_base"></a>
 
 ### `solve_handle_distance_from_base`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.cubicbezier.CubicBezier.solve_handle_distance_from_base" href="#-typerig.core.objects.cubicbezier.CubicBezier.solve_handle_distance_from_base"><span class="function-name">typerig.core.objects.cubicbezier.CubicBezier.solve_handle_distance_from_base</span></a> = solve_handle_distance_from_base<span class="argspec">(self, ratio<span class="parameter-default">=(0.5, 0.5)</span>)</span><span class="note"> unbound <a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a> method</span></dt><dd>
 
@@ -489,12 +451,9 @@ returns 0.0 <= t <= 1.0 or None
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.cubicbezier.CubicBezier.get_handle_length"></a>
 
 ### `get_handle_length`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.cubicbezier.CubicBezier.get_handle_length" href="#-typerig.core.objects.cubicbezier.CubicBezier.get_handle_length"><span class="function-name">typerig.core.objects.cubicbezier.CubicBezier.get_handle_length</span></a> = get_handle_length<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a> method</span></dt><dd>
 
@@ -502,12 +461,9 @@ returns 0.0 <= t <= 1.0 or None
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.cubicbezier.CubicBezier.solve_hobby"></a>
 
 ### `solve_hobby`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.cubicbezier.CubicBezier.solve_hobby" href="#-typerig.core.objects.cubicbezier.CubicBezier.solve_hobby"><span class="function-name">typerig.core.objects.cubicbezier.CubicBezier.solve_hobby</span></a> = solve_hobby<span class="argspec">(self, curvature<span class="parameter-default">=(0.9, 0.9)</span>)</span><span class="note"> unbound <a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a> method</span></dt><dd>
 
@@ -516,12 +472,9 @@ Based on Metapolator's Hobby Spline by Juraj Sukop, Lasse Fister, Simon Egli</pr
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.cubicbezier.CubicBezier.solve_hobby_curvature"></a>
 
 ### `solve_hobby_curvature`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.cubicbezier.CubicBezier.solve_hobby_curvature" href="#-typerig.core.objects.cubicbezier.CubicBezier.solve_hobby_curvature"><span class="function-name">typerig.core.objects.cubicbezier.CubicBezier.solve_hobby_curvature</span></a> = solve_hobby_curvature<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a> method</span></dt><dd>
 
@@ -530,12 +483,9 @@ both handles according to John Hobby's mock-curvature calculation</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.objects.cubicbezier.CubicBezier.solve_tunni"></a>
 
 ### `solve_tunni`
-
 
 <dl class="function"><dt><a name="-typerig.core.objects.cubicbezier.CubicBezier.solve_tunni" href="#-typerig.core.objects.cubicbezier.CubicBezier.solve_tunni"><span class="function-name">typerig.core.objects.cubicbezier.CubicBezier.solve_tunni</span></a> = solve_tunni<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.core.objects.cubicbezier.html#CubicBezier">typerig.core.objects.cubicbezier.CubicBezier</a> method</span></dt><dd>
 
@@ -543,4 +493,3 @@ both handles according to John Hobby's mock-curvature calculation</pre>
 Based on modified Andres Torresi implementation of Eduardo Tunni's method for control points</pre>
 
 </dd></dl>
-

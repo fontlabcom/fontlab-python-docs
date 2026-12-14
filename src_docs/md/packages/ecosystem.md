@@ -1,27 +1,28 @@
 ---
 this_file: src_docs/md/packages/ecosystem.md
 ---
+
 # Ecosystem and package boundaries
 
 The FontLab Python packages split by one question: where does your code run, and
 what does it need to talk to? Each package owns one answer. Pick the package that
 matches your answer instead of reaching across a boundary.
 
-| Package | Role |
-| --- | --- |
-| [Instamix](instamix.md) | Stdlib bootstrap, package installation and extension deployment inside FontLab or from a terminal. |
-| [Remopy](remopy.md) | Pip-installable remote control of a running FontLab from an ordinary Python process outside it. |
-| [Glyport](glyport.md) | Runs unmodified Glyphs.app scripts and plugins inside FontLab. |
-| [Fontport](fontport.md) | FontParts, fontTools pens, UFO and DesignSpace interoperability. No user interface. |
-| [Pens](pens.md) | The fontTools Pen and PointPen protocol with native FontGate and `fontlab` layer pens. No dependencies. |
-| [Echopy](echopy.md) | Generates documented, pure-Python passthrough shims of `fontlab`, `fontgate`, `fontpr`, `FL` and `PythonQt`. |
-| [Fontlabapp](fontlabapp.md) | The large object and UI API: menus, panels, windows, drawing overlays, dialogs. |
-| [Fly](fly.md) | Nine short, lazy import aliases for the packages above. It adds no behaviour. |
-| [Aidus Agentus](aidus-agentus.md) | An in-FontLab coding agent with a graphical dock. |
-| [Pythonqtside](pythonqtside.md) | Runs PySide2-style code on FontLab's PythonQt. |
-| [Scriptmix](scriptmix.md) | A collection of practical menu scripts for FontLab 9. |
-| [Examples](examples.md) | PythonQt-rich example scripts that show how to build panels and tools. |
-| [Plugmix](plugmix.md) | New: native FontLab plugins, reporters, filters, palettes, tools and General plugins. |
+| Package                           | Role                                                                                                         |
+| --------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| [Instamix](instamix.md)           | Stdlib bootstrap, package installation and extension deployment inside FontLab or from a terminal.           |
+| [Remopy](remopy.md)               | Pip-installable remote control of a running FontLab from an ordinary Python process outside it.              |
+| [Glyport](glyport.md)             | Runs unmodified Glyphs.app scripts and plugins inside FontLab.                                               |
+| [Fontport](fontport.md)           | FontParts, fontTools pens, UFO and DesignSpace interoperability. No user interface.                          |
+| [Pens](pens.md)                   | The fontTools Pen and PointPen protocol with native FontGate and `fontlab` layer pens. No dependencies.      |
+| [Echopy](echopy.md)               | Generates documented, pure-Python passthrough shims of `fontlab`, `fontgate`, `fontpr`, `FL` and `PythonQt`. |
+| [Fontlabapp](fontlabapp.md)       | The large object and UI API: menus, panels, windows, drawing overlays, dialogs.                              |
+| [Fly](fly.md)                     | Nine short, lazy import aliases for the packages above. It adds no behaviour.                                |
+| [Aidus Agentus](aidus-agentus.md) | An in-FontLab coding agent with a graphical dock.                                                            |
+| [Pythonqtside](pythonqtside.md)   | Runs PySide2-style code on FontLab's PythonQt.                                                               |
+| [Scriptmix](scriptmix.md)         | A collection of practical menu scripts for FontLab 9.                                                        |
+| [Examples](examples.md)           | PythonQt-rich example scripts that show how to build panels and tools.                                       |
+| [Plugmix](plugmix.md)             | New: native FontLab plugins, reporters, filters, palettes, tools and General plugins.                        |
 
 ## How the packages depend on each other
 
@@ -81,19 +82,19 @@ until you ask for an alias, so importing it never loads a target package.
 
 ## Where does my code go?
 
-| You want to... | Use |
-| --- | --- |
-| Install distributions, source projects or packaged extensions | [Instamix](instamix.md) |
-| Run a script from a terminal, CI job or notebook against a running FontLab | Remopy |
-| Run a Glyphs.app script or plugin without rewriting it | Glyport |
-| Read or write UFO, DesignSpace or FontParts objects, or draw with fontTools pens | Fontport |
-| Look up what a native FontLab class or method accepts | Echopy reference |
-| Add a menu item, dock, dialog or drawing overlay | Fontlabapp |
-| Reuse PySide2 code in FontLab | Pythonqtside |
-| Draw an always-available read-only overlay in the Glyph window | [Plugmix](plugmix.md) reporters, or the [native hooks](../guide/native-hooks.md) directly |
-| Add a custom editing tool | A [Plugmix](plugmix.md) Tool, or the [native hooks](../guide/native-hooks.md) (`registerPythonTool`) |
-| Write a short script and share it as a menu entry | Scriptmix conventions, built on Fontlabapp |
-| Ask an AI agent to inspect or edit the font | Aidus Agentus |
+| You want to...                                                                   | Use                                                                                                  |
+| -------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| Install distributions, source projects or packaged extensions                    | [Instamix](instamix.md)                                                                              |
+| Run a script from a terminal, CI job or notebook against a running FontLab       | Remopy                                                                                               |
+| Run a Glyphs.app script or plugin without rewriting it                           | Glyport                                                                                              |
+| Read or write UFO, DesignSpace or FontParts objects, or draw with fontTools pens | Fontport                                                                                             |
+| Look up what a native FontLab class or method accepts                            | Echopy reference                                                                                     |
+| Add a menu item, dock, dialog or drawing overlay                                 | Fontlabapp                                                                                           |
+| Reuse PySide2 code in FontLab                                                    | Pythonqtside                                                                                         |
+| Draw an always-available read-only overlay in the Glyph window                   | [Plugmix](plugmix.md) reporters, or the [native hooks](../guide/native-hooks.md) directly            |
+| Add a custom editing tool                                                        | A [Plugmix](plugmix.md) Tool, or the [native hooks](../guide/native-hooks.md) (`registerPythonTool`) |
+| Write a short script and share it as a menu entry                                | Scriptmix conventions, built on Fontlabapp                                                           |
+| Ask an AI agent to inspect or edit the font                                      | Aidus Agentus                                                                                        |
 
 ## Boundary rules
 

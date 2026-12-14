@@ -1,15 +1,10 @@
-
-
 <a name="fontgate.fgMaxP"></a>
 
 # `fgMaxP`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgMaxP</span> = <a name="fontgate.fgMaxP" href="#fontgate.fgMaxP">class fgMaxP</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">fgMaxP representation</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgMaxP-__add__" href="#fgMaxP-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -113,7 +108,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>maxFunctionDefs</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>maxFunctionDefs</dt>
 </dl>
 <dl class="descriptor"><dt>maxInstructionDefs</dt>
 </dl>
@@ -126,18 +121,16 @@ Use  of negative indices is not supported.</pre>
 <dl class="descriptor"><dt>maxZones</dt>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgMaxP-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgMaxP.asDict"></a>
 
 ## `asDict`
-
 
 <dl class="function"><dt><a name="-fontgate.fgMaxP.asDict" href="#-fontgate.fgMaxP.asDict"><span class="function-name">fontgate.fgMaxP.asDict</span></a> = asDict<span class="argspec">(...)</span></dt><dd>
 
@@ -145,16 +138,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgMaxP.asTuple"></a>
 
 ## `asTuple`
-
 
 <dl class="function"><dt><a name="-fontgate.fgMaxP.asTuple" href="#-fontgate.fgMaxP.asTuple"><span class="function-name">fontgate.fgMaxP.asTuple</span></a> = asTuple<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">represent object as tuple</pre>
 
 </dd></dl>
-

@@ -1,12 +1,8 @@
-
-
 <a name="fontlab.flShapeBuilder"></a>
 
 # `flShapeBuilder`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flShapeBuilder</span> = <a name="fontlab.flShapeBuilder" href="#fontlab.flShapeBuilder">class flShapeBuilder</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flShapeBuilder representation
 
@@ -14,7 +10,6 @@ Constructors:
   flShapeBuilder()
   flShapeBuilder(flShapeBuilder)
   flShapeBuilder(flObject)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flShapeBuilder-__delattr__" href="#flShapeBuilder-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -267,7 +262,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flShapeBuilder-cloneObject" href="#flShapeBuilder-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flShapeBuilder-cloneObject" href="#flShapeBuilder-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">flObject <a href="#fontlab.flShapeBuilder-cloneObject">cloneObject</a>(const flObject&);</pre>
 
@@ -288,7 +283,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>canUngroup</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>canUngroup</dt>
 <dd>
 
 <pre class="doc" markdown="0">bool canUngroup()</pre>
@@ -387,7 +382,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flShapeBuilder-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -395,11 +390,9 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 
-
 <a name="fontlab.flShapeBuilder.canUngroup"></a>
 
 ## `canUngroup`
-
 
 <dl class="descriptor"><dt>fontlab.flShapeBuilder.canUngroup</dt>
 <dd>
@@ -409,12 +402,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flShapeBuilder.changed"></a>
 
 ## `changed`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.changed" href="#-fontlab.flShapeBuilder.changed"><span class="function-name">fontlab.flShapeBuilder.changed</span></a> = changed<span class="argspec">(...)</span></dt><dd>
 
@@ -422,12 +412,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.checkInitHistoryState"></a>
 
 ## `checkInitHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.checkInitHistoryState" href="#-fontlab.flShapeBuilder.checkInitHistoryState"><span class="function-name">fontlab.flShapeBuilder.checkInitHistoryState</span></a> = checkInitHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -435,12 +422,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.clearAboveHistory"></a>
 
 ## `clearAboveHistory`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.clearAboveHistory" href="#-fontlab.flShapeBuilder.clearAboveHistory"><span class="function-name">fontlab.flShapeBuilder.clearAboveHistory</span></a> = clearAboveHistory<span class="argspec">(...)</span></dt><dd>
 
@@ -448,12 +432,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.clearFlag"></a>
 
 ## `clearFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.clearFlag" href="#-fontlab.flShapeBuilder.clearFlag"><span class="function-name">fontlab.flShapeBuilder.clearFlag</span></a> = clearFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -461,12 +442,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.clearFlags"></a>
 
 ## `clearFlags`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.clearFlags" href="#-fontlab.flShapeBuilder.clearFlags"><span class="function-name">fontlab.flShapeBuilder.clearFlags</span></a> = clearFlags<span class="argspec">(...)</span></dt><dd>
 
@@ -474,12 +452,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.clone"></a>
 
 ## `clone`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.clone" href="#-fontlab.flShapeBuilder.clone"><span class="function-name">fontlab.flShapeBuilder.clone</span></a> = clone<span class="argspec">(...)</span></dt><dd>
 
@@ -487,12 +462,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.cloneObject"></a>
 
 ## `cloneObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.cloneObject" href="#-fontlab.flShapeBuilder.cloneObject"><span class="function-name">fontlab.flShapeBuilder.cloneObject</span></a> = cloneObject<span class="argspec">(...)</span></dt><dd>
 
@@ -500,12 +472,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.createHistoryState"></a>
 
 ## `createHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.createHistoryState" href="#-fontlab.flShapeBuilder.createHistoryState"><span class="function-name">fontlab.flShapeBuilder.createHistoryState</span></a> = createHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -513,12 +482,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.createObject"></a>
 
 ## `createObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.createObject" href="#-fontlab.flShapeBuilder.createObject"><span class="function-name">fontlab.flShapeBuilder.createObject</span></a> = createObject<span class="argspec">(...)</span></dt><dd>
 
@@ -526,12 +492,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.currentHistoryState"></a>
 
 ## `currentHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.currentHistoryState" href="#-fontlab.flShapeBuilder.currentHistoryState"><span class="function-name">fontlab.flShapeBuilder.currentHistoryState</span></a> = currentHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -539,12 +502,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.deactivate"></a>
 
 ## `deactivate`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.deactivate" href="#-fontlab.flShapeBuilder.deactivate"><span class="function-name">fontlab.flShapeBuilder.deactivate</span></a> = deactivate<span class="argspec">(...)</span></dt><dd>
 
@@ -552,12 +512,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.flag"></a>
 
 ## `flag`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.flag" href="#-fontlab.flShapeBuilder.flag"><span class="function-name">fontlab.flShapeBuilder.flag</span></a> = flag<span class="argspec">(...)</span></dt><dd>
 
@@ -565,20 +522,15 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.flObjectFlags"></a>
 
 ## `flObjectFlags`
 
-
 <span class="other-name">fontlab.flShapeBuilder.flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}
-
 
 <a name="fontlab.flShapeBuilder.getProperties"></a>
 
 ## `getProperties`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.getProperties" href="#-fontlab.flShapeBuilder.getProperties"><span class="function-name">fontlab.flShapeBuilder.getProperties</span></a> = getProperties<span class="argspec">(...)</span></dt><dd>
 
@@ -586,12 +538,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.getProperty"></a>
 
 ## `getProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.getProperty" href="#-fontlab.flShapeBuilder.getProperty"><span class="function-name">fontlab.flShapeBuilder.getProperty</span></a> = getProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -599,12 +548,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.getPropertyFloat"></a>
 
 ## `getPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.getPropertyFloat" href="#-fontlab.flShapeBuilder.getPropertyFloat"><span class="function-name">fontlab.flShapeBuilder.getPropertyFloat</span></a> = getPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -612,12 +558,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.getPropertyInt"></a>
 
 ## `getPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.getPropertyInt" href="#-fontlab.flShapeBuilder.getPropertyInt"><span class="function-name">fontlab.flShapeBuilder.getPropertyInt</span></a> = getPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -625,12 +568,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.getSmartNodes"></a>
 
 ## `getSmartNodes`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.getSmartNodes" href="#-fontlab.flShapeBuilder.getSmartNodes"><span class="function-name">fontlab.flShapeBuilder.getSmartNodes</span></a> = getSmartNodes<span class="argspec">(...)</span></dt><dd>
 
@@ -638,12 +578,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.hasChanges"></a>
 
 ## `hasChanges`
-
 
 <dl class="descriptor"><dt>fontlab.flShapeBuilder.hasChanges</dt>
 <dd>
@@ -653,12 +590,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flShapeBuilder.hasFeature"></a>
 
 ## `hasFeature`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.hasFeature" href="#-fontlab.flShapeBuilder.hasFeature"><span class="function-name">fontlab.flShapeBuilder.hasFeature</span></a> = hasFeature<span class="argspec">(...)</span></dt><dd>
 
@@ -666,12 +600,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.hasHistoryState"></a>
 
 ## `hasHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.hasHistoryState" href="#-fontlab.flShapeBuilder.hasHistoryState"><span class="function-name">fontlab.flShapeBuilder.hasHistoryState</span></a> = hasHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -679,12 +610,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.hasHistoryStates"></a>
 
 ## `hasHistoryStates`
-
 
 <dl class="descriptor"><dt>fontlab.flShapeBuilder.hasHistoryStates</dt>
 <dd>
@@ -694,12 +622,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flShapeBuilder.haveObject"></a>
 
 ## `haveObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.haveObject" href="#-fontlab.flShapeBuilder.haveObject"><span class="function-name">fontlab.flShapeBuilder.haveObject</span></a> = haveObject<span class="argspec">(...)</span></dt><dd>
 
@@ -707,12 +632,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.haveResult"></a>
 
 ## `haveResult`
-
 
 <dl class="descriptor"><dt>fontlab.flShapeBuilder.haveResult</dt>
 <dd>
@@ -722,12 +644,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flShapeBuilder.historyStates"></a>
 
 ## `historyStates`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.historyStates" href="#-fontlab.flShapeBuilder.historyStates"><span class="function-name">fontlab.flShapeBuilder.historyStates</span></a> = historyStates<span class="argspec">(...)</span></dt><dd>
 
@@ -735,12 +654,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.id"></a>
 
 ## `id`
-
 
 <dl class="descriptor"><dt>fontlab.flShapeBuilder.id</dt>
 <dd>
@@ -750,12 +666,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flShapeBuilder.independedAll"></a>
 
 ## `independedAll`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.independedAll" href="#-fontlab.flShapeBuilder.independedAll"><span class="function-name">fontlab.flShapeBuilder.independedAll</span></a> = independedAll<span class="argspec">(...)</span></dt><dd>
 
@@ -763,12 +676,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.init"></a>
 
 ## `init`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.init" href="#-fontlab.flShapeBuilder.init"><span class="function-name">fontlab.flShapeBuilder.init</span></a> = init<span class="argspec">(...)</span></dt><dd>
 
@@ -776,12 +686,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.initialHistoryState"></a>
 
 ## `initialHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.initialHistoryState" href="#-fontlab.flShapeBuilder.initialHistoryState"><span class="function-name">fontlab.flShapeBuilder.initialHistoryState</span></a> = initialHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -789,12 +696,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.instanceType"></a>
 
 ## `instanceType`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.instanceType" href="#-fontlab.flShapeBuilder.instanceType"><span class="function-name">fontlab.flShapeBuilder.instanceType</span></a> = instanceType<span class="argspec">(...)</span></dt><dd>
 
@@ -802,12 +706,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.isChanged"></a>
 
 ## `isChanged`
-
 
 <dl class="descriptor"><dt>fontlab.flShapeBuilder.isChanged</dt>
 <dd>
@@ -817,12 +718,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flShapeBuilder.isEqual"></a>
 
 ## `isEqual`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.isEqual" href="#-fontlab.flShapeBuilder.isEqual"><span class="function-name">fontlab.flShapeBuilder.isEqual</span></a> = isEqual<span class="argspec">(...)</span></dt><dd>
 
@@ -830,12 +728,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.isNull"></a>
 
 ## `isNull`
-
 
 <dl class="descriptor"><dt>fontlab.flShapeBuilder.isNull</dt>
 <dd>
@@ -845,12 +740,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flShapeBuilder.isPresent"></a>
 
 ## `isPresent`
-
 
 <dl class="descriptor"><dt>fontlab.flShapeBuilder.isPresent</dt>
 <dd>
@@ -860,12 +752,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flShapeBuilder.isReleased"></a>
 
 ## `isReleased`
-
 
 <dl class="descriptor"><dt>fontlab.flShapeBuilder.isReleased</dt>
 <dd>
@@ -875,12 +764,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flShapeBuilder.isValid"></a>
 
 ## `isValid`
-
 
 <dl class="descriptor"><dt>fontlab.flShapeBuilder.isValid</dt>
 <dd>
@@ -890,12 +776,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flShapeBuilder.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontlab.flShapeBuilder.name</dt>
 <dd>
@@ -905,12 +788,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flShapeBuilder.prepareTransformationData"></a>
 
 ## `prepareTransformationData`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.prepareTransformationData" href="#-fontlab.flShapeBuilder.prepareTransformationData"><span class="function-name">fontlab.flShapeBuilder.prepareTransformationData</span></a> = prepareTransformationData<span class="argspec">(...)</span></dt><dd>
 
@@ -918,12 +798,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.refCnt"></a>
 
 ## `refCnt`
-
 
 <dl class="descriptor"><dt>fontlab.flShapeBuilder.refCnt</dt>
 <dd>
@@ -933,12 +810,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flShapeBuilder.release"></a>
 
 ## `release`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.release" href="#-fontlab.flShapeBuilder.release"><span class="function-name">fontlab.flShapeBuilder.release</span></a> = release<span class="argspec">(...)</span></dt><dd>
 
@@ -946,12 +820,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.remove" href="#-fontlab.flShapeBuilder.remove"><span class="function-name">fontlab.flShapeBuilder.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -959,12 +830,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.removeChild"></a>
 
 ## `removeChild`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.removeChild" href="#-fontlab.flShapeBuilder.removeChild"><span class="function-name">fontlab.flShapeBuilder.removeChild</span></a> = removeChild<span class="argspec">(...)</span></dt><dd>
 
@@ -972,12 +840,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.removeProperty"></a>
 
 ## `removeProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.removeProperty" href="#-fontlab.flShapeBuilder.removeProperty"><span class="function-name">fontlab.flShapeBuilder.removeProperty</span></a> = removeProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -985,12 +850,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.resetTransformationData"></a>
 
 ## `resetTransformationData`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.resetTransformationData" href="#-fontlab.flShapeBuilder.resetTransformationData"><span class="function-name">fontlab.flShapeBuilder.resetTransformationData</span></a> = resetTransformationData<span class="argspec">(...)</span></dt><dd>
 
@@ -998,12 +860,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.restoreHistoryState"></a>
 
 ## `restoreHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.restoreHistoryState" href="#-fontlab.flShapeBuilder.restoreHistoryState"><span class="function-name">fontlab.flShapeBuilder.restoreHistoryState</span></a> = restoreHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1011,12 +870,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.setDestShape"></a>
 
 ## `setDestShape`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.setDestShape" href="#-fontlab.flShapeBuilder.setDestShape"><span class="function-name">fontlab.flShapeBuilder.setDestShape</span></a> = setDestShape<span class="argspec">(...)</span></dt><dd>
 
@@ -1024,12 +880,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.setDestShapeData"></a>
 
 ## `setDestShapeData`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.setDestShapeData" href="#-fontlab.flShapeBuilder.setDestShapeData"><span class="function-name">fontlab.flShapeBuilder.setDestShapeData</span></a> = setDestShapeData<span class="argspec">(...)</span></dt><dd>
 
@@ -1037,12 +890,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.setFlag"></a>
 
 ## `setFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.setFlag" href="#-fontlab.flShapeBuilder.setFlag"><span class="function-name">fontlab.flShapeBuilder.setFlag</span></a> = setFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -1050,12 +900,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.setOwnerLayer"></a>
 
 ## `setOwnerLayer`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.setOwnerLayer" href="#-fontlab.flShapeBuilder.setOwnerLayer"><span class="function-name">fontlab.flShapeBuilder.setOwnerLayer</span></a> = setOwnerLayer<span class="argspec">(...)</span></dt><dd>
 
@@ -1063,12 +910,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.setOwnerShapeData"></a>
 
 ## `setOwnerShapeData`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.setOwnerShapeData" href="#-fontlab.flShapeBuilder.setOwnerShapeData"><span class="function-name">fontlab.flShapeBuilder.setOwnerShapeData</span></a> = setOwnerShapeData<span class="argspec">(...)</span></dt><dd>
 
@@ -1076,12 +920,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.setProperty"></a>
 
 ## `setProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.setProperty" href="#-fontlab.flShapeBuilder.setProperty"><span class="function-name">fontlab.flShapeBuilder.setProperty</span></a> = setProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -1089,12 +930,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.setPropertyFloat"></a>
 
 ## `setPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.setPropertyFloat" href="#-fontlab.flShapeBuilder.setPropertyFloat"><span class="function-name">fontlab.flShapeBuilder.setPropertyFloat</span></a> = setPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -1102,12 +940,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.setPropertyInt"></a>
 
 ## `setPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.setPropertyInt" href="#-fontlab.flShapeBuilder.setPropertyInt"><span class="function-name">fontlab.flShapeBuilder.setPropertyInt</span></a> = setPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -1115,12 +950,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.tag"></a>
 
 ## `tag`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.tag" href="#-fontlab.flShapeBuilder.tag"><span class="function-name">fontlab.flShapeBuilder.tag</span></a> = tag<span class="argspec">(...)</span></dt><dd>
 
@@ -1128,12 +960,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flShapeBuilder.title"></a>
 
 ## `title`
-
 
 <dl class="descriptor"><dt>fontlab.flShapeBuilder.title</dt>
 <dd>
@@ -1143,12 +972,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flShapeBuilder.type"></a>
 
 ## `type`
-
 
 <dl class="descriptor"><dt>fontlab.flShapeBuilder.type</dt>
 <dd>
@@ -1158,16 +984,12 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flShapeBuilder.update"></a>
 
 ## `update`
-
 
 <dl class="function"><dt><a name="-fontlab.flShapeBuilder.update" href="#-fontlab.flShapeBuilder.update"><span class="function-name">fontlab.flShapeBuilder.update</span></a> = update<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">update()</pre>
 
 </dd></dl>
-

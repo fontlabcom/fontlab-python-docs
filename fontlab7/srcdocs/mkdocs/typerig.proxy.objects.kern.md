@@ -1,9 +1,6 @@
-
-
 <a name="typerig.proxy.objects.kern"></a>
 
 # `typerig.proxy.objects.kern`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.proxy.html">proxy</a>.<a href="./typerig.proxy.objects.html">objects</a>.kern (<span class="info">version 0.26.3)</h2> <div class="module">  <div class="docstring">
 
@@ -16,7 +13,6 @@
 
 </div>  <div class="modules"><h3>Modules</h3><ul class="list"><li>fontgate</li><li>fontlab</li><li>PythonQt</li></ul></div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name"><a href="./__builtin__.html#object">__builtin__.object</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.proxy.objects.kern.html#pKerning">pKerning</a></span></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="pKerning" href="#pKerning">class <span class="class-name">pKerning</span></a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Proxy to fgKerning object
 
 Constructor:
@@ -25,7 +21,6 @@ Constructor:
 Attributes:
         .fg (fgKerning): Original Fontgate Kerning object 
         .groups (fgKerningGroups): Fontgate Group kerning object</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pKerning-__init__" href="#pKerning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, fgKerningObject, externalGroupData<span class="parameter-default">=None</span>)</span></dt><dd>
 
@@ -146,7 +141,7 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -162,14 +157,11 @@ Returns:
 </dl>
 </dd></dl></div></div>
 
-
 <a name="typerig.proxy.objects.kern.pKerning"></a>
 
 ## `pKerning`
 
-
 <dt class="class"><h2><span class="class-name">typerig.proxy.objects.kern.pKerning</span> = <a name="typerig.proxy.objects.kern.pKerning" href="#typerig.proxy.objects.kern.pKerning">class pKerning</a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Proxy to fgKerning object
 
@@ -179,7 +171,6 @@ Constructor:
 Attributes:
         .fg (fgKerning): Original Fontgate Kerning object 
         .groups (fgKerningGroups): Fontgate Group kerning object</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pKerning-__init__" href="#pKerning-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, fgKerningObject, externalGroupData<span class="parameter-default">=None</span>)</span></dt><dd>
 
@@ -300,7 +291,7 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -316,11 +307,9 @@ Returns:
 </dl>
 </dd>
 
-
 <a name="typerig.proxy.objects.kern.pKerning.removeGroup"></a>
 
 ### `removeGroup`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.kern.pKerning.removeGroup" href="#-typerig.proxy.objects.kern.pKerning.removeGroup"><span class="function-name">typerig.proxy.objects.kern.pKerning.removeGroup</span></a> = removeGroup<span class="argspec">(self, key)</span><span class="note"> unbound <a href="./typerig.proxy.objects.kern.html#pKerning">typerig.proxy.objects.kern.pKerning</a> method</span></dt><dd>
 
@@ -328,12 +317,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.kern.pKerning.renameGroup"></a>
 
 ### `renameGroup`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.kern.pKerning.renameGroup" href="#-typerig.proxy.objects.kern.pKerning.renameGroup"><span class="function-name">typerig.proxy.objects.kern.pKerning.renameGroup</span></a> = renameGroup<span class="argspec">(self, oldkey, newkey)</span><span class="note"> unbound <a href="./typerig.proxy.objects.kern.html#pKerning">typerig.proxy.objects.kern.pKerning</a> method</span></dt><dd>
 
@@ -341,12 +327,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.kern.pKerning.addGroup"></a>
 
 ### `addGroup`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.kern.pKerning.addGroup" href="#-typerig.proxy.objects.kern.pKerning.addGroup"><span class="function-name">typerig.proxy.objects.kern.pKerning.addGroup</span></a> = addGroup<span class="argspec">(self, key, glyphNameList, type)</span><span class="note"> unbound <a href="./typerig.proxy.objects.kern.html#pKerning">typerig.proxy.objects.kern.pKerning</a> method</span></dt><dd>
 
@@ -362,16 +345,12 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.kern.pKerning.getKerningForLeaders"></a>
 
 ### `getKerningForLeaders`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.kern.pKerning.getKerningForLeaders" href="#-typerig.proxy.objects.kern.pKerning.getKerningForLeaders"><span class="function-name">typerig.proxy.objects.kern.pKerning.getKerningForLeaders</span></a> = getKerningForLeaders<span class="argspec">(self, transformLeft<span class="parameter-default">=None</span>, transformRight<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.kern.html#pKerning">typerig.proxy.objects.kern.pKerning</a> method</span></dt><dd>
 
 <pre class="doc" markdown="0">Now in FL6 we do not have leaders, but this returns the first glyph name in the group</pre>
 
 </dd></dl>
-

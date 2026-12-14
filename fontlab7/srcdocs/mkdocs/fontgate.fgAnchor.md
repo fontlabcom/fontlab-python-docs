@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgAnchor"></a>
 
 # `fgAnchor`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgAnchor</span> = <a name="fontgate.fgAnchor" href="#fontgate.fgAnchor">class fgAnchor</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Anchor representation
 
@@ -15,7 +11,6 @@ Constructors:
   fgAnchor(fgAnchor) - copy
   fgAnchor((x, y), 'name') - create with position=(x, y) and name='name'
   fgAnchor(x, y, 'name') - create with position=(x, y) and name='name'</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgAnchor-__cmp__" href="#fgAnchor-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -88,7 +83,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>data</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>data</dt>
 <dd>
 
 <pre class="doc" markdown="0">(uint) - data</pre>
@@ -138,18 +133,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgAnchor-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgAnchor.copy"></a>
 
 ## `copy`
-
 
 <dl class="function"><dt><a name="-fontgate.fgAnchor.copy" href="#-fontgate.fgAnchor.copy"><span class="function-name">fontgate.fgAnchor.copy</span></a> = copy<span class="argspec">(...)</span></dt><dd>
 
@@ -157,12 +150,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgAnchor.data"></a>
 
 ## `data`
-
 
 <dl class="descriptor"><dt>fontgate.fgAnchor.data</dt>
 <dd>
@@ -172,12 +162,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgAnchor.draw"></a>
 
 ## `draw`
-
 
 <dl class="function"><dt><a name="-fontgate.fgAnchor.draw" href="#-fontgate.fgAnchor.draw"><span class="function-name">fontgate.fgAnchor.draw</span></a> = draw<span class="argspec">(...)</span></dt><dd>
 
@@ -185,12 +172,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgAnchor.drawPoints"></a>
 
 ## `drawPoints`
-
 
 <dl class="function"><dt><a name="-fontgate.fgAnchor.drawPoints" href="#-fontgate.fgAnchor.drawPoints"><span class="function-name">fontgate.fgAnchor.drawPoints</span></a> = drawPoints<span class="argspec">(...)</span></dt><dd>
 
@@ -198,12 +182,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgAnchor.index"></a>
 
 ## `index`
-
 
 <dl class="descriptor"><dt>fontgate.fgAnchor.index</dt>
 <dd>
@@ -213,12 +194,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgAnchor.mark"></a>
 
 ## `mark`
-
 
 <dl class="descriptor"><dt>fontgate.fgAnchor.mark</dt>
 <dd>
@@ -228,12 +206,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgAnchor.move"></a>
 
 ## `move`
-
 
 <dl class="function"><dt><a name="-fontgate.fgAnchor.move" href="#-fontgate.fgAnchor.move"><span class="function-name">fontgate.fgAnchor.move</span></a> = move<span class="argspec">(...)</span></dt><dd>
 
@@ -241,12 +216,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgAnchor.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontgate.fgAnchor.name</dt>
 <dd>
@@ -256,12 +228,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgAnchor.position"></a>
 
 ## `position`
-
 
 <dl class="descriptor"><dt>fontgate.fgAnchor.position</dt>
 <dd>
@@ -271,12 +240,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgAnchor.round"></a>
 
 ## `round`
-
 
 <dl class="function"><dt><a name="-fontgate.fgAnchor.round" href="#-fontgate.fgAnchor.round"><span class="function-name">fontgate.fgAnchor.round</span></a> = round<span class="argspec">(...)</span></dt><dd>
 
@@ -284,12 +250,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgAnchor.scale"></a>
 
 ## `scale`
-
 
 <dl class="function"><dt><a name="-fontgate.fgAnchor.scale" href="#-fontgate.fgAnchor.scale"><span class="function-name">fontgate.fgAnchor.scale</span></a> = scale<span class="argspec">(...)</span></dt><dd>
 
@@ -297,12 +260,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgAnchor.transform"></a>
 
 ## `transform`
-
 
 <dl class="function"><dt><a name="-fontgate.fgAnchor.transform" href="#-fontgate.fgAnchor.transform"><span class="function-name">fontgate.fgAnchor.transform</span></a> = transform<span class="argspec">(...)</span></dt><dd>
 
@@ -310,12 +270,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgAnchor.x"></a>
 
 ## `x`
-
 
 <dl class="descriptor"><dt>fontgate.fgAnchor.x</dt>
 <dd>
@@ -325,12 +282,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgAnchor.y"></a>
 
 ## `y`
-
 
 <dl class="descriptor"><dt>fontgate.fgAnchor.y</dt>
 <dd>
@@ -339,4 +293,3 @@ Constructors:
 
 </dd>
 </dl>
-

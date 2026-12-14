@@ -1,9 +1,6 @@
-
-
 <a name="typerig"></a>
 
 # `typerig`
-
 
 <h2>typerig</h2> <div class="module">  <div class="docstring">
 

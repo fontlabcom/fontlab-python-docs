@@ -74,7 +74,8 @@ class TupleAssignmentExtension(Extension):
             value = statement.value
             values = (
                 value.elts
-                if isinstance(value, (ast.Tuple, ast.List)) and len(value.elts) == len(target.elts)
+                if isinstance(value, (ast.Tuple, ast.List))
+                and len(value.elts) == len(target.elts)
                 else [value] * len(target.elts)
             )
             for element, item in zip(target.elts, values):
@@ -104,7 +105,10 @@ SWALLOWING = re.compile(
     r"|plaintext|html|head|body|meta|link|base)\b",
     re.IGNORECASE,
 )
-CODE = re.compile(r"(^[ \t]*(?:```|~~~).*?^[ \t]*(?:```|~~~)[^\n]*$|`[^`\n]+`)", re.DOTALL | re.MULTILINE)
+CODE = re.compile(
+    r"(^[ \t]*(?:```|~~~).*?^[ \t]*(?:```|~~~)[^\n]*$|`[^`\n]+`)",
+    re.DOTALL | re.MULTILINE,
+)
 
 
 def escape_swallowing_tags(text: str) -> str:

@@ -1,9 +1,6 @@
-
-
 <a name="typerig.proxy.pens.abstractPen"></a>
 
 # `typerig.proxy.pens.abstractPen`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.proxy.html">proxy</a>.<a href="./typerig.proxy.pens.html">pens</a>.abstractPen (<span class="info">version 0.0.1)</h2> <div class="module">  <div class="docstring">
 
@@ -16,9 +13,7 @@
 
 </div>  <div class="modules"><h3>Modules</h3><ul class="list"><li>fontgate</li><li>fontlab</li></ul></div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name"><a href="./__builtin__.html#object">__builtin__.object</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.proxy.pens.abstractPen.html#AbstractPen">AbstractPen</a></span></li><li><span class="class-name"><a href="./typerig.proxy.pens.abstractPen.html#AbstractPointPen">AbstractPointPen</a></span></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="AbstractPen" href="#AbstractPen">class <span class="class-name">AbstractPen</span></a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">AbstractPen as specified by FontTools (fontTools.pens.basePen.py)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="AbstractPen-addComponent" href="#AbstractPen-addComponent"><span class="function-name">addComponent</span></a><span class="argspec">(self, glyphName, transformation)</span></dt><dd>
 
@@ -90,7 +85,7 @@ seen feature of TrueType outlines).</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -107,9 +102,7 @@ seen feature of TrueType outlines).</pre>
 </dd>
 <dt class="class"><h2><a name="AbstractPointPen" href="#AbstractPointPen">class <span class="class-name">AbstractPointPen</span></a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Baseclass for all PointPens as specified by FontTools (fontTools.pens.pointPen.py)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="AbstractPointPen-addComponent" href="#AbstractPointPen-addComponent"><span class="function-name">addComponent</span></a><span class="argspec">(self, baseGlyphName, transformation, identifier<span class="parameter-default">=None</span>, **kwargs)</span></dt><dd>
 
@@ -132,7 +125,7 @@ seen feature of TrueType outlines).</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -148,17 +141,13 @@ seen feature of TrueType outlines).</pre>
 </dl>
 </dd></dl></div></div>
 
-
 <a name="typerig.proxy.pens.abstractPen.AbstractPen"></a>
 
 ## `AbstractPen`
 
-
 <dt class="class"><h2><span class="class-name">typerig.proxy.pens.abstractPen.AbstractPen</span> = <a name="typerig.proxy.pens.abstractPen.AbstractPen" href="#typerig.proxy.pens.abstractPen.AbstractPen">class AbstractPen</a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">AbstractPen as specified by FontTools (fontTools.pens.basePen.py)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="AbstractPen-addComponent" href="#AbstractPen-addComponent"><span class="function-name">addComponent</span></a><span class="argspec">(self, glyphName, transformation)</span></dt><dd>
 
@@ -230,7 +219,7 @@ seen feature of TrueType outlines).</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -246,11 +235,9 @@ seen feature of TrueType outlines).</pre>
 </dl>
 </dd>
 
-
 <a name="typerig.proxy.pens.abstractPen.AbstractPen.moveTo"></a>
 
 ### `moveTo`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.pens.abstractPen.AbstractPen.moveTo" href="#-typerig.proxy.pens.abstractPen.AbstractPen.moveTo"><span class="function-name">typerig.proxy.pens.abstractPen.AbstractPen.moveTo</span></a> = moveTo<span class="argspec">(self, pt)</span><span class="note"> unbound <a href="./typerig.proxy.pens.abstractPen.html#AbstractPen">typerig.proxy.pens.abstractPen.AbstractPen</a> method</span></dt><dd>
 
@@ -259,12 +246,9 @@ end each sub path with a call to pen.closePath() or pen.endPath().</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.pens.abstractPen.AbstractPen.lineTo"></a>
 
 ### `lineTo`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.pens.abstractPen.AbstractPen.lineTo" href="#-typerig.proxy.pens.abstractPen.AbstractPen.lineTo"><span class="function-name">typerig.proxy.pens.abstractPen.AbstractPen.lineTo</span></a> = lineTo<span class="argspec">(self, pt)</span><span class="note"> unbound <a href="./typerig.proxy.pens.abstractPen.html#AbstractPen">typerig.proxy.pens.abstractPen.AbstractPen</a> method</span></dt><dd>
 
@@ -272,12 +256,9 @@ end each sub path with a call to pen.closePath() or pen.endPath().</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.pens.abstractPen.AbstractPen.curveTo"></a>
 
 ### `curveTo`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.pens.abstractPen.AbstractPen.curveTo" href="#-typerig.proxy.pens.abstractPen.AbstractPen.curveTo"><span class="function-name">typerig.proxy.pens.abstractPen.AbstractPen.curveTo</span></a> = curveTo<span class="argspec">(self, *points)</span><span class="note"> unbound <a href="./typerig.proxy.pens.abstractPen.html#AbstractPen">typerig.proxy.pens.abstractPen.AbstractPen</a> method</span></dt><dd>
 
@@ -301,12 +282,9 @@ points" principle. See also decomposeQuadraticSegment().</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.pens.abstractPen.AbstractPen.qCurveTo"></a>
 
 ### `qCurveTo`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.pens.abstractPen.AbstractPen.qCurveTo" href="#-typerig.proxy.pens.abstractPen.AbstractPen.qCurveTo"><span class="function-name">typerig.proxy.pens.abstractPen.AbstractPen.qCurveTo</span></a> = qCurveTo<span class="argspec">(self, *points)</span><span class="note"> unbound <a href="./typerig.proxy.pens.abstractPen.html#AbstractPen">typerig.proxy.pens.abstractPen.AbstractPen</a> method</span></dt><dd>
 
@@ -326,12 +304,9 @@ seen feature of TrueType outlines).</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.pens.abstractPen.AbstractPen.closePath"></a>
 
 ### `closePath`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.pens.abstractPen.AbstractPen.closePath" href="#-typerig.proxy.pens.abstractPen.AbstractPen.closePath"><span class="function-name">typerig.proxy.pens.abstractPen.AbstractPen.closePath</span></a> = closePath<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.proxy.pens.abstractPen.html#AbstractPen">typerig.proxy.pens.abstractPen.AbstractPen</a> method</span></dt><dd>
 
@@ -340,12 +315,9 @@ or pen.endPath() after each sub path.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.pens.abstractPen.AbstractPen.endPath"></a>
 
 ### `endPath`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.pens.abstractPen.AbstractPen.endPath" href="#-typerig.proxy.pens.abstractPen.AbstractPen.endPath"><span class="function-name">typerig.proxy.pens.abstractPen.AbstractPen.endPath</span></a> = endPath<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.proxy.pens.abstractPen.html#AbstractPen">typerig.proxy.pens.abstractPen.AbstractPen</a> method</span></dt><dd>
 
@@ -354,12 +326,9 @@ either pen.closePath() or pen.endPath() after each sub path.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.pens.abstractPen.AbstractPen.addComponent"></a>
 
 ### `addComponent`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.pens.abstractPen.AbstractPen.addComponent" href="#-typerig.proxy.pens.abstractPen.AbstractPen.addComponent"><span class="function-name">typerig.proxy.pens.abstractPen.AbstractPen.addComponent</span></a> = addComponent<span class="argspec">(self, glyphName, transformation)</span><span class="note"> unbound <a href="./typerig.proxy.pens.abstractPen.html#AbstractPen">typerig.proxy.pens.abstractPen.AbstractPen</a> method</span></dt><dd>
 
@@ -370,18 +339,13 @@ sequence containing 6 numbers.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.pens.abstractPen.AbstractPointPen"></a>
 
 ## `AbstractPointPen`
 
-
 <dt class="class"><h2><span class="class-name">typerig.proxy.pens.abstractPen.AbstractPointPen</span> = <a name="typerig.proxy.pens.abstractPen.AbstractPointPen" href="#typerig.proxy.pens.abstractPen.AbstractPointPen">class AbstractPointPen</a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Baseclass for all PointPens as specified by FontTools (fontTools.pens.pointPen.py)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="AbstractPointPen-addComponent" href="#AbstractPointPen-addComponent"><span class="function-name">addComponent</span></a><span class="argspec">(self, baseGlyphName, transformation, identifier<span class="parameter-default">=None</span>, **kwargs)</span></dt><dd>
 
@@ -404,7 +368,7 @@ sequence containing 6 numbers.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -420,11 +384,9 @@ sequence containing 6 numbers.</pre>
 </dl>
 </dd>
 
-
 <a name="typerig.proxy.pens.abstractPen.AbstractPointPen.beginPath"></a>
 
 ### `beginPath`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.pens.abstractPen.AbstractPointPen.beginPath" href="#-typerig.proxy.pens.abstractPen.AbstractPointPen.beginPath"><span class="function-name">typerig.proxy.pens.abstractPen.AbstractPointPen.beginPath</span></a> = beginPath<span class="argspec">(self, identifier<span class="parameter-default">=None</span>, **kwargs)</span><span class="note"> unbound <a href="./typerig.proxy.pens.abstractPen.html#AbstractPointPen">typerig.proxy.pens.abstractPen.AbstractPointPen</a> method</span></dt><dd>
 
@@ -432,12 +394,9 @@ sequence containing 6 numbers.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.pens.abstractPen.AbstractPointPen.endPath"></a>
 
 ### `endPath`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.pens.abstractPen.AbstractPointPen.endPath" href="#-typerig.proxy.pens.abstractPen.AbstractPointPen.endPath"><span class="function-name">typerig.proxy.pens.abstractPen.AbstractPointPen.endPath</span></a> = endPath<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.proxy.pens.abstractPen.html#AbstractPointPen">typerig.proxy.pens.abstractPen.AbstractPointPen</a> method</span></dt><dd>
 
@@ -445,12 +404,9 @@ sequence containing 6 numbers.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.pens.abstractPen.AbstractPointPen.addPoint"></a>
 
 ### `addPoint`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.pens.abstractPen.AbstractPointPen.addPoint" href="#-typerig.proxy.pens.abstractPen.AbstractPointPen.addPoint"><span class="function-name">typerig.proxy.pens.abstractPen.AbstractPointPen.addPoint</span></a> = addPoint<span class="argspec">(self, pt, segmentType<span class="parameter-default">=None</span>, smooth<span class="parameter-default">=False</span>, name<span class="parameter-default">=None</span>, identifier<span class="parameter-default">=None</span>, **kwargs)</span><span class="note"> unbound <a href="./typerig.proxy.pens.abstractPen.html#AbstractPointPen">typerig.proxy.pens.abstractPen.AbstractPointPen</a> method</span></dt><dd>
 
@@ -458,16 +414,12 @@ sequence containing 6 numbers.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.pens.abstractPen.AbstractPointPen.addComponent"></a>
 
 ### `addComponent`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.pens.abstractPen.AbstractPointPen.addComponent" href="#-typerig.proxy.pens.abstractPen.AbstractPointPen.addComponent"><span class="function-name">typerig.proxy.pens.abstractPen.AbstractPointPen.addComponent</span></a> = addComponent<span class="argspec">(self, baseGlyphName, transformation, identifier<span class="parameter-default">=None</span>, **kwargs)</span><span class="note"> unbound <a href="./typerig.proxy.pens.abstractPen.html#AbstractPointPen">typerig.proxy.pens.abstractPen.AbstractPointPen</a> method</span></dt><dd>
 
 <pre class="doc" markdown="0">Add a sub glyph.</pre>
 
 </dd></dl>
-

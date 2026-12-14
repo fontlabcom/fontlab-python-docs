@@ -1,9 +1,6 @@
-
-
 <a name="typerig.proxy.objects.glyph"></a>
 
 # `typerig.proxy.objects.glyph`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.proxy.html">proxy</a>.<a href="./typerig.proxy.objects.html">objects</a>.glyph (<span class="info">version 0.26.9)</h2> <div class="module">  <div class="docstring">
 
@@ -16,13 +13,11 @@
 
 </div>  <div class="modules"><h3>Modules</h3><ul class="list"><li>fontgate</li><li>fontlab</li><li>math</li><li>PythonQt</li><li>fontTools.pens.statisticsPen</li></ul></div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name"><a href="./__builtin__.html#object">__builtin__.object</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.proxy.objects.glyph.html#pGlyph">pGlyph</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.proxy.objects.glyph.html#eGlyph">eGlyph</a></span></li></ul></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="eGlyph" href="#eGlyph">class <span class="class-name">eGlyph</span></a>(<a href="./typerig.proxy.objects.glyph.html#pGlyph">pGlyph</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Extended representation of the Proxy Glyph, adding some advanced functionality
 
 Constructor:
         pGlyph() - default represents the current glyph and current font
         pGlyph(fgFont, fgGlyph)</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.proxy.objects.glyph.html#eGlyph">eGlyph</a></dd><dd><a href="./typerig.proxy.objects.glyph.html#pGlyph">pGlyph</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="eGlyph-bindCompMetrics" href="#eGlyph-bindCompMetrics"><span class="function-name">bindCompMetrics</span></a><span class="argspec">(self, layer<span class="parameter-default">=None</span>, bindIndex<span class="parameter-default">=None</span>)</span></dt><dd>
 
@@ -244,7 +239,7 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.proxy.objects.glyph.html#pGlyph">pGlyph</a></h4><dl class="function"><dt><a name="eGlyph-__init__" href="#eGlyph-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *argv)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.proxy.objects.glyph.html#pGlyph">pGlyph</a></h4><dl class="function"><dt><a name="eGlyph-__init__" href="#eGlyph-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *argv)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -1019,7 +1014,7 @@ Args:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.proxy.objects.glyph.html#pGlyph">pGlyph</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.proxy.objects.glyph.html#pGlyph">pGlyph</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1052,7 +1047,6 @@ Args:
 </dd>
 <dt class="class"><h2><a name="pGlyph" href="#pGlyph">class <span class="class-name">pGlyph</span></a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Proxy to flGlyph and fgGlyph combined into single entity.
 
 Constructor:
@@ -1067,7 +1061,6 @@ Attributes:
         .fg (fgGlyph)
         .fl (flGlyph)
         ...</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pGlyph-__init__" href="#pGlyph-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *argv)</span></dt><dd>
 
@@ -1844,7 +1837,7 @@ Args:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1876,14 +1869,11 @@ Args:
 </dl>
 </dd></dl></div></div>
 
-
 <a name="typerig.proxy.objects.glyph.pGlyph"></a>
 
 ## `pGlyph`
 
-
 <dt class="class"><h2><span class="class-name">typerig.proxy.objects.glyph.pGlyph</span> = <a name="typerig.proxy.objects.glyph.pGlyph" href="#typerig.proxy.objects.glyph.pGlyph">class pGlyph</a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Proxy to flGlyph and fgGlyph combined into single entity.
 
@@ -1899,7 +1889,6 @@ Attributes:
         .fg (fgGlyph)
         .fl (flGlyph)
         ...</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pGlyph-__init__" href="#pGlyph-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *argv)</span></dt><dd>
 
@@ -2676,7 +2665,7 @@ Args:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -2708,11 +2697,9 @@ Args:
 </dl>
 </dd>
 
-
 <a name="typerig.proxy.objects.glyph.pGlyph.nodes"></a>
 
 ### `nodes`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.nodes" href="#-typerig.proxy.objects.glyph.pGlyph.nodes"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.nodes</span></a> = nodes<span class="argspec">(self, layer<span class="parameter-default">=None</span>, extend<span class="parameter-default">=None</span>, deep<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -2725,12 +2712,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.fg_nodes"></a>
 
 ### `fg_nodes`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.fg_nodes" href="#-typerig.proxy.objects.glyph.pGlyph.fg_nodes"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.fg_nodes</span></a> = fg_nodes<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -2742,12 +2726,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.contours"></a>
 
 ### `contours`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.contours" href="#-typerig.proxy.objects.glyph.pGlyph.contours"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.contours</span></a> = contours<span class="argspec">(self, layer<span class="parameter-default">=None</span>, deep<span class="parameter-default">=True</span>, extend<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -2759,12 +2740,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.fg_contours"></a>
 
 ### `fg_contours`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.fg_contours" href="#-typerig.proxy.objects.glyph.pGlyph.fg_contours"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.fg_contours</span></a> = fg_contours<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -2776,12 +2754,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.layers"></a>
 
 ### `layers`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.layers" href="#-typerig.proxy.objects.glyph.pGlyph.layers"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.layers</span></a> = layers<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -2789,12 +2764,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.fg_layers"></a>
 
 ### `fg_layers`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.fg_layers" href="#-typerig.proxy.objects.glyph.pGlyph.fg_layers"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.fg_layers</span></a> = fg_layers<span class="argspec">(self, asDict<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -2802,12 +2774,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.layer"></a>
 
 ### `layer`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.layer" href="#-typerig.proxy.objects.glyph.pGlyph.layer"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.layer</span></a> = layer<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -2819,12 +2788,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.fg_layer"></a>
 
 ### `fg_layer`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.fg_layer" href="#-typerig.proxy.objects.glyph.pGlyph.fg_layer"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.fg_layer</span></a> = fg_layer<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -2836,12 +2802,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.shapes"></a>
 
 ### `shapes`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.shapes" href="#-typerig.proxy.objects.glyph.pGlyph.shapes"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.shapes</span></a> = shapes<span class="argspec">(self, layer<span class="parameter-default">=None</span>, extend<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -2853,12 +2816,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.getElementNames"></a>
 
 ### `getElementNames`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.getElementNames" href="#-typerig.proxy.objects.glyph.pGlyph.getElementNames"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.getElementNames</span></a> = getElementNames<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -2866,12 +2826,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.dereference"></a>
 
 ### `dereference`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.dereference" href="#-typerig.proxy.objects.glyph.pGlyph.dereference"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.dereference</span></a> = dereference<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -2883,12 +2840,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.containers"></a>
 
 ### `containers`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.containers" href="#-typerig.proxy.objects.glyph.pGlyph.containers"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.containers</span></a> = containers<span class="argspec">(self, layer<span class="parameter-default">=None</span>, extend<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -2900,12 +2854,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.decompose"></a>
 
 ### `decompose`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.decompose" href="#-typerig.proxy.objects.glyph.pGlyph.decompose"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.decompose</span></a> = decompose<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -2917,12 +2868,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.addShape"></a>
 
 ### `addShape`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.addShape" href="#-typerig.proxy.objects.glyph.pGlyph.addShape"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.addShape</span></a> = addShape<span class="argspec">(self, shape, layer<span class="parameter-default">=None</span>, clone<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -2934,12 +2882,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.replaceShape"></a>
 
 ### `replaceShape`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.replaceShape" href="#-typerig.proxy.objects.glyph.pGlyph.replaceShape"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.replaceShape</span></a> = replaceShape<span class="argspec">(self, old_shape, new_shape, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -2952,12 +2897,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.removeShape"></a>
 
 ### `removeShape`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.removeShape" href="#-typerig.proxy.objects.glyph.pGlyph.removeShape"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.removeShape</span></a> = removeShape<span class="argspec">(self, shape, layer<span class="parameter-default">=None</span>, recursive<span class="parameter-default">=True</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -2971,12 +2913,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.addShapeContainer"></a>
 
 ### `addShapeContainer`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.addShapeContainer" href="#-typerig.proxy.objects.glyph.pGlyph.addShapeContainer"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.addShapeContainer</span></a> = addShapeContainer<span class="argspec">(self, shapeList, layer<span class="parameter-default">=None</span>, remove<span class="parameter-default">=True</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -2990,12 +2929,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.findShape"></a>
 
 ### `findShape`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.findShape" href="#-typerig.proxy.objects.glyph.pGlyph.findShape"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.findShape</span></a> = findShape<span class="argspec">(self, shapeName, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3008,12 +2944,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.shapes_data"></a>
 
 ### `shapes_data`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.shapes_data" href="#-typerig.proxy.objects.glyph.pGlyph.shapes_data"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.shapes_data</span></a> = shapes_data<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3025,12 +2958,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.fg_shapes"></a>
 
 ### `fg_shapes`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.fg_shapes" href="#-typerig.proxy.objects.glyph.pGlyph.fg_shapes"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.fg_shapes</span></a> = fg_shapes<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3042,12 +2972,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.elements"></a>
 
 ### `elements`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.elements" href="#-typerig.proxy.objects.glyph.pGlyph.elements"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.elements</span></a> = elements<span class="argspec">(self, layer<span class="parameter-default">=None</span>, extend<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3055,12 +2982,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.noncomplex"></a>
 
 ### `noncomplex`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.noncomplex" href="#-typerig.proxy.objects.glyph.pGlyph.noncomplex"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.noncomplex</span></a> = noncomplex<span class="argspec">(self, layer<span class="parameter-default">=None</span>, extend<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3068,12 +2992,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.components"></a>
 
 ### `components`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.components" href="#-typerig.proxy.objects.glyph.pGlyph.components"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.components</span></a> = components<span class="argspec">(self, layer<span class="parameter-default">=None</span>, extend<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3081,12 +3002,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.getCompositionNames"></a>
 
 ### `getCompositionNames`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.getCompositionNames" href="#-typerig.proxy.objects.glyph.pGlyph.getCompositionNames"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.getCompositionNames</span></a> = getCompositionNames<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3094,12 +3012,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.getCompositionDict"></a>
 
 ### `getCompositionDict`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.getCompositionDict" href="#-typerig.proxy.objects.glyph.pGlyph.getCompositionDict"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.getCompositionDict</span></a> = getCompositionDict<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3107,12 +3022,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.addComponents"></a>
 
 ### `addComponents`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.addComponents" href="#-typerig.proxy.objects.glyph.pGlyph.addComponents"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.addComponents</span></a> = addComponents<span class="argspec">(self, componentConfig, layer<span class="parameter-default">=None</span>, useAnchors<span class="parameter-default">=True</span>, colorize<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3127,12 +3039,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.masters"></a>
 
 ### `masters`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.masters" href="#-typerig.proxy.objects.glyph.pGlyph.masters"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.masters</span></a> = masters<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3140,12 +3049,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.masks"></a>
 
 ### `masks`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.masks" href="#-typerig.proxy.objects.glyph.pGlyph.masks"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.masks</span></a> = masks<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3153,12 +3059,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.services"></a>
 
 ### `services`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.services" href="#-typerig.proxy.objects.glyph.pGlyph.services"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.services</span></a> = services<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3166,12 +3069,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.addLayer"></a>
 
 ### `addLayer`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.addLayer" href="#-typerig.proxy.objects.glyph.pGlyph.addLayer"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.addLayer</span></a> = addLayer<span class="argspec">(self, layer, toBack<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3184,12 +3084,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.removeLayer"></a>
 
 ### `removeLayer`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.removeLayer" href="#-typerig.proxy.objects.glyph.pGlyph.removeLayer"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.removeLayer</span></a> = removeLayer<span class="argspec">(self, layer)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3201,12 +3098,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.duplicateLayer"></a>
 
 ### `duplicateLayer`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.duplicateLayer" href="#-typerig.proxy.objects.glyph.pGlyph.duplicateLayer"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.duplicateLayer</span></a> = duplicateLayer<span class="argspec">(self, layer<span class="parameter-default">=None</span>, newLayerName<span class="parameter-default">='New Layer'</span>, references<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3219,12 +3113,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.copyLayer"></a>
 
 ### `copyLayer`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.copyLayer" href="#-typerig.proxy.objects.glyph.pGlyph.copyLayer"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.copyLayer</span></a> = copyLayer<span class="argspec">(self, srcLayerName, dstLayerName, options<span class="parameter-default">={'adv': True, 'anc': True, 'gui': True, 'lnk': True, 'lsb': True, 'out': True, 'ref': True, 'rsb': True}</span>, addLayer<span class="parameter-default">=False</span>, cleanDST<span class="parameter-default">=True</span>, toBack<span class="parameter-default">=True</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3240,12 +3131,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.isCompatible"></a>
 
 ### `isCompatible`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.isCompatible" href="#-typerig.proxy.objects.glyph.pGlyph.isCompatible"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.isCompatible</span></a> = isCompatible<span class="argspec">(self, strong<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3253,12 +3141,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.isMixedReference"></a>
 
 ### `isMixedReference`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.isMixedReference" href="#-typerig.proxy.objects.glyph.pGlyph.isMixedReference"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.isMixedReference</span></a> = isMixedReference<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3266,12 +3151,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.reportLayerComp"></a>
 
 ### `reportLayerComp`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.reportLayerComp" href="#-typerig.proxy.objects.glyph.pGlyph.reportLayerComp"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.reportLayerComp</span></a> = reportLayerComp<span class="argspec">(self, strong<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3279,12 +3161,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.update"></a>
 
 ### `update`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.update" href="#-typerig.proxy.objects.glyph.pGlyph.update"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.update</span></a> = update<span class="argspec">(self, fl<span class="parameter-default">=True</span>, fg<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3295,12 +3174,9 @@ Args:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.updateObject"></a>
 
 ### `updateObject`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.updateObject" href="#-typerig.proxy.objects.glyph.pGlyph.updateObject"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.updateObject</span></a> = updateObject<span class="argspec">(self, flObject, undoMessage<span class="parameter-default">='TypeRig'</span>, verbose<span class="parameter-default">=True</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3311,12 +3187,9 @@ Args:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.selectedNodeIndices"></a>
 
 ### `selectedNodeIndices`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.selectedNodeIndices" href="#-typerig.proxy.objects.glyph.pGlyph.selectedNodeIndices"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.selectedNodeIndices</span></a> = selectedNodeIndices<span class="argspec">(self, filterOn<span class="parameter-default">=False</span>, deep<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3328,12 +3201,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.selected"></a>
 
 ### `selected`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.selected" href="#-typerig.proxy.objects.glyph.pGlyph.selected"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.selected</span></a> = selected<span class="argspec">(self, filterOn<span class="parameter-default">=False</span>, deep<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3345,12 +3215,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.selectedNodes"></a>
 
 ### `selectedNodes`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.selectedNodes" href="#-typerig.proxy.objects.glyph.pGlyph.selectedNodes"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.selectedNodes</span></a> = selectedNodes<span class="argspec">(self, layer<span class="parameter-default">=None</span>, filterOn<span class="parameter-default">=False</span>, extend<span class="parameter-default">=None</span>, deep<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3363,12 +3230,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.selectedAtContours"></a>
 
 ### `selectedAtContours`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.selectedAtContours" href="#-typerig.proxy.objects.glyph.pGlyph.selectedAtContours"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.selectedAtContours</span></a> = selectedAtContours<span class="argspec">(self, index<span class="parameter-default">=True</span>, layer<span class="parameter-default">=None</span>, filterOn<span class="parameter-default">=False</span>, deep<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3382,12 +3246,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.selectedAtShapes"></a>
 
 ### `selectedAtShapes`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.selectedAtShapes" href="#-typerig.proxy.objects.glyph.pGlyph.selectedAtShapes"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.selectedAtShapes</span></a> = selectedAtShapes<span class="argspec">(self, index<span class="parameter-default">=True</span>, filterOn<span class="parameter-default">=False</span>, layer<span class="parameter-default">=None</span>, deep<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3403,12 +3264,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.selectedShapeIndices"></a>
 
 ### `selectedShapeIndices`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.selectedShapeIndices" href="#-typerig.proxy.objects.glyph.pGlyph.selectedShapeIndices"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.selectedShapeIndices</span></a> = selectedShapeIndices<span class="argspec">(self, select_all<span class="parameter-default">=False</span>, deep<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3420,12 +3278,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.selectedShapes"></a>
 
 ### `selectedShapes`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.selectedShapes" href="#-typerig.proxy.objects.glyph.pGlyph.selectedShapes"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.selectedShapes</span></a> = selectedShapes<span class="argspec">(self, layer<span class="parameter-default">=None</span>, select_all<span class="parameter-default">=False</span>, deep<span class="parameter-default">=False</span>, extend<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3433,12 +3288,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.selectedCoords"></a>
 
 ### `selectedCoords`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.selectedCoords" href="#-typerig.proxy.objects.glyph.pGlyph.selectedCoords"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.selectedCoords</span></a> = selectedCoords<span class="argspec">(self, layer<span class="parameter-default">=None</span>, filterOn<span class="parameter-default">=False</span>, applyTransform<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3452,12 +3304,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.selectedSegments"></a>
 
 ### `selectedSegments`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.selectedSegments" href="#-typerig.proxy.objects.glyph.pGlyph.selectedSegments"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.selectedSegments</span></a> = selectedSegments<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3469,12 +3318,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.findNode"></a>
 
 ### `findNode`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.findNode" href="#-typerig.proxy.objects.glyph.pGlyph.findNode"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.findNode</span></a> = findNode<span class="argspec">(self, nodeName, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3482,12 +3328,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.findNodeCoords"></a>
 
 ### `findNodeCoords`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.findNodeCoords" href="#-typerig.proxy.objects.glyph.pGlyph.findNodeCoords"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.findNodeCoords</span></a> = findNodeCoords<span class="argspec">(self, nodeName, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3495,12 +3338,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.mapNodes2Times"></a>
 
 ### `mapNodes2Times`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.mapNodes2Times" href="#-typerig.proxy.objects.glyph.pGlyph.mapNodes2Times"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.mapNodes2Times</span></a> = mapNodes2Times<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3510,12 +3350,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.mapTimes2Nodes"></a>
 
 ### `mapTimes2Nodes`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.mapTimes2Nodes" href="#-typerig.proxy.objects.glyph.pGlyph.mapTimes2Nodes"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.mapTimes2Nodes</span></a> = mapTimes2Nodes<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3525,12 +3362,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.getSegment"></a>
 
 ### `getSegment`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.getSegment" href="#-typerig.proxy.objects.glyph.pGlyph.getSegment"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.getSegment</span></a> = getSegment<span class="argspec">(self, cID, nID, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3544,12 +3378,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.segments"></a>
 
 ### `segments`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.segments" href="#-typerig.proxy.objects.glyph.pGlyph.segments"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.segments</span></a> = segments<span class="argspec">(self, cID, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3562,12 +3393,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.nodes4segments"></a>
 
 ### `nodes4segments`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.nodes4segments" href="#-typerig.proxy.objects.glyph.pGlyph.nodes4segments"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.nodes4segments</span></a> = nodes4segments<span class="argspec">(self, cID, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3580,12 +3408,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.insertNodesAt"></a>
 
 ### `insertNodesAt`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.insertNodesAt" href="#-typerig.proxy.objects.glyph.pGlyph.insertNodesAt"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.insertNodesAt</span></a> = insertNodesAt<span class="argspec">(self, cID, nID, nodeList, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3600,12 +3425,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.removeNodes"></a>
 
 ### `removeNodes`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.removeNodes" href="#-typerig.proxy.objects.glyph.pGlyph.removeNodes"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.removeNodes</span></a> = removeNodes<span class="argspec">(self, cID, nodeList, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3619,12 +3441,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.insertNodeAt"></a>
 
 ### `insertNodeAt`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.insertNodeAt" href="#-typerig.proxy.objects.glyph.pGlyph.insertNodeAt"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.insertNodeAt</span></a> = insertNodeAt<span class="argspec">(self, cID, nID_time, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3639,12 +3458,9 @@ so inserting a node at .5 t between nodes with indexes 3 and 4 will be 3 (index)
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.removeNodeAt"></a>
 
 ### `removeNodeAt`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.removeNodeAt" href="#-typerig.proxy.objects.glyph.pGlyph.removeNodeAt"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.removeNodeAt</span></a> = removeNodeAt<span class="argspec">(self, cID, nID, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3658,12 +3474,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.translate"></a>
 
 ### `translate`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.translate" href="#-typerig.proxy.objects.glyph.pGlyph.translate"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.translate</span></a> = translate<span class="argspec">(self, dx, dy, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3676,12 +3489,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.scale"></a>
 
 ### `scale`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.scale" href="#-typerig.proxy.objects.glyph.pGlyph.scale"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.scale</span></a> = scale<span class="argspec">(self, sx, sy, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3694,12 +3504,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.slant"></a>
 
 ### `slant`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.slant" href="#-typerig.proxy.objects.glyph.pGlyph.slant"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.slant</span></a> = slant<span class="argspec">(self, deg, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3712,12 +3519,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.rotate"></a>
 
 ### `rotate`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.rotate" href="#-typerig.proxy.objects.glyph.pGlyph.rotate"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.rotate</span></a> = rotate<span class="argspec">(self, deg, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3730,12 +3534,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.blendShapes"></a>
 
 ### `blendShapes`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.blendShapes" href="#-typerig.proxy.objects.glyph.pGlyph.blendShapes"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.blendShapes</span></a> = blendShapes<span class="argspec">(self, shapeA, shapeB, blendTimes, outputFL<span class="parameter-default">=True</span>, blendMode<span class="parameter-default">=0</span>, engine<span class="parameter-default">='fg'</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3752,12 +3553,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.getLSB"></a>
 
 ### `getLSB`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.getLSB" href="#-typerig.proxy.objects.glyph.pGlyph.getLSB"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.getLSB</span></a> = getLSB<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3765,12 +3563,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.getAdvance"></a>
 
 ### `getAdvance`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.getAdvance" href="#-typerig.proxy.objects.glyph.pGlyph.getAdvance"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.getAdvance</span></a> = getAdvance<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3778,12 +3573,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.getRSB"></a>
 
 ### `getRSB`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.getRSB" href="#-typerig.proxy.objects.glyph.pGlyph.getRSB"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.getRSB</span></a> = getRSB<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3791,12 +3583,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.getBounds"></a>
 
 ### `getBounds`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.getBounds" href="#-typerig.proxy.objects.glyph.pGlyph.getBounds"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.getBounds</span></a> = getBounds<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3804,12 +3593,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.setLSB"></a>
 
 ### `setLSB`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.setLSB" href="#-typerig.proxy.objects.glyph.pGlyph.setLSB"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.setLSB</span></a> = setLSB<span class="argspec">(self, newLSB, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3817,12 +3603,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.setRSB"></a>
 
 ### `setRSB`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.setRSB" href="#-typerig.proxy.objects.glyph.pGlyph.setRSB"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.setRSB</span></a> = setRSB<span class="argspec">(self, newRSB, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3830,12 +3613,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.setAdvance"></a>
 
 ### `setAdvance`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.setAdvance" href="#-typerig.proxy.objects.glyph.pGlyph.setAdvance"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.setAdvance</span></a> = setAdvance<span class="argspec">(self, newAdvance, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3843,12 +3623,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.setLSBeq"></a>
 
 ### `setLSBeq`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.setLSBeq" href="#-typerig.proxy.objects.glyph.pGlyph.setLSBeq"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.setLSBeq</span></a> = setLSBeq<span class="argspec">(self, equationStr, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3856,12 +3633,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.setRSBeq"></a>
 
 ### `setRSBeq`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.setRSBeq" href="#-typerig.proxy.objects.glyph.pGlyph.setRSBeq"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.setRSBeq</span></a> = setRSBeq<span class="argspec">(self, equationStr, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3869,12 +3643,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.setADVeq"></a>
 
 ### `setADVeq`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.setADVeq" href="#-typerig.proxy.objects.glyph.pGlyph.setADVeq"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.setADVeq</span></a> = setADVeq<span class="argspec">(self, equationStr, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3882,12 +3653,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.getSBeq"></a>
 
 ### `getSBeq`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.getSBeq" href="#-typerig.proxy.objects.glyph.pGlyph.getSBeq"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.getSBeq</span></a> = getSBeq<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3895,12 +3663,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.fontMetricsInfo"></a>
 
 ### `fontMetricsInfo`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.fontMetricsInfo" href="#-typerig.proxy.objects.glyph.pGlyph.fontMetricsInfo"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.fontMetricsInfo</span></a> = fontMetricsInfo<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3912,12 +3677,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.anchors"></a>
 
 ### `anchors`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.anchors" href="#-typerig.proxy.objects.glyph.pGlyph.anchors"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.anchors</span></a> = anchors<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3925,12 +3687,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.addAnchor"></a>
 
 ### `addAnchor`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.addAnchor" href="#-typerig.proxy.objects.glyph.pGlyph.addAnchor"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.addAnchor</span></a> = addAnchor<span class="argspec">(self, coordTuple, name, layer<span class="parameter-default">=None</span>, isAnchor<span class="parameter-default">=True</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3945,12 +3704,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.newAnchor"></a>
 
 ### `newAnchor`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.newAnchor" href="#-typerig.proxy.objects.glyph.pGlyph.newAnchor"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.newAnchor</span></a> = newAnchor<span class="argspec">(self, coordTuple, name, anchorType<span class="parameter-default">=1</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3958,12 +3714,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.clearAnchors"></a>
 
 ### `clearAnchors`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.clearAnchors" href="#-typerig.proxy.objects.glyph.pGlyph.clearAnchors"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.clearAnchors</span></a> = clearAnchors<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3971,12 +3724,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.findAnchor"></a>
 
 ### `findAnchor`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.findAnchor" href="#-typerig.proxy.objects.glyph.pGlyph.findAnchor"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.findAnchor</span></a> = findAnchor<span class="argspec">(self, anchorName, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3984,12 +3734,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.findAnchorCoords"></a>
 
 ### `findAnchorCoords`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.findAnchorCoords" href="#-typerig.proxy.objects.glyph.pGlyph.findAnchorCoords"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.findAnchorCoords</span></a> = findAnchorCoords<span class="argspec">(self, anchorName, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -3997,12 +3744,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.guidelines"></a>
 
 ### `guidelines`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.guidelines" href="#-typerig.proxy.objects.glyph.pGlyph.guidelines"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.guidelines</span></a> = guidelines<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -4010,12 +3754,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.addGuideline"></a>
 
 ### `addGuideline`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.addGuideline" href="#-typerig.proxy.objects.glyph.pGlyph.addGuideline"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.addGuideline</span></a> = addGuideline<span class="argspec">(self, coordTuple, layer<span class="parameter-default">=None</span>, angle<span class="parameter-default">=0</span>, name<span class="parameter-default">=''</span>, tag<span class="parameter-default">=''</span>, color<span class="parameter-default">='darkMagenta'</span>, style<span class="parameter-default">='gsGlyphGuideline'</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -4030,12 +3771,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.draw"></a>
 
 ### `draw`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.draw" href="#-typerig.proxy.objects.glyph.pGlyph.draw"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.draw</span></a> = draw<span class="argspec">(self, pen, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -4043,12 +3781,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.pGlyph.drawPoints"></a>
 
 ### `drawPoints`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.pGlyph.drawPoints" href="#-typerig.proxy.objects.glyph.pGlyph.drawPoints"><span class="function-name">typerig.proxy.objects.glyph.pGlyph.drawPoints</span></a> = drawPoints<span class="argspec">(self, pen, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#pGlyph">typerig.proxy.objects.glyph.pGlyph</a> method</span></dt><dd>
 
@@ -4056,22 +3791,17 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.eGlyph"></a>
 
 ## `eGlyph`
 
-
 <dt class="class"><h2><span class="class-name">typerig.proxy.objects.glyph.eGlyph</span> = <a name="typerig.proxy.objects.glyph.eGlyph" href="#typerig.proxy.objects.glyph.eGlyph">class eGlyph</a>(<a href="./typerig.proxy.objects.glyph.html#pGlyph">pGlyph</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Extended representation of the Proxy Glyph, adding some advanced functionality
 
 Constructor:
         pGlyph() - default represents the current glyph and current font
         pGlyph(fgFont, fgGlyph)</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.proxy.objects.glyph.html#eGlyph">eGlyph</a></dd><dd><a href="./typerig.proxy.objects.glyph.html#pGlyph">pGlyph</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="eGlyph-bindCompMetrics" href="#eGlyph-bindCompMetrics"><span class="function-name">bindCompMetrics</span></a><span class="argspec">(self, layer<span class="parameter-default">=None</span>, bindIndex<span class="parameter-default">=None</span>)</span></dt><dd>
 
@@ -4293,7 +4023,7 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.proxy.objects.glyph.html#pGlyph">pGlyph</a></h4><dl class="function"><dt><a name="eGlyph-__init__" href="#eGlyph-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *argv)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.proxy.objects.glyph.html#pGlyph">pGlyph</a></h4><dl class="function"><dt><a name="eGlyph-__init__" href="#eGlyph-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *argv)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -5068,7 +4798,7 @@ Args:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.proxy.objects.glyph.html#pGlyph">pGlyph</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.proxy.objects.glyph.html#pGlyph">pGlyph</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -5100,11 +4830,9 @@ Args:
 </dl>
 </dd>
 
-
 <a name="typerig.proxy.objects.glyph.eGlyph.breakContour"></a>
 
 ### `breakContour`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.eGlyph.breakContour" href="#-typerig.proxy.objects.glyph.eGlyph.breakContour"><span class="function-name">typerig.proxy.objects.glyph.eGlyph.breakContour</span></a> = breakContour<span class="argspec">(self, contourId, nodeId, layer<span class="parameter-default">=None</span>, expand<span class="parameter-default">=0</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#eGlyph">typerig.proxy.objects.glyph.eGlyph</a> method</span></dt><dd>
 
@@ -5120,12 +4848,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.eGlyph.splitContour"></a>
 
 ### `splitContour`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.eGlyph.splitContour" href="#-typerig.proxy.objects.glyph.eGlyph.splitContour"><span class="function-name">typerig.proxy.objects.glyph.eGlyph.splitContour</span></a> = splitContour<span class="argspec">(self, scnPairs<span class="parameter-default">=None</span>, layers<span class="parameter-default">=None</span>, expand<span class="parameter-default">=0</span>, close<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#eGlyph">typerig.proxy.objects.glyph.eGlyph</a> method</span></dt><dd>
 
@@ -5142,12 +4867,9 @@ Return:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.eGlyph.dropGuide"></a>
 
 ### `dropGuide`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.eGlyph.dropGuide" href="#-typerig.proxy.objects.glyph.eGlyph.dropGuide"><span class="function-name">typerig.proxy.objects.glyph.eGlyph.dropGuide</span></a> = dropGuide<span class="argspec">(self, nodes<span class="parameter-default">=None</span>, layers<span class="parameter-default">=None</span>, name<span class="parameter-default">='*DropGuideline'</span>, tag<span class="parameter-default">=''</span>, color<span class="parameter-default">='darkMagenta'</span>, flip<span class="parameter-default">=(1, 1)</span>, style<span class="parameter-default">='gsGlyphGuideline'</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#eGlyph">typerig.proxy.objects.glyph.eGlyph</a> method</span></dt><dd>
 
@@ -5172,12 +4894,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.eGlyph.copyLSBbyName"></a>
 
 ### `copyLSBbyName`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.eGlyph.copyLSBbyName" href="#-typerig.proxy.objects.glyph.eGlyph.copyLSBbyName"><span class="function-name">typerig.proxy.objects.glyph.eGlyph.copyLSBbyName</span></a> = copyLSBbyName<span class="argspec">(self, glyphName, layers<span class="parameter-default">=None</span>, order<span class="parameter-default">=0</span>, adjustPercent<span class="parameter-default">=100</span>, adjustUnits<span class="parameter-default">=0</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#eGlyph">typerig.proxy.objects.glyph.eGlyph</a> method</span></dt><dd>
 
@@ -5195,12 +4914,9 @@ Return:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.eGlyph.copyRSBbyName"></a>
 
 ### `copyRSBbyName`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.eGlyph.copyRSBbyName" href="#-typerig.proxy.objects.glyph.eGlyph.copyRSBbyName"><span class="function-name">typerig.proxy.objects.glyph.eGlyph.copyRSBbyName</span></a> = copyRSBbyName<span class="argspec">(self, glyphName, layers<span class="parameter-default">=None</span>, order<span class="parameter-default">=0</span>, adjustPercent<span class="parameter-default">=100</span>, adjustUnits<span class="parameter-default">=0</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#eGlyph">typerig.proxy.objects.glyph.eGlyph</a> method</span></dt><dd>
 
@@ -5218,12 +4934,9 @@ Return:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.eGlyph.copyADVbyName"></a>
 
 ### `copyADVbyName`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.eGlyph.copyADVbyName" href="#-typerig.proxy.objects.glyph.eGlyph.copyADVbyName"><span class="function-name">typerig.proxy.objects.glyph.eGlyph.copyADVbyName</span></a> = copyADVbyName<span class="argspec">(self, glyphName, layers<span class="parameter-default">=None</span>, adjustPercent<span class="parameter-default">=100</span>, adjustUnits<span class="parameter-default">=0</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#eGlyph">typerig.proxy.objects.glyph.eGlyph</a> method</span></dt><dd>
 
@@ -5240,12 +4953,9 @@ Return:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.eGlyph.copyMetricsbyName"></a>
 
 ### `copyMetricsbyName`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.eGlyph.copyMetricsbyName" href="#-typerig.proxy.objects.glyph.eGlyph.copyMetricsbyName"><span class="function-name">typerig.proxy.objects.glyph.eGlyph.copyMetricsbyName</span></a> = copyMetricsbyName<span class="argspec">(self, metricTriple<span class="parameter-default">=(None, None, None)</span>, layers<span class="parameter-default">=None</span>, order<span class="parameter-default">=(0, 0, 0)</span>, adjustPercent<span class="parameter-default">=(100, 100, 100)</span>, adjustUnits<span class="parameter-default">=(0, 0, 0)</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#eGlyph">typerig.proxy.objects.glyph.eGlyph</a> method</span></dt><dd>
 
@@ -5263,12 +4973,9 @@ Return:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.eGlyph.bindCompMetrics"></a>
 
 ### `bindCompMetrics`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.eGlyph.bindCompMetrics" href="#-typerig.proxy.objects.glyph.eGlyph.bindCompMetrics"><span class="function-name">typerig.proxy.objects.glyph.eGlyph.bindCompMetrics</span></a> = bindCompMetrics<span class="argspec">(self, layer<span class="parameter-default">=None</span>, bindIndex<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#eGlyph">typerig.proxy.objects.glyph.eGlyph</a> method</span></dt><dd>
 
@@ -5276,12 +4983,9 @@ Return:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.eGlyph.blendLayers"></a>
 
 ### `blendLayers`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.eGlyph.blendLayers" href="#-typerig.proxy.objects.glyph.eGlyph.blendLayers"><span class="function-name">typerig.proxy.objects.glyph.eGlyph.blendLayers</span></a> = blendLayers<span class="argspec">(self, layerA, layerB, blendTimes, outputFL<span class="parameter-default">=True</span>, blendMode<span class="parameter-default">=0</span>, engine<span class="parameter-default">='fg'</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#eGlyph">typerig.proxy.objects.glyph.eGlyph</a> method</span></dt><dd>
 
@@ -5298,12 +5002,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.eGlyph.getAttachmentCenters"></a>
 
 ### `getAttachmentCenters`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.eGlyph.getAttachmentCenters" href="#-typerig.proxy.objects.glyph.eGlyph.getAttachmentCenters"><span class="function-name">typerig.proxy.objects.glyph.eGlyph.getAttachmentCenters</span></a> = getAttachmentCenters<span class="argspec">(self, layer, tolerance<span class="parameter-default">=5</span>, applyTransform<span class="parameter-default">=True</span>, getAll<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#eGlyph">typerig.proxy.objects.glyph.eGlyph</a> method</span></dt><dd>
 
@@ -5312,12 +5013,9 @@ Note: Determine diacritic to glyph attachment positions (for anchor placement)</
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.eGlyph.getNewBaseCoords"></a>
 
 ### `getNewBaseCoords`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.eGlyph.getNewBaseCoords" href="#-typerig.proxy.objects.glyph.eGlyph.getNewBaseCoords"><span class="function-name">typerig.proxy.objects.glyph.eGlyph.getNewBaseCoords</span></a> = getNewBaseCoords<span class="argspec">(self, layer, adjustTuple, alignTuple, tolerance<span class="parameter-default">=5</span>, italic<span class="parameter-default">=False</span>, initPosTuple<span class="parameter-default">=(0.0, 0.0)</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#eGlyph">typerig.proxy.objects.glyph.eGlyph</a> method</span></dt><dd>
 
@@ -5338,12 +5036,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.eGlyph.dropAnchor"></a>
 
 ### `dropAnchor`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.eGlyph.dropAnchor" href="#-typerig.proxy.objects.glyph.eGlyph.dropAnchor"><span class="function-name">typerig.proxy.objects.glyph.eGlyph.dropAnchor</span></a> = dropAnchor<span class="argspec">(self, name, layer, coordTuple, alignTuple<span class="parameter-default">=(None, None)</span>, tolerance<span class="parameter-default">=5</span>, italic<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#eGlyph">typerig.proxy.objects.glyph.eGlyph</a> method</span></dt><dd>
 
@@ -5364,12 +5059,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.eGlyph.moveAnchor"></a>
 
 ### `moveAnchor`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.eGlyph.moveAnchor" href="#-typerig.proxy.objects.glyph.eGlyph.moveAnchor"><span class="function-name">typerig.proxy.objects.glyph.eGlyph.moveAnchor</span></a> = moveAnchor<span class="argspec">(self, name, layer, coordTuple<span class="parameter-default">=(0, 0)</span>, alignTuple<span class="parameter-default">=(None, None)</span>, tolerance<span class="parameter-default">=5</span>, italic<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#eGlyph">typerig.proxy.objects.glyph.eGlyph</a> method</span></dt><dd>
 
@@ -5390,12 +5082,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.eGlyph.reorder_shapes"></a>
 
 ### `reorder_shapes`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.eGlyph.reorder_shapes" href="#-typerig.proxy.objects.glyph.eGlyph.reorder_shapes"><span class="function-name">typerig.proxy.objects.glyph.eGlyph.reorder_shapes</span></a> = reorder_shapes<span class="argspec">(self, layer<span class="parameter-default">=None</span>, mode<span class="parameter-default">=(0, 0)</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#eGlyph">typerig.proxy.objects.glyph.eGlyph</a> method</span></dt><dd>
 
@@ -5409,12 +5098,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.glyph.eGlyph.ungroup_all_shapes"></a>
 
 ### `ungroup_all_shapes`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.glyph.eGlyph.ungroup_all_shapes" href="#-typerig.proxy.objects.glyph.eGlyph.ungroup_all_shapes"><span class="function-name">typerig.proxy.objects.glyph.eGlyph.ungroup_all_shapes</span></a> = ungroup_all_shapes<span class="argspec">(self, layer<span class="parameter-default">=None</span>, applyTransform<span class="parameter-default">=True</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.glyph.html#eGlyph">typerig.proxy.objects.glyph.eGlyph</a> method</span></dt><dd>
 
@@ -5427,4 +5113,3 @@ Returns:
         None</pre>
 
 </dd></dl>
-

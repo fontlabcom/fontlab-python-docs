@@ -1,12 +1,8 @@
-
-
 <a name="fontlab.flTextBlock"></a>
 
 # `flTextBlock`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flTextBlock</span> = <a name="fontlab.flTextBlock" href="#fontlab.flTextBlock">class flTextBlock</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flTextBlock representation
 
@@ -15,7 +11,6 @@ Constructors:
   flTextBlock(flObject)
   flTextBlock(flTextBlock)
   flTextBlock(flPackage, flTextObject[, int font_size=42[, int formatMode=tbfText[, QRectF canvas_rect=QRectF(0,0, 800,600)]]])</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flTextBlock-__delattr__" href="#flTextBlock-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -573,7 +568,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flTextBlock-cloneObject" href="#flTextBlock-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flTextBlock-cloneObject" href="#flTextBlock-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">flObject <a href="#fontlab.flTextBlock-cloneObject">cloneObject</a>(const flObject&);</pre>
 
@@ -599,7 +594,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>editMode</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>editMode</dt>
 <dd>
 
 <pre class="doc" markdown="0">EditMode</pre>
@@ -768,7 +763,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flTextBlock-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -776,11 +771,9 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 
-
 <a name="fontlab.flTextBlock.activeObjectChanged"></a>
 
 ## `activeObjectChanged`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.activeObjectChanged" href="#-fontlab.flTextBlock.activeObjectChanged"><span class="function-name">fontlab.flTextBlock.activeObjectChanged</span></a> = activeObjectChanged<span class="argspec">(...)</span></dt><dd>
 
@@ -788,12 +781,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.activeRowRect"></a>
 
 ## `activeRowRect`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.activeRowRect" href="#-fontlab.flTextBlock.activeRowRect"><span class="function-name">fontlab.flTextBlock.activeRowRect</span></a> = activeRowRect<span class="argspec">(...)</span></dt><dd>
 
@@ -801,12 +791,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.addFeature"></a>
 
 ## `addFeature`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.addFeature" href="#-fontlab.flTextBlock.addFeature"><span class="function-name">fontlab.flTextBlock.addFeature</span></a> = addFeature<span class="argspec">(...)</span></dt><dd>
 
@@ -814,12 +801,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.changed"></a>
 
 ## `changed`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.changed" href="#-fontlab.flTextBlock.changed"><span class="function-name">fontlab.flTextBlock.changed</span></a> = changed<span class="argspec">(...)</span></dt><dd>
 
@@ -827,12 +811,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.charsCount"></a>
 
 ## `charsCount`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.charsCount" href="#-fontlab.flTextBlock.charsCount"><span class="function-name">fontlab.flTextBlock.charsCount</span></a> = charsCount<span class="argspec">(...)</span></dt><dd>
 
@@ -840,12 +821,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.checkInitHistoryState"></a>
 
 ## `checkInitHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.checkInitHistoryState" href="#-fontlab.flTextBlock.checkInitHistoryState"><span class="function-name">fontlab.flTextBlock.checkInitHistoryState</span></a> = checkInitHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -853,12 +831,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.clearAboveHistory"></a>
 
 ## `clearAboveHistory`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.clearAboveHistory" href="#-fontlab.flTextBlock.clearAboveHistory"><span class="function-name">fontlab.flTextBlock.clearAboveHistory</span></a> = clearAboveHistory<span class="argspec">(...)</span></dt><dd>
 
@@ -866,12 +841,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.clearFlag"></a>
 
 ## `clearFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.clearFlag" href="#-fontlab.flTextBlock.clearFlag"><span class="function-name">fontlab.flTextBlock.clearFlag</span></a> = clearFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -879,12 +851,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.clearFlags"></a>
 
 ## `clearFlags`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.clearFlags" href="#-fontlab.flTextBlock.clearFlags"><span class="function-name">fontlab.flTextBlock.clearFlags</span></a> = clearFlags<span class="argspec">(...)</span></dt><dd>
 
@@ -892,12 +861,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.clone"></a>
 
 ## `clone`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.clone" href="#-fontlab.flTextBlock.clone"><span class="function-name">fontlab.flTextBlock.clone</span></a> = clone<span class="argspec">(...)</span></dt><dd>
 
@@ -905,12 +871,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.cloneObject"></a>
 
 ## `cloneObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.cloneObject" href="#-fontlab.flTextBlock.cloneObject"><span class="function-name">fontlab.flTextBlock.cloneObject</span></a> = cloneObject<span class="argspec">(...)</span></dt><dd>
 
@@ -918,12 +881,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.createHistoryState"></a>
 
 ## `createHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.createHistoryState" href="#-fontlab.flTextBlock.createHistoryState"><span class="function-name">fontlab.flTextBlock.createHistoryState</span></a> = createHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -931,12 +891,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.createInstance"></a>
 
 ## `createInstance`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.createInstance" href="#-fontlab.flTextBlock.createInstance"><span class="function-name">fontlab.flTextBlock.createInstance</span></a> = createInstance<span class="argspec">(...)</span></dt><dd>
 
@@ -944,12 +901,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.createObject"></a>
 
 ## `createObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.createObject" href="#-fontlab.flTextBlock.createObject"><span class="function-name">fontlab.flTextBlock.createObject</span></a> = createObject<span class="argspec">(...)</span></dt><dd>
 
@@ -957,12 +911,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.currentHistoryState"></a>
 
 ## `currentHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.currentHistoryState" href="#-fontlab.flTextBlock.currentHistoryState"><span class="function-name">fontlab.flTextBlock.currentHistoryState</span></a> = currentHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -970,12 +921,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.drawContent"></a>
 
 ## `drawContent`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.drawContent" href="#-fontlab.flTextBlock.drawContent"><span class="function-name">fontlab.flTextBlock.drawContent</span></a> = drawContent<span class="argspec">(...)</span></dt><dd>
 
@@ -983,12 +931,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.editMode"></a>
 
 ## `editMode`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.editMode</dt>
 <dd>
@@ -998,12 +943,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.features"></a>
 
 ## `features`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.features" href="#-fontlab.flTextBlock.features"><span class="function-name">fontlab.flTextBlock.features</span></a> = features<span class="argspec">(...)</span></dt><dd>
 
@@ -1011,12 +953,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.flag"></a>
 
 ## `flag`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.flag" href="#-fontlab.flTextBlock.flag"><span class="function-name">fontlab.flTextBlock.flag</span></a> = flag<span class="argspec">(...)</span></dt><dd>
 
@@ -1024,20 +963,15 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.flObjectFlags"></a>
 
 ## `flObjectFlags`
 
-
 <span class="other-name">fontlab.flTextBlock.flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}
-
 
 <a name="fontlab.flTextBlock.fontSize"></a>
 
 ## `fontSize`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.fontSize</dt>
 <dd>
@@ -1047,12 +981,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.formatChanged"></a>
 
 ## `formatChanged`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.formatChanged" href="#-fontlab.flTextBlock.formatChanged"><span class="function-name">fontlab.flTextBlock.formatChanged</span></a> = formatChanged<span class="argspec">(...)</span></dt><dd>
 
@@ -1060,12 +991,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.formatMode"></a>
 
 ## `formatMode`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.formatMode</dt>
 <dd>
@@ -1075,12 +1003,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.frameRect"></a>
 
 ## `frameRect`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.frameRect</dt>
 <dd>
@@ -1090,12 +1015,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.getActiveGlyph"></a>
 
 ## `getActiveGlyph`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getActiveGlyph" href="#-fontlab.flTextBlock.getActiveGlyph"><span class="function-name">fontlab.flTextBlock.getActiveGlyph</span></a> = getActiveGlyph<span class="argspec">(...)</span></dt><dd>
 
@@ -1103,12 +1025,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getAllGlyphs"></a>
 
 ## `getAllGlyphs`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getAllGlyphs" href="#-fontlab.flTextBlock.getAllGlyphs"><span class="function-name">fontlab.flTextBlock.getAllGlyphs</span></a> = getAllGlyphs<span class="argspec">(...)</span></dt><dd>
 
@@ -1116,12 +1035,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getCurrentPosition"></a>
 
 ## `getCurrentPosition`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getCurrentPosition" href="#-fontlab.flTextBlock.getCurrentPosition"><span class="function-name">fontlab.flTextBlock.getCurrentPosition</span></a> = getCurrentPosition<span class="argspec">(...)</span></dt><dd>
 
@@ -1129,12 +1045,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getGlyphAt"></a>
 
 ## `getGlyphAt`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getGlyphAt" href="#-fontlab.flTextBlock.getGlyphAt"><span class="function-name">fontlab.flTextBlock.getGlyphAt</span></a> = getGlyphAt<span class="argspec">(...)</span></dt><dd>
 
@@ -1142,12 +1055,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getGlyphInfo"></a>
 
 ## `getGlyphInfo`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getGlyphInfo" href="#-fontlab.flTextBlock.getGlyphInfo"><span class="function-name">fontlab.flTextBlock.getGlyphInfo</span></a> = getGlyphInfo<span class="argspec">(...)</span></dt><dd>
 
@@ -1155,12 +1065,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getGlyphsInLine"></a>
 
 ## `getGlyphsInLine`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getGlyphsInLine" href="#-fontlab.flTextBlock.getGlyphsInLine"><span class="function-name">fontlab.flTextBlock.getGlyphsInLine</span></a> = getGlyphsInLine<span class="argspec">(...)</span></dt><dd>
 
@@ -1168,12 +1075,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getGlyphTransform"></a>
 
 ## `getGlyphTransform`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getGlyphTransform" href="#-fontlab.flTextBlock.getGlyphTransform"><span class="function-name">fontlab.flTextBlock.getGlyphTransform</span></a> = getGlyphTransform<span class="argspec">(...)</span></dt><dd>
 
@@ -1181,12 +1085,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getHitGlyph"></a>
 
 ## `getHitGlyph`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getHitGlyph" href="#-fontlab.flTextBlock.getHitGlyph"><span class="function-name">fontlab.flTextBlock.getHitGlyph</span></a> = getHitGlyph<span class="argspec">(...)</span></dt><dd>
 
@@ -1194,12 +1095,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getHitToShapeGlyph"></a>
 
 ## `getHitToShapeGlyph`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getHitToShapeGlyph" href="#-fontlab.flTextBlock.getHitToShapeGlyph"><span class="function-name">fontlab.flTextBlock.getHitToShapeGlyph</span></a> = getHitToShapeGlyph<span class="argspec">(...)</span></dt><dd>
 
@@ -1207,12 +1105,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getHitToShapes"></a>
 
 ## `getHitToShapes`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getHitToShapes" href="#-fontlab.flTextBlock.getHitToShapes"><span class="function-name">fontlab.flTextBlock.getHitToShapes</span></a> = getHitToShapes<span class="argspec">(...)</span></dt><dd>
 
@@ -1220,12 +1115,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getIntersectsGlyphs"></a>
 
 ## `getIntersectsGlyphs`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getIntersectsGlyphs" href="#-fontlab.flTextBlock.getIntersectsGlyphs"><span class="function-name">fontlab.flTextBlock.getIntersectsGlyphs</span></a> = getIntersectsGlyphs<span class="argspec">(...)</span></dt><dd>
 
@@ -1233,12 +1125,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getLineIndex"></a>
 
 ## `getLineIndex`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getLineIndex" href="#-fontlab.flTextBlock.getLineIndex"><span class="function-name">fontlab.flTextBlock.getLineIndex</span></a> = getLineIndex<span class="argspec">(...)</span></dt><dd>
 
@@ -1246,12 +1135,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getLineLocation"></a>
 
 ## `getLineLocation`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getLineLocation" href="#-fontlab.flTextBlock.getLineLocation"><span class="function-name">fontlab.flTextBlock.getLineLocation</span></a> = getLineLocation<span class="argspec">(...)</span></dt><dd>
 
@@ -1259,12 +1145,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getMouseHitNode"></a>
 
 ## `getMouseHitNode`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getMouseHitNode" href="#-fontlab.flTextBlock.getMouseHitNode"><span class="function-name">fontlab.flTextBlock.getMouseHitNode</span></a> = getMouseHitNode<span class="argspec">(...)</span></dt><dd>
 
@@ -1272,12 +1155,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getNearbyGlyphs"></a>
 
 ## `getNearbyGlyphs`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getNearbyGlyphs" href="#-fontlab.flTextBlock.getNearbyGlyphs"><span class="function-name">fontlab.flTextBlock.getNearbyGlyphs</span></a> = getNearbyGlyphs<span class="argspec">(...)</span></dt><dd>
 
@@ -1285,12 +1165,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getNextGlyphInLine"></a>
 
 ## `getNextGlyphInLine`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getNextGlyphInLine" href="#-fontlab.flTextBlock.getNextGlyphInLine"><span class="function-name">fontlab.flTextBlock.getNextGlyphInLine</span></a> = getNextGlyphInLine<span class="argspec">(...)</span></dt><dd>
 
@@ -1298,12 +1175,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getPrevGlyphInLine"></a>
 
 ## `getPrevGlyphInLine`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getPrevGlyphInLine" href="#-fontlab.flTextBlock.getPrevGlyphInLine"><span class="function-name">fontlab.flTextBlock.getPrevGlyphInLine</span></a> = getPrevGlyphInLine<span class="argspec">(...)</span></dt><dd>
 
@@ -1311,12 +1185,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getProperties"></a>
 
 ## `getProperties`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getProperties" href="#-fontlab.flTextBlock.getProperties"><span class="function-name">fontlab.flTextBlock.getProperties</span></a> = getProperties<span class="argspec">(...)</span></dt><dd>
 
@@ -1324,12 +1195,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getProperty"></a>
 
 ## `getProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getProperty" href="#-fontlab.flTextBlock.getProperty"><span class="function-name">fontlab.flTextBlock.getProperty</span></a> = getProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -1337,12 +1205,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getPropertyFloat"></a>
 
 ## `getPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getPropertyFloat" href="#-fontlab.flTextBlock.getPropertyFloat"><span class="function-name">fontlab.flTextBlock.getPropertyFloat</span></a> = getPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -1350,12 +1215,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getPropertyInt"></a>
 
 ## `getPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getPropertyInt" href="#-fontlab.flTextBlock.getPropertyInt"><span class="function-name">fontlab.flTextBlock.getPropertyInt</span></a> = getPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -1363,12 +1225,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getScvNode"></a>
 
 ## `getScvNode`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getScvNode" href="#-fontlab.flTextBlock.getScvNode"><span class="function-name">fontlab.flTextBlock.getScvNode</span></a> = getScvNode<span class="argspec">(...)</span></dt><dd>
 
@@ -1376,12 +1235,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getSelectedCharacters"></a>
 
 ## `getSelectedCharacters`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getSelectedCharacters" href="#-fontlab.flTextBlock.getSelectedCharacters"><span class="function-name">fontlab.flTextBlock.getSelectedCharacters</span></a> = getSelectedCharacters<span class="argspec">(...)</span></dt><dd>
 
@@ -1389,12 +1245,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.getSelectedGlyphs"></a>
 
 ## `getSelectedGlyphs`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.getSelectedGlyphs" href="#-fontlab.flTextBlock.getSelectedGlyphs"><span class="function-name">fontlab.flTextBlock.getSelectedGlyphs</span></a> = getSelectedGlyphs<span class="argspec">(...)</span></dt><dd>
 
@@ -1402,12 +1255,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.glyphsBoundsOnCanvas"></a>
 
 ## `glyphsBoundsOnCanvas`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.glyphsBoundsOnCanvas" href="#-fontlab.flTextBlock.glyphsBoundsOnCanvas"><span class="function-name">fontlab.flTextBlock.glyphsBoundsOnCanvas</span></a> = glyphsBoundsOnCanvas<span class="argspec">(...)</span></dt><dd>
 
@@ -1415,12 +1265,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.glyphsChanged"></a>
 
 ## `glyphsChanged`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.glyphsChanged" href="#-fontlab.flTextBlock.glyphsChanged"><span class="function-name">fontlab.flTextBlock.glyphsChanged</span></a> = glyphsChanged<span class="argspec">(...)</span></dt><dd>
 
@@ -1428,12 +1275,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.glyphsCount"></a>
 
 ## `glyphsCount`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.glyphsCount" href="#-fontlab.flTextBlock.glyphsCount"><span class="function-name">fontlab.flTextBlock.glyphsCount</span></a> = glyphsCount<span class="argspec">(...)</span></dt><dd>
 
@@ -1441,12 +1285,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.hasChanges"></a>
 
 ## `hasChanges`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.hasChanges</dt>
 <dd>
@@ -1456,12 +1297,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.hasHistoryState"></a>
 
 ## `hasHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.hasHistoryState" href="#-fontlab.flTextBlock.hasHistoryState"><span class="function-name">fontlab.flTextBlock.hasHistoryState</span></a> = hasHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1469,12 +1307,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.hasHistoryStates"></a>
 
 ## `hasHistoryStates`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.hasHistoryStates</dt>
 <dd>
@@ -1484,12 +1319,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.hasHoveredNodeEdit"></a>
 
 ## `hasHoveredNodeEdit`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.hasHoveredNodeEdit" href="#-fontlab.flTextBlock.hasHoveredNodeEdit"><span class="function-name">fontlab.flTextBlock.hasHoveredNodeEdit</span></a> = hasHoveredNodeEdit<span class="argspec">(...)</span></dt><dd>
 
@@ -1497,12 +1329,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.haveObject"></a>
 
 ## `haveObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.haveObject" href="#-fontlab.flTextBlock.haveObject"><span class="function-name">fontlab.flTextBlock.haveObject</span></a> = haveObject<span class="argspec">(...)</span></dt><dd>
 
@@ -1510,12 +1339,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.haveText"></a>
 
 ## `haveText`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.haveText" href="#-fontlab.flTextBlock.haveText"><span class="function-name">fontlab.flTextBlock.haveText</span></a> = haveText<span class="argspec">(...)</span></dt><dd>
 
@@ -1523,12 +1349,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.historyStates"></a>
 
 ## `historyStates`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.historyStates" href="#-fontlab.flTextBlock.historyStates"><span class="function-name">fontlab.flTextBlock.historyStates</span></a> = historyStates<span class="argspec">(...)</span></dt><dd>
 
@@ -1536,12 +1359,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.hoveredNodeEdit"></a>
 
 ## `hoveredNodeEdit`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.hoveredNodeEdit" href="#-fontlab.flTextBlock.hoveredNodeEdit"><span class="function-name">fontlab.flTextBlock.hoveredNodeEdit</span></a> = hoveredNodeEdit<span class="argspec">(...)</span></dt><dd>
 
@@ -1549,12 +1369,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.hoveredNodeEditDetails"></a>
 
 ## `hoveredNodeEditDetails`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.hoveredNodeEditDetails" href="#-fontlab.flTextBlock.hoveredNodeEditDetails"><span class="function-name">fontlab.flTextBlock.hoveredNodeEditDetails</span></a> = hoveredNodeEditDetails<span class="argspec">(...)</span></dt><dd>
 
@@ -1562,12 +1379,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.id"></a>
 
 ## `id`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.id</dt>
 <dd>
@@ -1577,12 +1391,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.independedAll"></a>
 
 ## `independedAll`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.independedAll" href="#-fontlab.flTextBlock.independedAll"><span class="function-name">fontlab.flTextBlock.independedAll</span></a> = independedAll<span class="argspec">(...)</span></dt><dd>
 
@@ -1590,12 +1401,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.init"></a>
 
 ## `init`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.init" href="#-fontlab.flTextBlock.init"><span class="function-name">fontlab.flTextBlock.init</span></a> = init<span class="argspec">(...)</span></dt><dd>
 
@@ -1603,12 +1411,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.initialHistoryState"></a>
 
 ## `initialHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.initialHistoryState" href="#-fontlab.flTextBlock.initialHistoryState"><span class="function-name">fontlab.flTextBlock.initialHistoryState</span></a> = initialHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1616,12 +1421,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.initiallySelected"></a>
 
 ## `initiallySelected`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.initiallySelected</dt>
 <dd>
@@ -1631,12 +1433,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.instanceType"></a>
 
 ## `instanceType`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.instanceType" href="#-fontlab.flTextBlock.instanceType"><span class="function-name">fontlab.flTextBlock.instanceType</span></a> = instanceType<span class="argspec">(...)</span></dt><dd>
 
@@ -1644,12 +1443,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.isAltPressed"></a>
 
 ## `isAltPressed`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.isAltPressed" href="#-fontlab.flTextBlock.isAltPressed"><span class="function-name">fontlab.flTextBlock.isAltPressed</span></a> = isAltPressed<span class="argspec">(...)</span></dt><dd>
 
@@ -1657,12 +1453,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.isChanged"></a>
 
 ## `isChanged`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.isChanged</dt>
 <dd>
@@ -1672,12 +1465,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.isEqual"></a>
 
 ## `isEqual`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.isEqual" href="#-fontlab.flTextBlock.isEqual"><span class="function-name">fontlab.flTextBlock.isEqual</span></a> = isEqual<span class="argspec">(...)</span></dt><dd>
 
@@ -1685,12 +1475,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.isFramed"></a>
 
 ## `isFramed`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.isFramed" href="#-fontlab.flTextBlock.isFramed"><span class="function-name">fontlab.flTextBlock.isFramed</span></a> = isFramed<span class="argspec">(...)</span></dt><dd>
 
@@ -1698,12 +1485,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.isMetaPressed"></a>
 
 ## `isMetaPressed`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.isMetaPressed" href="#-fontlab.flTextBlock.isMetaPressed"><span class="function-name">fontlab.flTextBlock.isMetaPressed</span></a> = isMetaPressed<span class="argspec">(...)</span></dt><dd>
 
@@ -1711,12 +1495,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.isNull"></a>
 
 ## `isNull`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.isNull</dt>
 <dd>
@@ -1726,12 +1507,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.isPresent"></a>
 
 ## `isPresent`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.isPresent</dt>
 <dd>
@@ -1741,12 +1519,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.isReleased"></a>
 
 ## `isReleased`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.isReleased</dt>
 <dd>
@@ -1756,12 +1531,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.isValid"></a>
 
 ## `isValid`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.isValid</dt>
 <dd>
@@ -1771,12 +1543,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.kerningProcessing"></a>
 
 ## `kerningProcessing`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.kerningProcessing</dt>
 <dd>
@@ -1786,12 +1555,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.keyPressEvent"></a>
 
 ## `keyPressEvent`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.keyPressEvent" href="#-fontlab.flTextBlock.keyPressEvent"><span class="function-name">fontlab.flTextBlock.keyPressEvent</span></a> = keyPressEvent<span class="argspec">(...)</span></dt><dd>
 
@@ -1799,12 +1565,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.lastCharIndex"></a>
 
 ## `lastCharIndex`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.lastCharIndex" href="#-fontlab.flTextBlock.lastCharIndex"><span class="function-name">fontlab.flTextBlock.lastCharIndex</span></a> = lastCharIndex<span class="argspec">(...)</span></dt><dd>
 
@@ -1812,12 +1575,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.lastIndex"></a>
 
 ## `lastIndex`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.lastIndex" href="#-fontlab.flTextBlock.lastIndex"><span class="function-name">fontlab.flTextBlock.lastIndex</span></a> = lastIndex<span class="argspec">(...)</span></dt><dd>
 
@@ -1825,12 +1585,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.layoutProcessing"></a>
 
 ## `layoutProcessing`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.layoutProcessing</dt>
 <dd>
@@ -1840,12 +1597,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.locked"></a>
 
 ## `locked`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.locked</dt>
 <dd>
@@ -1855,12 +1609,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.marksProcessing"></a>
 
 ## `marksProcessing`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.marksProcessing</dt>
 <dd>
@@ -1870,12 +1621,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.mouseDoubleClickEvent"></a>
 
 ## `mouseDoubleClickEvent`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.mouseDoubleClickEvent" href="#-fontlab.flTextBlock.mouseDoubleClickEvent"><span class="function-name">fontlab.flTextBlock.mouseDoubleClickEvent</span></a> = mouseDoubleClickEvent<span class="argspec">(...)</span></dt><dd>
 
@@ -1883,12 +1631,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.mouseMoveEvent"></a>
 
 ## `mouseMoveEvent`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.mouseMoveEvent" href="#-fontlab.flTextBlock.mouseMoveEvent"><span class="function-name">fontlab.flTextBlock.mouseMoveEvent</span></a> = mouseMoveEvent<span class="argspec">(...)</span></dt><dd>
 
@@ -1896,12 +1641,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.mousePressEvent"></a>
 
 ## `mousePressEvent`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.mousePressEvent" href="#-fontlab.flTextBlock.mousePressEvent"><span class="function-name">fontlab.flTextBlock.mousePressEvent</span></a> = mousePressEvent<span class="argspec">(...)</span></dt><dd>
 
@@ -1909,12 +1651,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.mouseReleaseEvent"></a>
 
 ## `mouseReleaseEvent`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.mouseReleaseEvent" href="#-fontlab.flTextBlock.mouseReleaseEvent"><span class="function-name">fontlab.flTextBlock.mouseReleaseEvent</span></a> = mouseReleaseEvent<span class="argspec">(...)</span></dt><dd>
 
@@ -1922,12 +1661,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.name</dt>
 <dd>
@@ -1937,12 +1673,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.package"></a>
 
 ## `package`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.package</dt>
 <dd>
@@ -1952,12 +1685,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.paintedNodesScreenRect"></a>
 
 ## `paintedNodesScreenRect`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.paintedNodesScreenRect" href="#-fontlab.flTextBlock.paintedNodesScreenRect"><span class="function-name">fontlab.flTextBlock.paintedNodesScreenRect</span></a> = paintedNodesScreenRect<span class="argspec">(...)</span></dt><dd>
 
@@ -1965,12 +1695,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.paragraphBlock"></a>
 
 ## `paragraphBlock`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.paragraphBlock" href="#-fontlab.flTextBlock.paragraphBlock"><span class="function-name">fontlab.flTextBlock.paragraphBlock</span></a> = paragraphBlock<span class="argspec">(...)</span></dt><dd>
 
@@ -1978,12 +1705,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.parentTextBlock"></a>
 
 ## `parentTextBlock`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.parentTextBlock" href="#-fontlab.flTextBlock.parentTextBlock"><span class="function-name">fontlab.flTextBlock.parentTextBlock</span></a> = parentTextBlock<span class="argspec">(...)</span></dt><dd>
 
@@ -1991,12 +1715,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.refCnt"></a>
 
 ## `refCnt`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.refCnt</dt>
 <dd>
@@ -2006,12 +1727,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.reformat"></a>
 
 ## `reformat`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.reformat" href="#-fontlab.flTextBlock.reformat"><span class="function-name">fontlab.flTextBlock.reformat</span></a> = reformat<span class="argspec">(...)</span></dt><dd>
 
@@ -2019,12 +1737,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.release"></a>
 
 ## `release`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.release" href="#-fontlab.flTextBlock.release"><span class="function-name">fontlab.flTextBlock.release</span></a> = release<span class="argspec">(...)</span></dt><dd>
 
@@ -2032,12 +1747,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.remove" href="#-fontlab.flTextBlock.remove"><span class="function-name">fontlab.flTextBlock.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -2045,12 +1757,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.removeChild"></a>
 
 ## `removeChild`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.removeChild" href="#-fontlab.flTextBlock.removeChild"><span class="function-name">fontlab.flTextBlock.removeChild</span></a> = removeChild<span class="argspec">(...)</span></dt><dd>
 
@@ -2058,12 +1767,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.removedFromCanvas"></a>
 
 ## `removedFromCanvas`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.removedFromCanvas" href="#-fontlab.flTextBlock.removedFromCanvas"><span class="function-name">fontlab.flTextBlock.removedFromCanvas</span></a> = removedFromCanvas<span class="argspec">(...)</span></dt><dd>
 
@@ -2071,12 +1777,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.removeFeature"></a>
 
 ## `removeFeature`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.removeFeature" href="#-fontlab.flTextBlock.removeFeature"><span class="function-name">fontlab.flTextBlock.removeFeature</span></a> = removeFeature<span class="argspec">(...)</span></dt><dd>
 
@@ -2084,12 +1787,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.removeFeatures"></a>
 
 ## `removeFeatures`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.removeFeatures" href="#-fontlab.flTextBlock.removeFeatures"><span class="function-name">fontlab.flTextBlock.removeFeatures</span></a> = removeFeatures<span class="argspec">(...)</span></dt><dd>
 
@@ -2097,12 +1797,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.removeProperty"></a>
 
 ## `removeProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.removeProperty" href="#-fontlab.flTextBlock.removeProperty"><span class="function-name">fontlab.flTextBlock.removeProperty</span></a> = removeProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -2110,12 +1807,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.restoreHistoryState"></a>
 
 ## `restoreHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.restoreHistoryState" href="#-fontlab.flTextBlock.restoreHistoryState"><span class="function-name">fontlab.flTextBlock.restoreHistoryState</span></a> = restoreHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -2123,12 +1817,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.script"></a>
 
 ## `script`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.script</dt>
 <dd>
@@ -2138,12 +1829,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.setActiveGlyph"></a>
 
 ## `setActiveGlyph`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.setActiveGlyph" href="#-fontlab.flTextBlock.setActiveGlyph"><span class="function-name">fontlab.flTextBlock.setActiveGlyph</span></a> = setActiveGlyph<span class="argspec">(...)</span></dt><dd>
 
@@ -2151,12 +1839,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.setAltPressed"></a>
 
 ## `setAltPressed`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.setAltPressed" href="#-fontlab.flTextBlock.setAltPressed"><span class="function-name">fontlab.flTextBlock.setAltPressed</span></a> = setAltPressed<span class="argspec">(...)</span></dt><dd>
 
@@ -2164,12 +1849,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.setCheckMouseHoverNode"></a>
 
 ## `setCheckMouseHoverNode`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.setCheckMouseHoverNode" href="#-fontlab.flTextBlock.setCheckMouseHoverNode"><span class="function-name">fontlab.flTextBlock.setCheckMouseHoverNode</span></a> = setCheckMouseHoverNode<span class="argspec">(...)</span></dt><dd>
 
@@ -2177,12 +1859,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.setExclusiveEditing"></a>
 
 ## `setExclusiveEditing`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.setExclusiveEditing" href="#-fontlab.flTextBlock.setExclusiveEditing"><span class="function-name">fontlab.flTextBlock.setExclusiveEditing</span></a> = setExclusiveEditing<span class="argspec">(...)</span></dt><dd>
 
@@ -2190,12 +1869,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.setFeatures"></a>
 
 ## `setFeatures`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.setFeatures" href="#-fontlab.flTextBlock.setFeatures"><span class="function-name">fontlab.flTextBlock.setFeatures</span></a> = setFeatures<span class="argspec">(...)</span></dt><dd>
 
@@ -2203,12 +1879,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.setFixedHeight"></a>
 
 ## `setFixedHeight`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.setFixedHeight" href="#-fontlab.flTextBlock.setFixedHeight"><span class="function-name">fontlab.flTextBlock.setFixedHeight</span></a> = setFixedHeight<span class="argspec">(...)</span></dt><dd>
 
@@ -2216,12 +1889,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.setFlag"></a>
 
 ## `setFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.setFlag" href="#-fontlab.flTextBlock.setFlag"><span class="function-name">fontlab.flTextBlock.setFlag</span></a> = setFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -2229,12 +1899,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.setFrameSize"></a>
 
 ## `setFrameSize`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.setFrameSize" href="#-fontlab.flTextBlock.setFrameSize"><span class="function-name">fontlab.flTextBlock.setFrameSize</span></a> = setFrameSize<span class="argspec">(...)</span></dt><dd>
 
@@ -2242,12 +1909,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.setFrameWidth"></a>
 
 ## `setFrameWidth`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.setFrameWidth" href="#-fontlab.flTextBlock.setFrameWidth"><span class="function-name">fontlab.flTextBlock.setFrameWidth</span></a> = setFrameWidth<span class="argspec">(...)</span></dt><dd>
 
@@ -2255,12 +1919,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.setLeftMetric"></a>
 
 ## `setLeftMetric`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.setLeftMetric" href="#-fontlab.flTextBlock.setLeftMetric"><span class="function-name">fontlab.flTextBlock.setLeftMetric</span></a> = setLeftMetric<span class="argspec">(...)</span></dt><dd>
 
@@ -2268,12 +1929,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.setMetaPressed"></a>
 
 ## `setMetaPressed`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.setMetaPressed" href="#-fontlab.flTextBlock.setMetaPressed"><span class="function-name">fontlab.flTextBlock.setMetaPressed</span></a> = setMetaPressed<span class="argspec">(...)</span></dt><dd>
 
@@ -2281,12 +1939,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.setParentTextBlock"></a>
 
 ## `setParentTextBlock`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.setParentTextBlock" href="#-fontlab.flTextBlock.setParentTextBlock"><span class="function-name">fontlab.flTextBlock.setParentTextBlock</span></a> = setParentTextBlock<span class="argspec">(...)</span></dt><dd>
 
@@ -2294,12 +1949,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.setProperty"></a>
 
 ## `setProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.setProperty" href="#-fontlab.flTextBlock.setProperty"><span class="function-name">fontlab.flTextBlock.setProperty</span></a> = setProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -2307,12 +1959,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.setPropertyFloat"></a>
 
 ## `setPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.setPropertyFloat" href="#-fontlab.flTextBlock.setPropertyFloat"><span class="function-name">fontlab.flTextBlock.setPropertyFloat</span></a> = setPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -2320,12 +1969,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.setPropertyInt"></a>
 
 ## `setPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.setPropertyInt" href="#-fontlab.flTextBlock.setPropertyInt"><span class="function-name">fontlab.flTextBlock.setPropertyInt</span></a> = setPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -2333,12 +1979,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.setRightMetric"></a>
 
 ## `setRightMetric`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.setRightMetric" href="#-fontlab.flTextBlock.setRightMetric"><span class="function-name">fontlab.flTextBlock.setRightMetric</span></a> = setRightMetric<span class="argspec">(...)</span></dt><dd>
 
@@ -2346,12 +1989,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.setShowCursor"></a>
 
 ## `setShowCursor`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.setShowCursor" href="#-fontlab.flTextBlock.setShowCursor"><span class="function-name">fontlab.flTextBlock.setShowCursor</span></a> = setShowCursor<span class="argspec">(...)</span></dt><dd>
 
@@ -2359,12 +1999,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.setShowNodes"></a>
 
 ## `setShowNodes`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.setShowNodes" href="#-fontlab.flTextBlock.setShowNodes"><span class="function-name">fontlab.flTextBlock.setShowNodes</span></a> = setShowNodes<span class="argspec">(...)</span></dt><dd>
 
@@ -2372,12 +2009,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.setTextBlockMode"></a>
 
 ## `setTextBlockMode`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.setTextBlockMode" href="#-fontlab.flTextBlock.setTextBlockMode"><span class="function-name">fontlab.flTextBlock.setTextBlockMode</span></a> = setTextBlockMode<span class="argspec">(...)</span></dt><dd>
 
@@ -2385,12 +2019,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.symbolList"></a>
 
 ## `symbolList`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.symbolList" href="#-fontlab.flTextBlock.symbolList"><span class="function-name">fontlab.flTextBlock.symbolList</span></a> = symbolList<span class="argspec">(...)</span></dt><dd>
 
@@ -2398,12 +2029,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.tag"></a>
 
 ## `tag`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.tag" href="#-fontlab.flTextBlock.tag"><span class="function-name">fontlab.flTextBlock.tag</span></a> = tag<span class="argspec">(...)</span></dt><dd>
 
@@ -2411,12 +2039,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.textFits"></a>
 
 ## `textFits`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.textFits" href="#-fontlab.flTextBlock.textFits"><span class="function-name">fontlab.flTextBlock.textFits</span></a> = textFits<span class="argspec">(...)</span></dt><dd>
 
@@ -2424,12 +2049,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.textObject"></a>
 
 ## `textObject`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.textObject</dt>
 <dd>
@@ -2439,12 +2061,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.transform"></a>
 
 ## `transform`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.transform</dt>
 <dd>
@@ -2454,12 +2073,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.type"></a>
 
 ## `type`
-
 
 <dl class="descriptor"><dt>fontlab.flTextBlock.type</dt>
 <dd>
@@ -2469,12 +2085,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flTextBlock.update"></a>
 
 ## `update`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.update" href="#-fontlab.flTextBlock.update"><span class="function-name">fontlab.flTextBlock.update</span></a> = update<span class="argspec">(...)</span></dt><dd>
 
@@ -2482,12 +2095,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.updateSymbols"></a>
 
 ## `updateSymbols`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.updateSymbols" href="#-fontlab.flTextBlock.updateSymbols"><span class="function-name">fontlab.flTextBlock.updateSymbols</span></a> = updateSymbols<span class="argspec">(...)</span></dt><dd>
 
@@ -2495,16 +2105,12 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flTextBlock.visibleShapes"></a>
 
 ## `visibleShapes`
-
 
 <dl class="function"><dt><a name="-fontlab.flTextBlock.visibleShapes" href="#-fontlab.flTextBlock.visibleShapes"><span class="function-name">fontlab.flTextBlock.visibleShapes</span></a> = visibleShapes<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">list(flShape)/Nothing visibleShapes()</pre>
 
 </dd></dl>
-

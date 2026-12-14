@@ -16,15 +16,23 @@ FIXTURES = Path(__file__).parent / "fixtures/a11y"
 
 @pytest.mark.browser
 @pytest.mark.parametrize("damage", [None, "focus", "name", "reach"])
-def test_shadow_controls_when_checked_then_real_focus_names_and_reach_are_enforced(browser_page, damage):
+def test_shadow_controls_when_checked_then_real_focus_names_and_reach_are_enforced(
+    browser_page, damage
+):
     with serve_site(FIXTURES) as url:
         browser_page.goto(url + "shadow_menu.html")
         if damage == "focus":
-            browser_page.evaluate("document.querySelector('fontlab-menu').shadowRoot.querySelector('style').textContent += 'button:focus-visible {outline:none}'")
+            browser_page.evaluate(
+                "document.querySelector('fontlab-menu').shadowRoot.querySelector('style').textContent += 'button:focus-visible {outline:none}'"
+            )
         elif damage == "name":
-            browser_page.evaluate("let b=document.querySelector('fontlab-menu').shadowRoot.querySelector('button'); b.removeAttribute('aria-label'); b.textContent='' ")
+            browser_page.evaluate(
+                "let b=document.querySelector('fontlab-menu').shadowRoot.querySelector('button'); b.removeAttribute('aria-label'); b.textContent='' "
+            )
         elif damage == "reach":
-            browser_page.evaluate("document.querySelector('fontlab-menu').shadowRoot.querySelector('[aria-controls]').tabIndex=-1")
+            browser_page.evaluate(
+                "document.querySelector('fontlab-menu').shadowRoot.querySelector('[aria-controls]').tabIndex=-1"
+            )
         result = check_page(browser_page)
     if damage is None:
         assert result["passed"], result["failures"]
@@ -32,7 +40,11 @@ def test_shadow_controls_when_checked_then_real_focus_names_and_reach_are_enforc
         assert len(shadow) >= 2 and len({row["selector"] for row in shadow}) >= 2
         assert all(row["indicator"] for row in shadow)
     else:
-        expected = {"focus": "focus", "name": "accessible_name", "reach": "keyboard_reach"}[damage]
+        expected = {
+            "focus": "focus",
+            "name": "accessible_name",
+            "reach": "keyboard_reach",
+        }[damage]
         assert any(row["check"] == expected for row in result["failures"]), result
 
 
@@ -262,7 +274,9 @@ def test_site_server_when_browser_bursts_connections_then_backlog_holds_them():
     assert SiteServer.request_queue_size >= 128
 
 
-def test_open_page_when_third_party_request_hangs_then_ready_after_scripts_run(tmp_path):
+def test_open_page_when_third_party_request_hangs_then_ready_after_scripts_run(
+    tmp_path,
+):
     """networkidle waited on api.github.com; readiness is the page's own JS."""
     import time
 
@@ -277,10 +291,14 @@ def test_open_page_when_third_party_request_hangs_then_ready_after_scripts_run(t
         browser = playwright.chromium.launch(headless=True)
         try:
             page = browser.new_page()
-            page.route("https://api.github.invalid/**", lambda route: None)  # never answers
+            page.route(
+                "https://api.github.invalid/**", lambda route: None
+            )  # never answers
             started = time.monotonic()
             open_page(page, url + "page.html")
-            assert time.monotonic() - started < 5, "readiness waited on the hanging request"
+            assert time.monotonic() - started < 5, (
+                "readiness waited on the hanging request"
+            )
             with pytest.raises(PlaywrightError):
                 open_page(page, url + "broken.html", timeout_ms=1000)
         finally:

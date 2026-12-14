@@ -1,19 +1,14 @@
-
-
 <a name="fontgate.fgMetricsClass"></a>
 
 # `fgMetricsClass`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgMetricsClass</span> = <a name="fontgate.fgMetricsClass" href="#fontgate.fgMetricsClass">class fgMetricsClass</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">MetricsClass representation
 
 Constructors:
   fgMetricsClass() - default
   fgMetricsClass(fgMetricsClass) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgMetricsClass-__cmp__" href="#fgMetricsClass-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -61,7 +56,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>glyphs</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>glyphs</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgGlyphIDsSet)</pre>
@@ -97,18 +92,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgMetricsClass-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgMetricsClass.glyphs"></a>
 
 ## `glyphs`
-
 
 <dl class="descriptor"><dt>fontgate.fgMetricsClass.glyphs</dt>
 <dd>
@@ -118,12 +111,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgMetricsClass.hasGlyph"></a>
 
 ## `hasGlyph`
-
 
 <dl class="function"><dt><a name="-fontgate.fgMetricsClass.hasGlyph" href="#-fontgate.fgMetricsClass.hasGlyph"><span class="function-name">fontgate.fgMetricsClass.hasGlyph</span></a> = hasGlyph<span class="argspec">(...)</span></dt><dd>
 
@@ -131,12 +121,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgMetricsClass.keyGlyphName"></a>
 
 ## `keyGlyphName`
-
 
 <dl class="function"><dt><a name="-fontgate.fgMetricsClass.keyGlyphName" href="#-fontgate.fgMetricsClass.keyGlyphName"><span class="function-name">fontgate.fgMetricsClass.keyGlyphName</span></a> = keyGlyphName<span class="argspec">(...)</span></dt><dd>
 
@@ -144,12 +131,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgMetricsClass.left"></a>
 
 ## `left`
-
 
 <dl class="descriptor"><dt>fontgate.fgMetricsClass.left</dt>
 <dd>
@@ -159,12 +143,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgMetricsClass.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontgate.fgMetricsClass.name</dt>
 <dd>
@@ -174,12 +155,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgMetricsClass.right"></a>
 
 ## `right`
-
 
 <dl class="descriptor"><dt>fontgate.fgMetricsClass.right</dt>
 <dd>
@@ -189,12 +167,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgMetricsClass.width"></a>
 
 ## `width`
-
 
 <dl class="descriptor"><dt>fontgate.fgMetricsClass.width</dt>
 <dd>
@@ -203,4 +178,3 @@ Constructors:
 
 </dd>
 </dl>
-

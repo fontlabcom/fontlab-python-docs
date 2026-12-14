@@ -1,15 +1,10 @@
-
-
 <a name="fontlab.YPanelWidget"></a>
 
 # `YPanelWidget`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.YPanelWidget</span> = <a name="fontlab.YPanelWidget" href="#fontlab.YPanelWidget">class YPanelWidget</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./fontlab.html#YPanelWidget">YPanelWidget</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
@@ -26,7 +21,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
 <dl><dt><span class="other-name">DrawWindowBackground</span> = 1</dt></dl>
 <dl><dt><span class="other-name">IgnoreMask</span> = 4</dt></dl>
 <dl><dt><span class="other-name">PaintDeviceMetric</span> = &lt;class 'PythonQt.QtGui.PaintDeviceMetric'&gt;</dt></dl>
@@ -1346,7 +1341,7 @@
 <dl><dt><span class="other-name">x</span> = None</dt></dl>
 <dl><dt><span class="other-name">y</span> = None</dt></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="YPanelWidget-__delattr__" href="#YPanelWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="YPanelWidget-__delattr__" href="#YPanelWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#fontlab.YPanelWidget-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -1417,122 +1412,94 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.YPanelWidget-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.YPanelWidget.actionEvent"></a>
 
 ## `actionEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.actionEvent</span> = &lt;unbound qt slot py_q_actionEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.actionEvent</span> = \<unbound qt slot py_q_actionEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.actions"></a>
 
 ## `actions`
 
-
-<span class="other-name">fontlab.YPanelWidget.actions</span> = &lt;unbound qt slot actions of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.actions</span> = \<unbound qt slot actions of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.activateWindow"></a>
 
 ## `activateWindow`
 
-
-<span class="other-name">fontlab.YPanelWidget.activateWindow</span> = &lt;unbound qt slot activateWindow of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.activateWindow</span> = \<unbound qt slot activateWindow of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.addAction"></a>
 
 ## `addAction`
 
-
-<span class="other-name">fontlab.YPanelWidget.addAction</span> = &lt;unbound qt slot addAction of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.addAction</span> = \<unbound qt slot addAction of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.addActions"></a>
 
 ## `addActions`
 
-
-<span class="other-name">fontlab.YPanelWidget.addActions</span> = &lt;unbound qt slot addActions of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.addActions</span> = \<unbound qt slot addActions of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.adjustSize"></a>
 
 ## `adjustSize`
 
-
-<span class="other-name">fontlab.YPanelWidget.adjustSize</span> = &lt;unbound qt slot adjustSize of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.adjustSize</span> = \<unbound qt slot adjustSize of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.backgroundRole"></a>
 
 ## `backgroundRole`
 
-
-<span class="other-name">fontlab.YPanelWidget.backgroundRole</span> = &lt;unbound qt slot backgroundRole of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.backgroundRole</span> = \<unbound qt slot backgroundRole of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.backingStore"></a>
 
 ## `backingStore`
 
-
-<span class="other-name">fontlab.YPanelWidget.backingStore</span> = &lt;unbound qt slot backingStore of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.backingStore</span> = \<unbound qt slot backingStore of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.blockSignals"></a>
 
 ## `blockSignals`
 
-
-<span class="other-name">fontlab.YPanelWidget.blockSignals</span> = &lt;unbound qt slot blockSignals of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.blockSignals</span> = \<unbound qt slot blockSignals of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.changeEvent"></a>
 
 ## `changeEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.changeEvent</span> = &lt;unbound qt slot py_q_changeEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.changeEvent</span> = \<unbound qt slot py_q_changeEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.childAt"></a>
 
 ## `childAt`
 
-
-<span class="other-name">fontlab.YPanelWidget.childAt</span> = &lt;unbound qt slot childAt of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.childAt</span> = \<unbound qt slot childAt of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.childEvent"></a>
 
 ## `childEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.childEvent</span> = &lt;unbound qt slot py_q_childEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.childEvent</span> = \<unbound qt slot py_q_childEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.children"></a>
 
 ## `children`
 
-
-<span class="other-name">fontlab.YPanelWidget.children</span> = &lt;unbound qt slot children of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.children</span> = \<unbound qt slot children of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.className"></a>
 
 ## `className`
-
 
 <dl class="function"><dt><a name="-fontlab.YPanelWidget.className" href="#-fontlab.YPanelWidget.className"><span class="function-name">fontlab.YPanelWidget.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -1540,108 +1507,81 @@
 
 </dd></dl>
 
-
-
 <a name="fontlab.YPanelWidget.clearFocus"></a>
 
 ## `clearFocus`
 
-
-<span class="other-name">fontlab.YPanelWidget.clearFocus</span> = &lt;unbound qt slot clearFocus of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.clearFocus</span> = \<unbound qt slot clearFocus of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.clearMask"></a>
 
 ## `clearMask`
 
-
-<span class="other-name">fontlab.YPanelWidget.clearMask</span> = &lt;unbound qt slot clearMask of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.clearMask</span> = \<unbound qt slot clearMask of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.close"></a>
 
 ## `close`
 
-
-<span class="other-name">fontlab.YPanelWidget.close</span> = &lt;unbound qt slot close of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.close</span> = \<unbound qt slot close of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.closeEvent"></a>
 
 ## `closeEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.closeEvent</span> = &lt;unbound qt slot py_q_closeEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.closeEvent</span> = \<unbound qt slot py_q_closeEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.colorCount"></a>
 
 ## `colorCount`
 
-
-<span class="other-name">fontlab.YPanelWidget.colorCount</span> = &lt;unbound qt slot colorCount of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.colorCount</span> = \<unbound qt slot colorCount of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.connect"></a>
 
 ## `connect`
 
-
-<span class="other-name">fontlab.YPanelWidget.connect</span> = &lt;unbound qt slot connect of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.connect</span> = \<unbound qt slot connect of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.contentsMargins"></a>
 
 ## `contentsMargins`
 
-
-<span class="other-name">fontlab.YPanelWidget.contentsMargins</span> = &lt;unbound qt slot contentsMargins of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.contentsMargins</span> = \<unbound qt slot contentsMargins of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.contentsRect"></a>
 
 ## `contentsRect`
 
-
-<span class="other-name">fontlab.YPanelWidget.contentsRect</span> = &lt;unbound qt slot contentsRect of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.contentsRect</span> = \<unbound qt slot contentsRect of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.contextMenuEvent"></a>
 
 ## `contextMenuEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.contextMenuEvent</span> = &lt;unbound qt slot py_q_contextMenuEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.contextMenuEvent</span> = \<unbound qt slot py_q_contextMenuEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.createWindowContainer"></a>
 
 ## `createWindowContainer`
 
-
-<span class="other-name">fontlab.YPanelWidget.createWindowContainer</span> = &lt;unbound qt slot static_QWidget_createWindowContainer of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.createWindowContainer</span> = \<unbound qt slot static_QWidget_createWindowContainer of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.createWinId"></a>
 
 ## `createWinId`
 
-
-<span class="other-name">fontlab.YPanelWidget.createWinId</span> = &lt;unbound qt slot createWinId of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.createWinId</span> = \<unbound qt slot createWinId of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.customEvent"></a>
 
 ## `customEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.customEvent</span> = &lt;unbound qt slot py_q_customEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.customEvent</span> = \<unbound qt slot py_q_customEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.delete"></a>
 
 ## `delete`
-
 
 <dl class="function"><dt><a name="-fontlab.YPanelWidget.delete" href="#-fontlab.YPanelWidget.delete"><span class="function-name">fontlab.YPanelWidget.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -1649,348 +1589,261 @@
 
 </dd></dl>
 
-
-
 <a name="fontlab.YPanelWidget.deleteLater"></a>
 
 ## `deleteLater`
 
-
-<span class="other-name">fontlab.YPanelWidget.deleteLater</span> = &lt;unbound qt slot deleteLater of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.deleteLater</span> = \<unbound qt slot deleteLater of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.depth"></a>
 
 ## `depth`
 
-
-<span class="other-name">fontlab.YPanelWidget.depth</span> = &lt;unbound qt slot depth of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.depth</span> = \<unbound qt slot depth of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.destroy"></a>
 
 ## `destroy`
 
-
-<span class="other-name">fontlab.YPanelWidget.destroy</span> = &lt;unbound qt slot destroy of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.destroy</span> = \<unbound qt slot destroy of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.devicePixelRatio"></a>
 
 ## `devicePixelRatio`
 
-
-<span class="other-name">fontlab.YPanelWidget.devicePixelRatio</span> = &lt;unbound qt slot devicePixelRatio of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.devicePixelRatio</span> = \<unbound qt slot devicePixelRatio of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.devicePixelRatioF"></a>
 
 ## `devicePixelRatioF`
 
-
-<span class="other-name">fontlab.YPanelWidget.devicePixelRatioF</span> = &lt;unbound qt slot devicePixelRatioF of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.devicePixelRatioF</span> = \<unbound qt slot devicePixelRatioF of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.devicePixelRatioFScale"></a>
 
 ## `devicePixelRatioFScale`
 
-
-<span class="other-name">fontlab.YPanelWidget.devicePixelRatioFScale</span> = &lt;unbound qt slot static_QPaintDevice_devicePixelRatioFScale of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.devicePixelRatioFScale</span> = \<unbound qt slot static_QPaintDevice_devicePixelRatioFScale of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.devType"></a>
 
 ## `devType`
 
-
-<span class="other-name">fontlab.YPanelWidget.devType</span> = &lt;unbound qt slot py_q_devType of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.devType</span> = \<unbound qt slot py_q_devType of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.disconnect"></a>
 
 ## `disconnect`
 
-
-<span class="other-name">fontlab.YPanelWidget.disconnect</span> = &lt;unbound qt slot disconnect of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.disconnect</span> = \<unbound qt slot disconnect of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.dragEnterEvent"></a>
 
 ## `dragEnterEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.dragEnterEvent</span> = &lt;unbound qt slot py_q_dragEnterEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.dragEnterEvent</span> = \<unbound qt slot py_q_dragEnterEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.dragLeaveEvent"></a>
 
 ## `dragLeaveEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.dragLeaveEvent</span> = &lt;unbound qt slot py_q_dragLeaveEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.dragLeaveEvent</span> = \<unbound qt slot py_q_dragLeaveEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.dragMoveEvent"></a>
 
 ## `dragMoveEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.dragMoveEvent</span> = &lt;unbound qt slot py_q_dragMoveEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.dragMoveEvent</span> = \<unbound qt slot py_q_dragMoveEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.dropEvent"></a>
 
 ## `dropEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.dropEvent</span> = &lt;unbound qt slot py_q_dropEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.dropEvent</span> = \<unbound qt slot py_q_dropEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.dumpObjectInfo"></a>
 
 ## `dumpObjectInfo`
 
-
-<span class="other-name">fontlab.YPanelWidget.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.dumpObjectTree"></a>
 
 ## `dumpObjectTree`
 
-
-<span class="other-name">fontlab.YPanelWidget.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.dynamicPropertyNames"></a>
 
 ## `dynamicPropertyNames`
 
-
-<span class="other-name">fontlab.YPanelWidget.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.effectiveWinId"></a>
 
 ## `effectiveWinId`
 
-
-<span class="other-name">fontlab.YPanelWidget.effectiveWinId</span> = &lt;unbound qt slot effectiveWinId of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.effectiveWinId</span> = \<unbound qt slot effectiveWinId of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.ensurePolished"></a>
 
 ## `ensurePolished`
 
-
-<span class="other-name">fontlab.YPanelWidget.ensurePolished</span> = &lt;unbound qt slot ensurePolished of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.ensurePolished</span> = \<unbound qt slot ensurePolished of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.enterEvent"></a>
 
 ## `enterEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.enterEvent</span> = &lt;unbound qt slot py_q_enterEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.enterEvent</span> = \<unbound qt slot py_q_enterEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.event"></a>
 
 ## `event`
 
-
-<span class="other-name">fontlab.YPanelWidget.event</span> = &lt;unbound qt slot py_q_event of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.event</span> = \<unbound qt slot py_q_event of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.eventFilter"></a>
 
 ## `eventFilter`
 
-
-<span class="other-name">fontlab.YPanelWidget.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.eventFilter</span> = \<unbound qt slot py_q_eventFilter of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.findChild"></a>
 
 ## `findChild`
 
-
-<span class="other-name">fontlab.YPanelWidget.findChild</span> = &lt;unbound qt slot findChild of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.findChild</span> = \<unbound qt slot findChild of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.findChildren"></a>
 
 ## `findChildren`
 
-
-<span class="other-name">fontlab.YPanelWidget.findChildren</span> = &lt;unbound qt slot findChildren of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.findChildren</span> = \<unbound qt slot findChildren of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.focusInEvent"></a>
 
 ## `focusInEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.focusInEvent</span> = &lt;unbound qt slot py_q_focusInEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.focusInEvent</span> = \<unbound qt slot py_q_focusInEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.focusNextChild"></a>
 
 ## `focusNextChild`
 
-
-<span class="other-name">fontlab.YPanelWidget.focusNextChild</span> = &lt;unbound qt slot focusNextChild of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.focusNextChild</span> = \<unbound qt slot focusNextChild of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.focusNextPrevChild"></a>
 
 ## `focusNextPrevChild`
 
-
-<span class="other-name">fontlab.YPanelWidget.focusNextPrevChild</span> = &lt;unbound qt slot py_q_focusNextPrevChild of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.focusNextPrevChild</span> = \<unbound qt slot py_q_focusNextPrevChild of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.focusOutEvent"></a>
 
 ## `focusOutEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.focusOutEvent</span> = &lt;unbound qt slot py_q_focusOutEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.focusOutEvent</span> = \<unbound qt slot py_q_focusOutEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.focusPreviousChild"></a>
 
 ## `focusPreviousChild`
 
-
-<span class="other-name">fontlab.YPanelWidget.focusPreviousChild</span> = &lt;unbound qt slot focusPreviousChild of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.focusPreviousChild</span> = \<unbound qt slot focusPreviousChild of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.focusProxy"></a>
 
 ## `focusProxy`
 
-
-<span class="other-name">fontlab.YPanelWidget.focusProxy</span> = &lt;unbound qt slot focusProxy of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.focusProxy</span> = \<unbound qt slot focusProxy of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.focusWidget"></a>
 
 ## `focusWidget`
 
-
-<span class="other-name">fontlab.YPanelWidget.focusWidget</span> = &lt;unbound qt slot focusWidget of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.focusWidget</span> = \<unbound qt slot focusWidget of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.foregroundRole"></a>
 
 ## `foregroundRole`
 
-
-<span class="other-name">fontlab.YPanelWidget.foregroundRole</span> = &lt;unbound qt slot foregroundRole of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.foregroundRole</span> = \<unbound qt slot foregroundRole of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.grab"></a>
 
 ## `grab`
 
-
-<span class="other-name">fontlab.YPanelWidget.grab</span> = &lt;unbound qt slot grab of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.grab</span> = \<unbound qt slot grab of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.grabGesture"></a>
 
 ## `grabGesture`
 
-
-<span class="other-name">fontlab.YPanelWidget.grabGesture</span> = &lt;unbound qt slot grabGesture of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.grabGesture</span> = \<unbound qt slot grabGesture of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.grabKeyboard"></a>
 
 ## `grabKeyboard`
 
-
-<span class="other-name">fontlab.YPanelWidget.grabKeyboard</span> = &lt;unbound qt slot grabKeyboard of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.grabKeyboard</span> = \<unbound qt slot grabKeyboard of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.grabMouse"></a>
 
 ## `grabMouse`
 
-
-<span class="other-name">fontlab.YPanelWidget.grabMouse</span> = &lt;unbound qt slot grabMouse of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.grabMouse</span> = \<unbound qt slot grabMouse of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.grabShortcut"></a>
 
 ## `grabShortcut`
 
-
-<span class="other-name">fontlab.YPanelWidget.grabShortcut</span> = &lt;unbound qt slot grabShortcut of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.grabShortcut</span> = \<unbound qt slot grabShortcut of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.graphicsEffect"></a>
 
 ## `graphicsEffect`
 
-
-<span class="other-name">fontlab.YPanelWidget.graphicsEffect</span> = &lt;unbound qt slot graphicsEffect of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.graphicsEffect</span> = \<unbound qt slot graphicsEffect of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.graphicsProxyWidget"></a>
 
 ## `graphicsProxyWidget`
 
-
-<span class="other-name">fontlab.YPanelWidget.graphicsProxyWidget</span> = &lt;unbound qt slot graphicsProxyWidget of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.graphicsProxyWidget</span> = \<unbound qt slot graphicsProxyWidget of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.hasFocus"></a>
 
 ## `hasFocus`
 
-
-<span class="other-name">fontlab.YPanelWidget.hasFocus</span> = &lt;unbound qt slot hasFocus of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.hasFocus</span> = \<unbound qt slot hasFocus of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.hasHeightForWidth"></a>
 
 ## `hasHeightForWidth`
 
-
-<span class="other-name">fontlab.YPanelWidget.hasHeightForWidth</span> = &lt;unbound qt slot py_q_hasHeightForWidth of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.hasHeightForWidth</span> = \<unbound qt slot py_q_hasHeightForWidth of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.hasMouseTracking"></a>
 
 ## `hasMouseTracking`
 
-
-<span class="other-name">fontlab.YPanelWidget.hasMouseTracking</span> = &lt;unbound qt slot hasMouseTracking of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.hasMouseTracking</span> = \<unbound qt slot hasMouseTracking of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.heightForWidth"></a>
 
 ## `heightForWidth`
 
-
-<span class="other-name">fontlab.YPanelWidget.heightForWidth</span> = &lt;unbound qt slot py_q_heightForWidth of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.heightForWidth</span> = \<unbound qt slot py_q_heightForWidth of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.heightMM"></a>
 
 ## `heightMM`
 
-
-<span class="other-name">fontlab.YPanelWidget.heightMM</span> = &lt;unbound qt slot heightMM of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.heightMM</span> = \<unbound qt slot heightMM of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.help"></a>
 
 ## `help`
-
 
 <dl class="function"><dt><a name="-fontlab.YPanelWidget.help" href="#-fontlab.YPanelWidget.help"><span class="function-name">fontlab.YPanelWidget.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -1998,28 +1851,21 @@
 
 </dd></dl>
 
-
-
 <a name="fontlab.YPanelWidget.hide"></a>
 
 ## `hide`
 
-
-<span class="other-name">fontlab.YPanelWidget.hide</span> = &lt;unbound qt slot hide of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.hide</span> = \<unbound qt slot hide of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.hideEvent"></a>
 
 ## `hideEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.hideEvent</span> = &lt;unbound qt slot py_q_hideEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.hideEvent</span> = \<unbound qt slot py_q_hideEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.inherits"></a>
 
 ## `inherits`
-
 
 <dl class="function"><dt><a name="-fontlab.YPanelWidget.inherits" href="#-fontlab.YPanelWidget.inherits"><span class="function-name">fontlab.YPanelWidget.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -2027,1395 +1873,1046 @@
 
 </dd></dl>
 
-
-
 <a name="fontlab.YPanelWidget.initPainter"></a>
 
 ## `initPainter`
 
-
-<span class="other-name">fontlab.YPanelWidget.initPainter</span> = &lt;unbound qt slot py_q_initPainter of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.initPainter</span> = \<unbound qt slot py_q_initPainter of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.inputMethodEvent"></a>
 
 ## `inputMethodEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.inputMethodEvent</span> = &lt;unbound qt slot py_q_inputMethodEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.inputMethodEvent</span> = \<unbound qt slot py_q_inputMethodEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.inputMethodQuery"></a>
 
 ## `inputMethodQuery`
 
-
-<span class="other-name">fontlab.YPanelWidget.inputMethodQuery</span> = &lt;unbound qt slot py_q_inputMethodQuery of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.inputMethodQuery</span> = \<unbound qt slot py_q_inputMethodQuery of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.insertAction"></a>
 
 ## `insertAction`
 
-
-<span class="other-name">fontlab.YPanelWidget.insertAction</span> = &lt;unbound qt slot insertAction of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.insertAction</span> = \<unbound qt slot insertAction of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.insertActions"></a>
 
 ## `insertActions`
 
-
-<span class="other-name">fontlab.YPanelWidget.insertActions</span> = &lt;unbound qt slot insertActions of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.insertActions</span> = \<unbound qt slot insertActions of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.installEventFilter"></a>
 
 ## `installEventFilter`
 
-
-<span class="other-name">fontlab.YPanelWidget.installEventFilter</span> = &lt;unbound qt slot installEventFilter of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.installEventFilter</span> = \<unbound qt slot installEventFilter of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isAncestorOf"></a>
 
 ## `isAncestorOf`
 
-
-<span class="other-name">fontlab.YPanelWidget.isAncestorOf</span> = &lt;unbound qt slot isAncestorOf of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isAncestorOf</span> = \<unbound qt slot isAncestorOf of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isEnabled"></a>
 
 ## `isEnabled`
 
-
-<span class="other-name">fontlab.YPanelWidget.isEnabled</span> = &lt;unbound qt slot isEnabled of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isEnabled</span> = \<unbound qt slot isEnabled of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isEnabledTo"></a>
 
 ## `isEnabledTo`
 
-
-<span class="other-name">fontlab.YPanelWidget.isEnabledTo</span> = &lt;unbound qt slot isEnabledTo of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isEnabledTo</span> = \<unbound qt slot isEnabledTo of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isFullScreen"></a>
 
 ## `isFullScreen`
 
-
-<span class="other-name">fontlab.YPanelWidget.isFullScreen</span> = &lt;unbound qt slot isFullScreen of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isFullScreen</span> = \<unbound qt slot isFullScreen of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isHidden"></a>
 
 ## `isHidden`
 
-
-<span class="other-name">fontlab.YPanelWidget.isHidden</span> = &lt;unbound qt slot isHidden of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isHidden</span> = \<unbound qt slot isHidden of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isLeftToRight"></a>
 
 ## `isLeftToRight`
 
-
-<span class="other-name">fontlab.YPanelWidget.isLeftToRight</span> = &lt;unbound qt slot isLeftToRight of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isLeftToRight</span> = \<unbound qt slot isLeftToRight of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isMaximized"></a>
 
 ## `isMaximized`
 
-
-<span class="other-name">fontlab.YPanelWidget.isMaximized</span> = &lt;unbound qt slot isMaximized of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isMaximized</span> = \<unbound qt slot isMaximized of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isMinimized"></a>
 
 ## `isMinimized`
 
-
-<span class="other-name">fontlab.YPanelWidget.isMinimized</span> = &lt;unbound qt slot isMinimized of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isMinimized</span> = \<unbound qt slot isMinimized of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isModal"></a>
 
 ## `isModal`
 
-
-<span class="other-name">fontlab.YPanelWidget.isModal</span> = &lt;unbound qt slot isModal of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isModal</span> = \<unbound qt slot isModal of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isRightToLeft"></a>
 
 ## `isRightToLeft`
 
-
-<span class="other-name">fontlab.YPanelWidget.isRightToLeft</span> = &lt;unbound qt slot isRightToLeft of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isRightToLeft</span> = \<unbound qt slot isRightToLeft of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isSignalConnected"></a>
 
 ## `isSignalConnected`
 
-
-<span class="other-name">fontlab.YPanelWidget.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isSignalConnected</span> = \<unbound qt slot isSignalConnected of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isVisible"></a>
 
 ## `isVisible`
 
-
-<span class="other-name">fontlab.YPanelWidget.isVisible</span> = &lt;unbound qt slot isVisible of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isVisible</span> = \<unbound qt slot isVisible of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isVisibleTo"></a>
 
 ## `isVisibleTo`
 
-
-<span class="other-name">fontlab.YPanelWidget.isVisibleTo</span> = &lt;unbound qt slot isVisibleTo of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isVisibleTo</span> = \<unbound qt slot isVisibleTo of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isWidgetType"></a>
 
 ## `isWidgetType`
 
-
-<span class="other-name">fontlab.YPanelWidget.isWidgetType</span> = &lt;unbound qt slot isWidgetType of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isWidgetType</span> = \<unbound qt slot isWidgetType of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isWindow"></a>
 
 ## `isWindow`
 
-
-<span class="other-name">fontlab.YPanelWidget.isWindow</span> = &lt;unbound qt slot isWindow of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isWindow</span> = \<unbound qt slot isWindow of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isWindowModified"></a>
 
 ## `isWindowModified`
 
-
-<span class="other-name">fontlab.YPanelWidget.isWindowModified</span> = &lt;unbound qt slot isWindowModified of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isWindowModified</span> = \<unbound qt slot isWindowModified of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.isWindowType"></a>
 
 ## `isWindowType`
 
-
-<span class="other-name">fontlab.YPanelWidget.isWindowType</span> = &lt;unbound qt slot isWindowType of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.isWindowType</span> = \<unbound qt slot isWindowType of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.keyboardGrabber"></a>
 
 ## `keyboardGrabber`
 
-
-<span class="other-name">fontlab.YPanelWidget.keyboardGrabber</span> = &lt;unbound qt slot static_QWidget_keyboardGrabber of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.keyboardGrabber</span> = \<unbound qt slot static_QWidget_keyboardGrabber of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.keyPressEvent"></a>
 
 ## `keyPressEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.keyPressEvent</span> = &lt;unbound qt slot py_q_keyPressEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.keyPressEvent</span> = \<unbound qt slot py_q_keyPressEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.keyReleaseEvent"></a>
 
 ## `keyReleaseEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.keyReleaseEvent</span> = &lt;unbound qt slot py_q_keyReleaseEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.keyReleaseEvent</span> = \<unbound qt slot py_q_keyReleaseEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.killTimer"></a>
 
 ## `killTimer`
 
-
-<span class="other-name">fontlab.YPanelWidget.killTimer</span> = &lt;unbound qt slot killTimer of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.killTimer</span> = \<unbound qt slot killTimer of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.layout"></a>
 
 ## `layout`
 
-
-<span class="other-name">fontlab.YPanelWidget.layout</span> = &lt;unbound qt slot layout of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.layout</span> = \<unbound qt slot layout of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.leaveEvent"></a>
 
 ## `leaveEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.leaveEvent</span> = &lt;unbound qt slot py_q_leaveEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.leaveEvent</span> = \<unbound qt slot py_q_leaveEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.logicalDpiX"></a>
 
 ## `logicalDpiX`
 
-
-<span class="other-name">fontlab.YPanelWidget.logicalDpiX</span> = &lt;unbound qt slot logicalDpiX of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.logicalDpiX</span> = \<unbound qt slot logicalDpiX of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.logicalDpiY"></a>
 
 ## `logicalDpiY`
 
-
-<span class="other-name">fontlab.YPanelWidget.logicalDpiY</span> = &lt;unbound qt slot logicalDpiY of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.logicalDpiY</span> = \<unbound qt slot logicalDpiY of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.lower"></a>
 
 ## `lower`
 
-
-<span class="other-name">fontlab.YPanelWidget.lower</span> = &lt;unbound qt slot lower of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.lower</span> = \<unbound qt slot lower of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mapFrom"></a>
 
 ## `mapFrom`
 
-
-<span class="other-name">fontlab.YPanelWidget.mapFrom</span> = &lt;unbound qt slot mapFrom of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mapFrom</span> = \<unbound qt slot mapFrom of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mapFromGlobal"></a>
 
 ## `mapFromGlobal`
 
-
-<span class="other-name">fontlab.YPanelWidget.mapFromGlobal</span> = &lt;unbound qt slot mapFromGlobal of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mapFromGlobal</span> = \<unbound qt slot mapFromGlobal of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mapFromParent"></a>
 
 ## `mapFromParent`
 
-
-<span class="other-name">fontlab.YPanelWidget.mapFromParent</span> = &lt;unbound qt slot mapFromParent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mapFromParent</span> = \<unbound qt slot mapFromParent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mapTo"></a>
 
 ## `mapTo`
 
-
-<span class="other-name">fontlab.YPanelWidget.mapTo</span> = &lt;unbound qt slot mapTo of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mapTo</span> = \<unbound qt slot mapTo of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mapToGlobal"></a>
 
 ## `mapToGlobal`
 
-
-<span class="other-name">fontlab.YPanelWidget.mapToGlobal</span> = &lt;unbound qt slot mapToGlobal of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mapToGlobal</span> = \<unbound qt slot mapToGlobal of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mapToParent"></a>
 
 ## `mapToParent`
 
-
-<span class="other-name">fontlab.YPanelWidget.mapToParent</span> = &lt;unbound qt slot mapToParent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mapToParent</span> = \<unbound qt slot mapToParent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mask"></a>
 
 ## `mask`
 
-
-<span class="other-name">fontlab.YPanelWidget.mask</span> = &lt;unbound qt slot mask of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mask</span> = \<unbound qt slot mask of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.metaObject"></a>
 
 ## `metaObject`
 
-
-<span class="other-name">fontlab.YPanelWidget.metaObject</span> = &lt;unbound qt slot metaObject of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.metaObject</span> = \<unbound qt slot metaObject of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.metric"></a>
 
 ## `metric`
 
-
-<span class="other-name">fontlab.YPanelWidget.metric</span> = &lt;unbound qt slot py_q_metric of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.metric</span> = \<unbound qt slot py_q_metric of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mouseDoubleClickEvent"></a>
 
 ## `mouseDoubleClickEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.mouseDoubleClickEvent</span> = &lt;unbound qt slot py_q_mouseDoubleClickEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mouseDoubleClickEvent</span> = \<unbound qt slot py_q_mouseDoubleClickEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mouseGrabber"></a>
 
 ## `mouseGrabber`
 
-
-<span class="other-name">fontlab.YPanelWidget.mouseGrabber</span> = &lt;unbound qt slot static_QWidget_mouseGrabber of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mouseGrabber</span> = \<unbound qt slot static_QWidget_mouseGrabber of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mouseMoveEvent"></a>
 
 ## `mouseMoveEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.mouseMoveEvent</span> = &lt;unbound qt slot py_q_mouseMoveEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mouseMoveEvent</span> = \<unbound qt slot py_q_mouseMoveEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mousePressEvent"></a>
 
 ## `mousePressEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.mousePressEvent</span> = &lt;unbound qt slot py_q_mousePressEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mousePressEvent</span> = \<unbound qt slot py_q_mousePressEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.mouseReleaseEvent"></a>
 
 ## `mouseReleaseEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.mouseReleaseEvent</span> = &lt;unbound qt slot py_q_mouseReleaseEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.mouseReleaseEvent</span> = \<unbound qt slot py_q_mouseReleaseEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.move"></a>
 
 ## `move`
 
-
-<span class="other-name">fontlab.YPanelWidget.move</span> = &lt;unbound qt slot move of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.move</span> = \<unbound qt slot move of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.moveEvent"></a>
 
 ## `moveEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.moveEvent</span> = &lt;unbound qt slot py_q_moveEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.moveEvent</span> = \<unbound qt slot py_q_moveEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.moveToThread"></a>
 
 ## `moveToThread`
 
-
-<span class="other-name">fontlab.YPanelWidget.moveToThread</span> = &lt;unbound qt slot moveToThread of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.moveToThread</span> = \<unbound qt slot moveToThread of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.nativeEvent"></a>
 
 ## `nativeEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.nativeEvent</span> = &lt;unbound qt slot py_q_nativeEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.nativeEvent</span> = \<unbound qt slot py_q_nativeEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.nativeParentWidget"></a>
 
 ## `nativeParentWidget`
 
-
-<span class="other-name">fontlab.YPanelWidget.nativeParentWidget</span> = &lt;unbound qt slot nativeParentWidget of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.nativeParentWidget</span> = \<unbound qt slot nativeParentWidget of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.nextInFocusChain"></a>
 
 ## `nextInFocusChain`
 
-
-<span class="other-name">fontlab.YPanelWidget.nextInFocusChain</span> = &lt;unbound qt slot nextInFocusChain of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.nextInFocusChain</span> = \<unbound qt slot nextInFocusChain of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.overrideWindowFlags"></a>
 
 ## `overrideWindowFlags`
 
-
-<span class="other-name">fontlab.YPanelWidget.overrideWindowFlags</span> = &lt;unbound qt slot overrideWindowFlags of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.overrideWindowFlags</span> = \<unbound qt slot overrideWindowFlags of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.overrideWindowState"></a>
 
 ## `overrideWindowState`
 
-
-<span class="other-name">fontlab.YPanelWidget.overrideWindowState</span> = &lt;unbound qt slot overrideWindowState of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.overrideWindowState</span> = \<unbound qt slot overrideWindowState of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.paintEngine"></a>
 
 ## `paintEngine`
 
-
-<span class="other-name">fontlab.YPanelWidget.paintEngine</span> = &lt;unbound qt slot py_q_paintEngine of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.paintEngine</span> = \<unbound qt slot py_q_paintEngine of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.paintEvent"></a>
 
 ## `paintEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.paintEvent</span> = &lt;unbound qt slot py_q_paintEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.paintEvent</span> = \<unbound qt slot py_q_paintEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.paintingActive"></a>
 
 ## `paintingActive`
 
-
-<span class="other-name">fontlab.YPanelWidget.paintingActive</span> = &lt;unbound qt slot paintingActive of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.paintingActive</span> = \<unbound qt slot paintingActive of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.parent"></a>
 
 ## `parent`
 
-
-<span class="other-name">fontlab.YPanelWidget.parent</span> = &lt;unbound qt slot parent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.parent</span> = \<unbound qt slot parent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.parentWidget"></a>
 
 ## `parentWidget`
 
-
-<span class="other-name">fontlab.YPanelWidget.parentWidget</span> = &lt;unbound qt slot parentWidget of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.parentWidget</span> = \<unbound qt slot parentWidget of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.physicalDpiX"></a>
 
 ## `physicalDpiX`
 
-
-<span class="other-name">fontlab.YPanelWidget.physicalDpiX</span> = &lt;unbound qt slot physicalDpiX of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.physicalDpiX</span> = \<unbound qt slot physicalDpiX of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.physicalDpiY"></a>
 
 ## `physicalDpiY`
 
-
-<span class="other-name">fontlab.YPanelWidget.physicalDpiY</span> = &lt;unbound qt slot physicalDpiY of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.physicalDpiY</span> = \<unbound qt slot physicalDpiY of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.previousInFocusChain"></a>
 
 ## `previousInFocusChain`
 
-
-<span class="other-name">fontlab.YPanelWidget.previousInFocusChain</span> = &lt;unbound qt slot previousInFocusChain of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.previousInFocusChain</span> = \<unbound qt slot previousInFocusChain of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.property"></a>
 
 ## `property`
 
-
-<span class="other-name">fontlab.YPanelWidget.property</span> = &lt;unbound qt slot property of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.property</span> = \<unbound qt slot property of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.raise"></a>
 
 ## `raise`
 
-
-<span class="other-name">fontlab.YPanelWidget.raise</span> = &lt;unbound qt slot raise of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.raise</span> = \<unbound qt slot raise of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.redirected"></a>
 
 ## `redirected`
 
-
-<span class="other-name">fontlab.YPanelWidget.redirected</span> = &lt;unbound qt slot py_q_redirected of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.redirected</span> = \<unbound qt slot py_q_redirected of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.releaseKeyboard"></a>
 
 ## `releaseKeyboard`
 
-
-<span class="other-name">fontlab.YPanelWidget.releaseKeyboard</span> = &lt;unbound qt slot releaseKeyboard of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.releaseKeyboard</span> = \<unbound qt slot releaseKeyboard of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.releaseMouse"></a>
 
 ## `releaseMouse`
 
-
-<span class="other-name">fontlab.YPanelWidget.releaseMouse</span> = &lt;unbound qt slot releaseMouse of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.releaseMouse</span> = \<unbound qt slot releaseMouse of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.releaseShortcut"></a>
 
 ## `releaseShortcut`
 
-
-<span class="other-name">fontlab.YPanelWidget.releaseShortcut</span> = &lt;unbound qt slot releaseShortcut of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.releaseShortcut</span> = \<unbound qt slot releaseShortcut of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.removeAction"></a>
 
 ## `removeAction`
 
-
-<span class="other-name">fontlab.YPanelWidget.removeAction</span> = &lt;unbound qt slot removeAction of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.removeAction</span> = \<unbound qt slot removeAction of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.removeEventFilter"></a>
 
 ## `removeEventFilter`
 
-
-<span class="other-name">fontlab.YPanelWidget.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.removeEventFilter</span> = \<unbound qt slot removeEventFilter of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.render"></a>
 
 ## `render`
 
-
-<span class="other-name">fontlab.YPanelWidget.render</span> = &lt;unbound qt slot render of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.render</span> = \<unbound qt slot render of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.repaint"></a>
 
 ## `repaint`
 
-
-<span class="other-name">fontlab.YPanelWidget.repaint</span> = &lt;unbound qt slot repaint of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.repaint</span> = \<unbound qt slot repaint of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.resize"></a>
 
 ## `resize`
 
-
-<span class="other-name">fontlab.YPanelWidget.resize</span> = &lt;unbound qt slot resize of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.resize</span> = \<unbound qt slot resize of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.resizeEvent"></a>
 
 ## `resizeEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.resizeEvent</span> = &lt;unbound qt slot py_q_resizeEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.resizeEvent</span> = \<unbound qt slot py_q_resizeEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.restoreGeometry"></a>
 
 ## `restoreGeometry`
 
-
-<span class="other-name">fontlab.YPanelWidget.restoreGeometry</span> = &lt;unbound qt slot restoreGeometry of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.restoreGeometry</span> = \<unbound qt slot restoreGeometry of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.saveGeometry"></a>
 
 ## `saveGeometry`
 
-
-<span class="other-name">fontlab.YPanelWidget.saveGeometry</span> = &lt;unbound qt slot saveGeometry of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.saveGeometry</span> = \<unbound qt slot saveGeometry of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.scroll"></a>
 
 ## `scroll`
 
-
-<span class="other-name">fontlab.YPanelWidget.scroll</span> = &lt;unbound qt slot scroll of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.scroll</span> = \<unbound qt slot scroll of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.sender"></a>
 
 ## `sender`
 
-
-<span class="other-name">fontlab.YPanelWidget.sender</span> = &lt;unbound qt slot sender of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.sender</span> = \<unbound qt slot sender of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.senderSignalIndex"></a>
 
 ## `senderSignalIndex`
 
-
-<span class="other-name">fontlab.YPanelWidget.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setAcceptDrops"></a>
 
 ## `setAcceptDrops`
 
-
-<span class="other-name">fontlab.YPanelWidget.setAcceptDrops</span> = &lt;unbound qt slot setAcceptDrops of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setAcceptDrops</span> = \<unbound qt slot setAcceptDrops of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setAccessibleDescription"></a>
 
 ## `setAccessibleDescription`
 
-
-<span class="other-name">fontlab.YPanelWidget.setAccessibleDescription</span> = &lt;unbound qt slot setAccessibleDescription of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setAccessibleDescription</span> = \<unbound qt slot setAccessibleDescription of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setAccessibleName"></a>
 
 ## `setAccessibleName`
 
-
-<span class="other-name">fontlab.YPanelWidget.setAccessibleName</span> = &lt;unbound qt slot setAccessibleName of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setAccessibleName</span> = \<unbound qt slot setAccessibleName of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setAttribute"></a>
 
 ## `setAttribute`
 
-
-<span class="other-name">fontlab.YPanelWidget.setAttribute</span> = &lt;unbound qt slot setAttribute of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setAttribute</span> = \<unbound qt slot setAttribute of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setAutoFillBackground"></a>
 
 ## `setAutoFillBackground`
 
-
-<span class="other-name">fontlab.YPanelWidget.setAutoFillBackground</span> = &lt;unbound qt slot setAutoFillBackground of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setAutoFillBackground</span> = \<unbound qt slot setAutoFillBackground of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setBackgroundRole"></a>
 
 ## `setBackgroundRole`
 
-
-<span class="other-name">fontlab.YPanelWidget.setBackgroundRole</span> = &lt;unbound qt slot setBackgroundRole of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setBackgroundRole</span> = \<unbound qt slot setBackgroundRole of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setBaseSize"></a>
 
 ## `setBaseSize`
 
-
-<span class="other-name">fontlab.YPanelWidget.setBaseSize</span> = &lt;unbound qt slot setBaseSize of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setBaseSize</span> = \<unbound qt slot setBaseSize of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setContentsMargins"></a>
 
 ## `setContentsMargins`
 
-
-<span class="other-name">fontlab.YPanelWidget.setContentsMargins</span> = &lt;unbound qt slot setContentsMargins of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setContentsMargins</span> = \<unbound qt slot setContentsMargins of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setContextMenuPolicy"></a>
 
 ## `setContextMenuPolicy`
 
-
-<span class="other-name">fontlab.YPanelWidget.setContextMenuPolicy</span> = &lt;unbound qt slot setContextMenuPolicy of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setContextMenuPolicy</span> = \<unbound qt slot setContextMenuPolicy of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setCursor"></a>
 
 ## `setCursor`
 
-
-<span class="other-name">fontlab.YPanelWidget.setCursor</span> = &lt;unbound qt slot setCursor of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setCursor</span> = \<unbound qt slot setCursor of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setDisabled"></a>
 
 ## `setDisabled`
 
-
-<span class="other-name">fontlab.YPanelWidget.setDisabled</span> = &lt;unbound qt slot setDisabled of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setDisabled</span> = \<unbound qt slot setDisabled of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setEnabled"></a>
 
 ## `setEnabled`
 
-
-<span class="other-name">fontlab.YPanelWidget.setEnabled</span> = &lt;unbound qt slot setEnabled of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setEnabled</span> = \<unbound qt slot setEnabled of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setFixedHeight"></a>
 
 ## `setFixedHeight`
 
-
-<span class="other-name">fontlab.YPanelWidget.setFixedHeight</span> = &lt;unbound qt slot setFixedHeight of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setFixedHeight</span> = \<unbound qt slot setFixedHeight of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setFixedSize"></a>
 
 ## `setFixedSize`
 
-
-<span class="other-name">fontlab.YPanelWidget.setFixedSize</span> = &lt;unbound qt slot setFixedSize of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setFixedSize</span> = \<unbound qt slot setFixedSize of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setFixedWidth"></a>
 
 ## `setFixedWidth`
 
-
-<span class="other-name">fontlab.YPanelWidget.setFixedWidth</span> = &lt;unbound qt slot setFixedWidth of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setFixedWidth</span> = \<unbound qt slot setFixedWidth of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setFocus"></a>
 
 ## `setFocus`
 
-
-<span class="other-name">fontlab.YPanelWidget.setFocus</span> = &lt;unbound qt slot setFocus of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setFocus</span> = \<unbound qt slot setFocus of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setFocusPolicy"></a>
 
 ## `setFocusPolicy`
 
-
-<span class="other-name">fontlab.YPanelWidget.setFocusPolicy</span> = &lt;unbound qt slot setFocusPolicy of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setFocusPolicy</span> = \<unbound qt slot setFocusPolicy of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setFocusProxy"></a>
 
 ## `setFocusProxy`
 
-
-<span class="other-name">fontlab.YPanelWidget.setFocusProxy</span> = &lt;unbound qt slot setFocusProxy of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setFocusProxy</span> = \<unbound qt slot setFocusProxy of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setFont"></a>
 
 ## `setFont`
 
-
-<span class="other-name">fontlab.YPanelWidget.setFont</span> = &lt;unbound qt slot setFont of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setFont</span> = \<unbound qt slot setFont of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setForegroundRole"></a>
 
 ## `setForegroundRole`
 
-
-<span class="other-name">fontlab.YPanelWidget.setForegroundRole</span> = &lt;unbound qt slot setForegroundRole of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setForegroundRole</span> = \<unbound qt slot setForegroundRole of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setGeometry"></a>
 
 ## `setGeometry`
 
-
-<span class="other-name">fontlab.YPanelWidget.setGeometry</span> = &lt;unbound qt slot setGeometry of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setGeometry</span> = \<unbound qt slot setGeometry of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setGraphicsEffect"></a>
 
 ## `setGraphicsEffect`
 
-
-<span class="other-name">fontlab.YPanelWidget.setGraphicsEffect</span> = &lt;unbound qt slot setGraphicsEffect of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setGraphicsEffect</span> = \<unbound qt slot setGraphicsEffect of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setHidden"></a>
 
 ## `setHidden`
 
-
-<span class="other-name">fontlab.YPanelWidget.setHidden</span> = &lt;unbound qt slot setHidden of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setHidden</span> = \<unbound qt slot setHidden of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setInputMethodHints"></a>
 
 ## `setInputMethodHints`
 
-
-<span class="other-name">fontlab.YPanelWidget.setInputMethodHints</span> = &lt;unbound qt slot setInputMethodHints of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setInputMethodHints</span> = \<unbound qt slot setInputMethodHints of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setLayout"></a>
 
 ## `setLayout`
 
-
-<span class="other-name">fontlab.YPanelWidget.setLayout</span> = &lt;unbound qt slot setLayout of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setLayout</span> = \<unbound qt slot setLayout of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setLayoutDirection"></a>
 
 ## `setLayoutDirection`
 
-
-<span class="other-name">fontlab.YPanelWidget.setLayoutDirection</span> = &lt;unbound qt slot setLayoutDirection of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setLayoutDirection</span> = \<unbound qt slot setLayoutDirection of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setLocale"></a>
 
 ## `setLocale`
 
-
-<span class="other-name">fontlab.YPanelWidget.setLocale</span> = &lt;unbound qt slot setLocale of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setLocale</span> = \<unbound qt slot setLocale of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setMask"></a>
 
 ## `setMask`
 
-
-<span class="other-name">fontlab.YPanelWidget.setMask</span> = &lt;unbound qt slot setMask of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setMask</span> = \<unbound qt slot setMask of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setMaximumHeight"></a>
 
 ## `setMaximumHeight`
 
-
-<span class="other-name">fontlab.YPanelWidget.setMaximumHeight</span> = &lt;unbound qt slot setMaximumHeight of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setMaximumHeight</span> = \<unbound qt slot setMaximumHeight of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setMaximumSize"></a>
 
 ## `setMaximumSize`
 
-
-<span class="other-name">fontlab.YPanelWidget.setMaximumSize</span> = &lt;unbound qt slot setMaximumSize of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setMaximumSize</span> = \<unbound qt slot setMaximumSize of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setMaximumWidth"></a>
 
 ## `setMaximumWidth`
 
-
-<span class="other-name">fontlab.YPanelWidget.setMaximumWidth</span> = &lt;unbound qt slot setMaximumWidth of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setMaximumWidth</span> = \<unbound qt slot setMaximumWidth of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setMinimumHeight"></a>
 
 ## `setMinimumHeight`
 
-
-<span class="other-name">fontlab.YPanelWidget.setMinimumHeight</span> = &lt;unbound qt slot setMinimumHeight of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setMinimumHeight</span> = \<unbound qt slot setMinimumHeight of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setMinimumSize"></a>
 
 ## `setMinimumSize`
 
-
-<span class="other-name">fontlab.YPanelWidget.setMinimumSize</span> = &lt;unbound qt slot setMinimumSize of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setMinimumSize</span> = \<unbound qt slot setMinimumSize of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setMinimumWidth"></a>
 
 ## `setMinimumWidth`
 
-
-<span class="other-name">fontlab.YPanelWidget.setMinimumWidth</span> = &lt;unbound qt slot setMinimumWidth of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setMinimumWidth</span> = \<unbound qt slot setMinimumWidth of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setMouseTracking"></a>
 
 ## `setMouseTracking`
 
-
-<span class="other-name">fontlab.YPanelWidget.setMouseTracking</span> = &lt;unbound qt slot setMouseTracking of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setMouseTracking</span> = \<unbound qt slot setMouseTracking of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setObjectName"></a>
 
 ## `setObjectName`
 
-
-<span class="other-name">fontlab.YPanelWidget.setObjectName</span> = &lt;unbound qt slot setObjectName of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setObjectName</span> = \<unbound qt slot setObjectName of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setPalette"></a>
 
 ## `setPalette`
 
-
-<span class="other-name">fontlab.YPanelWidget.setPalette</span> = &lt;unbound qt slot setPalette of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setPalette</span> = \<unbound qt slot setPalette of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setParent"></a>
 
 ## `setParent`
 
-
-<span class="other-name">fontlab.YPanelWidget.setParent</span> = &lt;unbound qt slot setParent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setParent</span> = \<unbound qt slot setParent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setProperty"></a>
 
 ## `setProperty`
 
-
-<span class="other-name">fontlab.YPanelWidget.setProperty</span> = &lt;unbound qt slot setProperty of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setProperty</span> = \<unbound qt slot setProperty of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setShortcutAutoRepeat"></a>
 
 ## `setShortcutAutoRepeat`
 
-
-<span class="other-name">fontlab.YPanelWidget.setShortcutAutoRepeat</span> = &lt;unbound qt slot setShortcutAutoRepeat of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setShortcutAutoRepeat</span> = \<unbound qt slot setShortcutAutoRepeat of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setShortcutEnabled"></a>
 
 ## `setShortcutEnabled`
 
-
-<span class="other-name">fontlab.YPanelWidget.setShortcutEnabled</span> = &lt;unbound qt slot setShortcutEnabled of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setShortcutEnabled</span> = \<unbound qt slot setShortcutEnabled of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setSizeIncrement"></a>
 
 ## `setSizeIncrement`
 
-
-<span class="other-name">fontlab.YPanelWidget.setSizeIncrement</span> = &lt;unbound qt slot setSizeIncrement of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setSizeIncrement</span> = \<unbound qt slot setSizeIncrement of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setSizePolicy"></a>
 
 ## `setSizePolicy`
 
-
-<span class="other-name">fontlab.YPanelWidget.setSizePolicy</span> = &lt;unbound qt slot setSizePolicy of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setSizePolicy</span> = \<unbound qt slot setSizePolicy of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setStatusTip"></a>
 
 ## `setStatusTip`
 
-
-<span class="other-name">fontlab.YPanelWidget.setStatusTip</span> = &lt;unbound qt slot setStatusTip of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setStatusTip</span> = \<unbound qt slot setStatusTip of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setStyle"></a>
 
 ## `setStyle`
 
-
-<span class="other-name">fontlab.YPanelWidget.setStyle</span> = &lt;unbound qt slot setStyle of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setStyle</span> = \<unbound qt slot setStyle of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setStyleSheet"></a>
 
 ## `setStyleSheet`
 
-
-<span class="other-name">fontlab.YPanelWidget.setStyleSheet</span> = &lt;unbound qt slot setStyleSheet of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setStyleSheet</span> = \<unbound qt slot setStyleSheet of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setTabOrder"></a>
 
 ## `setTabOrder`
 
-
-<span class="other-name">fontlab.YPanelWidget.setTabOrder</span> = &lt;unbound qt slot static_QWidget_setTabOrder of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setTabOrder</span> = \<unbound qt slot static_QWidget_setTabOrder of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setToolTip"></a>
 
 ## `setToolTip`
 
-
-<span class="other-name">fontlab.YPanelWidget.setToolTip</span> = &lt;unbound qt slot setToolTip of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setToolTip</span> = \<unbound qt slot setToolTip of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setToolTipDuration"></a>
 
 ## `setToolTipDuration`
 
-
-<span class="other-name">fontlab.YPanelWidget.setToolTipDuration</span> = &lt;unbound qt slot setToolTipDuration of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setToolTipDuration</span> = \<unbound qt slot setToolTipDuration of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setUpdatesEnabled"></a>
 
 ## `setUpdatesEnabled`
 
-
-<span class="other-name">fontlab.YPanelWidget.setUpdatesEnabled</span> = &lt;unbound qt slot setUpdatesEnabled of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setUpdatesEnabled</span> = \<unbound qt slot setUpdatesEnabled of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setVisible"></a>
 
 ## `setVisible`
 
-
-<span class="other-name">fontlab.YPanelWidget.setVisible</span> = &lt;unbound qt slot py_q_setVisible of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setVisible</span> = \<unbound qt slot py_q_setVisible of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWhatsThis"></a>
 
 ## `setWhatsThis`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWhatsThis</span> = &lt;unbound qt slot setWhatsThis of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWhatsThis</span> = \<unbound qt slot setWhatsThis of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWindowFilePath"></a>
 
 ## `setWindowFilePath`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWindowFilePath</span> = &lt;unbound qt slot setWindowFilePath of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWindowFilePath</span> = \<unbound qt slot setWindowFilePath of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWindowFlags"></a>
 
 ## `setWindowFlags`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWindowFlags</span> = &lt;unbound qt slot setWindowFlags of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWindowFlags</span> = \<unbound qt slot setWindowFlags of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWindowIcon"></a>
 
 ## `setWindowIcon`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWindowIcon</span> = &lt;unbound qt slot setWindowIcon of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWindowIcon</span> = \<unbound qt slot setWindowIcon of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWindowIconText"></a>
 
 ## `setWindowIconText`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWindowIconText</span> = &lt;unbound qt slot setWindowIconText of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWindowIconText</span> = \<unbound qt slot setWindowIconText of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWindowModality"></a>
 
 ## `setWindowModality`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWindowModality</span> = &lt;unbound qt slot setWindowModality of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWindowModality</span> = \<unbound qt slot setWindowModality of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWindowModified"></a>
 
 ## `setWindowModified`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWindowModified</span> = &lt;unbound qt slot setWindowModified of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWindowModified</span> = \<unbound qt slot setWindowModified of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWindowOpacity"></a>
 
 ## `setWindowOpacity`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWindowOpacity</span> = &lt;unbound qt slot setWindowOpacity of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWindowOpacity</span> = \<unbound qt slot setWindowOpacity of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWindowRole"></a>
 
 ## `setWindowRole`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWindowRole</span> = &lt;unbound qt slot setWindowRole of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWindowRole</span> = \<unbound qt slot setWindowRole of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWindowState"></a>
 
 ## `setWindowState`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWindowState</span> = &lt;unbound qt slot setWindowState of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWindowState</span> = \<unbound qt slot setWindowState of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.setWindowTitle"></a>
 
 ## `setWindowTitle`
 
-
-<span class="other-name">fontlab.YPanelWidget.setWindowTitle</span> = &lt;unbound qt slot setWindowTitle of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.setWindowTitle</span> = \<unbound qt slot setWindowTitle of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.sharedPainter"></a>
 
 ## `sharedPainter`
 
-
-<span class="other-name">fontlab.YPanelWidget.sharedPainter</span> = &lt;unbound qt slot py_q_sharedPainter of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.sharedPainter</span> = \<unbound qt slot py_q_sharedPainter of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.show"></a>
 
 ## `show`
 
-
-<span class="other-name">fontlab.YPanelWidget.show</span> = &lt;unbound qt slot show of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.show</span> = \<unbound qt slot show of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.showEvent"></a>
 
 ## `showEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.showEvent</span> = &lt;unbound qt slot py_q_showEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.showEvent</span> = \<unbound qt slot py_q_showEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.showFullScreen"></a>
 
 ## `showFullScreen`
 
-
-<span class="other-name">fontlab.YPanelWidget.showFullScreen</span> = &lt;unbound qt slot showFullScreen of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.showFullScreen</span> = \<unbound qt slot showFullScreen of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.showMaximized"></a>
 
 ## `showMaximized`
 
-
-<span class="other-name">fontlab.YPanelWidget.showMaximized</span> = &lt;unbound qt slot showMaximized of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.showMaximized</span> = \<unbound qt slot showMaximized of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.showMinimized"></a>
 
 ## `showMinimized`
 
-
-<span class="other-name">fontlab.YPanelWidget.showMinimized</span> = &lt;unbound qt slot showMinimized of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.showMinimized</span> = \<unbound qt slot showMinimized of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.showNormal"></a>
 
 ## `showNormal`
 
-
-<span class="other-name">fontlab.YPanelWidget.showNormal</span> = &lt;unbound qt slot showNormal of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.showNormal</span> = \<unbound qt slot showNormal of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.signalsBlocked"></a>
 
 ## `signalsBlocked`
 
-
-<span class="other-name">fontlab.YPanelWidget.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.signalsBlocked</span> = \<unbound qt slot signalsBlocked of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.stackUnder"></a>
 
 ## `stackUnder`
 
-
-<span class="other-name">fontlab.YPanelWidget.stackUnder</span> = &lt;unbound qt slot stackUnder of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.stackUnder</span> = \<unbound qt slot stackUnder of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.startTimer"></a>
 
 ## `startTimer`
 
-
-<span class="other-name">fontlab.YPanelWidget.startTimer</span> = &lt;unbound qt slot startTimer of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.startTimer</span> = \<unbound qt slot startTimer of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.style"></a>
 
 ## `style`
 
-
-<span class="other-name">fontlab.YPanelWidget.style</span> = &lt;unbound qt slot style of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.style</span> = \<unbound qt slot style of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.tabletEvent"></a>
 
 ## `tabletEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.tabletEvent</span> = &lt;unbound qt slot py_q_tabletEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.tabletEvent</span> = \<unbound qt slot py_q_tabletEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.testAttribute"></a>
 
 ## `testAttribute`
 
-
-<span class="other-name">fontlab.YPanelWidget.testAttribute</span> = &lt;unbound qt slot testAttribute of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.testAttribute</span> = \<unbound qt slot testAttribute of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.thread"></a>
 
 ## `thread`
 
-
-<span class="other-name">fontlab.YPanelWidget.thread</span> = &lt;unbound qt slot thread of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.thread</span> = \<unbound qt slot thread of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.timerEvent"></a>
 
 ## `timerEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.timerEvent</span> = \<unbound qt slot py_q_timerEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.tr"></a>
 
 ## `tr`
 
-
-<span class="other-name">fontlab.YPanelWidget.tr</span> = &lt;unbound qt slot tr of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.tr</span> = \<unbound qt slot tr of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.underMouse"></a>
 
 ## `underMouse`
 
-
-<span class="other-name">fontlab.YPanelWidget.underMouse</span> = &lt;unbound qt slot underMouse of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.underMouse</span> = \<unbound qt slot underMouse of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.ungrabGesture"></a>
 
 ## `ungrabGesture`
 
-
-<span class="other-name">fontlab.YPanelWidget.ungrabGesture</span> = &lt;unbound qt slot ungrabGesture of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.ungrabGesture</span> = \<unbound qt slot ungrabGesture of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.unsetCursor"></a>
 
 ## `unsetCursor`
 
-
-<span class="other-name">fontlab.YPanelWidget.unsetCursor</span> = &lt;unbound qt slot unsetCursor of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.unsetCursor</span> = \<unbound qt slot unsetCursor of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.unsetLayoutDirection"></a>
 
 ## `unsetLayoutDirection`
 
-
-<span class="other-name">fontlab.YPanelWidget.unsetLayoutDirection</span> = &lt;unbound qt slot unsetLayoutDirection of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.unsetLayoutDirection</span> = \<unbound qt slot unsetLayoutDirection of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.unsetLocale"></a>
 
 ## `unsetLocale`
 
-
-<span class="other-name">fontlab.YPanelWidget.unsetLocale</span> = &lt;unbound qt slot unsetLocale of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.unsetLocale</span> = \<unbound qt slot unsetLocale of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.update"></a>
 
 ## `update`
 
-
-<span class="other-name">fontlab.YPanelWidget.update</span> = &lt;unbound qt slot update of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.update</span> = \<unbound qt slot update of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.updateGeometry"></a>
 
 ## `updateGeometry`
 
-
-<span class="other-name">fontlab.YPanelWidget.updateGeometry</span> = &lt;unbound qt slot updateGeometry of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.updateGeometry</span> = \<unbound qt slot updateGeometry of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.visibleRegion"></a>
 
 ## `visibleRegion`
 
-
-<span class="other-name">fontlab.YPanelWidget.visibleRegion</span> = &lt;unbound qt slot visibleRegion of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.visibleRegion</span> = \<unbound qt slot visibleRegion of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.wheelEvent"></a>
 
 ## `wheelEvent`
 
-
-<span class="other-name">fontlab.YPanelWidget.wheelEvent</span> = &lt;unbound qt slot py_q_wheelEvent of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.wheelEvent</span> = \<unbound qt slot py_q_wheelEvent of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.widthMM"></a>
 
 ## `widthMM`
 
-
-<span class="other-name">fontlab.YPanelWidget.widthMM</span> = &lt;unbound qt slot widthMM of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.widthMM</span> = \<unbound qt slot widthMM of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.window"></a>
 
 ## `window`
 
-
-<span class="other-name">fontlab.YPanelWidget.window</span> = &lt;unbound qt slot window of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.window</span> = \<unbound qt slot window of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.windowFlags"></a>
 
 ## `windowFlags`
 
-
-<span class="other-name">fontlab.YPanelWidget.windowFlags</span> = &lt;unbound qt slot windowFlags of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.windowFlags</span> = \<unbound qt slot windowFlags of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.windowHandle"></a>
 
 ## `windowHandle`
 
-
-<span class="other-name">fontlab.YPanelWidget.windowHandle</span> = &lt;unbound qt slot windowHandle of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.windowHandle</span> = \<unbound qt slot windowHandle of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.windowRole"></a>
 
 ## `windowRole`
 
-
-<span class="other-name">fontlab.YPanelWidget.windowRole</span> = &lt;unbound qt slot windowRole of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.windowRole</span> = \<unbound qt slot windowRole of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.windowState"></a>
 
 ## `windowState`
 
-
-<span class="other-name">fontlab.YPanelWidget.windowState</span> = &lt;unbound qt slot windowState of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.windowState</span> = \<unbound qt slot windowState of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.windowType"></a>
 
 ## `windowType`
 
-
-<span class="other-name">fontlab.YPanelWidget.windowType</span> = &lt;unbound qt slot windowType of YPanelWidget type&gt;
-
+<span class="other-name">fontlab.YPanelWidget.windowType</span> = \<unbound qt slot windowType of YPanelWidget type>
 
 <a name="fontlab.YPanelWidget.winId"></a>
 
 ## `winId`
 
-
-<span class="other-name">fontlab.YPanelWidget.winId</span> = &lt;unbound qt slot winId of YPanelWidget type&gt;
+<span class="other-name">fontlab.YPanelWidget.winId</span> = \<unbound qt slot winId of YPanelWidget type>

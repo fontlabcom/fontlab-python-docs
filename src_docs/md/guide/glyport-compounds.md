@@ -4,7 +4,6 @@ this_file: src_docs/md/guide/glyport-compounds.md
 
 # Compound Glyph Info without losing record state
 
-
 The numerical ordinary-artifact results below identify their retained predecessor
 checkpoint. The [current manager/profile guide](glyport-managers.md) documents
 the H source changes. Earlier source assumptions are corrected below; original
@@ -44,6 +43,7 @@ Composition clears the compound's primary encoding while retaining component
 order. This owned two-Letter case has the retained Ligature classification.
 
 <!-- example: glyport-compound-fields -->
+
 ```python
 with owned_glyphs(two_letters()) as exports:
     info = exports.Glyphs.glyphInfoForName("uni00410042")
@@ -61,6 +61,7 @@ lookup is visible through the shared B component, while the compound keeps the
 production it already stored. This does not make every metadata field a live view.
 
 <!-- example: glyport-compound-shared-fill -->
+
 ```python
 with owned_glyphs(two_letters()) as exports:
     app = exports.Glyphs
@@ -79,6 +80,7 @@ The list getter returns a separate container. Repeated positions can still refer
 to the same component object; clearing your list does not clear the compound.
 
 <!-- example: glyport-compound-duplicate-positions -->
+
 ```python
 with owned_glyphs(two_letters()) as exports:
     info = exports.Glyphs.glyphInfoForName("uni00410041")
@@ -95,6 +97,7 @@ The raw field can differ from the helper's effective component output. Mixed
 Unicode rebuilding uses the saved raw record list, including an explicit value.
 
 <!-- example: glyport-compound-raw-fallback -->
+
 ```python
 rows = two_letters()
 rows[0]["production"] = "uniFFFF"
@@ -111,6 +114,7 @@ A global suffix may wrap one unsuffixed compound. Preserve that nested record
 instead of assuming every result exposes a flat A/B list.
 
 <!-- example: glyport-compound-nested-suffix -->
+
 ```python
 with owned_glyphs(two_letters()) as exports:
     info = exports.Glyphs.glyphInfoForName("uni00410042.ss01")
@@ -127,6 +131,7 @@ not establish a physical recipe, so reading `components` refuses explicitly
 instead of inventing an empty list.
 
 <!-- example: glyport-compound-exact-precedence -->
+
 ```python
 rows = two_letters() + [{
     "name": "uni00410042", "production": "OwnedWinner", "category": "Mark",
@@ -152,6 +157,7 @@ Actual Arabic alternates can replace final components. Their raw nil productions
 remain nil; the compound's production still uses the earlier saved inputs.
 
 <!-- example: glyport-compound-arabic-alternates -->
+
 ```python
 rows = [
     {"name": "beh-ar", "unicode": "0628", "production": "uni0628", "script": "arabic", "category": "Letter"},
@@ -172,6 +178,7 @@ The returned stored production is read-only. Use the separate glyph/export
 contracts for editing; assigning to this snapshot must refuse without a change.
 
 <!-- example: glyport-compound-read-only -->
+
 ```python
 from fontlab_glyport.errors import UnsupportedCapability
 with owned_glyphs(two_letters()) as exports:
@@ -191,6 +198,7 @@ At 62 UTF16 units, a successful raw Unicode rebuild replaces the assembled
 production, including its earlier global suffix. Name and production can differ.
 
 <!-- example: glyport-compound-long-production -->
+
 ```python
 rows = two_letters()
 rows[0]["production"], rows[1]["production"] = "P" * 56, "Q"

@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgBrush"></a>
 
 # `fgBrush`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgBrush</span> = <a name="fontgate.fgBrush" href="#fontgate.fgBrush">class fgBrush</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Brush representation
 
@@ -15,7 +11,6 @@ Constructors:
   fgBrush(fgBrush) - copy
   fgBrush(fgColor) - solid brush with selected color and default size (1, 0)
   fgBrush(fgColor, fgPoint) - solid brush with selected color and size</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgBrush-__add__" href="#fgBrush-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -154,7 +149,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="fgBrush-black" href="#fgBrush-black"><span class="function-name">black</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="fgBrush-black" href="#fgBrush-black"><span class="function-name">black</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">fgBrush <a href="#fontgate.fgBrush-black">black</a>() - get black solid brush</pre>
 
@@ -165,7 +160,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>kind</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>kind</dt>
 <dd>
 
 <pre class="doc" markdown="0">('Empty'/'Solid'/'Gradient') brush type</pre>
@@ -187,18 +182,16 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgBrush-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgBrush.asDict"></a>
 
 ## `asDict`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBrush.asDict" href="#-fontgate.fgBrush.asDict"><span class="function-name">fontgate.fgBrush.asDict</span></a> = asDict<span class="argspec">(...)</span></dt><dd>
 
@@ -206,12 +199,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBrush.asTuple"></a>
 
 ## `asTuple`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBrush.asTuple" href="#-fontgate.fgBrush.asTuple"><span class="function-name">fontgate.fgBrush.asTuple</span></a> = asTuple<span class="argspec">(...)</span></dt><dd>
 
@@ -219,12 +209,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBrush.black"></a>
 
 ## `black`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBrush.black" href="#-fontgate.fgBrush.black"><span class="function-name">fontgate.fgBrush.black</span></a> = black<span class="argspec">(...)</span></dt><dd>
 
@@ -232,12 +219,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBrush.isBlack"></a>
 
 ## `isBlack`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBrush.isBlack" href="#-fontgate.fgBrush.isBlack"><span class="function-name">fontgate.fgBrush.isBlack</span></a> = isBlack<span class="argspec">(...)</span></dt><dd>
 
@@ -245,12 +229,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBrush.isTransparent"></a>
 
 ## `isTransparent`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBrush.isTransparent" href="#-fontgate.fgBrush.isTransparent"><span class="function-name">fontgate.fgBrush.isTransparent</span></a> = isTransparent<span class="argspec">(...)</span></dt><dd>
 
@@ -258,12 +239,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBrush.kind"></a>
 
 ## `kind`
-
 
 <dl class="descriptor"><dt>fontgate.fgBrush.kind</dt>
 <dd>
@@ -273,12 +251,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgBrush.size"></a>
 
 ## `size`
-
 
 <dl class="descriptor"><dt>fontgate.fgBrush.size</dt>
 <dd>
@@ -288,12 +263,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgBrush.solid"></a>
 
 ## `solid`
-
 
 <dl class="descriptor"><dt>fontgate.fgBrush.solid</dt>
 <dd>
@@ -303,16 +275,12 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgBrush.transparent"></a>
 
 ## `transparent`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBrush.transparent" href="#-fontgate.fgBrush.transparent"><span class="function-name">fontgate.fgBrush.transparent</span></a> = transparent<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">fgBrush transparent() - get transparent solid brush</pre>
 
 </dd></dl>
-

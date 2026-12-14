@@ -1,15 +1,10 @@
-
-
 <a name="fontlab.flLayerAttributes"></a>
 
 # `flLayerAttributes`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flLayerAttributes</span> = <a name="fontlab.flLayerAttributes" href="#fontlab.flLayerAttributes">class flLayerAttributes</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Data wrapper</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flLayerAttributes-__add__" href="#flLayerAttributes-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -108,7 +103,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>isActive</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>isActive</dt>
 </dl>
 <dl class="descriptor"><dt>isLocked</dt>
 </dl>
@@ -121,18 +116,16 @@ Use  of negative indices is not supported.</pre>
 <dl class="descriptor"><dt>wireframeColor</dt>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flLayerAttributes-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.flLayerAttributes.asDict"></a>
 
 ## `asDict`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayerAttributes.asDict" href="#-fontlab.flLayerAttributes.asDict"><span class="function-name">fontlab.flLayerAttributes.asDict</span></a> = asDict<span class="argspec">(...)</span></dt><dd>
 
@@ -140,16 +133,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.flLayerAttributes.asTuple"></a>
 
 ## `asTuple`
-
 
 <dl class="function"><dt><a name="-fontlab.flLayerAttributes.asTuple" href="#-fontlab.flLayerAttributes.asTuple"><span class="function-name">fontlab.flLayerAttributes.asTuple</span></a> = asTuple<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">represent object as tuple</pre>
 
 </dd></dl>
-

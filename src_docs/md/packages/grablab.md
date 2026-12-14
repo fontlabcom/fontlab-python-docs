@@ -1,6 +1,7 @@
 ---
 this_file: src_docs/md/packages/grablab.md
 ---
+
 # Grablab
 
 Grablab captures FontLab's interface for documentation and tests: panels, menus,

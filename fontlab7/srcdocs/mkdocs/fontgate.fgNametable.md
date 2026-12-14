@@ -1,15 +1,10 @@
-
-
 <a name="fontgate.fgNametable"></a>
 
 # `fgNametable`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgNametable</span> = <a name="fontgate.fgNametable" href="#fontgate.fgNametable">class fgNametable</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">NameTable - unicode->name translation and vice versa</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgNametable-__delattr__" href="#fgNametable-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -62,7 +57,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>loaded</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>loaded</dt>
 <dd>
 
 <pre class="doc" markdown="0">(bool)</pre>
@@ -70,18 +65,16 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgNametable-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgNametable.easyCompare"></a>
 
 ## `easyCompare`
-
 
 <dl class="function"><dt><a name="-fontgate.fgNametable.easyCompare" href="#-fontgate.fgNametable.easyCompare"><span class="function-name">fontgate.fgNametable.easyCompare</span></a> = easyCompare<span class="argspec">(...)</span></dt><dd>
 
@@ -89,12 +82,9 @@
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgNametable.getAlternativeNames"></a>
 
 ## `getAlternativeNames`
-
 
 <dl class="function"><dt><a name="-fontgate.fgNametable.getAlternativeNames" href="#-fontgate.fgNametable.getAlternativeNames"><span class="function-name">fontgate.fgNametable.getAlternativeNames</span></a> = getAlternativeNames<span class="argspec">(...)</span></dt><dd>
 
@@ -102,12 +92,9 @@
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgNametable.load"></a>
 
 ## `load`
-
 
 <dl class="function"><dt><a name="-fontgate.fgNametable.load" href="#-fontgate.fgNametable.load"><span class="function-name">fontgate.fgNametable.load</span></a> = load<span class="argspec">(...)</span></dt><dd>
 
@@ -115,12 +102,9 @@
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgNametable.loaded"></a>
 
 ## `loaded`
-
 
 <dl class="descriptor"><dt>fontgate.fgNametable.loaded</dt>
 <dd>
@@ -130,12 +114,9 @@
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgNametable.name"></a>
 
 ## `name`
-
 
 <dl class="function"><dt><a name="-fontgate.fgNametable.name" href="#-fontgate.fgNametable.name"><span class="function-name">fontgate.fgNametable.name</span></a> = name<span class="argspec">(...)</span></dt><dd>
 
@@ -143,16 +124,12 @@
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgNametable.unc"></a>
 
 ## `unc`
-
 
 <dl class="function"><dt><a name="-fontgate.fgNametable.unc" href="#-fontgate.fgNametable.unc"><span class="function-name">fontgate.fgNametable.unc</span></a> = unc<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">int unc('glyphName')</pre>
 
 </dd></dl>
-

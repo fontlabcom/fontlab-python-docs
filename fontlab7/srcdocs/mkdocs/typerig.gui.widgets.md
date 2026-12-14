@@ -1,9 +1,6 @@
-
-
 <a name="typerig.gui.widgets"></a>
 
 # `typerig.gui.widgets`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.gui.html">gui</a>.widgets (<span class="info">version 0.0.5)</h2> <div class="module">  <div class="docstring">
 
@@ -17,9 +14,7 @@
 
 </div>  <div class="modules"><h3>Modules</h3><ul class="list"><li>PythonQt.QtCore</li><li>typerig.gui.QtGui</li><li>typerig.proxy.application.app</li><li>typerig.proxy.application</li><li>typerig.proxy.application.automat</li><li>typerig.proxy.objects.base</li><li>typerig.proxy.objects.contour</li><li>typerig.proxy.objects.curve</li><li>fontgate</li><li>fontlab</li><li>typerig.proxy.objects.font</li><li>typerig.proxy.objects.glyph</li><li>json</li><li>typerig.proxy.objects.kern</li><li>FL</li><li>math</li><li>typerig.proxy.objects.node</li><li>typerig.proxy.objects</li><li>PythonQt</li><li>random</li><li>typerig.proxy.objects.shape</li><li>fontTools.pens.statisticsPen</li><li>typerig.proxy.objects.string</li><li>typerig.core.objects</li><li>warnings</li></ul></div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name"><a href="./PythonQt.QtGui.html#QTabWidget">PythonQt.QtGui.QTabWidget</a></span>(<span class="bases">PythonQt.PythonQtInstanceWrapper</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.gui.widgets.html#TRHTabWidget">TRHTabWidget</a></span></li><li><span class="class-name"><a href="./typerig.gui.widgets.html#TRVTabWidget">TRVTabWidget</a></span></li></ul></li><li><span class="class-name"><a href="./PythonQt.QtGui.html#QTableWidget">PythonQt.QtGui.QTableWidget</a></span>(<span class="bases">PythonQt.PythonQtInstanceWrapper</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.gui.widgets.html#TRTableView">TRTableView</a></span></li></ul></li><li><span class="class-name"><a href="./typerig.gui.QtGui.html#QDialog">typerig.gui.QtGui.QDialog</a></span>(<span class="bases">PythonQt.QtGui.QDialog</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.gui.widgets.html#TR2FieldDLG">TR2FieldDLG</a></span></li></ul></li><li><span class="class-name"><a href="./typerig.gui.QtGui.html#QGridLayout">typerig.gui.QtGui.QGridLayout</a></span>(<span class="bases">PythonQt.QtGui.QGridLayout</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.gui.widgets.html#TRSliderCtrl">TRSliderCtrl</a></span></li></ul></li><li><span class="class-name"><a href="./typerig.gui.QtGui.html#QVBoxLayout">typerig.gui.QtGui.QVBoxLayout</a></span>(<span class="bases">PythonQt.QtGui.QVBoxLayout</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.gui.widgets.html#TRMsgSimple">TRMsgSimple</a></span></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="TR2FieldDLG" href="#TR2FieldDLG">class <span class="class-name">TR2FieldDLG</span></a>(<a href="./typerig.gui.QtGui.html#QDialog">typerig.gui.QtGui.QDialog</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.gui.widgets.html#TR2FieldDLG">TR2FieldDLG</a></dd><dd><a href="./typerig.gui.QtGui.html#QDialog">typerig.gui.QtGui.QDialog</a></dd><dd><a href="./PythonQt.QtGui.html#QDialog">PythonQt.QtGui.QDialog</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="TR2FieldDLG-__init__" href="#TR2FieldDLG-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, dlg_name, dlg_msg, dlg_field_t, dlg_field_b, dlg_size<span class="parameter-default">=(300, 300, 300, 100)</span>)</span></dt><dd>
 
@@ -32,7 +27,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Accepted</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Accepted</span> = 1</dt></dl>
 <dl><dt><span class="other-name">DialogCode</span> = &lt;class 'PythonQt.QtGui.DialogCode'&gt;</dt></dl>
 <dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
 <dl><dt><span class="other-name">DrawWindowBackground</span> = 1</dt></dl>
@@ -1419,7 +1414,7 @@
 <dl><dt><span class="other-name">x</span> = None</dt></dl>
 <dl><dt><span class="other-name">y</span> = None</dt></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QDialog">PythonQt.QtGui.QDialog</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QDialog">PythonQt.QtGui.QDialog</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1434,7 +1429,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TR2FieldDLG-__delattr__" href="#TR2FieldDLG-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TR2FieldDLG-__delattr__" href="#TR2FieldDLG-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#TR2FieldDLG-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -1500,7 +1495,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#TR2FieldDLG-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -1508,9 +1503,7 @@
 </dd>
 <dt class="class"><h2><a name="TRHTabWidget" href="#TRHTabWidget">class <span class="class-name">TRHTabWidget</span></a>(<a href="./PythonQt.QtGui.html#QTabWidget">PythonQt.QtGui.QTabWidget</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.gui.widgets.html#TRHTabWidget">TRHTabWidget</a></dd><dd><a href="./PythonQt.QtGui.html#QTabWidget">PythonQt.QtGui.QTabWidget</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="TRHTabWidget-__init__" href="#TRHTabWidget-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *args, **kwargs)</span></dt><dd>
 
@@ -1518,7 +1511,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
 <dl><dt><span class="other-name">DrawWindowBackground</span> = 1</dt></dl>
 <dl><dt><span class="other-name">East</span> = 3</dt></dl>
 <dl><dt><span class="other-name">IgnoreMask</span> = 4</dt></dl>
@@ -3041,7 +3034,7 @@
 <dl><dt><span class="other-name">x</span> = None</dt></dl>
 <dl><dt><span class="other-name">y</span> = None</dt></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QTabWidget">PythonQt.QtGui.QTabWidget</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QTabWidget">PythonQt.QtGui.QTabWidget</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -3056,7 +3049,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TRHTabWidget-__delattr__" href="#TRHTabWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TRHTabWidget-__delattr__" href="#TRHTabWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#TRHTabWidget-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -3122,7 +3115,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#TRHTabWidget-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -3130,10 +3123,8 @@
 </dd>
 <dt class="class"><h2><a name="TRMsgSimple" href="#TRMsgSimple">class <span class="class-name">TRMsgSimple</span></a>(<a href="./typerig.gui.QtGui.html#QVBoxLayout">typerig.gui.QtGui.QVBoxLayout</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"># - Classes -------------------------------
 # -- Messages & Dialogs -------------------</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.gui.widgets.html#TRMsgSimple">TRMsgSimple</a></dd><dd><a href="./typerig.gui.QtGui.html#QVBoxLayout">typerig.gui.QtGui.QVBoxLayout</a></dd><dd><a href="./PythonQt.QtGui.html#QVBoxLayout">PythonQt.QtGui.QVBoxLayout</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="TRMsgSimple-__init__" href="#TRMsgSimple-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, msg)</span></dt><dd>
 
@@ -3141,7 +3132,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">BottomToTop</span> = 3</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">BottomToTop</span> = 3</dt></dl>
 <dl><dt><span class="other-name">Direction</span> = &lt;class 'PythonQt.QtGui.Direction'&gt;</dt></dl>
 <dl><dt><span class="other-name">Down</span> = 2</dt></dl>
 <dl><dt><span class="other-name">LeftToRight</span> = 0</dt></dl>
@@ -3677,7 +3668,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QVBoxLayout">PythonQt.QtGui.QVBoxLayout</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QVBoxLayout">PythonQt.QtGui.QVBoxLayout</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -3692,7 +3683,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TRMsgSimple-__delattr__" href="#TRMsgSimple-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TRMsgSimple-__delattr__" href="#TRMsgSimple-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#TRMsgSimple-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -3758,7 +3749,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#TRMsgSimple-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -3766,9 +3757,7 @@
 </dd>
 <dt class="class"><h2><a name="TRSliderCtrl" href="#TRSliderCtrl">class <span class="class-name">TRSliderCtrl</span></a>(<a href="./typerig.gui.QtGui.html#QGridLayout">typerig.gui.QtGui.QGridLayout</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"># -- Sliders ------------------------------</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.gui.widgets.html#TRSliderCtrl">TRSliderCtrl</a></dd><dd><a href="./typerig.gui.QtGui.html#QGridLayout">typerig.gui.QtGui.QGridLayout</a></dd><dd><a href="./PythonQt.QtGui.html#QGridLayout">PythonQt.QtGui.QGridLayout</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="TRSliderCtrl-__init__" href="#TRSliderCtrl-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, edt_0, edt_1, edt_pos, spb_step)</span></dt><dd>
 
@@ -3791,7 +3780,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">SetDefaultConstraint</span> = 0</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">SetDefaultConstraint</span> = 0</dt></dl>
 <dl><dt><span class="other-name">SetFixedSize</span> = 3</dt></dl>
 <dl><dt><span class="other-name">SetMaximumSize</span> = 4</dt></dl>
 <dl><dt><span class="other-name">SetMinAndMaxSize</span> = 5</dt></dl>
@@ -4340,7 +4329,7 @@
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QGridLayout">PythonQt.QtGui.QGridLayout</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QGridLayout">PythonQt.QtGui.QGridLayout</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -4355,7 +4344,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TRSliderCtrl-__delattr__" href="#TRSliderCtrl-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TRSliderCtrl-__delattr__" href="#TRSliderCtrl-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#TRSliderCtrl-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -4421,7 +4410,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#TRSliderCtrl-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -4429,9 +4418,7 @@
 </dd>
 <dt class="class"><h2><a name="TRTableView" href="#TRTableView">class <span class="class-name">TRTableView</span></a>(<a href="./PythonQt.QtGui.html#QTableWidget">PythonQt.QtGui.QTableWidget</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"># -- Tables ------------------------------------------------------</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.gui.widgets.html#TRTableView">TRTableView</a></dd><dd><a href="./PythonQt.QtGui.html#QTableWidget">PythonQt.QtGui.QTableWidget</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="TRTableView-__init__" href="#TRTableView-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, data)</span></dt><dd>
 
@@ -4454,7 +4441,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">AboveItem</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">AboveItem</span> = 1</dt></dl>
 <dl><dt><span class="other-name">AdjustIgnored</span> = 0</dt></dl>
 <dl><dt><span class="other-name">AdjustToContents</span> = 2</dt></dl>
 <dl><dt><span class="other-name">AdjustToContentsOnFirstShow</span> = 1</dt></dl>
@@ -6829,7 +6816,7 @@
 <dl><dt><span class="other-name">x</span> = None</dt></dl>
 <dl><dt><span class="other-name">y</span> = None</dt></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QTableWidget">PythonQt.QtGui.QTableWidget</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QTableWidget">PythonQt.QtGui.QTableWidget</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -6844,7 +6831,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TRTableView-__delattr__" href="#TRTableView-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TRTableView-__delattr__" href="#TRTableView-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#TRTableView-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -6910,7 +6897,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#TRTableView-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -6918,9 +6905,7 @@
 </dd>
 <dt class="class"><h2><a name="TRVTabWidget" href="#TRVTabWidget">class <span class="class-name">TRVTabWidget</span></a>(<a href="./PythonQt.QtGui.html#QTabWidget">PythonQt.QtGui.QTabWidget</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.gui.widgets.html#TRVTabWidget">TRVTabWidget</a></dd><dd><a href="./PythonQt.QtGui.html#QTabWidget">PythonQt.QtGui.QTabWidget</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="TRVTabWidget-__init__" href="#TRVTabWidget-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *args, **kwargs)</span></dt><dd>
 
@@ -6928,7 +6913,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
 <dl><dt><span class="other-name">DrawWindowBackground</span> = 1</dt></dl>
 <dl><dt><span class="other-name">East</span> = 3</dt></dl>
 <dl><dt><span class="other-name">IgnoreMask</span> = 4</dt></dl>
@@ -8451,7 +8436,7 @@
 <dl><dt><span class="other-name">x</span> = None</dt></dl>
 <dl><dt><span class="other-name">y</span> = None</dt></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QTabWidget">PythonQt.QtGui.QTabWidget</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QTabWidget">PythonQt.QtGui.QTabWidget</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -8466,7 +8451,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TRVTabWidget-__delattr__" href="#TRVTabWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TRVTabWidget-__delattr__" href="#TRVTabWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#TRVTabWidget-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -8532,7 +8517,7 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#TRVTabWidget-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -8552,11 +8537,9 @@ Returns:
 </dd></dl>
 </dl></div></div>
 
-
 <a name="typerig.gui.widgets.getProcessGlyphs"></a>
 
 ## `getProcessGlyphs`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.getProcessGlyphs" href="#-typerig.gui.widgets.getProcessGlyphs"><span class="function-name">typerig.gui.widgets.getProcessGlyphs</span></a> = getProcessGlyphs<span class="argspec">(mode<span class="parameter-default">=0</span>, font<span class="parameter-default">=None</span>, workspace<span class="parameter-default">=None</span>)</span></dt><dd>
 
@@ -8572,19 +8555,14 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRMsgSimple"></a>
 
 ## `TRMsgSimple`
 
-
 <dt class="class"><h2><span class="class-name">typerig.gui.widgets.TRMsgSimple</span> = <a name="typerig.gui.widgets.TRMsgSimple" href="#typerig.gui.widgets.TRMsgSimple">class TRMsgSimple</a>(<a href="./typerig.gui.QtGui.html#QVBoxLayout">typerig.gui.QtGui.QVBoxLayout</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0"># - Classes -------------------------------
 # -- Messages & Dialogs -------------------</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.gui.widgets.html#TRMsgSimple">TRMsgSimple</a></dd><dd><a href="./typerig.gui.QtGui.html#QVBoxLayout">typerig.gui.QtGui.QVBoxLayout</a></dd><dd><a href="./PythonQt.QtGui.html#QVBoxLayout">PythonQt.QtGui.QVBoxLayout</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="TRMsgSimple-__init__" href="#TRMsgSimple-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, msg)</span></dt><dd>
 
@@ -8592,7 +8570,7 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">BottomToTop</span> = 3</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">BottomToTop</span> = 3</dt></dl>
 <dl><dt><span class="other-name">Direction</span> = &lt;class 'PythonQt.QtGui.Direction'&gt;</dt></dl>
 <dl><dt><span class="other-name">Down</span> = 2</dt></dl>
 <dl><dt><span class="other-name">LeftToRight</span> = 0</dt></dl>
@@ -9128,7 +9106,7 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QVBoxLayout">PythonQt.QtGui.QVBoxLayout</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QVBoxLayout">PythonQt.QtGui.QVBoxLayout</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -9143,7 +9121,7 @@ Returns:
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TRMsgSimple-__delattr__" href="#TRMsgSimple-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TRMsgSimple-__delattr__" href="#TRMsgSimple-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#typerig.gui.widgets.TRMsgSimple-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -9209,146 +9187,112 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#typerig.gui.widgets.TRMsgSimple-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="typerig.gui.widgets.TRMsgSimple.activate"></a>
 
 ### `activate`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.activate</span> = &lt;unbound qt slot activate of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.activate</span> = \<unbound qt slot activate of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.addChildLayout"></a>
 
 ### `addChildLayout`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.addChildLayout</span> = &lt;unbound qt slot addChildLayout of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.addChildLayout</span> = \<unbound qt slot addChildLayout of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.addChildWidget"></a>
 
 ### `addChildWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.addChildWidget</span> = &lt;unbound qt slot addChildWidget of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.addChildWidget</span> = \<unbound qt slot addChildWidget of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.addItem"></a>
 
 ### `addItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.addItem</span> = &lt;unbound qt slot py_q_addItem of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.addItem</span> = \<unbound qt slot py_q_addItem of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.addLayout"></a>
 
 ### `addLayout`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.addLayout</span> = &lt;unbound qt slot addLayout of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.addLayout</span> = \<unbound qt slot addLayout of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.addSpacerItem"></a>
 
 ### `addSpacerItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.addSpacerItem</span> = &lt;unbound qt slot addSpacerItem of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.addSpacerItem</span> = \<unbound qt slot addSpacerItem of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.addSpacing"></a>
 
 ### `addSpacing`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.addSpacing</span> = &lt;unbound qt slot addSpacing of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.addSpacing</span> = \<unbound qt slot addSpacing of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.addStretch"></a>
 
 ### `addStretch`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.addStretch</span> = &lt;unbound qt slot addStretch of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.addStretch</span> = \<unbound qt slot addStretch of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.addStrut"></a>
 
 ### `addStrut`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.addStrut</span> = &lt;unbound qt slot addStrut of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.addStrut</span> = \<unbound qt slot addStrut of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.addWidget"></a>
 
 ### `addWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.addWidget</span> = &lt;unbound qt slot addWidget of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.addWidget</span> = \<unbound qt slot addWidget of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.adoptLayout"></a>
 
 ### `adoptLayout`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.adoptLayout</span> = &lt;unbound qt slot adoptLayout of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.adoptLayout</span> = \<unbound qt slot adoptLayout of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.alignment"></a>
 
 ### `alignment`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.alignment</span> = &lt;unbound qt slot alignment of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.alignment</span> = \<unbound qt slot alignment of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.alignmentRect"></a>
 
 ### `alignmentRect`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.alignmentRect</span> = &lt;unbound qt slot alignmentRect of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.alignmentRect</span> = \<unbound qt slot alignmentRect of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.blockSignals</span> = &lt;unbound qt slot blockSignals of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.blockSignals</span> = \<unbound qt slot blockSignals of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.childEvent</span> = &lt;unbound qt slot py_q_childEvent of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.childEvent</span> = \<unbound qt slot py_q_childEvent of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.children"></a>
 
 ### `children`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.children</span> = &lt;unbound qt slot children of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.children</span> = \<unbound qt slot children of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TRMsgSimple.className" href="#-typerig.gui.widgets.TRMsgSimple.className"><span class="function-name">typerig.gui.widgets.TRMsgSimple.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -9356,68 +9300,51 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRMsgSimple.closestAcceptableSize"></a>
 
 ### `closestAcceptableSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.closestAcceptableSize</span> = &lt;unbound qt slot static_QLayout_closestAcceptableSize of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.closestAcceptableSize</span> = \<unbound qt slot static_QLayout_closestAcceptableSize of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.connect</span> = &lt;unbound qt slot connect of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.connect</span> = \<unbound qt slot connect of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.contentsMargins"></a>
 
 ### `contentsMargins`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.contentsMargins</span> = &lt;unbound qt slot contentsMargins of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.contentsMargins</span> = \<unbound qt slot contentsMargins of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.contentsRect"></a>
 
 ### `contentsRect`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.contentsRect</span> = &lt;unbound qt slot contentsRect of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.contentsRect</span> = \<unbound qt slot contentsRect of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.controlTypes"></a>
 
 ### `controlTypes`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.controlTypes</span> = &lt;unbound qt slot py_q_controlTypes of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.controlTypes</span> = \<unbound qt slot py_q_controlTypes of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.count"></a>
 
 ### `count`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.count</span> = &lt;unbound qt slot py_q_count of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.count</span> = \<unbound qt slot py_q_count of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.customEvent</span> = &lt;unbound qt slot py_q_customEvent of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.customEvent</span> = \<unbound qt slot py_q_customEvent of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TRMsgSimple.delete" href="#-typerig.gui.widgets.TRMsgSimple.delete"><span class="function-name">typerig.gui.widgets.TRMsgSimple.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -9425,124 +9352,93 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRMsgSimple.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.deleteLater</span> = &lt;unbound qt slot deleteLater of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.deleteLater</span> = \<unbound qt slot deleteLater of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.direction"></a>
 
 ### `direction`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.direction</span> = &lt;unbound qt slot direction of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.direction</span> = \<unbound qt slot direction of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.disconnect</span> = &lt;unbound qt slot disconnect of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.disconnect</span> = \<unbound qt slot disconnect of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.event"></a>
 
 ### `event`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.event</span> = &lt;unbound qt slot py_q_event of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.event</span> = \<unbound qt slot py_q_event of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.eventFilter</span> = \<unbound qt slot py_q_eventFilter of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.expandingDirections"></a>
 
 ### `expandingDirections`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.expandingDirections</span> = &lt;unbound qt slot py_q_expandingDirections of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.expandingDirections</span> = \<unbound qt slot py_q_expandingDirections of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.findChild</span> = &lt;unbound qt slot findChild of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.findChild</span> = \<unbound qt slot findChild of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.findChildren</span> = &lt;unbound qt slot findChildren of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.findChildren</span> = \<unbound qt slot findChildren of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.geometry"></a>
 
 ### `geometry`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.geometry</span> = &lt;unbound qt slot py_q_geometry of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.geometry</span> = \<unbound qt slot py_q_geometry of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.hasHeightForWidth"></a>
 
 ### `hasHeightForWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.hasHeightForWidth</span> = &lt;unbound qt slot py_q_hasHeightForWidth of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.hasHeightForWidth</span> = \<unbound qt slot py_q_hasHeightForWidth of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.heightForWidth"></a>
 
 ### `heightForWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.heightForWidth</span> = &lt;unbound qt slot py_q_heightForWidth of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.heightForWidth</span> = \<unbound qt slot py_q_heightForWidth of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TRMsgSimple.help" href="#-typerig.gui.widgets.TRMsgSimple.help"><span class="function-name">typerig.gui.widgets.TRMsgSimple.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -9550,20 +9446,15 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRMsgSimple.indexOf"></a>
 
 ### `indexOf`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.indexOf</span> = &lt;unbound qt slot py_q_indexOf of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.indexOf</span> = \<unbound qt slot py_q_indexOf of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TRMsgSimple.inherits" href="#-typerig.gui.widgets.TRMsgSimple.inherits"><span class="function-name">typerig.gui.widgets.TRMsgSimple.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -9571,506 +9462,379 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRMsgSimple.insertItem"></a>
 
 ### `insertItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.insertItem</span> = &lt;unbound qt slot insertItem of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.insertItem</span> = \<unbound qt slot insertItem of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.insertLayout"></a>
 
 ### `insertLayout`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.insertLayout</span> = &lt;unbound qt slot insertLayout of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.insertLayout</span> = \<unbound qt slot insertLayout of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.insertSpacerItem"></a>
 
 ### `insertSpacerItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.insertSpacerItem</span> = &lt;unbound qt slot insertSpacerItem of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.insertSpacerItem</span> = \<unbound qt slot insertSpacerItem of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.insertSpacing"></a>
 
 ### `insertSpacing`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.insertSpacing</span> = &lt;unbound qt slot insertSpacing of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.insertSpacing</span> = \<unbound qt slot insertSpacing of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.insertStretch"></a>
 
 ### `insertStretch`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.insertStretch</span> = &lt;unbound qt slot insertStretch of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.insertStretch</span> = \<unbound qt slot insertStretch of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.insertWidget"></a>
 
 ### `insertWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.insertWidget</span> = &lt;unbound qt slot insertWidget of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.insertWidget</span> = \<unbound qt slot insertWidget of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.installEventFilter</span> = &lt;unbound qt slot installEventFilter of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.installEventFilter</span> = \<unbound qt slot installEventFilter of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.invalidate"></a>
 
 ### `invalidate`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.invalidate</span> = &lt;unbound qt slot py_q_invalidate of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.invalidate</span> = \<unbound qt slot py_q_invalidate of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.isEmpty"></a>
 
 ### `isEmpty`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.isEmpty</span> = &lt;unbound qt slot py_q_isEmpty of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.isEmpty</span> = \<unbound qt slot py_q_isEmpty of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.isEnabled"></a>
 
 ### `isEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.isEnabled</span> = &lt;unbound qt slot isEnabled of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.isEnabled</span> = \<unbound qt slot isEnabled of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.isSignalConnected</span> = \<unbound qt slot isSignalConnected of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.isWidgetType</span> = &lt;unbound qt slot isWidgetType of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.isWidgetType</span> = \<unbound qt slot isWidgetType of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.isWindowType</span> = &lt;unbound qt slot isWindowType of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.isWindowType</span> = \<unbound qt slot isWindowType of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.itemAt"></a>
 
 ### `itemAt`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.itemAt</span> = &lt;unbound qt slot py_q_itemAt of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.itemAt</span> = \<unbound qt slot py_q_itemAt of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.killTimer</span> = &lt;unbound qt slot killTimer of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.killTimer</span> = \<unbound qt slot killTimer of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.layout"></a>
 
 ### `layout`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.layout</span> = &lt;unbound qt slot py_q_layout of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.layout</span> = \<unbound qt slot py_q_layout of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.maximumSize"></a>
 
 ### `maximumSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.maximumSize</span> = &lt;unbound qt slot py_q_maximumSize of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.maximumSize</span> = \<unbound qt slot py_q_maximumSize of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.menuBar"></a>
 
 ### `menuBar`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.menuBar</span> = &lt;unbound qt slot menuBar of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.menuBar</span> = \<unbound qt slot menuBar of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.metaObject</span> = &lt;unbound qt slot metaObject of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.metaObject</span> = \<unbound qt slot metaObject of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.minimumHeightForWidth"></a>
 
 ### `minimumHeightForWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.minimumHeightForWidth</span> = &lt;unbound qt slot py_q_minimumHeightForWidth of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.minimumHeightForWidth</span> = \<unbound qt slot py_q_minimumHeightForWidth of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.minimumSize"></a>
 
 ### `minimumSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.minimumSize</span> = &lt;unbound qt slot py_q_minimumSize of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.minimumSize</span> = \<unbound qt slot py_q_minimumSize of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.moveToThread</span> = &lt;unbound qt slot moveToThread of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.moveToThread</span> = \<unbound qt slot moveToThread of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.parent"></a>
 
 ### `parent`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.parent</span> = &lt;unbound qt slot parent of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.parent</span> = \<unbound qt slot parent of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.parentWidget"></a>
 
 ### `parentWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.parentWidget</span> = &lt;unbound qt slot parentWidget of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.parentWidget</span> = \<unbound qt slot parentWidget of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.property"></a>
 
 ### `property`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.property</span> = &lt;unbound qt slot property of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.property</span> = \<unbound qt slot property of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.removeEventFilter</span> = \<unbound qt slot removeEventFilter of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.removeItem"></a>
 
 ### `removeItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.removeItem</span> = &lt;unbound qt slot removeItem of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.removeItem</span> = \<unbound qt slot removeItem of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.removeWidget"></a>
 
 ### `removeWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.removeWidget</span> = &lt;unbound qt slot removeWidget of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.removeWidget</span> = \<unbound qt slot removeWidget of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.replaceWidget"></a>
 
 ### `replaceWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.replaceWidget</span> = &lt;unbound qt slot replaceWidget of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.replaceWidget</span> = \<unbound qt slot replaceWidget of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.sender</span> = &lt;unbound qt slot sender of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.sender</span> = \<unbound qt slot sender of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.setAlignment"></a>
 
 ### `setAlignment`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.setAlignment</span> = &lt;unbound qt slot setAlignment of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.setAlignment</span> = \<unbound qt slot setAlignment of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.setContentsMargins"></a>
 
 ### `setContentsMargins`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.setContentsMargins</span> = &lt;unbound qt slot setContentsMargins of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.setContentsMargins</span> = \<unbound qt slot setContentsMargins of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.setDirection"></a>
 
 ### `setDirection`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.setDirection</span> = &lt;unbound qt slot setDirection of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.setDirection</span> = \<unbound qt slot setDirection of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.setEnabled"></a>
 
 ### `setEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.setEnabled</span> = &lt;unbound qt slot setEnabled of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.setEnabled</span> = \<unbound qt slot setEnabled of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.setGeometry"></a>
 
 ### `setGeometry`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.setGeometry</span> = &lt;unbound qt slot py_q_setGeometry of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.setGeometry</span> = \<unbound qt slot py_q_setGeometry of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.setMargin"></a>
 
 ### `setMargin`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.setMargin</span> = &lt;unbound qt slot setMargin of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.setMargin</span> = \<unbound qt slot setMargin of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.setMenuBar"></a>
 
 ### `setMenuBar`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.setMenuBar</span> = &lt;unbound qt slot setMenuBar of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.setMenuBar</span> = \<unbound qt slot setMenuBar of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.setObjectName</span> = &lt;unbound qt slot setObjectName of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.setObjectName</span> = \<unbound qt slot setObjectName of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.setParent</span> = &lt;unbound qt slot setParent of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.setParent</span> = \<unbound qt slot setParent of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.setProperty</span> = &lt;unbound qt slot setProperty of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.setProperty</span> = \<unbound qt slot setProperty of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.setSizeConstraint"></a>
 
 ### `setSizeConstraint`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.setSizeConstraint</span> = &lt;unbound qt slot setSizeConstraint of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.setSizeConstraint</span> = \<unbound qt slot setSizeConstraint of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.setSpacing"></a>
 
 ### `setSpacing`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.setSpacing</span> = &lt;unbound qt slot setSpacing of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.setSpacing</span> = \<unbound qt slot setSpacing of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.setStretch"></a>
 
 ### `setStretch`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.setStretch</span> = &lt;unbound qt slot setStretch of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.setStretch</span> = \<unbound qt slot setStretch of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.setStretchFactor"></a>
 
 ### `setStretchFactor`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.setStretchFactor</span> = &lt;unbound qt slot setStretchFactor of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.setStretchFactor</span> = \<unbound qt slot setStretchFactor of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.signalsBlocked</span> = \<unbound qt slot signalsBlocked of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.sizeHint"></a>
 
 ### `sizeHint`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.sizeHint</span> = &lt;unbound qt slot py_q_sizeHint of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.sizeHint</span> = \<unbound qt slot py_q_sizeHint of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.spacerItem"></a>
 
 ### `spacerItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.spacerItem</span> = &lt;unbound qt slot py_q_spacerItem of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.spacerItem</span> = \<unbound qt slot py_q_spacerItem of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.startTimer</span> = &lt;unbound qt slot startTimer of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.startTimer</span> = \<unbound qt slot startTimer of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.stretch"></a>
 
 ### `stretch`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.stretch</span> = &lt;unbound qt slot stretch of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.stretch</span> = \<unbound qt slot stretch of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.takeAt"></a>
 
 ### `takeAt`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.takeAt</span> = &lt;unbound qt slot py_q_takeAt of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.takeAt</span> = \<unbound qt slot py_q_takeAt of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.thread</span> = &lt;unbound qt slot thread of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.thread</span> = \<unbound qt slot thread of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.timerEvent</span> = \<unbound qt slot py_q_timerEvent of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.totalHeightForWidth"></a>
 
 ### `totalHeightForWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.totalHeightForWidth</span> = &lt;unbound qt slot totalHeightForWidth of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.totalHeightForWidth</span> = \<unbound qt slot totalHeightForWidth of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.totalMaximumSize"></a>
 
 ### `totalMaximumSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.totalMaximumSize</span> = &lt;unbound qt slot totalMaximumSize of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.totalMaximumSize</span> = \<unbound qt slot totalMaximumSize of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.totalMinimumSize"></a>
 
 ### `totalMinimumSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.totalMinimumSize</span> = &lt;unbound qt slot totalMinimumSize of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.totalMinimumSize</span> = \<unbound qt slot totalMinimumSize of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.totalSizeHint"></a>
 
 ### `totalSizeHint`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.totalSizeHint</span> = &lt;unbound qt slot totalSizeHint of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.totalSizeHint</span> = \<unbound qt slot totalSizeHint of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.tr</span> = &lt;unbound qt slot tr of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.tr</span> = \<unbound qt slot tr of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.update"></a>
 
 ### `update`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.update</span> = &lt;unbound qt slot update of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.update</span> = \<unbound qt slot update of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.widget"></a>
 
 ### `widget`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.widget</span> = &lt;unbound qt slot py_q_widget of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.widget</span> = \<unbound qt slot py_q_widget of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TRMsgSimple.widgetEvent"></a>
 
 ### `widgetEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRMsgSimple.widgetEvent</span> = &lt;unbound qt slot widgetEvent of QVBoxLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRMsgSimple.widgetEvent</span> = \<unbound qt slot widgetEvent of QVBoxLayout type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG"></a>
 
 ## `TR2FieldDLG`
 
-
 <dt class="class"><h2><span class="class-name">typerig.gui.widgets.TR2FieldDLG</span> = <a name="typerig.gui.widgets.TR2FieldDLG" href="#typerig.gui.widgets.TR2FieldDLG">class TR2FieldDLG</a>(<a href="./typerig.gui.QtGui.html#QDialog">typerig.gui.QtGui.QDialog</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.gui.widgets.html#TR2FieldDLG">TR2FieldDLG</a></dd><dd><a href="./typerig.gui.QtGui.html#QDialog">typerig.gui.QtGui.QDialog</a></dd><dd><a href="./PythonQt.QtGui.html#QDialog">PythonQt.QtGui.QDialog</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="TR2FieldDLG-__init__" href="#TR2FieldDLG-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, dlg_name, dlg_msg, dlg_field_t, dlg_field_b, dlg_size<span class="parameter-default">=(300, 300, 300, 100)</span>)</span></dt><dd>
 
@@ -10083,7 +9847,7 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Accepted</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">Accepted</span> = 1</dt></dl>
 <dl><dt><span class="other-name">DialogCode</span> = &lt;class 'PythonQt.QtGui.DialogCode'&gt;</dt></dl>
 <dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
 <dl><dt><span class="other-name">DrawWindowBackground</span> = 1</dt></dl>
@@ -11470,7 +11234,7 @@ Returns:
 <dl><dt><span class="other-name">x</span> = None</dt></dl>
 <dl><dt><span class="other-name">y</span> = None</dt></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QDialog">PythonQt.QtGui.QDialog</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QDialog">PythonQt.QtGui.QDialog</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -11485,7 +11249,7 @@ Returns:
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TR2FieldDLG-__delattr__" href="#TR2FieldDLG-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TR2FieldDLG-__delattr__" href="#TR2FieldDLG-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#typerig.gui.widgets.TR2FieldDLG-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -11551,138 +11315,106 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#typerig.gui.widgets.TR2FieldDLG-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="typerig.gui.widgets.TR2FieldDLG.accept"></a>
 
 ### `accept`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.accept</span> = &lt;unbound qt slot py_q_accept of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.accept</span> = \<unbound qt slot py_q_accept of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.actionEvent"></a>
 
 ### `actionEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.actionEvent</span> = &lt;unbound qt slot py_q_actionEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.actionEvent</span> = \<unbound qt slot py_q_actionEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.actions"></a>
 
 ### `actions`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.actions</span> = &lt;unbound qt slot actions of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.actions</span> = \<unbound qt slot actions of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.activateWindow"></a>
 
 ### `activateWindow`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.activateWindow</span> = &lt;unbound qt slot activateWindow of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.activateWindow</span> = \<unbound qt slot activateWindow of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.addAction"></a>
 
 ### `addAction`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.addAction</span> = &lt;unbound qt slot addAction of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.addAction</span> = \<unbound qt slot addAction of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.addActions"></a>
 
 ### `addActions`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.addActions</span> = &lt;unbound qt slot addActions of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.addActions</span> = \<unbound qt slot addActions of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.adjustPosition"></a>
 
 ### `adjustPosition`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.adjustPosition</span> = &lt;unbound qt slot adjustPosition of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.adjustPosition</span> = \<unbound qt slot adjustPosition of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.adjustSize"></a>
 
 ### `adjustSize`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.adjustSize</span> = &lt;unbound qt slot adjustSize of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.adjustSize</span> = \<unbound qt slot adjustSize of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.backgroundRole"></a>
 
 ### `backgroundRole`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.backgroundRole</span> = &lt;unbound qt slot backgroundRole of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.backgroundRole</span> = \<unbound qt slot backgroundRole of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.backingStore"></a>
 
 ### `backingStore`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.backingStore</span> = &lt;unbound qt slot backingStore of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.backingStore</span> = \<unbound qt slot backingStore of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.blockSignals</span> = &lt;unbound qt slot blockSignals of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.blockSignals</span> = \<unbound qt slot blockSignals of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.changeEvent"></a>
 
 ### `changeEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.changeEvent</span> = &lt;unbound qt slot py_q_changeEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.changeEvent</span> = \<unbound qt slot py_q_changeEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.childAt"></a>
 
 ### `childAt`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.childAt</span> = &lt;unbound qt slot childAt of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.childAt</span> = \<unbound qt slot childAt of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.childEvent</span> = &lt;unbound qt slot py_q_childEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.childEvent</span> = \<unbound qt slot py_q_childEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.children"></a>
 
 ### `children`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.children</span> = &lt;unbound qt slot children of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.children</span> = \<unbound qt slot children of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TR2FieldDLG.className" href="#-typerig.gui.widgets.TR2FieldDLG.className"><span class="function-name">typerig.gui.widgets.TR2FieldDLG.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -11690,108 +11422,81 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TR2FieldDLG.clearFocus"></a>
 
 ### `clearFocus`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.clearFocus</span> = &lt;unbound qt slot clearFocus of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.clearFocus</span> = \<unbound qt slot clearFocus of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.clearMask"></a>
 
 ### `clearMask`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.clearMask</span> = &lt;unbound qt slot clearMask of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.clearMask</span> = \<unbound qt slot clearMask of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.close"></a>
 
 ### `close`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.close</span> = &lt;unbound qt slot close of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.close</span> = \<unbound qt slot close of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.closeEvent"></a>
 
 ### `closeEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.closeEvent</span> = &lt;unbound qt slot py_q_closeEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.closeEvent</span> = \<unbound qt slot py_q_closeEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.colorCount"></a>
 
 ### `colorCount`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.colorCount</span> = &lt;unbound qt slot colorCount of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.colorCount</span> = \<unbound qt slot colorCount of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.connect</span> = &lt;unbound qt slot connect of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.connect</span> = \<unbound qt slot connect of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.contentsMargins"></a>
 
 ### `contentsMargins`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.contentsMargins</span> = &lt;unbound qt slot contentsMargins of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.contentsMargins</span> = \<unbound qt slot contentsMargins of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.contentsRect"></a>
 
 ### `contentsRect`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.contentsRect</span> = &lt;unbound qt slot contentsRect of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.contentsRect</span> = \<unbound qt slot contentsRect of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.contextMenuEvent"></a>
 
 ### `contextMenuEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.contextMenuEvent</span> = &lt;unbound qt slot py_q_contextMenuEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.contextMenuEvent</span> = \<unbound qt slot py_q_contextMenuEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.createWindowContainer"></a>
 
 ### `createWindowContainer`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.createWindowContainer</span> = &lt;unbound qt slot static_QWidget_createWindowContainer of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.createWindowContainer</span> = \<unbound qt slot static_QWidget_createWindowContainer of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.createWinId"></a>
 
 ### `createWinId`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.createWinId</span> = &lt;unbound qt slot createWinId of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.createWinId</span> = \<unbound qt slot createWinId of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.customEvent</span> = &lt;unbound qt slot py_q_customEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.customEvent</span> = \<unbound qt slot py_q_customEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TR2FieldDLG.delete" href="#-typerig.gui.widgets.TR2FieldDLG.delete"><span class="function-name">typerig.gui.widgets.TR2FieldDLG.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -11799,364 +11504,273 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TR2FieldDLG.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.deleteLater</span> = &lt;unbound qt slot deleteLater of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.deleteLater</span> = \<unbound qt slot deleteLater of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.depth"></a>
 
 ### `depth`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.depth</span> = &lt;unbound qt slot depth of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.depth</span> = \<unbound qt slot depth of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.destroy"></a>
 
 ### `destroy`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.destroy</span> = &lt;unbound qt slot destroy of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.destroy</span> = \<unbound qt slot destroy of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.devicePixelRatio"></a>
 
 ### `devicePixelRatio`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.devicePixelRatio</span> = &lt;unbound qt slot devicePixelRatio of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.devicePixelRatio</span> = \<unbound qt slot devicePixelRatio of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.devicePixelRatioF"></a>
 
 ### `devicePixelRatioF`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.devicePixelRatioF</span> = &lt;unbound qt slot devicePixelRatioF of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.devicePixelRatioF</span> = \<unbound qt slot devicePixelRatioF of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.devicePixelRatioFScale"></a>
 
 ### `devicePixelRatioFScale`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.devicePixelRatioFScale</span> = &lt;unbound qt slot static_QPaintDevice_devicePixelRatioFScale of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.devicePixelRatioFScale</span> = \<unbound qt slot static_QPaintDevice_devicePixelRatioFScale of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.devType"></a>
 
 ### `devType`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.devType</span> = &lt;unbound qt slot py_q_devType of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.devType</span> = \<unbound qt slot py_q_devType of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.disconnect</span> = &lt;unbound qt slot disconnect of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.disconnect</span> = \<unbound qt slot disconnect of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.done"></a>
 
 ### `done`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.done</span> = &lt;unbound qt slot py_q_done of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.done</span> = \<unbound qt slot py_q_done of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.dragEnterEvent"></a>
 
 ### `dragEnterEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.dragEnterEvent</span> = &lt;unbound qt slot py_q_dragEnterEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.dragEnterEvent</span> = \<unbound qt slot py_q_dragEnterEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.dragLeaveEvent"></a>
 
 ### `dragLeaveEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.dragLeaveEvent</span> = &lt;unbound qt slot py_q_dragLeaveEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.dragLeaveEvent</span> = \<unbound qt slot py_q_dragLeaveEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.dragMoveEvent"></a>
 
 ### `dragMoveEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.dragMoveEvent</span> = &lt;unbound qt slot py_q_dragMoveEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.dragMoveEvent</span> = \<unbound qt slot py_q_dragMoveEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.dropEvent"></a>
 
 ### `dropEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.dropEvent</span> = &lt;unbound qt slot py_q_dropEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.dropEvent</span> = \<unbound qt slot py_q_dropEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.effectiveWinId"></a>
 
 ### `effectiveWinId`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.effectiveWinId</span> = &lt;unbound qt slot effectiveWinId of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.effectiveWinId</span> = \<unbound qt slot effectiveWinId of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.ensurePolished"></a>
 
 ### `ensurePolished`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.ensurePolished</span> = &lt;unbound qt slot ensurePolished of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.ensurePolished</span> = \<unbound qt slot ensurePolished of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.enterEvent"></a>
 
 ### `enterEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.enterEvent</span> = &lt;unbound qt slot py_q_enterEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.enterEvent</span> = \<unbound qt slot py_q_enterEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.event"></a>
 
 ### `event`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.event</span> = &lt;unbound qt slot py_q_event of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.event</span> = \<unbound qt slot py_q_event of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.eventFilter</span> = \<unbound qt slot py_q_eventFilter of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.exec"></a>
 
 ### `exec`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.exec</span> = &lt;unbound qt slot py_q_exec of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.exec</span> = \<unbound qt slot py_q_exec of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.findChild</span> = &lt;unbound qt slot findChild of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.findChild</span> = \<unbound qt slot findChild of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.findChildren</span> = &lt;unbound qt slot findChildren of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.findChildren</span> = \<unbound qt slot findChildren of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.focusInEvent"></a>
 
 ### `focusInEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.focusInEvent</span> = &lt;unbound qt slot py_q_focusInEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.focusInEvent</span> = \<unbound qt slot py_q_focusInEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.focusNextChild"></a>
 
 ### `focusNextChild`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.focusNextChild</span> = &lt;unbound qt slot focusNextChild of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.focusNextChild</span> = \<unbound qt slot focusNextChild of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.focusNextPrevChild"></a>
 
 ### `focusNextPrevChild`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.focusNextPrevChild</span> = &lt;unbound qt slot py_q_focusNextPrevChild of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.focusNextPrevChild</span> = \<unbound qt slot py_q_focusNextPrevChild of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.focusOutEvent"></a>
 
 ### `focusOutEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.focusOutEvent</span> = &lt;unbound qt slot py_q_focusOutEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.focusOutEvent</span> = \<unbound qt slot py_q_focusOutEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.focusPreviousChild"></a>
 
 ### `focusPreviousChild`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.focusPreviousChild</span> = &lt;unbound qt slot focusPreviousChild of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.focusPreviousChild</span> = \<unbound qt slot focusPreviousChild of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.focusProxy"></a>
 
 ### `focusProxy`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.focusProxy</span> = &lt;unbound qt slot focusProxy of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.focusProxy</span> = \<unbound qt slot focusProxy of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.focusWidget"></a>
 
 ### `focusWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.focusWidget</span> = &lt;unbound qt slot focusWidget of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.focusWidget</span> = \<unbound qt slot focusWidget of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.foregroundRole"></a>
 
 ### `foregroundRole`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.foregroundRole</span> = &lt;unbound qt slot foregroundRole of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.foregroundRole</span> = \<unbound qt slot foregroundRole of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.grab"></a>
 
 ### `grab`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.grab</span> = &lt;unbound qt slot grab of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.grab</span> = \<unbound qt slot grab of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.grabGesture"></a>
 
 ### `grabGesture`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.grabGesture</span> = &lt;unbound qt slot grabGesture of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.grabGesture</span> = \<unbound qt slot grabGesture of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.grabKeyboard"></a>
 
 ### `grabKeyboard`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.grabKeyboard</span> = &lt;unbound qt slot grabKeyboard of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.grabKeyboard</span> = \<unbound qt slot grabKeyboard of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.grabMouse"></a>
 
 ### `grabMouse`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.grabMouse</span> = &lt;unbound qt slot grabMouse of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.grabMouse</span> = \<unbound qt slot grabMouse of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.grabShortcut"></a>
 
 ### `grabShortcut`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.grabShortcut</span> = &lt;unbound qt slot grabShortcut of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.grabShortcut</span> = \<unbound qt slot grabShortcut of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.graphicsEffect"></a>
 
 ### `graphicsEffect`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.graphicsEffect</span> = &lt;unbound qt slot graphicsEffect of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.graphicsEffect</span> = \<unbound qt slot graphicsEffect of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.graphicsProxyWidget"></a>
 
 ### `graphicsProxyWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.graphicsProxyWidget</span> = &lt;unbound qt slot graphicsProxyWidget of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.graphicsProxyWidget</span> = \<unbound qt slot graphicsProxyWidget of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.hasFocus"></a>
 
 ### `hasFocus`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.hasFocus</span> = &lt;unbound qt slot hasFocus of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.hasFocus</span> = \<unbound qt slot hasFocus of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.hasHeightForWidth"></a>
 
 ### `hasHeightForWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.hasHeightForWidth</span> = &lt;unbound qt slot py_q_hasHeightForWidth of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.hasHeightForWidth</span> = \<unbound qt slot py_q_hasHeightForWidth of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.hasMouseTracking"></a>
 
 ### `hasMouseTracking`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.hasMouseTracking</span> = &lt;unbound qt slot hasMouseTracking of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.hasMouseTracking</span> = \<unbound qt slot hasMouseTracking of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.heightForWidth"></a>
 
 ### `heightForWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.heightForWidth</span> = &lt;unbound qt slot py_q_heightForWidth of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.heightForWidth</span> = \<unbound qt slot py_q_heightForWidth of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.heightMM"></a>
 
 ### `heightMM`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.heightMM</span> = &lt;unbound qt slot heightMM of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.heightMM</span> = \<unbound qt slot heightMM of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TR2FieldDLG.help" href="#-typerig.gui.widgets.TR2FieldDLG.help"><span class="function-name">typerig.gui.widgets.TR2FieldDLG.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -12164,28 +11778,21 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TR2FieldDLG.hide"></a>
 
 ### `hide`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.hide</span> = &lt;unbound qt slot hide of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.hide</span> = \<unbound qt slot hide of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.hideEvent"></a>
 
 ### `hideEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.hideEvent</span> = &lt;unbound qt slot py_q_hideEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.hideEvent</span> = \<unbound qt slot py_q_hideEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TR2FieldDLG.inherits" href="#-typerig.gui.widgets.TR2FieldDLG.inherits"><span class="function-name">typerig.gui.widgets.TR2FieldDLG.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -12193,1474 +11800,1105 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TR2FieldDLG.initPainter"></a>
 
 ### `initPainter`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.initPainter</span> = &lt;unbound qt slot py_q_initPainter of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.initPainter</span> = \<unbound qt slot py_q_initPainter of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.inputMethodEvent"></a>
 
 ### `inputMethodEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.inputMethodEvent</span> = &lt;unbound qt slot py_q_inputMethodEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.inputMethodEvent</span> = \<unbound qt slot py_q_inputMethodEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.inputMethodQuery"></a>
 
 ### `inputMethodQuery`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.inputMethodQuery</span> = &lt;unbound qt slot py_q_inputMethodQuery of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.inputMethodQuery</span> = \<unbound qt slot py_q_inputMethodQuery of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.insertAction"></a>
 
 ### `insertAction`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.insertAction</span> = &lt;unbound qt slot insertAction of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.insertAction</span> = \<unbound qt slot insertAction of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.insertActions"></a>
 
 ### `insertActions`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.insertActions</span> = &lt;unbound qt slot insertActions of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.insertActions</span> = \<unbound qt slot insertActions of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.installEventFilter</span> = &lt;unbound qt slot installEventFilter of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.installEventFilter</span> = \<unbound qt slot installEventFilter of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.isAncestorOf"></a>
 
 ### `isAncestorOf`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isAncestorOf</span> = &lt;unbound qt slot isAncestorOf of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isAncestorOf</span> = \<unbound qt slot isAncestorOf of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.isEnabled"></a>
 
 ### `isEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isEnabled</span> = &lt;unbound qt slot isEnabled of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isEnabled</span> = \<unbound qt slot isEnabled of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.isEnabledTo"></a>
 
 ### `isEnabledTo`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isEnabledTo</span> = &lt;unbound qt slot isEnabledTo of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isEnabledTo</span> = \<unbound qt slot isEnabledTo of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.isFullScreen"></a>
 
 ### `isFullScreen`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isFullScreen</span> = &lt;unbound qt slot isFullScreen of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isFullScreen</span> = \<unbound qt slot isFullScreen of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.isHidden"></a>
 
 ### `isHidden`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isHidden</span> = &lt;unbound qt slot isHidden of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isHidden</span> = \<unbound qt slot isHidden of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.isLeftToRight"></a>
 
 ### `isLeftToRight`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isLeftToRight</span> = &lt;unbound qt slot isLeftToRight of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isLeftToRight</span> = \<unbound qt slot isLeftToRight of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.isMaximized"></a>
 
 ### `isMaximized`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isMaximized</span> = &lt;unbound qt slot isMaximized of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isMaximized</span> = \<unbound qt slot isMaximized of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.isMinimized"></a>
 
 ### `isMinimized`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isMinimized</span> = &lt;unbound qt slot isMinimized of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isMinimized</span> = \<unbound qt slot isMinimized of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.isModal"></a>
 
 ### `isModal`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isModal</span> = &lt;unbound qt slot isModal of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isModal</span> = \<unbound qt slot isModal of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.isRightToLeft"></a>
 
 ### `isRightToLeft`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isRightToLeft</span> = &lt;unbound qt slot isRightToLeft of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isRightToLeft</span> = \<unbound qt slot isRightToLeft of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isSignalConnected</span> = \<unbound qt slot isSignalConnected of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.isSizeGripEnabled"></a>
 
 ### `isSizeGripEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isSizeGripEnabled</span> = &lt;unbound qt slot isSizeGripEnabled of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isSizeGripEnabled</span> = \<unbound qt slot isSizeGripEnabled of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.isVisible"></a>
 
 ### `isVisible`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isVisible</span> = &lt;unbound qt slot isVisible of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isVisible</span> = \<unbound qt slot isVisible of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.isVisibleTo"></a>
 
 ### `isVisibleTo`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isVisibleTo</span> = &lt;unbound qt slot isVisibleTo of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isVisibleTo</span> = \<unbound qt slot isVisibleTo of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isWidgetType</span> = &lt;unbound qt slot isWidgetType of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isWidgetType</span> = \<unbound qt slot isWidgetType of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.isWindow"></a>
 
 ### `isWindow`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isWindow</span> = &lt;unbound qt slot isWindow of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isWindow</span> = \<unbound qt slot isWindow of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.isWindowModified"></a>
 
 ### `isWindowModified`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isWindowModified</span> = &lt;unbound qt slot isWindowModified of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isWindowModified</span> = \<unbound qt slot isWindowModified of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isWindowType</span> = &lt;unbound qt slot isWindowType of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.isWindowType</span> = \<unbound qt slot isWindowType of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.keyboardGrabber"></a>
 
 ### `keyboardGrabber`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.keyboardGrabber</span> = &lt;unbound qt slot static_QWidget_keyboardGrabber of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.keyboardGrabber</span> = \<unbound qt slot static_QWidget_keyboardGrabber of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.keyPressEvent"></a>
 
 ### `keyPressEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.keyPressEvent</span> = &lt;unbound qt slot py_q_keyPressEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.keyPressEvent</span> = \<unbound qt slot py_q_keyPressEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.keyReleaseEvent"></a>
 
 ### `keyReleaseEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.keyReleaseEvent</span> = &lt;unbound qt slot py_q_keyReleaseEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.keyReleaseEvent</span> = \<unbound qt slot py_q_keyReleaseEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.killTimer</span> = &lt;unbound qt slot killTimer of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.killTimer</span> = \<unbound qt slot killTimer of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.layout"></a>
 
 ### `layout`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.layout</span> = &lt;unbound qt slot layout of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.layout</span> = \<unbound qt slot layout of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.leaveEvent"></a>
 
 ### `leaveEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.leaveEvent</span> = &lt;unbound qt slot py_q_leaveEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.leaveEvent</span> = \<unbound qt slot py_q_leaveEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.logicalDpiX"></a>
 
 ### `logicalDpiX`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.logicalDpiX</span> = &lt;unbound qt slot logicalDpiX of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.logicalDpiX</span> = \<unbound qt slot logicalDpiX of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.logicalDpiY"></a>
 
 ### `logicalDpiY`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.logicalDpiY</span> = &lt;unbound qt slot logicalDpiY of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.logicalDpiY</span> = \<unbound qt slot logicalDpiY of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.lower"></a>
 
 ### `lower`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.lower</span> = &lt;unbound qt slot lower of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.lower</span> = \<unbound qt slot lower of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.mapFrom"></a>
 
 ### `mapFrom`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mapFrom</span> = &lt;unbound qt slot mapFrom of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mapFrom</span> = \<unbound qt slot mapFrom of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.mapFromGlobal"></a>
 
 ### `mapFromGlobal`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mapFromGlobal</span> = &lt;unbound qt slot mapFromGlobal of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mapFromGlobal</span> = \<unbound qt slot mapFromGlobal of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.mapFromParent"></a>
 
 ### `mapFromParent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mapFromParent</span> = &lt;unbound qt slot mapFromParent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mapFromParent</span> = \<unbound qt slot mapFromParent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.mapTo"></a>
 
 ### `mapTo`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mapTo</span> = &lt;unbound qt slot mapTo of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mapTo</span> = \<unbound qt slot mapTo of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.mapToGlobal"></a>
 
 ### `mapToGlobal`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mapToGlobal</span> = &lt;unbound qt slot mapToGlobal of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mapToGlobal</span> = \<unbound qt slot mapToGlobal of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.mapToParent"></a>
 
 ### `mapToParent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mapToParent</span> = &lt;unbound qt slot mapToParent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mapToParent</span> = \<unbound qt slot mapToParent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.mask"></a>
 
 ### `mask`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mask</span> = &lt;unbound qt slot mask of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mask</span> = \<unbound qt slot mask of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.metaObject</span> = &lt;unbound qt slot metaObject of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.metaObject</span> = \<unbound qt slot metaObject of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.metric"></a>
 
 ### `metric`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.metric</span> = &lt;unbound qt slot py_q_metric of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.metric</span> = \<unbound qt slot py_q_metric of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.mouseDoubleClickEvent"></a>
 
 ### `mouseDoubleClickEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mouseDoubleClickEvent</span> = &lt;unbound qt slot py_q_mouseDoubleClickEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mouseDoubleClickEvent</span> = \<unbound qt slot py_q_mouseDoubleClickEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.mouseGrabber"></a>
 
 ### `mouseGrabber`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mouseGrabber</span> = &lt;unbound qt slot static_QWidget_mouseGrabber of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mouseGrabber</span> = \<unbound qt slot static_QWidget_mouseGrabber of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.mouseMoveEvent"></a>
 
 ### `mouseMoveEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mouseMoveEvent</span> = &lt;unbound qt slot py_q_mouseMoveEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mouseMoveEvent</span> = \<unbound qt slot py_q_mouseMoveEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.mousePressEvent"></a>
 
 ### `mousePressEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mousePressEvent</span> = &lt;unbound qt slot py_q_mousePressEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mousePressEvent</span> = \<unbound qt slot py_q_mousePressEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.mouseReleaseEvent"></a>
 
 ### `mouseReleaseEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mouseReleaseEvent</span> = &lt;unbound qt slot py_q_mouseReleaseEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.mouseReleaseEvent</span> = \<unbound qt slot py_q_mouseReleaseEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.move"></a>
 
 ### `move`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.move</span> = &lt;unbound qt slot move of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.move</span> = \<unbound qt slot move of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.moveEvent"></a>
 
 ### `moveEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.moveEvent</span> = &lt;unbound qt slot py_q_moveEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.moveEvent</span> = \<unbound qt slot py_q_moveEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.moveToThread</span> = &lt;unbound qt slot moveToThread of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.moveToThread</span> = \<unbound qt slot moveToThread of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.nativeEvent"></a>
 
 ### `nativeEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.nativeEvent</span> = &lt;unbound qt slot py_q_nativeEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.nativeEvent</span> = \<unbound qt slot py_q_nativeEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.nativeParentWidget"></a>
 
 ### `nativeParentWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.nativeParentWidget</span> = &lt;unbound qt slot nativeParentWidget of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.nativeParentWidget</span> = \<unbound qt slot nativeParentWidget of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.nextInFocusChain"></a>
 
 ### `nextInFocusChain`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.nextInFocusChain</span> = &lt;unbound qt slot nextInFocusChain of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.nextInFocusChain</span> = \<unbound qt slot nextInFocusChain of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.open"></a>
 
 ### `open`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.open</span> = &lt;unbound qt slot py_q_open of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.open</span> = \<unbound qt slot py_q_open of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.overrideWindowFlags"></a>
 
 ### `overrideWindowFlags`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.overrideWindowFlags</span> = &lt;unbound qt slot overrideWindowFlags of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.overrideWindowFlags</span> = \<unbound qt slot overrideWindowFlags of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.overrideWindowState"></a>
 
 ### `overrideWindowState`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.overrideWindowState</span> = &lt;unbound qt slot overrideWindowState of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.overrideWindowState</span> = \<unbound qt slot overrideWindowState of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.paintEngine"></a>
 
 ### `paintEngine`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.paintEngine</span> = &lt;unbound qt slot py_q_paintEngine of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.paintEngine</span> = \<unbound qt slot py_q_paintEngine of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.paintEvent"></a>
 
 ### `paintEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.paintEvent</span> = &lt;unbound qt slot py_q_paintEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.paintEvent</span> = \<unbound qt slot py_q_paintEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.paintingActive"></a>
 
 ### `paintingActive`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.paintingActive</span> = &lt;unbound qt slot paintingActive of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.paintingActive</span> = \<unbound qt slot paintingActive of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.parent"></a>
 
 ### `parent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.parent</span> = &lt;unbound qt slot parent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.parent</span> = \<unbound qt slot parent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.parentWidget"></a>
 
 ### `parentWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.parentWidget</span> = &lt;unbound qt slot parentWidget of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.parentWidget</span> = \<unbound qt slot parentWidget of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.physicalDpiX"></a>
 
 ### `physicalDpiX`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.physicalDpiX</span> = &lt;unbound qt slot physicalDpiX of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.physicalDpiX</span> = \<unbound qt slot physicalDpiX of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.physicalDpiY"></a>
 
 ### `physicalDpiY`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.physicalDpiY</span> = &lt;unbound qt slot physicalDpiY of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.physicalDpiY</span> = \<unbound qt slot physicalDpiY of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.previousInFocusChain"></a>
 
 ### `previousInFocusChain`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.previousInFocusChain</span> = &lt;unbound qt slot previousInFocusChain of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.previousInFocusChain</span> = \<unbound qt slot previousInFocusChain of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.property"></a>
 
 ### `property`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.property</span> = &lt;unbound qt slot property of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.property</span> = \<unbound qt slot property of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.raise"></a>
 
 ### `raise`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.raise</span> = &lt;unbound qt slot raise of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.raise</span> = \<unbound qt slot raise of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.redirected"></a>
 
 ### `redirected`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.redirected</span> = &lt;unbound qt slot py_q_redirected of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.redirected</span> = \<unbound qt slot py_q_redirected of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.reject"></a>
 
 ### `reject`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.reject</span> = &lt;unbound qt slot py_q_reject of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.reject</span> = \<unbound qt slot py_q_reject of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.releaseKeyboard"></a>
 
 ### `releaseKeyboard`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.releaseKeyboard</span> = &lt;unbound qt slot releaseKeyboard of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.releaseKeyboard</span> = \<unbound qt slot releaseKeyboard of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.releaseMouse"></a>
 
 ### `releaseMouse`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.releaseMouse</span> = &lt;unbound qt slot releaseMouse of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.releaseMouse</span> = \<unbound qt slot releaseMouse of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.releaseShortcut"></a>
 
 ### `releaseShortcut`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.releaseShortcut</span> = &lt;unbound qt slot releaseShortcut of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.releaseShortcut</span> = \<unbound qt slot releaseShortcut of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.removeAction"></a>
 
 ### `removeAction`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.removeAction</span> = &lt;unbound qt slot removeAction of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.removeAction</span> = \<unbound qt slot removeAction of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.removeEventFilter</span> = \<unbound qt slot removeEventFilter of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.render"></a>
 
 ### `render`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.render</span> = &lt;unbound qt slot render of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.render</span> = \<unbound qt slot render of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.repaint"></a>
 
 ### `repaint`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.repaint</span> = &lt;unbound qt slot repaint of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.repaint</span> = \<unbound qt slot repaint of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.resize"></a>
 
 ### `resize`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.resize</span> = &lt;unbound qt slot resize of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.resize</span> = \<unbound qt slot resize of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.resizeEvent"></a>
 
 ### `resizeEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.resizeEvent</span> = &lt;unbound qt slot py_q_resizeEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.resizeEvent</span> = \<unbound qt slot py_q_resizeEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.restoreGeometry"></a>
 
 ### `restoreGeometry`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.restoreGeometry</span> = &lt;unbound qt slot restoreGeometry of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.restoreGeometry</span> = \<unbound qt slot restoreGeometry of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.result"></a>
 
 ### `result`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.result</span> = &lt;unbound qt slot result of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.result</span> = \<unbound qt slot result of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.saveGeometry"></a>
 
 ### `saveGeometry`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.saveGeometry</span> = &lt;unbound qt slot saveGeometry of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.saveGeometry</span> = \<unbound qt slot saveGeometry of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.scroll"></a>
 
 ### `scroll`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.scroll</span> = &lt;unbound qt slot scroll of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.scroll</span> = \<unbound qt slot scroll of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.sender</span> = &lt;unbound qt slot sender of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.sender</span> = \<unbound qt slot sender of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setAcceptDrops"></a>
 
 ### `setAcceptDrops`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setAcceptDrops</span> = &lt;unbound qt slot setAcceptDrops of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setAcceptDrops</span> = \<unbound qt slot setAcceptDrops of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setAccessibleDescription"></a>
 
 ### `setAccessibleDescription`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setAccessibleDescription</span> = &lt;unbound qt slot setAccessibleDescription of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setAccessibleDescription</span> = \<unbound qt slot setAccessibleDescription of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setAccessibleName"></a>
 
 ### `setAccessibleName`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setAccessibleName</span> = &lt;unbound qt slot setAccessibleName of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setAccessibleName</span> = \<unbound qt slot setAccessibleName of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setAttribute"></a>
 
 ### `setAttribute`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setAttribute</span> = &lt;unbound qt slot setAttribute of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setAttribute</span> = \<unbound qt slot setAttribute of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setAutoFillBackground"></a>
 
 ### `setAutoFillBackground`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setAutoFillBackground</span> = &lt;unbound qt slot setAutoFillBackground of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setAutoFillBackground</span> = \<unbound qt slot setAutoFillBackground of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setBackgroundRole"></a>
 
 ### `setBackgroundRole`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setBackgroundRole</span> = &lt;unbound qt slot setBackgroundRole of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setBackgroundRole</span> = \<unbound qt slot setBackgroundRole of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setBaseSize"></a>
 
 ### `setBaseSize`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setBaseSize</span> = &lt;unbound qt slot setBaseSize of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setBaseSize</span> = \<unbound qt slot setBaseSize of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setContentsMargins"></a>
 
 ### `setContentsMargins`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setContentsMargins</span> = &lt;unbound qt slot setContentsMargins of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setContentsMargins</span> = \<unbound qt slot setContentsMargins of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setContextMenuPolicy"></a>
 
 ### `setContextMenuPolicy`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setContextMenuPolicy</span> = &lt;unbound qt slot setContextMenuPolicy of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setContextMenuPolicy</span> = \<unbound qt slot setContextMenuPolicy of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setCursor"></a>
 
 ### `setCursor`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setCursor</span> = &lt;unbound qt slot setCursor of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setCursor</span> = \<unbound qt slot setCursor of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setDisabled"></a>
 
 ### `setDisabled`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setDisabled</span> = &lt;unbound qt slot setDisabled of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setDisabled</span> = \<unbound qt slot setDisabled of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setEnabled"></a>
 
 ### `setEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setEnabled</span> = &lt;unbound qt slot setEnabled of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setEnabled</span> = \<unbound qt slot setEnabled of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setFixedHeight"></a>
 
 ### `setFixedHeight`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setFixedHeight</span> = &lt;unbound qt slot setFixedHeight of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setFixedHeight</span> = \<unbound qt slot setFixedHeight of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setFixedSize"></a>
 
 ### `setFixedSize`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setFixedSize</span> = &lt;unbound qt slot setFixedSize of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setFixedSize</span> = \<unbound qt slot setFixedSize of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setFixedWidth"></a>
 
 ### `setFixedWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setFixedWidth</span> = &lt;unbound qt slot setFixedWidth of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setFixedWidth</span> = \<unbound qt slot setFixedWidth of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setFocus"></a>
 
 ### `setFocus`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setFocus</span> = &lt;unbound qt slot setFocus of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setFocus</span> = \<unbound qt slot setFocus of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setFocusPolicy"></a>
 
 ### `setFocusPolicy`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setFocusPolicy</span> = &lt;unbound qt slot setFocusPolicy of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setFocusPolicy</span> = \<unbound qt slot setFocusPolicy of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setFocusProxy"></a>
 
 ### `setFocusProxy`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setFocusProxy</span> = &lt;unbound qt slot setFocusProxy of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setFocusProxy</span> = \<unbound qt slot setFocusProxy of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setFont"></a>
 
 ### `setFont`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setFont</span> = &lt;unbound qt slot setFont of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setFont</span> = \<unbound qt slot setFont of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setForegroundRole"></a>
 
 ### `setForegroundRole`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setForegroundRole</span> = &lt;unbound qt slot setForegroundRole of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setForegroundRole</span> = \<unbound qt slot setForegroundRole of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setGeometry"></a>
 
 ### `setGeometry`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setGeometry</span> = &lt;unbound qt slot setGeometry of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setGeometry</span> = \<unbound qt slot setGeometry of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setGraphicsEffect"></a>
 
 ### `setGraphicsEffect`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setGraphicsEffect</span> = &lt;unbound qt slot setGraphicsEffect of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setGraphicsEffect</span> = \<unbound qt slot setGraphicsEffect of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setHidden"></a>
 
 ### `setHidden`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setHidden</span> = &lt;unbound qt slot setHidden of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setHidden</span> = \<unbound qt slot setHidden of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setInputMethodHints"></a>
 
 ### `setInputMethodHints`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setInputMethodHints</span> = &lt;unbound qt slot setInputMethodHints of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setInputMethodHints</span> = \<unbound qt slot setInputMethodHints of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setLayout"></a>
 
 ### `setLayout`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setLayout</span> = &lt;unbound qt slot setLayout of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setLayout</span> = \<unbound qt slot setLayout of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setLayoutDirection"></a>
 
 ### `setLayoutDirection`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setLayoutDirection</span> = &lt;unbound qt slot setLayoutDirection of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setLayoutDirection</span> = \<unbound qt slot setLayoutDirection of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setLocale"></a>
 
 ### `setLocale`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setLocale</span> = &lt;unbound qt slot setLocale of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setLocale</span> = \<unbound qt slot setLocale of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setMask"></a>
 
 ### `setMask`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setMask</span> = &lt;unbound qt slot setMask of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setMask</span> = \<unbound qt slot setMask of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setMaximumHeight"></a>
 
 ### `setMaximumHeight`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setMaximumHeight</span> = &lt;unbound qt slot setMaximumHeight of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setMaximumHeight</span> = \<unbound qt slot setMaximumHeight of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setMaximumSize"></a>
 
 ### `setMaximumSize`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setMaximumSize</span> = &lt;unbound qt slot setMaximumSize of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setMaximumSize</span> = \<unbound qt slot setMaximumSize of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setMaximumWidth"></a>
 
 ### `setMaximumWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setMaximumWidth</span> = &lt;unbound qt slot setMaximumWidth of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setMaximumWidth</span> = \<unbound qt slot setMaximumWidth of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setMinimumHeight"></a>
 
 ### `setMinimumHeight`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setMinimumHeight</span> = &lt;unbound qt slot setMinimumHeight of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setMinimumHeight</span> = \<unbound qt slot setMinimumHeight of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setMinimumSize"></a>
 
 ### `setMinimumSize`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setMinimumSize</span> = &lt;unbound qt slot setMinimumSize of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setMinimumSize</span> = \<unbound qt slot setMinimumSize of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setMinimumWidth"></a>
 
 ### `setMinimumWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setMinimumWidth</span> = &lt;unbound qt slot setMinimumWidth of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setMinimumWidth</span> = \<unbound qt slot setMinimumWidth of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setModal"></a>
 
 ### `setModal`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setModal</span> = &lt;unbound qt slot setModal of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setModal</span> = \<unbound qt slot setModal of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setMouseTracking"></a>
 
 ### `setMouseTracking`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setMouseTracking</span> = &lt;unbound qt slot setMouseTracking of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setMouseTracking</span> = \<unbound qt slot setMouseTracking of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setObjectName</span> = &lt;unbound qt slot setObjectName of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setObjectName</span> = \<unbound qt slot setObjectName of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setPalette"></a>
 
 ### `setPalette`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setPalette</span> = &lt;unbound qt slot setPalette of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setPalette</span> = \<unbound qt slot setPalette of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setParent</span> = &lt;unbound qt slot setParent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setParent</span> = \<unbound qt slot setParent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setProperty</span> = &lt;unbound qt slot setProperty of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setProperty</span> = \<unbound qt slot setProperty of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setResult"></a>
 
 ### `setResult`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setResult</span> = &lt;unbound qt slot setResult of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setResult</span> = \<unbound qt slot setResult of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setShortcutAutoRepeat"></a>
 
 ### `setShortcutAutoRepeat`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setShortcutAutoRepeat</span> = &lt;unbound qt slot setShortcutAutoRepeat of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setShortcutAutoRepeat</span> = \<unbound qt slot setShortcutAutoRepeat of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setShortcutEnabled"></a>
 
 ### `setShortcutEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setShortcutEnabled</span> = &lt;unbound qt slot setShortcutEnabled of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setShortcutEnabled</span> = \<unbound qt slot setShortcutEnabled of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setSizeGripEnabled"></a>
 
 ### `setSizeGripEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setSizeGripEnabled</span> = &lt;unbound qt slot setSizeGripEnabled of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setSizeGripEnabled</span> = \<unbound qt slot setSizeGripEnabled of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setSizeIncrement"></a>
 
 ### `setSizeIncrement`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setSizeIncrement</span> = &lt;unbound qt slot setSizeIncrement of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setSizeIncrement</span> = \<unbound qt slot setSizeIncrement of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setSizePolicy"></a>
 
 ### `setSizePolicy`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setSizePolicy</span> = &lt;unbound qt slot setSizePolicy of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setSizePolicy</span> = \<unbound qt slot setSizePolicy of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setStatusTip"></a>
 
 ### `setStatusTip`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setStatusTip</span> = &lt;unbound qt slot setStatusTip of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setStatusTip</span> = \<unbound qt slot setStatusTip of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setStyle"></a>
 
 ### `setStyle`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setStyle</span> = &lt;unbound qt slot setStyle of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setStyle</span> = \<unbound qt slot setStyle of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setStyleSheet"></a>
 
 ### `setStyleSheet`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setStyleSheet</span> = &lt;unbound qt slot setStyleSheet of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setStyleSheet</span> = \<unbound qt slot setStyleSheet of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setTabOrder"></a>
 
 ### `setTabOrder`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setTabOrder</span> = &lt;unbound qt slot static_QWidget_setTabOrder of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setTabOrder</span> = \<unbound qt slot static_QWidget_setTabOrder of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setToolTip"></a>
 
 ### `setToolTip`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setToolTip</span> = &lt;unbound qt slot setToolTip of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setToolTip</span> = \<unbound qt slot setToolTip of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setToolTipDuration"></a>
 
 ### `setToolTipDuration`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setToolTipDuration</span> = &lt;unbound qt slot setToolTipDuration of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setToolTipDuration</span> = \<unbound qt slot setToolTipDuration of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setUpdatesEnabled"></a>
 
 ### `setUpdatesEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setUpdatesEnabled</span> = &lt;unbound qt slot setUpdatesEnabled of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setUpdatesEnabled</span> = \<unbound qt slot setUpdatesEnabled of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setVisible"></a>
 
 ### `setVisible`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setVisible</span> = &lt;unbound qt slot py_q_setVisible of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setVisible</span> = \<unbound qt slot py_q_setVisible of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setWhatsThis"></a>
 
 ### `setWhatsThis`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWhatsThis</span> = &lt;unbound qt slot setWhatsThis of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWhatsThis</span> = \<unbound qt slot setWhatsThis of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setWindowFilePath"></a>
 
 ### `setWindowFilePath`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWindowFilePath</span> = &lt;unbound qt slot setWindowFilePath of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWindowFilePath</span> = \<unbound qt slot setWindowFilePath of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setWindowFlags"></a>
 
 ### `setWindowFlags`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWindowFlags</span> = &lt;unbound qt slot setWindowFlags of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWindowFlags</span> = \<unbound qt slot setWindowFlags of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setWindowIcon"></a>
 
 ### `setWindowIcon`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWindowIcon</span> = &lt;unbound qt slot setWindowIcon of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWindowIcon</span> = \<unbound qt slot setWindowIcon of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setWindowIconText"></a>
 
 ### `setWindowIconText`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWindowIconText</span> = &lt;unbound qt slot setWindowIconText of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWindowIconText</span> = \<unbound qt slot setWindowIconText of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setWindowModality"></a>
 
 ### `setWindowModality`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWindowModality</span> = &lt;unbound qt slot setWindowModality of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWindowModality</span> = \<unbound qt slot setWindowModality of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setWindowModified"></a>
 
 ### `setWindowModified`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWindowModified</span> = &lt;unbound qt slot setWindowModified of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWindowModified</span> = \<unbound qt slot setWindowModified of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setWindowOpacity"></a>
 
 ### `setWindowOpacity`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWindowOpacity</span> = &lt;unbound qt slot setWindowOpacity of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWindowOpacity</span> = \<unbound qt slot setWindowOpacity of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setWindowRole"></a>
 
 ### `setWindowRole`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWindowRole</span> = &lt;unbound qt slot setWindowRole of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWindowRole</span> = \<unbound qt slot setWindowRole of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setWindowState"></a>
 
 ### `setWindowState`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWindowState</span> = &lt;unbound qt slot setWindowState of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWindowState</span> = \<unbound qt slot setWindowState of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.setWindowTitle"></a>
 
 ### `setWindowTitle`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWindowTitle</span> = &lt;unbound qt slot setWindowTitle of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.setWindowTitle</span> = \<unbound qt slot setWindowTitle of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.sharedPainter"></a>
 
 ### `sharedPainter`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.sharedPainter</span> = &lt;unbound qt slot py_q_sharedPainter of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.sharedPainter</span> = \<unbound qt slot py_q_sharedPainter of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.show"></a>
 
 ### `show`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.show</span> = &lt;unbound qt slot show of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.show</span> = \<unbound qt slot show of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.showEvent"></a>
 
 ### `showEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.showEvent</span> = &lt;unbound qt slot py_q_showEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.showEvent</span> = \<unbound qt slot py_q_showEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.showExtension"></a>
 
 ### `showExtension`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.showExtension</span> = &lt;unbound qt slot showExtension of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.showExtension</span> = \<unbound qt slot showExtension of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.showFullScreen"></a>
 
 ### `showFullScreen`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.showFullScreen</span> = &lt;unbound qt slot showFullScreen of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.showFullScreen</span> = \<unbound qt slot showFullScreen of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.showMaximized"></a>
 
 ### `showMaximized`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.showMaximized</span> = &lt;unbound qt slot showMaximized of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.showMaximized</span> = \<unbound qt slot showMaximized of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.showMinimized"></a>
 
 ### `showMinimized`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.showMinimized</span> = &lt;unbound qt slot showMinimized of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.showMinimized</span> = \<unbound qt slot showMinimized of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.showNormal"></a>
 
 ### `showNormal`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.showNormal</span> = &lt;unbound qt slot showNormal of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.showNormal</span> = \<unbound qt slot showNormal of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.signalsBlocked</span> = \<unbound qt slot signalsBlocked of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.stackUnder"></a>
 
 ### `stackUnder`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.stackUnder</span> = &lt;unbound qt slot stackUnder of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.stackUnder</span> = \<unbound qt slot stackUnder of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.startTimer</span> = &lt;unbound qt slot startTimer of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.startTimer</span> = \<unbound qt slot startTimer of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.style"></a>
 
 ### `style`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.style</span> = &lt;unbound qt slot style of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.style</span> = \<unbound qt slot style of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.tabletEvent"></a>
 
 ### `tabletEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.tabletEvent</span> = &lt;unbound qt slot py_q_tabletEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.tabletEvent</span> = \<unbound qt slot py_q_tabletEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.testAttribute"></a>
 
 ### `testAttribute`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.testAttribute</span> = &lt;unbound qt slot testAttribute of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.testAttribute</span> = \<unbound qt slot testAttribute of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.thread</span> = &lt;unbound qt slot thread of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.thread</span> = \<unbound qt slot thread of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.timerEvent</span> = \<unbound qt slot py_q_timerEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.tr</span> = &lt;unbound qt slot tr of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.tr</span> = \<unbound qt slot tr of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.underMouse"></a>
 
 ### `underMouse`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.underMouse</span> = &lt;unbound qt slot underMouse of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.underMouse</span> = \<unbound qt slot underMouse of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.ungrabGesture"></a>
 
 ### `ungrabGesture`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.ungrabGesture</span> = &lt;unbound qt slot ungrabGesture of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.ungrabGesture</span> = \<unbound qt slot ungrabGesture of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.unsetCursor"></a>
 
 ### `unsetCursor`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.unsetCursor</span> = &lt;unbound qt slot unsetCursor of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.unsetCursor</span> = \<unbound qt slot unsetCursor of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.unsetLayoutDirection"></a>
 
 ### `unsetLayoutDirection`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.unsetLayoutDirection</span> = &lt;unbound qt slot unsetLayoutDirection of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.unsetLayoutDirection</span> = \<unbound qt slot unsetLayoutDirection of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.unsetLocale"></a>
 
 ### `unsetLocale`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.unsetLocale</span> = &lt;unbound qt slot unsetLocale of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.unsetLocale</span> = \<unbound qt slot unsetLocale of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.update"></a>
 
 ### `update`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.update</span> = &lt;unbound qt slot update of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.update</span> = \<unbound qt slot update of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.updateGeometry"></a>
 
 ### `updateGeometry`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.updateGeometry</span> = &lt;unbound qt slot updateGeometry of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.updateGeometry</span> = \<unbound qt slot updateGeometry of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.visibleRegion"></a>
 
 ### `visibleRegion`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.visibleRegion</span> = &lt;unbound qt slot visibleRegion of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.visibleRegion</span> = \<unbound qt slot visibleRegion of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.wheelEvent"></a>
 
 ### `wheelEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.wheelEvent</span> = &lt;unbound qt slot py_q_wheelEvent of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.wheelEvent</span> = \<unbound qt slot py_q_wheelEvent of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.widthMM"></a>
 
 ### `widthMM`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.widthMM</span> = &lt;unbound qt slot widthMM of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.widthMM</span> = \<unbound qt slot widthMM of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.window"></a>
 
 ### `window`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.window</span> = &lt;unbound qt slot window of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.window</span> = \<unbound qt slot window of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.windowFlags"></a>
 
 ### `windowFlags`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.windowFlags</span> = &lt;unbound qt slot windowFlags of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.windowFlags</span> = \<unbound qt slot windowFlags of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.windowHandle"></a>
 
 ### `windowHandle`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.windowHandle</span> = &lt;unbound qt slot windowHandle of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.windowHandle</span> = \<unbound qt slot windowHandle of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.windowRole"></a>
 
 ### `windowRole`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.windowRole</span> = &lt;unbound qt slot windowRole of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.windowRole</span> = \<unbound qt slot windowRole of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.windowState"></a>
 
 ### `windowState`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.windowState</span> = &lt;unbound qt slot windowState of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.windowState</span> = \<unbound qt slot windowState of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.windowType"></a>
 
 ### `windowType`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.windowType</span> = &lt;unbound qt slot windowType of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.windowType</span> = \<unbound qt slot windowType of QDialog type>
 
 <a name="typerig.gui.widgets.TR2FieldDLG.winId"></a>
 
 ### `winId`
 
-
-<span class="other-name">typerig.gui.widgets.TR2FieldDLG.winId</span> = &lt;unbound qt slot winId of QDialog type&gt;
-
+<span class="other-name">typerig.gui.widgets.TR2FieldDLG.winId</span> = \<unbound qt slot winId of QDialog type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl"></a>
 
 ## `TRSliderCtrl`
 
-
 <dt class="class"><h2><span class="class-name">typerig.gui.widgets.TRSliderCtrl</span> = <a name="typerig.gui.widgets.TRSliderCtrl" href="#typerig.gui.widgets.TRSliderCtrl">class TRSliderCtrl</a>(<a href="./typerig.gui.QtGui.html#QGridLayout">typerig.gui.QtGui.QGridLayout</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"># -- Sliders ------------------------------</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.gui.widgets.html#TRSliderCtrl">TRSliderCtrl</a></dd><dd><a href="./typerig.gui.QtGui.html#QGridLayout">typerig.gui.QtGui.QGridLayout</a></dd><dd><a href="./PythonQt.QtGui.html#QGridLayout">PythonQt.QtGui.QGridLayout</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="TRSliderCtrl-__init__" href="#TRSliderCtrl-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, edt_0, edt_1, edt_pos, spb_step)</span></dt><dd>
 
@@ -13683,7 +12921,7 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">SetDefaultConstraint</span> = 0</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">SetDefaultConstraint</span> = 0</dt></dl>
 <dl><dt><span class="other-name">SetFixedSize</span> = 3</dt></dl>
 <dl><dt><span class="other-name">SetMaximumSize</span> = 4</dt></dl>
 <dl><dt><span class="other-name">SetMinAndMaxSize</span> = 5</dt></dl>
@@ -14232,7 +13470,7 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QGridLayout">PythonQt.QtGui.QGridLayout</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QGridLayout">PythonQt.QtGui.QGridLayout</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -14247,7 +13485,7 @@ Returns:
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TRSliderCtrl-__delattr__" href="#TRSliderCtrl-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TRSliderCtrl-__delattr__" href="#TRSliderCtrl-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#typerig.gui.widgets.TRSliderCtrl-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -14313,122 +13551,94 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#typerig.gui.widgets.TRSliderCtrl-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="typerig.gui.widgets.TRSliderCtrl.activate"></a>
 
 ### `activate`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.activate</span> = &lt;unbound qt slot activate of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.activate</span> = \<unbound qt slot activate of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.addChildLayout"></a>
 
 ### `addChildLayout`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.addChildLayout</span> = &lt;unbound qt slot addChildLayout of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.addChildLayout</span> = \<unbound qt slot addChildLayout of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.addChildWidget"></a>
 
 ### `addChildWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.addChildWidget</span> = &lt;unbound qt slot addChildWidget of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.addChildWidget</span> = \<unbound qt slot addChildWidget of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.addItem"></a>
 
 ### `addItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.addItem</span> = &lt;unbound qt slot py_q_addItem of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.addItem</span> = \<unbound qt slot py_q_addItem of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.addLayout"></a>
 
 ### `addLayout`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.addLayout</span> = &lt;unbound qt slot addLayout of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.addLayout</span> = \<unbound qt slot addLayout of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.addWidget"></a>
 
 ### `addWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.addWidget</span> = &lt;unbound qt slot addWidget of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.addWidget</span> = \<unbound qt slot addWidget of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.adoptLayout"></a>
 
 ### `adoptLayout`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.adoptLayout</span> = &lt;unbound qt slot adoptLayout of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.adoptLayout</span> = \<unbound qt slot adoptLayout of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.alignment"></a>
 
 ### `alignment`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.alignment</span> = &lt;unbound qt slot alignment of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.alignment</span> = \<unbound qt slot alignment of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.alignmentRect"></a>
 
 ### `alignmentRect`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.alignmentRect</span> = &lt;unbound qt slot alignmentRect of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.alignmentRect</span> = \<unbound qt slot alignmentRect of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.blockSignals</span> = &lt;unbound qt slot blockSignals of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.blockSignals</span> = \<unbound qt slot blockSignals of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.cellRect"></a>
 
 ### `cellRect`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.cellRect</span> = &lt;unbound qt slot cellRect of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.cellRect</span> = \<unbound qt slot cellRect of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.childEvent</span> = &lt;unbound qt slot py_q_childEvent of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.childEvent</span> = \<unbound qt slot py_q_childEvent of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.children"></a>
 
 ### `children`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.children</span> = &lt;unbound qt slot children of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.children</span> = \<unbound qt slot children of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TRSliderCtrl.className" href="#-typerig.gui.widgets.TRSliderCtrl.className"><span class="function-name">typerig.gui.widgets.TRSliderCtrl.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -14436,92 +13646,69 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRSliderCtrl.closestAcceptableSize"></a>
 
 ### `closestAcceptableSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.closestAcceptableSize</span> = &lt;unbound qt slot static_QLayout_closestAcceptableSize of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.closestAcceptableSize</span> = \<unbound qt slot static_QLayout_closestAcceptableSize of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.columnCount"></a>
 
 ### `columnCount`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.columnCount</span> = &lt;unbound qt slot columnCount of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.columnCount</span> = \<unbound qt slot columnCount of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.columnMinimumWidth"></a>
 
 ### `columnMinimumWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.columnMinimumWidth</span> = &lt;unbound qt slot columnMinimumWidth of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.columnMinimumWidth</span> = \<unbound qt slot columnMinimumWidth of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.columnStretch"></a>
 
 ### `columnStretch`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.columnStretch</span> = &lt;unbound qt slot columnStretch of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.columnStretch</span> = \<unbound qt slot columnStretch of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.connect</span> = &lt;unbound qt slot connect of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.connect</span> = \<unbound qt slot connect of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.contentsMargins"></a>
 
 ### `contentsMargins`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.contentsMargins</span> = &lt;unbound qt slot contentsMargins of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.contentsMargins</span> = \<unbound qt slot contentsMargins of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.contentsRect"></a>
 
 ### `contentsRect`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.contentsRect</span> = &lt;unbound qt slot contentsRect of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.contentsRect</span> = \<unbound qt slot contentsRect of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.controlTypes"></a>
 
 ### `controlTypes`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.controlTypes</span> = &lt;unbound qt slot py_q_controlTypes of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.controlTypes</span> = \<unbound qt slot py_q_controlTypes of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.count"></a>
 
 ### `count`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.count</span> = &lt;unbound qt slot py_q_count of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.count</span> = \<unbound qt slot py_q_count of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.customEvent</span> = &lt;unbound qt slot py_q_customEvent of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.customEvent</span> = \<unbound qt slot py_q_customEvent of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TRSliderCtrl.delete" href="#-typerig.gui.widgets.TRSliderCtrl.delete"><span class="function-name">typerig.gui.widgets.TRSliderCtrl.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -14529,116 +13716,87 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRSliderCtrl.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.deleteLater</span> = &lt;unbound qt slot deleteLater of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.deleteLater</span> = \<unbound qt slot deleteLater of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.disconnect</span> = &lt;unbound qt slot disconnect of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.disconnect</span> = \<unbound qt slot disconnect of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.event"></a>
 
 ### `event`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.event</span> = &lt;unbound qt slot py_q_event of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.event</span> = \<unbound qt slot py_q_event of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.eventFilter</span> = \<unbound qt slot py_q_eventFilter of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.expandingDirections"></a>
 
 ### `expandingDirections`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.expandingDirections</span> = &lt;unbound qt slot py_q_expandingDirections of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.expandingDirections</span> = \<unbound qt slot py_q_expandingDirections of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.findChild</span> = &lt;unbound qt slot findChild of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.findChild</span> = \<unbound qt slot findChild of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.findChildren</span> = &lt;unbound qt slot findChildren of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.findChildren</span> = \<unbound qt slot findChildren of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.geometry"></a>
 
 ### `geometry`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.geometry</span> = &lt;unbound qt slot py_q_geometry of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.geometry</span> = \<unbound qt slot py_q_geometry of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.hasHeightForWidth"></a>
 
 ### `hasHeightForWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.hasHeightForWidth</span> = &lt;unbound qt slot py_q_hasHeightForWidth of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.hasHeightForWidth</span> = \<unbound qt slot py_q_hasHeightForWidth of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.heightForWidth"></a>
 
 ### `heightForWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.heightForWidth</span> = &lt;unbound qt slot py_q_heightForWidth of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.heightForWidth</span> = \<unbound qt slot py_q_heightForWidth of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TRSliderCtrl.help" href="#-typerig.gui.widgets.TRSliderCtrl.help"><span class="function-name">typerig.gui.widgets.TRSliderCtrl.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -14646,28 +13804,21 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRSliderCtrl.horizontalSpacing"></a>
 
 ### `horizontalSpacing`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.horizontalSpacing</span> = &lt;unbound qt slot horizontalSpacing of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.horizontalSpacing</span> = \<unbound qt slot horizontalSpacing of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.indexOf"></a>
 
 ### `indexOf`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.indexOf</span> = &lt;unbound qt slot py_q_indexOf of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.indexOf</span> = \<unbound qt slot py_q_indexOf of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TRSliderCtrl.inherits" href="#-typerig.gui.widgets.TRSliderCtrl.inherits"><span class="function-name">typerig.gui.widgets.TRSliderCtrl.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -14675,538 +13826,403 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRSliderCtrl.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.installEventFilter</span> = &lt;unbound qt slot installEventFilter of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.installEventFilter</span> = \<unbound qt slot installEventFilter of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.invalidate"></a>
 
 ### `invalidate`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.invalidate</span> = &lt;unbound qt slot py_q_invalidate of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.invalidate</span> = \<unbound qt slot py_q_invalidate of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.isEmpty"></a>
 
 ### `isEmpty`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.isEmpty</span> = &lt;unbound qt slot py_q_isEmpty of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.isEmpty</span> = \<unbound qt slot py_q_isEmpty of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.isEnabled"></a>
 
 ### `isEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.isEnabled</span> = &lt;unbound qt slot isEnabled of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.isEnabled</span> = \<unbound qt slot isEnabled of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.isSignalConnected</span> = \<unbound qt slot isSignalConnected of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.isWidgetType</span> = &lt;unbound qt slot isWidgetType of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.isWidgetType</span> = \<unbound qt slot isWidgetType of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.isWindowType</span> = &lt;unbound qt slot isWindowType of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.isWindowType</span> = \<unbound qt slot isWindowType of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.itemAt"></a>
 
 ### `itemAt`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.itemAt</span> = &lt;unbound qt slot py_q_itemAt of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.itemAt</span> = \<unbound qt slot py_q_itemAt of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.itemAtPosition"></a>
 
 ### `itemAtPosition`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.itemAtPosition</span> = &lt;unbound qt slot itemAtPosition of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.itemAtPosition</span> = \<unbound qt slot itemAtPosition of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.killTimer</span> = &lt;unbound qt slot killTimer of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.killTimer</span> = \<unbound qt slot killTimer of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.layout"></a>
 
 ### `layout`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.layout</span> = &lt;unbound qt slot py_q_layout of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.layout</span> = \<unbound qt slot py_q_layout of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.maximumSize"></a>
 
 ### `maximumSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.maximumSize</span> = &lt;unbound qt slot py_q_maximumSize of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.maximumSize</span> = \<unbound qt slot py_q_maximumSize of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.menuBar"></a>
 
 ### `menuBar`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.menuBar</span> = &lt;unbound qt slot menuBar of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.menuBar</span> = \<unbound qt slot menuBar of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.metaObject</span> = &lt;unbound qt slot metaObject of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.metaObject</span> = \<unbound qt slot metaObject of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.minimumHeightForWidth"></a>
 
 ### `minimumHeightForWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.minimumHeightForWidth</span> = &lt;unbound qt slot py_q_minimumHeightForWidth of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.minimumHeightForWidth</span> = \<unbound qt slot py_q_minimumHeightForWidth of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.minimumSize"></a>
 
 ### `minimumSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.minimumSize</span> = &lt;unbound qt slot py_q_minimumSize of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.minimumSize</span> = \<unbound qt slot py_q_minimumSize of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.moveToThread</span> = &lt;unbound qt slot moveToThread of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.moveToThread</span> = \<unbound qt slot moveToThread of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.originCorner"></a>
 
 ### `originCorner`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.originCorner</span> = &lt;unbound qt slot originCorner of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.originCorner</span> = \<unbound qt slot originCorner of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.parent"></a>
 
 ### `parent`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.parent</span> = &lt;unbound qt slot parent of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.parent</span> = \<unbound qt slot parent of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.parentWidget"></a>
 
 ### `parentWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.parentWidget</span> = &lt;unbound qt slot parentWidget of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.parentWidget</span> = \<unbound qt slot parentWidget of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.property"></a>
 
 ### `property`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.property</span> = &lt;unbound qt slot property of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.property</span> = \<unbound qt slot property of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.removeEventFilter</span> = \<unbound qt slot removeEventFilter of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.removeItem"></a>
 
 ### `removeItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.removeItem</span> = &lt;unbound qt slot removeItem of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.removeItem</span> = \<unbound qt slot removeItem of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.removeWidget"></a>
 
 ### `removeWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.removeWidget</span> = &lt;unbound qt slot removeWidget of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.removeWidget</span> = \<unbound qt slot removeWidget of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.replaceWidget"></a>
 
 ### `replaceWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.replaceWidget</span> = &lt;unbound qt slot replaceWidget of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.replaceWidget</span> = \<unbound qt slot replaceWidget of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.rowCount"></a>
 
 ### `rowCount`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.rowCount</span> = &lt;unbound qt slot rowCount of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.rowCount</span> = \<unbound qt slot rowCount of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.rowMinimumHeight"></a>
 
 ### `rowMinimumHeight`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.rowMinimumHeight</span> = &lt;unbound qt slot rowMinimumHeight of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.rowMinimumHeight</span> = \<unbound qt slot rowMinimumHeight of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.rowStretch"></a>
 
 ### `rowStretch`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.rowStretch</span> = &lt;unbound qt slot rowStretch of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.rowStretch</span> = \<unbound qt slot rowStretch of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.sender</span> = &lt;unbound qt slot sender of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.sender</span> = \<unbound qt slot sender of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.setAlignment"></a>
 
 ### `setAlignment`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setAlignment</span> = &lt;unbound qt slot setAlignment of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setAlignment</span> = \<unbound qt slot setAlignment of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.setColumnMinimumWidth"></a>
 
 ### `setColumnMinimumWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setColumnMinimumWidth</span> = &lt;unbound qt slot setColumnMinimumWidth of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setColumnMinimumWidth</span> = \<unbound qt slot setColumnMinimumWidth of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.setColumnStretch"></a>
 
 ### `setColumnStretch`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setColumnStretch</span> = &lt;unbound qt slot setColumnStretch of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setColumnStretch</span> = \<unbound qt slot setColumnStretch of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.setContentsMargins"></a>
 
 ### `setContentsMargins`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setContentsMargins</span> = &lt;unbound qt slot setContentsMargins of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setContentsMargins</span> = \<unbound qt slot setContentsMargins of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.setDefaultPositioning"></a>
 
 ### `setDefaultPositioning`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setDefaultPositioning</span> = &lt;unbound qt slot setDefaultPositioning of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setDefaultPositioning</span> = \<unbound qt slot setDefaultPositioning of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.setEnabled"></a>
 
 ### `setEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setEnabled</span> = &lt;unbound qt slot setEnabled of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setEnabled</span> = \<unbound qt slot setEnabled of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.setGeometry"></a>
 
 ### `setGeometry`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setGeometry</span> = &lt;unbound qt slot py_q_setGeometry of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setGeometry</span> = \<unbound qt slot py_q_setGeometry of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.setHorizontalSpacing"></a>
 
 ### `setHorizontalSpacing`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setHorizontalSpacing</span> = &lt;unbound qt slot setHorizontalSpacing of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setHorizontalSpacing</span> = \<unbound qt slot setHorizontalSpacing of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.setMargin"></a>
 
 ### `setMargin`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setMargin</span> = &lt;unbound qt slot setMargin of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setMargin</span> = \<unbound qt slot setMargin of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.setMenuBar"></a>
 
 ### `setMenuBar`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setMenuBar</span> = &lt;unbound qt slot setMenuBar of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setMenuBar</span> = \<unbound qt slot setMenuBar of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setObjectName</span> = &lt;unbound qt slot setObjectName of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setObjectName</span> = \<unbound qt slot setObjectName of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.setOriginCorner"></a>
 
 ### `setOriginCorner`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setOriginCorner</span> = &lt;unbound qt slot setOriginCorner of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setOriginCorner</span> = \<unbound qt slot setOriginCorner of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setParent</span> = &lt;unbound qt slot setParent of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setParent</span> = \<unbound qt slot setParent of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setProperty</span> = &lt;unbound qt slot setProperty of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setProperty</span> = \<unbound qt slot setProperty of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.setRowMinimumHeight"></a>
 
 ### `setRowMinimumHeight`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setRowMinimumHeight</span> = &lt;unbound qt slot setRowMinimumHeight of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setRowMinimumHeight</span> = \<unbound qt slot setRowMinimumHeight of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.setRowStretch"></a>
 
 ### `setRowStretch`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setRowStretch</span> = &lt;unbound qt slot setRowStretch of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setRowStretch</span> = \<unbound qt slot setRowStretch of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.setSizeConstraint"></a>
 
 ### `setSizeConstraint`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setSizeConstraint</span> = &lt;unbound qt slot setSizeConstraint of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setSizeConstraint</span> = \<unbound qt slot setSizeConstraint of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.setSpacing"></a>
 
 ### `setSpacing`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setSpacing</span> = &lt;unbound qt slot setSpacing of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setSpacing</span> = \<unbound qt slot setSpacing of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.setVerticalSpacing"></a>
 
 ### `setVerticalSpacing`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setVerticalSpacing</span> = &lt;unbound qt slot setVerticalSpacing of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.setVerticalSpacing</span> = \<unbound qt slot setVerticalSpacing of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.signalsBlocked</span> = \<unbound qt slot signalsBlocked of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.sizeHint"></a>
 
 ### `sizeHint`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.sizeHint</span> = &lt;unbound qt slot py_q_sizeHint of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.sizeHint</span> = \<unbound qt slot py_q_sizeHint of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.spacerItem"></a>
 
 ### `spacerItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.spacerItem</span> = &lt;unbound qt slot py_q_spacerItem of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.spacerItem</span> = \<unbound qt slot py_q_spacerItem of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.startTimer</span> = &lt;unbound qt slot startTimer of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.startTimer</span> = \<unbound qt slot startTimer of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.takeAt"></a>
 
 ### `takeAt`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.takeAt</span> = &lt;unbound qt slot py_q_takeAt of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.takeAt</span> = \<unbound qt slot py_q_takeAt of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.thread</span> = &lt;unbound qt slot thread of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.thread</span> = \<unbound qt slot thread of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.timerEvent</span> = \<unbound qt slot py_q_timerEvent of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.totalHeightForWidth"></a>
 
 ### `totalHeightForWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.totalHeightForWidth</span> = &lt;unbound qt slot totalHeightForWidth of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.totalHeightForWidth</span> = \<unbound qt slot totalHeightForWidth of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.totalMaximumSize"></a>
 
 ### `totalMaximumSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.totalMaximumSize</span> = &lt;unbound qt slot totalMaximumSize of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.totalMaximumSize</span> = \<unbound qt slot totalMaximumSize of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.totalMinimumSize"></a>
 
 ### `totalMinimumSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.totalMinimumSize</span> = &lt;unbound qt slot totalMinimumSize of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.totalMinimumSize</span> = \<unbound qt slot totalMinimumSize of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.totalSizeHint"></a>
 
 ### `totalSizeHint`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.totalSizeHint</span> = &lt;unbound qt slot totalSizeHint of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.totalSizeHint</span> = \<unbound qt slot totalSizeHint of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.tr</span> = &lt;unbound qt slot tr of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.tr</span> = \<unbound qt slot tr of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.update"></a>
 
 ### `update`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.update</span> = &lt;unbound qt slot update of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.update</span> = \<unbound qt slot update of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.verticalSpacing"></a>
 
 ### `verticalSpacing`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.verticalSpacing</span> = &lt;unbound qt slot verticalSpacing of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.verticalSpacing</span> = \<unbound qt slot verticalSpacing of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.widget"></a>
 
 ### `widget`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.widget</span> = &lt;unbound qt slot py_q_widget of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.widget</span> = \<unbound qt slot py_q_widget of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRSliderCtrl.widgetEvent"></a>
 
 ### `widgetEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRSliderCtrl.widgetEvent</span> = &lt;unbound qt slot widgetEvent of QGridLayout type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRSliderCtrl.widgetEvent</span> = \<unbound qt slot widgetEvent of QGridLayout type>
 
 <a name="typerig.gui.widgets.TRTableView"></a>
 
 ## `TRTableView`
 
-
 <dt class="class"><h2><span class="class-name">typerig.gui.widgets.TRTableView</span> = <a name="typerig.gui.widgets.TRTableView" href="#typerig.gui.widgets.TRTableView">class TRTableView</a>(<a href="./PythonQt.QtGui.html#QTableWidget">PythonQt.QtGui.QTableWidget</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"># -- Tables ------------------------------------------------------</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.gui.widgets.html#TRTableView">TRTableView</a></dd><dd><a href="./PythonQt.QtGui.html#QTableWidget">PythonQt.QtGui.QTableWidget</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="TRTableView-__init__" href="#TRTableView-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, data)</span></dt><dd>
 
@@ -15229,7 +14245,7 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">AboveItem</span> = 1</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">AboveItem</span> = 1</dt></dl>
 <dl><dt><span class="other-name">AdjustIgnored</span> = 0</dt></dl>
 <dl><dt><span class="other-name">AdjustToContents</span> = 2</dt></dl>
 <dl><dt><span class="other-name">AdjustToContentsOnFirstShow</span> = 1</dt></dl>
@@ -17604,7 +16620,7 @@ Returns:
 <dl><dt><span class="other-name">x</span> = None</dt></dl>
 <dl><dt><span class="other-name">y</span> = None</dt></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QTableWidget">PythonQt.QtGui.QTableWidget</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QTableWidget">PythonQt.QtGui.QTableWidget</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -17619,7 +16635,7 @@ Returns:
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TRTableView-__delattr__" href="#TRTableView-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TRTableView-__delattr__" href="#TRTableView-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#typerig.gui.widgets.TRTableView-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -17685,138 +16701,106 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#typerig.gui.widgets.TRTableView-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="typerig.gui.widgets.TRTableView.actionEvent"></a>
 
 ### `actionEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.actionEvent</span> = &lt;unbound qt slot py_q_actionEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.actionEvent</span> = \<unbound qt slot py_q_actionEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.actions"></a>
 
 ### `actions`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.actions</span> = &lt;unbound qt slot actions of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.actions</span> = \<unbound qt slot actions of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.activateWindow"></a>
 
 ### `activateWindow`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.activateWindow</span> = &lt;unbound qt slot activateWindow of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.activateWindow</span> = \<unbound qt slot activateWindow of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.addAction"></a>
 
 ### `addAction`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.addAction</span> = &lt;unbound qt slot addAction of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.addAction</span> = \<unbound qt slot addAction of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.addActions"></a>
 
 ### `addActions`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.addActions</span> = &lt;unbound qt slot addActions of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.addActions</span> = \<unbound qt slot addActions of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.addScrollBarWidget"></a>
 
 ### `addScrollBarWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.addScrollBarWidget</span> = &lt;unbound qt slot addScrollBarWidget of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.addScrollBarWidget</span> = \<unbound qt slot addScrollBarWidget of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.adjustSize"></a>
 
 ### `adjustSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.adjustSize</span> = &lt;unbound qt slot adjustSize of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.adjustSize</span> = \<unbound qt slot adjustSize of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.backgroundRole"></a>
 
 ### `backgroundRole`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.backgroundRole</span> = &lt;unbound qt slot backgroundRole of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.backgroundRole</span> = \<unbound qt slot backgroundRole of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.backingStore"></a>
 
 ### `backingStore`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.backingStore</span> = &lt;unbound qt slot backingStore of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.backingStore</span> = \<unbound qt slot backingStore of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.blockSignals</span> = &lt;unbound qt slot blockSignals of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.blockSignals</span> = \<unbound qt slot blockSignals of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.cellWidget"></a>
 
 ### `cellWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.cellWidget</span> = &lt;unbound qt slot cellWidget of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.cellWidget</span> = \<unbound qt slot cellWidget of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.changeEvent"></a>
 
 ### `changeEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.changeEvent</span> = &lt;unbound qt slot py_q_changeEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.changeEvent</span> = \<unbound qt slot py_q_changeEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.childAt"></a>
 
 ### `childAt`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.childAt</span> = &lt;unbound qt slot childAt of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.childAt</span> = \<unbound qt slot childAt of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.childEvent</span> = &lt;unbound qt slot py_q_childEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.childEvent</span> = \<unbound qt slot py_q_childEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.children"></a>
 
 ### `children`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.children</span> = &lt;unbound qt slot children of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.children</span> = \<unbound qt slot children of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TRTableView.className" href="#-typerig.gui.widgets.TRTableView.className"><span class="function-name">typerig.gui.widgets.TRTableView.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -17824,228 +16808,171 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRTableView.clear"></a>
 
 ### `clear`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.clear</span> = &lt;unbound qt slot clear of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.clear</span> = \<unbound qt slot clear of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.clearContents"></a>
 
 ### `clearContents`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.clearContents</span> = &lt;unbound qt slot clearContents of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.clearContents</span> = \<unbound qt slot clearContents of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.clearFocus"></a>
 
 ### `clearFocus`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.clearFocus</span> = &lt;unbound qt slot clearFocus of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.clearFocus</span> = \<unbound qt slot clearFocus of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.clearMask"></a>
 
 ### `clearMask`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.clearMask</span> = &lt;unbound qt slot clearMask of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.clearMask</span> = \<unbound qt slot clearMask of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.clearSelection"></a>
 
 ### `clearSelection`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.clearSelection</span> = &lt;unbound qt slot clearSelection of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.clearSelection</span> = \<unbound qt slot clearSelection of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.clearSpans"></a>
 
 ### `clearSpans`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.clearSpans</span> = &lt;unbound qt slot clearSpans of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.clearSpans</span> = \<unbound qt slot clearSpans of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.close"></a>
 
 ### `close`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.close</span> = &lt;unbound qt slot close of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.close</span> = \<unbound qt slot close of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.closeEvent"></a>
 
 ### `closeEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.closeEvent</span> = &lt;unbound qt slot py_q_closeEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.closeEvent</span> = \<unbound qt slot py_q_closeEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.closePersistentEditor"></a>
 
 ### `closePersistentEditor`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.closePersistentEditor</span> = &lt;unbound qt slot closePersistentEditor of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.closePersistentEditor</span> = \<unbound qt slot closePersistentEditor of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.colorCount"></a>
 
 ### `colorCount`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.colorCount</span> = &lt;unbound qt slot colorCount of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.colorCount</span> = \<unbound qt slot colorCount of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.column"></a>
 
 ### `column`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.column</span> = &lt;unbound qt slot column of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.column</span> = \<unbound qt slot column of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.columnAt"></a>
 
 ### `columnAt`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.columnAt</span> = &lt;unbound qt slot columnAt of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.columnAt</span> = \<unbound qt slot columnAt of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.columnSpan"></a>
 
 ### `columnSpan`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.columnSpan</span> = &lt;unbound qt slot columnSpan of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.columnSpan</span> = \<unbound qt slot columnSpan of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.columnViewportPosition"></a>
 
 ### `columnViewportPosition`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.columnViewportPosition</span> = &lt;unbound qt slot columnViewportPosition of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.columnViewportPosition</span> = \<unbound qt slot columnViewportPosition of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.columnWidth"></a>
 
 ### `columnWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.columnWidth</span> = &lt;unbound qt slot columnWidth of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.columnWidth</span> = \<unbound qt slot columnWidth of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.connect</span> = &lt;unbound qt slot connect of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.connect</span> = \<unbound qt slot connect of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.contentsMargins"></a>
 
 ### `contentsMargins`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.contentsMargins</span> = &lt;unbound qt slot contentsMargins of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.contentsMargins</span> = \<unbound qt slot contentsMargins of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.contentsRect"></a>
 
 ### `contentsRect`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.contentsRect</span> = &lt;unbound qt slot contentsRect of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.contentsRect</span> = \<unbound qt slot contentsRect of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.contextMenuEvent"></a>
 
 ### `contextMenuEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.contextMenuEvent</span> = &lt;unbound qt slot py_q_contextMenuEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.contextMenuEvent</span> = \<unbound qt slot py_q_contextMenuEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.cornerWidget"></a>
 
 ### `cornerWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.cornerWidget</span> = &lt;unbound qt slot cornerWidget of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.cornerWidget</span> = \<unbound qt slot cornerWidget of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.createWindowContainer"></a>
 
 ### `createWindowContainer`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.createWindowContainer</span> = &lt;unbound qt slot static_QWidget_createWindowContainer of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.createWindowContainer</span> = \<unbound qt slot static_QWidget_createWindowContainer of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.createWinId"></a>
 
 ### `createWinId`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.createWinId</span> = &lt;unbound qt slot createWinId of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.createWinId</span> = \<unbound qt slot createWinId of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.currentColumn"></a>
 
 ### `currentColumn`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.currentColumn</span> = &lt;unbound qt slot currentColumn of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.currentColumn</span> = \<unbound qt slot currentColumn of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.currentIndex"></a>
 
 ### `currentIndex`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.currentIndex</span> = &lt;unbound qt slot currentIndex of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.currentIndex</span> = \<unbound qt slot currentIndex of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.currentItem"></a>
 
 ### `currentItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.currentItem</span> = &lt;unbound qt slot currentItem of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.currentItem</span> = \<unbound qt slot currentItem of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.currentRow"></a>
 
 ### `currentRow`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.currentRow</span> = &lt;unbound qt slot currentRow of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.currentRow</span> = \<unbound qt slot currentRow of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.customEvent</span> = &lt;unbound qt slot py_q_customEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.customEvent</span> = \<unbound qt slot py_q_customEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TRTableView.delete" href="#-typerig.gui.widgets.TRTableView.delete"><span class="function-name">typerig.gui.widgets.TRTableView.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -18053,444 +16980,333 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRTableView.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.deleteLater</span> = &lt;unbound qt slot deleteLater of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.deleteLater</span> = \<unbound qt slot deleteLater of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.depth"></a>
 
 ### `depth`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.depth</span> = &lt;unbound qt slot depth of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.depth</span> = \<unbound qt slot depth of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.destroy"></a>
 
 ### `destroy`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.destroy</span> = &lt;unbound qt slot destroy of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.destroy</span> = \<unbound qt slot destroy of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.devicePixelRatio"></a>
 
 ### `devicePixelRatio`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.devicePixelRatio</span> = &lt;unbound qt slot devicePixelRatio of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.devicePixelRatio</span> = \<unbound qt slot devicePixelRatio of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.devicePixelRatioF"></a>
 
 ### `devicePixelRatioF`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.devicePixelRatioF</span> = &lt;unbound qt slot devicePixelRatioF of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.devicePixelRatioF</span> = \<unbound qt slot devicePixelRatioF of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.devicePixelRatioFScale"></a>
 
 ### `devicePixelRatioFScale`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.devicePixelRatioFScale</span> = &lt;unbound qt slot static_QPaintDevice_devicePixelRatioFScale of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.devicePixelRatioFScale</span> = \<unbound qt slot static_QPaintDevice_devicePixelRatioFScale of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.devType"></a>
 
 ### `devType`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.devType</span> = &lt;unbound qt slot py_q_devType of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.devType</span> = \<unbound qt slot py_q_devType of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.dirtyRegionOffset"></a>
 
 ### `dirtyRegionOffset`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.dirtyRegionOffset</span> = &lt;unbound qt slot dirtyRegionOffset of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.dirtyRegionOffset</span> = \<unbound qt slot dirtyRegionOffset of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.disconnect</span> = &lt;unbound qt slot disconnect of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.disconnect</span> = \<unbound qt slot disconnect of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.doAutoScroll"></a>
 
 ### `doAutoScroll`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.doAutoScroll</span> = &lt;unbound qt slot doAutoScroll of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.doAutoScroll</span> = \<unbound qt slot doAutoScroll of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.doItemsLayout"></a>
 
 ### `doItemsLayout`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.doItemsLayout</span> = &lt;unbound qt slot py_q_doItemsLayout of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.doItemsLayout</span> = \<unbound qt slot py_q_doItemsLayout of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.dragEnterEvent"></a>
 
 ### `dragEnterEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.dragEnterEvent</span> = &lt;unbound qt slot py_q_dragEnterEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.dragEnterEvent</span> = \<unbound qt slot py_q_dragEnterEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.dragLeaveEvent"></a>
 
 ### `dragLeaveEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.dragLeaveEvent</span> = &lt;unbound qt slot py_q_dragLeaveEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.dragLeaveEvent</span> = \<unbound qt slot py_q_dragLeaveEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.dragMoveEvent"></a>
 
 ### `dragMoveEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.dragMoveEvent</span> = &lt;unbound qt slot py_q_dragMoveEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.dragMoveEvent</span> = \<unbound qt slot py_q_dragMoveEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.drawFrame"></a>
 
 ### `drawFrame`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.drawFrame</span> = &lt;unbound qt slot drawFrame of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.drawFrame</span> = \<unbound qt slot drawFrame of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.dropEvent"></a>
 
 ### `dropEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.dropEvent</span> = &lt;unbound qt slot py_q_dropEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.dropEvent</span> = \<unbound qt slot py_q_dropEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.dropIndicatorPosition"></a>
 
 ### `dropIndicatorPosition`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.dropIndicatorPosition</span> = &lt;unbound qt slot dropIndicatorPosition of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.dropIndicatorPosition</span> = \<unbound qt slot dropIndicatorPosition of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.dropMimeData"></a>
 
 ### `dropMimeData`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.dropMimeData</span> = &lt;unbound qt slot py_q_dropMimeData of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.dropMimeData</span> = \<unbound qt slot py_q_dropMimeData of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.edit"></a>
 
 ### `edit`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.edit</span> = &lt;unbound qt slot py_q_edit of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.edit</span> = \<unbound qt slot py_q_edit of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.editItem"></a>
 
 ### `editItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.editItem</span> = &lt;unbound qt slot editItem of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.editItem</span> = \<unbound qt slot editItem of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.effectiveWinId"></a>
 
 ### `effectiveWinId`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.effectiveWinId</span> = &lt;unbound qt slot effectiveWinId of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.effectiveWinId</span> = \<unbound qt slot effectiveWinId of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.ensurePolished"></a>
 
 ### `ensurePolished`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.ensurePolished</span> = &lt;unbound qt slot ensurePolished of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.ensurePolished</span> = \<unbound qt slot ensurePolished of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.enterEvent"></a>
 
 ### `enterEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.enterEvent</span> = &lt;unbound qt slot py_q_enterEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.enterEvent</span> = \<unbound qt slot py_q_enterEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.event"></a>
 
 ### `event`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.event</span> = &lt;unbound qt slot py_q_event of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.event</span> = \<unbound qt slot py_q_event of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.eventFilter</span> = \<unbound qt slot py_q_eventFilter of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.executeDelayedItemsLayout"></a>
 
 ### `executeDelayedItemsLayout`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.executeDelayedItemsLayout</span> = &lt;unbound qt slot executeDelayedItemsLayout of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.executeDelayedItemsLayout</span> = \<unbound qt slot executeDelayedItemsLayout of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.findChild</span> = &lt;unbound qt slot findChild of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.findChild</span> = \<unbound qt slot findChild of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.findChildren</span> = &lt;unbound qt slot findChildren of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.findChildren</span> = \<unbound qt slot findChildren of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.findItems"></a>
 
 ### `findItems`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.findItems</span> = &lt;unbound qt slot findItems of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.findItems</span> = \<unbound qt slot findItems of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.focusInEvent"></a>
 
 ### `focusInEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.focusInEvent</span> = &lt;unbound qt slot py_q_focusInEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.focusInEvent</span> = \<unbound qt slot py_q_focusInEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.focusNextChild"></a>
 
 ### `focusNextChild`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.focusNextChild</span> = &lt;unbound qt slot focusNextChild of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.focusNextChild</span> = \<unbound qt slot focusNextChild of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.focusNextPrevChild"></a>
 
 ### `focusNextPrevChild`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.focusNextPrevChild</span> = &lt;unbound qt slot py_q_focusNextPrevChild of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.focusNextPrevChild</span> = \<unbound qt slot py_q_focusNextPrevChild of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.focusOutEvent"></a>
 
 ### `focusOutEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.focusOutEvent</span> = &lt;unbound qt slot py_q_focusOutEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.focusOutEvent</span> = \<unbound qt slot py_q_focusOutEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.focusPreviousChild"></a>
 
 ### `focusPreviousChild`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.focusPreviousChild</span> = &lt;unbound qt slot focusPreviousChild of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.focusPreviousChild</span> = \<unbound qt slot focusPreviousChild of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.focusProxy"></a>
 
 ### `focusProxy`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.focusProxy</span> = &lt;unbound qt slot focusProxy of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.focusProxy</span> = \<unbound qt slot focusProxy of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.focusWidget"></a>
 
 ### `focusWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.focusWidget</span> = &lt;unbound qt slot focusWidget of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.focusWidget</span> = \<unbound qt slot focusWidget of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.foregroundRole"></a>
 
 ### `foregroundRole`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.foregroundRole</span> = &lt;unbound qt slot foregroundRole of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.foregroundRole</span> = \<unbound qt slot foregroundRole of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.frameStyle"></a>
 
 ### `frameStyle`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.frameStyle</span> = &lt;unbound qt slot frameStyle of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.frameStyle</span> = \<unbound qt slot frameStyle of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.grab"></a>
 
 ### `grab`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.grab</span> = &lt;unbound qt slot grab of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.grab</span> = \<unbound qt slot grab of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.grabGesture"></a>
 
 ### `grabGesture`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.grabGesture</span> = &lt;unbound qt slot grabGesture of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.grabGesture</span> = \<unbound qt slot grabGesture of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.grabKeyboard"></a>
 
 ### `grabKeyboard`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.grabKeyboard</span> = &lt;unbound qt slot grabKeyboard of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.grabKeyboard</span> = \<unbound qt slot grabKeyboard of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.grabMouse"></a>
 
 ### `grabMouse`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.grabMouse</span> = &lt;unbound qt slot grabMouse of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.grabMouse</span> = \<unbound qt slot grabMouse of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.grabShortcut"></a>
 
 ### `grabShortcut`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.grabShortcut</span> = &lt;unbound qt slot grabShortcut of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.grabShortcut</span> = \<unbound qt slot grabShortcut of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.graphicsEffect"></a>
 
 ### `graphicsEffect`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.graphicsEffect</span> = &lt;unbound qt slot graphicsEffect of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.graphicsEffect</span> = \<unbound qt slot graphicsEffect of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.graphicsProxyWidget"></a>
 
 ### `graphicsProxyWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.graphicsProxyWidget</span> = &lt;unbound qt slot graphicsProxyWidget of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.graphicsProxyWidget</span> = \<unbound qt slot graphicsProxyWidget of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.hasAutoScroll"></a>
 
 ### `hasAutoScroll`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.hasAutoScroll</span> = &lt;unbound qt slot hasAutoScroll of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.hasAutoScroll</span> = \<unbound qt slot hasAutoScroll of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.hasFocus"></a>
 
 ### `hasFocus`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.hasFocus</span> = &lt;unbound qt slot hasFocus of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.hasFocus</span> = \<unbound qt slot hasFocus of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.hasHeightForWidth"></a>
 
 ### `hasHeightForWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.hasHeightForWidth</span> = &lt;unbound qt slot py_q_hasHeightForWidth of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.hasHeightForWidth</span> = \<unbound qt slot py_q_hasHeightForWidth of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.hasMouseTracking"></a>
 
 ### `hasMouseTracking`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.hasMouseTracking</span> = &lt;unbound qt slot hasMouseTracking of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.hasMouseTracking</span> = \<unbound qt slot hasMouseTracking of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.heightForWidth"></a>
 
 ### `heightForWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.heightForWidth</span> = &lt;unbound qt slot py_q_heightForWidth of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.heightForWidth</span> = \<unbound qt slot py_q_heightForWidth of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.heightMM"></a>
 
 ### `heightMM`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.heightMM</span> = &lt;unbound qt slot heightMM of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.heightMM</span> = \<unbound qt slot heightMM of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TRTableView.help" href="#-typerig.gui.widgets.TRTableView.help"><span class="function-name">typerig.gui.widgets.TRTableView.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -18498,100 +17314,75 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRTableView.hide"></a>
 
 ### `hide`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.hide</span> = &lt;unbound qt slot hide of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.hide</span> = \<unbound qt slot hide of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.hideColumn"></a>
 
 ### `hideColumn`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.hideColumn</span> = &lt;unbound qt slot hideColumn of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.hideColumn</span> = \<unbound qt slot hideColumn of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.hideEvent"></a>
 
 ### `hideEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.hideEvent</span> = &lt;unbound qt slot py_q_hideEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.hideEvent</span> = \<unbound qt slot py_q_hideEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.hideRow"></a>
 
 ### `hideRow`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.hideRow</span> = &lt;unbound qt slot hideRow of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.hideRow</span> = \<unbound qt slot hideRow of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.horizontalHeader"></a>
 
 ### `horizontalHeader`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.horizontalHeader</span> = &lt;unbound qt slot horizontalHeader of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.horizontalHeader</span> = \<unbound qt slot horizontalHeader of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.horizontalHeaderItem"></a>
 
 ### `horizontalHeaderItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.horizontalHeaderItem</span> = &lt;unbound qt slot horizontalHeaderItem of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.horizontalHeaderItem</span> = \<unbound qt slot horizontalHeaderItem of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.horizontalOffset"></a>
 
 ### `horizontalOffset`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.horizontalOffset</span> = &lt;unbound qt slot py_q_horizontalOffset of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.horizontalOffset</span> = \<unbound qt slot py_q_horizontalOffset of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.horizontalScrollBar"></a>
 
 ### `horizontalScrollBar`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.horizontalScrollBar</span> = &lt;unbound qt slot horizontalScrollBar of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.horizontalScrollBar</span> = \<unbound qt slot horizontalScrollBar of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.indexAt"></a>
 
 ### `indexAt`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.indexAt</span> = &lt;unbound qt slot py_q_indexAt of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.indexAt</span> = \<unbound qt slot py_q_indexAt of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.indexFromItem"></a>
 
 ### `indexFromItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.indexFromItem</span> = &lt;unbound qt slot indexFromItem of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.indexFromItem</span> = \<unbound qt slot indexFromItem of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.indexWidget"></a>
 
 ### `indexWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.indexWidget</span> = &lt;unbound qt slot indexWidget of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.indexWidget</span> = \<unbound qt slot indexWidget of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TRTableView.inherits" href="#-typerig.gui.widgets.TRTableView.inherits"><span class="function-name">typerig.gui.widgets.TRTableView.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -18599,2586 +17390,1939 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRTableView.initPainter"></a>
 
 ### `initPainter`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.initPainter</span> = &lt;unbound qt slot py_q_initPainter of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.initPainter</span> = \<unbound qt slot py_q_initPainter of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.initStyleOption"></a>
 
 ### `initStyleOption`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.initStyleOption</span> = &lt;unbound qt slot initStyleOption of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.initStyleOption</span> = \<unbound qt slot initStyleOption of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.inputMethodEvent"></a>
 
 ### `inputMethodEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.inputMethodEvent</span> = &lt;unbound qt slot py_q_inputMethodEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.inputMethodEvent</span> = \<unbound qt slot py_q_inputMethodEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.inputMethodQuery"></a>
 
 ### `inputMethodQuery`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.inputMethodQuery</span> = &lt;unbound qt slot py_q_inputMethodQuery of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.inputMethodQuery</span> = \<unbound qt slot py_q_inputMethodQuery of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.insertAction"></a>
 
 ### `insertAction`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.insertAction</span> = &lt;unbound qt slot insertAction of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.insertAction</span> = \<unbound qt slot insertAction of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.insertActions"></a>
 
 ### `insertActions`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.insertActions</span> = &lt;unbound qt slot insertActions of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.insertActions</span> = \<unbound qt slot insertActions of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.insertColumn"></a>
 
 ### `insertColumn`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.insertColumn</span> = &lt;unbound qt slot insertColumn of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.insertColumn</span> = \<unbound qt slot insertColumn of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.insertRow"></a>
 
 ### `insertRow`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.insertRow</span> = &lt;unbound qt slot insertRow of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.insertRow</span> = \<unbound qt slot insertRow of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.installEventFilter</span> = &lt;unbound qt slot installEventFilter of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.installEventFilter</span> = \<unbound qt slot installEventFilter of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isAncestorOf"></a>
 
 ### `isAncestorOf`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isAncestorOf</span> = &lt;unbound qt slot isAncestorOf of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isAncestorOf</span> = \<unbound qt slot isAncestorOf of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isColumnHidden"></a>
 
 ### `isColumnHidden`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isColumnHidden</span> = &lt;unbound qt slot isColumnHidden of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isColumnHidden</span> = \<unbound qt slot isColumnHidden of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isCornerButtonEnabled"></a>
 
 ### `isCornerButtonEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isCornerButtonEnabled</span> = &lt;unbound qt slot isCornerButtonEnabled of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isCornerButtonEnabled</span> = \<unbound qt slot isCornerButtonEnabled of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isEnabled"></a>
 
 ### `isEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isEnabled</span> = &lt;unbound qt slot isEnabled of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isEnabled</span> = \<unbound qt slot isEnabled of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isEnabledTo"></a>
 
 ### `isEnabledTo`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isEnabledTo</span> = &lt;unbound qt slot isEnabledTo of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isEnabledTo</span> = \<unbound qt slot isEnabledTo of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isFullScreen"></a>
 
 ### `isFullScreen`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isFullScreen</span> = &lt;unbound qt slot isFullScreen of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isFullScreen</span> = \<unbound qt slot isFullScreen of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isHidden"></a>
 
 ### `isHidden`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isHidden</span> = &lt;unbound qt slot isHidden of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isHidden</span> = \<unbound qt slot isHidden of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isIndexHidden"></a>
 
 ### `isIndexHidden`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isIndexHidden</span> = &lt;unbound qt slot py_q_isIndexHidden of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isIndexHidden</span> = \<unbound qt slot py_q_isIndexHidden of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isLeftToRight"></a>
 
 ### `isLeftToRight`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isLeftToRight</span> = &lt;unbound qt slot isLeftToRight of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isLeftToRight</span> = \<unbound qt slot isLeftToRight of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isMaximized"></a>
 
 ### `isMaximized`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isMaximized</span> = &lt;unbound qt slot isMaximized of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isMaximized</span> = \<unbound qt slot isMaximized of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isMinimized"></a>
 
 ### `isMinimized`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isMinimized</span> = &lt;unbound qt slot isMinimized of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isMinimized</span> = \<unbound qt slot isMinimized of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isModal"></a>
 
 ### `isModal`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isModal</span> = &lt;unbound qt slot isModal of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isModal</span> = \<unbound qt slot isModal of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isRightToLeft"></a>
 
 ### `isRightToLeft`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isRightToLeft</span> = &lt;unbound qt slot isRightToLeft of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isRightToLeft</span> = \<unbound qt slot isRightToLeft of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isRowHidden"></a>
 
 ### `isRowHidden`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isRowHidden</span> = &lt;unbound qt slot isRowHidden of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isRowHidden</span> = \<unbound qt slot isRowHidden of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isSignalConnected</span> = \<unbound qt slot isSignalConnected of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isSortingEnabled"></a>
 
 ### `isSortingEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isSortingEnabled</span> = &lt;unbound qt slot isSortingEnabled of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isSortingEnabled</span> = \<unbound qt slot isSortingEnabled of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isVisible"></a>
 
 ### `isVisible`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isVisible</span> = &lt;unbound qt slot isVisible of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isVisible</span> = \<unbound qt slot isVisible of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isVisibleTo"></a>
 
 ### `isVisibleTo`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isVisibleTo</span> = &lt;unbound qt slot isVisibleTo of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isVisibleTo</span> = \<unbound qt slot isVisibleTo of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isWidgetType</span> = &lt;unbound qt slot isWidgetType of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isWidgetType</span> = \<unbound qt slot isWidgetType of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isWindow"></a>
 
 ### `isWindow`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isWindow</span> = &lt;unbound qt slot isWindow of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isWindow</span> = \<unbound qt slot isWindow of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isWindowModified"></a>
 
 ### `isWindowModified`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isWindowModified</span> = &lt;unbound qt slot isWindowModified of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isWindowModified</span> = \<unbound qt slot isWindowModified of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.isWindowType</span> = &lt;unbound qt slot isWindowType of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.isWindowType</span> = \<unbound qt slot isWindowType of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.item"></a>
 
 ### `item`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.item</span> = &lt;unbound qt slot item of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.item</span> = \<unbound qt slot item of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.itemAt"></a>
 
 ### `itemAt`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.itemAt</span> = &lt;unbound qt slot itemAt of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.itemAt</span> = \<unbound qt slot itemAt of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.itemDelegate"></a>
 
 ### `itemDelegate`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.itemDelegate</span> = &lt;unbound qt slot itemDelegate of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.itemDelegate</span> = \<unbound qt slot itemDelegate of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.itemDelegateForColumn"></a>
 
 ### `itemDelegateForColumn`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.itemDelegateForColumn</span> = &lt;unbound qt slot itemDelegateForColumn of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.itemDelegateForColumn</span> = \<unbound qt slot itemDelegateForColumn of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.itemDelegateForRow"></a>
 
 ### `itemDelegateForRow`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.itemDelegateForRow</span> = &lt;unbound qt slot itemDelegateForRow of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.itemDelegateForRow</span> = \<unbound qt slot itemDelegateForRow of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.itemFromIndex"></a>
 
 ### `itemFromIndex`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.itemFromIndex</span> = &lt;unbound qt slot itemFromIndex of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.itemFromIndex</span> = \<unbound qt slot itemFromIndex of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.itemPrototype"></a>
 
 ### `itemPrototype`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.itemPrototype</span> = &lt;unbound qt slot itemPrototype of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.itemPrototype</span> = \<unbound qt slot itemPrototype of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.items"></a>
 
 ### `items`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.items</span> = &lt;unbound qt slot items of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.items</span> = \<unbound qt slot items of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.keyboardGrabber"></a>
 
 ### `keyboardGrabber`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.keyboardGrabber</span> = &lt;unbound qt slot static_QWidget_keyboardGrabber of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.keyboardGrabber</span> = \<unbound qt slot static_QWidget_keyboardGrabber of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.keyboardSearch"></a>
 
 ### `keyboardSearch`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.keyboardSearch</span> = &lt;unbound qt slot py_q_keyboardSearch of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.keyboardSearch</span> = \<unbound qt slot py_q_keyboardSearch of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.keyPressEvent"></a>
 
 ### `keyPressEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.keyPressEvent</span> = &lt;unbound qt slot py_q_keyPressEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.keyPressEvent</span> = \<unbound qt slot py_q_keyPressEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.keyReleaseEvent"></a>
 
 ### `keyReleaseEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.keyReleaseEvent</span> = &lt;unbound qt slot py_q_keyReleaseEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.keyReleaseEvent</span> = \<unbound qt slot py_q_keyReleaseEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.killTimer</span> = &lt;unbound qt slot killTimer of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.killTimer</span> = \<unbound qt slot killTimer of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.layout"></a>
 
 ### `layout`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.layout</span> = &lt;unbound qt slot layout of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.layout</span> = \<unbound qt slot layout of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.leaveEvent"></a>
 
 ### `leaveEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.leaveEvent</span> = &lt;unbound qt slot py_q_leaveEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.leaveEvent</span> = \<unbound qt slot py_q_leaveEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.logicalDpiX"></a>
 
 ### `logicalDpiX`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.logicalDpiX</span> = &lt;unbound qt slot logicalDpiX of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.logicalDpiX</span> = \<unbound qt slot logicalDpiX of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.logicalDpiY"></a>
 
 ### `logicalDpiY`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.logicalDpiY</span> = &lt;unbound qt slot logicalDpiY of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.logicalDpiY</span> = \<unbound qt slot logicalDpiY of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.lower"></a>
 
 ### `lower`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.lower</span> = &lt;unbound qt slot lower of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.lower</span> = \<unbound qt slot lower of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.mapFrom"></a>
 
 ### `mapFrom`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.mapFrom</span> = &lt;unbound qt slot mapFrom of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.mapFrom</span> = \<unbound qt slot mapFrom of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.mapFromGlobal"></a>
 
 ### `mapFromGlobal`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.mapFromGlobal</span> = &lt;unbound qt slot mapFromGlobal of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.mapFromGlobal</span> = \<unbound qt slot mapFromGlobal of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.mapFromParent"></a>
 
 ### `mapFromParent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.mapFromParent</span> = &lt;unbound qt slot mapFromParent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.mapFromParent</span> = \<unbound qt slot mapFromParent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.mapTo"></a>
 
 ### `mapTo`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.mapTo</span> = &lt;unbound qt slot mapTo of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.mapTo</span> = \<unbound qt slot mapTo of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.mapToGlobal"></a>
 
 ### `mapToGlobal`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.mapToGlobal</span> = &lt;unbound qt slot mapToGlobal of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.mapToGlobal</span> = \<unbound qt slot mapToGlobal of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.mapToParent"></a>
 
 ### `mapToParent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.mapToParent</span> = &lt;unbound qt slot mapToParent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.mapToParent</span> = \<unbound qt slot mapToParent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.mask"></a>
 
 ### `mask`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.mask</span> = &lt;unbound qt slot mask of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.mask</span> = \<unbound qt slot mask of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.maximumViewportSize"></a>
 
 ### `maximumViewportSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.maximumViewportSize</span> = &lt;unbound qt slot maximumViewportSize of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.maximumViewportSize</span> = \<unbound qt slot maximumViewportSize of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.metaObject</span> = &lt;unbound qt slot metaObject of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.metaObject</span> = \<unbound qt slot metaObject of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.metric"></a>
 
 ### `metric`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.metric</span> = &lt;unbound qt slot py_q_metric of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.metric</span> = \<unbound qt slot py_q_metric of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.mimeTypes"></a>
 
 ### `mimeTypes`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.mimeTypes</span> = &lt;unbound qt slot py_q_mimeTypes of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.mimeTypes</span> = \<unbound qt slot py_q_mimeTypes of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.model"></a>
 
 ### `model`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.model</span> = &lt;unbound qt slot model of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.model</span> = \<unbound qt slot model of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.mouseDoubleClickEvent"></a>
 
 ### `mouseDoubleClickEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.mouseDoubleClickEvent</span> = &lt;unbound qt slot py_q_mouseDoubleClickEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.mouseDoubleClickEvent</span> = \<unbound qt slot py_q_mouseDoubleClickEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.mouseGrabber"></a>
 
 ### `mouseGrabber`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.mouseGrabber</span> = &lt;unbound qt slot static_QWidget_mouseGrabber of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.mouseGrabber</span> = \<unbound qt slot static_QWidget_mouseGrabber of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.mouseMoveEvent"></a>
 
 ### `mouseMoveEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.mouseMoveEvent</span> = &lt;unbound qt slot py_q_mouseMoveEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.mouseMoveEvent</span> = \<unbound qt slot py_q_mouseMoveEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.mousePressEvent"></a>
 
 ### `mousePressEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.mousePressEvent</span> = &lt;unbound qt slot py_q_mousePressEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.mousePressEvent</span> = \<unbound qt slot py_q_mousePressEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.mouseReleaseEvent"></a>
 
 ### `mouseReleaseEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.mouseReleaseEvent</span> = &lt;unbound qt slot py_q_mouseReleaseEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.mouseReleaseEvent</span> = \<unbound qt slot py_q_mouseReleaseEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.move"></a>
 
 ### `move`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.move</span> = &lt;unbound qt slot move of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.move</span> = \<unbound qt slot move of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.moveCursor"></a>
 
 ### `moveCursor`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.moveCursor</span> = &lt;unbound qt slot moveCursor of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.moveCursor</span> = \<unbound qt slot moveCursor of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.moveEvent"></a>
 
 ### `moveEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.moveEvent</span> = &lt;unbound qt slot py_q_moveEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.moveEvent</span> = \<unbound qt slot py_q_moveEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.moveToThread</span> = &lt;unbound qt slot moveToThread of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.moveToThread</span> = \<unbound qt slot moveToThread of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.nativeEvent"></a>
 
 ### `nativeEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.nativeEvent</span> = &lt;unbound qt slot py_q_nativeEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.nativeEvent</span> = \<unbound qt slot py_q_nativeEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.nativeParentWidget"></a>
 
 ### `nativeParentWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.nativeParentWidget</span> = &lt;unbound qt slot nativeParentWidget of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.nativeParentWidget</span> = \<unbound qt slot nativeParentWidget of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.nextInFocusChain"></a>
 
 ### `nextInFocusChain`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.nextInFocusChain</span> = &lt;unbound qt slot nextInFocusChain of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.nextInFocusChain</span> = \<unbound qt slot nextInFocusChain of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.openPersistentEditor"></a>
 
 ### `openPersistentEditor`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.openPersistentEditor</span> = &lt;unbound qt slot openPersistentEditor of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.openPersistentEditor</span> = \<unbound qt slot openPersistentEditor of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.overrideWindowFlags"></a>
 
 ### `overrideWindowFlags`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.overrideWindowFlags</span> = &lt;unbound qt slot overrideWindowFlags of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.overrideWindowFlags</span> = \<unbound qt slot overrideWindowFlags of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.overrideWindowState"></a>
 
 ### `overrideWindowState`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.overrideWindowState</span> = &lt;unbound qt slot overrideWindowState of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.overrideWindowState</span> = \<unbound qt slot overrideWindowState of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.paintEngine"></a>
 
 ### `paintEngine`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.paintEngine</span> = &lt;unbound qt slot py_q_paintEngine of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.paintEngine</span> = \<unbound qt slot py_q_paintEngine of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.paintEvent"></a>
 
 ### `paintEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.paintEvent</span> = &lt;unbound qt slot py_q_paintEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.paintEvent</span> = \<unbound qt slot py_q_paintEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.paintingActive"></a>
 
 ### `paintingActive`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.paintingActive</span> = &lt;unbound qt slot paintingActive of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.paintingActive</span> = \<unbound qt slot paintingActive of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.parent"></a>
 
 ### `parent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.parent</span> = &lt;unbound qt slot parent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.parent</span> = \<unbound qt slot parent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.parentWidget"></a>
 
 ### `parentWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.parentWidget</span> = &lt;unbound qt slot parentWidget of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.parentWidget</span> = \<unbound qt slot parentWidget of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.physicalDpiX"></a>
 
 ### `physicalDpiX`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.physicalDpiX</span> = &lt;unbound qt slot physicalDpiX of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.physicalDpiX</span> = \<unbound qt slot physicalDpiX of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.physicalDpiY"></a>
 
 ### `physicalDpiY`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.physicalDpiY</span> = &lt;unbound qt slot physicalDpiY of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.physicalDpiY</span> = \<unbound qt slot physicalDpiY of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.previousInFocusChain"></a>
 
 ### `previousInFocusChain`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.previousInFocusChain</span> = &lt;unbound qt slot previousInFocusChain of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.previousInFocusChain</span> = \<unbound qt slot previousInFocusChain of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.property"></a>
 
 ### `property`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.property</span> = &lt;unbound qt slot property of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.property</span> = \<unbound qt slot property of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.raise"></a>
 
 ### `raise`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.raise</span> = &lt;unbound qt slot raise of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.raise</span> = \<unbound qt slot raise of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.redirected"></a>
 
 ### `redirected`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.redirected</span> = &lt;unbound qt slot py_q_redirected of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.redirected</span> = \<unbound qt slot py_q_redirected of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.releaseKeyboard"></a>
 
 ### `releaseKeyboard`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.releaseKeyboard</span> = &lt;unbound qt slot releaseKeyboard of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.releaseKeyboard</span> = \<unbound qt slot releaseKeyboard of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.releaseMouse"></a>
 
 ### `releaseMouse`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.releaseMouse</span> = &lt;unbound qt slot releaseMouse of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.releaseMouse</span> = \<unbound qt slot releaseMouse of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.releaseShortcut"></a>
 
 ### `releaseShortcut`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.releaseShortcut</span> = &lt;unbound qt slot releaseShortcut of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.releaseShortcut</span> = \<unbound qt slot releaseShortcut of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.removeAction"></a>
 
 ### `removeAction`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.removeAction</span> = &lt;unbound qt slot removeAction of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.removeAction</span> = \<unbound qt slot removeAction of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.removeCellWidget"></a>
 
 ### `removeCellWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.removeCellWidget</span> = &lt;unbound qt slot removeCellWidget of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.removeCellWidget</span> = \<unbound qt slot removeCellWidget of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.removeColumn"></a>
 
 ### `removeColumn`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.removeColumn</span> = &lt;unbound qt slot removeColumn of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.removeColumn</span> = \<unbound qt slot removeColumn of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.removeEventFilter</span> = \<unbound qt slot removeEventFilter of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.removeRow"></a>
 
 ### `removeRow`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.removeRow</span> = &lt;unbound qt slot removeRow of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.removeRow</span> = \<unbound qt slot removeRow of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.render"></a>
 
 ### `render`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.render</span> = &lt;unbound qt slot render of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.render</span> = \<unbound qt slot render of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.repaint"></a>
 
 ### `repaint`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.repaint</span> = &lt;unbound qt slot repaint of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.repaint</span> = \<unbound qt slot repaint of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.reset"></a>
 
 ### `reset`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.reset</span> = &lt;unbound qt slot py_q_reset of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.reset</span> = \<unbound qt slot py_q_reset of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.resize"></a>
 
 ### `resize`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.resize</span> = &lt;unbound qt slot resize of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.resize</span> = \<unbound qt slot resize of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.resizeColumnsToContents"></a>
 
 ### `resizeColumnsToContents`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.resizeColumnsToContents</span> = &lt;unbound qt slot resizeColumnsToContents of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.resizeColumnsToContents</span> = \<unbound qt slot resizeColumnsToContents of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.resizeColumnToContents"></a>
 
 ### `resizeColumnToContents`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.resizeColumnToContents</span> = &lt;unbound qt slot resizeColumnToContents of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.resizeColumnToContents</span> = \<unbound qt slot resizeColumnToContents of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.resizeEvent"></a>
 
 ### `resizeEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.resizeEvent</span> = &lt;unbound qt slot py_q_resizeEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.resizeEvent</span> = \<unbound qt slot py_q_resizeEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.resizeRowsToContents"></a>
 
 ### `resizeRowsToContents`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.resizeRowsToContents</span> = &lt;unbound qt slot resizeRowsToContents of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.resizeRowsToContents</span> = \<unbound qt slot resizeRowsToContents of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.resizeRowToContents"></a>
 
 ### `resizeRowToContents`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.resizeRowToContents</span> = &lt;unbound qt slot resizeRowToContents of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.resizeRowToContents</span> = \<unbound qt slot resizeRowToContents of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.restoreGeometry"></a>
 
 ### `restoreGeometry`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.restoreGeometry</span> = &lt;unbound qt slot restoreGeometry of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.restoreGeometry</span> = \<unbound qt slot restoreGeometry of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.rootIndex"></a>
 
 ### `rootIndex`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.rootIndex</span> = &lt;unbound qt slot rootIndex of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.rootIndex</span> = \<unbound qt slot rootIndex of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.row"></a>
 
 ### `row`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.row</span> = &lt;unbound qt slot row of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.row</span> = \<unbound qt slot row of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.rowAt"></a>
 
 ### `rowAt`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.rowAt</span> = &lt;unbound qt slot rowAt of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.rowAt</span> = \<unbound qt slot rowAt of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.rowHeight"></a>
 
 ### `rowHeight`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.rowHeight</span> = &lt;unbound qt slot rowHeight of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.rowHeight</span> = \<unbound qt slot rowHeight of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.rowSpan"></a>
 
 ### `rowSpan`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.rowSpan</span> = &lt;unbound qt slot rowSpan of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.rowSpan</span> = \<unbound qt slot rowSpan of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.rowViewportPosition"></a>
 
 ### `rowViewportPosition`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.rowViewportPosition</span> = &lt;unbound qt slot rowViewportPosition of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.rowViewportPosition</span> = \<unbound qt slot rowViewportPosition of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.saveGeometry"></a>
 
 ### `saveGeometry`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.saveGeometry</span> = &lt;unbound qt slot saveGeometry of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.saveGeometry</span> = \<unbound qt slot saveGeometry of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.scheduleDelayedItemsLayout"></a>
 
 ### `scheduleDelayedItemsLayout`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.scheduleDelayedItemsLayout</span> = &lt;unbound qt slot scheduleDelayedItemsLayout of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.scheduleDelayedItemsLayout</span> = \<unbound qt slot scheduleDelayedItemsLayout of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.scroll"></a>
 
 ### `scroll`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.scroll</span> = &lt;unbound qt slot scroll of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.scroll</span> = \<unbound qt slot scroll of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.scrollBarWidgets"></a>
 
 ### `scrollBarWidgets`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.scrollBarWidgets</span> = &lt;unbound qt slot scrollBarWidgets of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.scrollBarWidgets</span> = \<unbound qt slot scrollBarWidgets of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.scrollContentsBy"></a>
 
 ### `scrollContentsBy`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.scrollContentsBy</span> = &lt;unbound qt slot py_q_scrollContentsBy of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.scrollContentsBy</span> = \<unbound qt slot py_q_scrollContentsBy of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.scrollDirtyRegion"></a>
 
 ### `scrollDirtyRegion`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.scrollDirtyRegion</span> = &lt;unbound qt slot scrollDirtyRegion of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.scrollDirtyRegion</span> = \<unbound qt slot scrollDirtyRegion of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.scrollTo"></a>
 
 ### `scrollTo`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.scrollTo</span> = &lt;unbound qt slot py_q_scrollTo of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.scrollTo</span> = \<unbound qt slot py_q_scrollTo of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.scrollToBottom"></a>
 
 ### `scrollToBottom`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.scrollToBottom</span> = &lt;unbound qt slot scrollToBottom of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.scrollToBottom</span> = \<unbound qt slot scrollToBottom of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.scrollToItem"></a>
 
 ### `scrollToItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.scrollToItem</span> = &lt;unbound qt slot scrollToItem of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.scrollToItem</span> = \<unbound qt slot scrollToItem of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.scrollToTop"></a>
 
 ### `scrollToTop`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.scrollToTop</span> = &lt;unbound qt slot scrollToTop of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.scrollToTop</span> = \<unbound qt slot scrollToTop of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.selectAll"></a>
 
 ### `selectAll`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.selectAll</span> = &lt;unbound qt slot py_q_selectAll of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.selectAll</span> = \<unbound qt slot py_q_selectAll of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.selectColumn"></a>
 
 ### `selectColumn`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.selectColumn</span> = &lt;unbound qt slot selectColumn of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.selectColumn</span> = \<unbound qt slot selectColumn of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.selectedIndexes"></a>
 
 ### `selectedIndexes`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.selectedIndexes</span> = &lt;unbound qt slot py_q_selectedIndexes of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.selectedIndexes</span> = \<unbound qt slot py_q_selectedIndexes of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.selectedItems"></a>
 
 ### `selectedItems`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.selectedItems</span> = &lt;unbound qt slot selectedItems of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.selectedItems</span> = \<unbound qt slot selectedItems of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.selectedRanges"></a>
 
 ### `selectedRanges`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.selectedRanges</span> = &lt;unbound qt slot selectedRanges of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.selectedRanges</span> = \<unbound qt slot selectedRanges of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.selectionCommand"></a>
 
 ### `selectionCommand`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.selectionCommand</span> = &lt;unbound qt slot py_q_selectionCommand of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.selectionCommand</span> = \<unbound qt slot py_q_selectionCommand of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.selectionModel"></a>
 
 ### `selectionModel`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.selectionModel</span> = &lt;unbound qt slot selectionModel of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.selectionModel</span> = \<unbound qt slot selectionModel of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.selectRow"></a>
 
 ### `selectRow`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.selectRow</span> = &lt;unbound qt slot selectRow of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.selectRow</span> = \<unbound qt slot selectRow of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.sender</span> = &lt;unbound qt slot sender of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.sender</span> = \<unbound qt slot sender of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setAcceptDrops"></a>
 
 ### `setAcceptDrops`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setAcceptDrops</span> = &lt;unbound qt slot setAcceptDrops of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setAcceptDrops</span> = \<unbound qt slot setAcceptDrops of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setAccessibleDescription"></a>
 
 ### `setAccessibleDescription`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setAccessibleDescription</span> = &lt;unbound qt slot setAccessibleDescription of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setAccessibleDescription</span> = \<unbound qt slot setAccessibleDescription of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setAccessibleName"></a>
 
 ### `setAccessibleName`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setAccessibleName</span> = &lt;unbound qt slot setAccessibleName of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setAccessibleName</span> = \<unbound qt slot setAccessibleName of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setAlternatingRowColors"></a>
 
 ### `setAlternatingRowColors`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setAlternatingRowColors</span> = &lt;unbound qt slot setAlternatingRowColors of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setAlternatingRowColors</span> = \<unbound qt slot setAlternatingRowColors of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setAttribute"></a>
 
 ### `setAttribute`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setAttribute</span> = &lt;unbound qt slot setAttribute of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setAttribute</span> = \<unbound qt slot setAttribute of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setAutoFillBackground"></a>
 
 ### `setAutoFillBackground`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setAutoFillBackground</span> = &lt;unbound qt slot setAutoFillBackground of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setAutoFillBackground</span> = \<unbound qt slot setAutoFillBackground of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setAutoScroll"></a>
 
 ### `setAutoScroll`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setAutoScroll</span> = &lt;unbound qt slot setAutoScroll of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setAutoScroll</span> = \<unbound qt slot setAutoScroll of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setAutoScrollMargin"></a>
 
 ### `setAutoScrollMargin`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setAutoScrollMargin</span> = &lt;unbound qt slot setAutoScrollMargin of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setAutoScrollMargin</span> = \<unbound qt slot setAutoScrollMargin of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setBackgroundRole"></a>
 
 ### `setBackgroundRole`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setBackgroundRole</span> = &lt;unbound qt slot setBackgroundRole of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setBackgroundRole</span> = \<unbound qt slot setBackgroundRole of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setBaseSize"></a>
 
 ### `setBaseSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setBaseSize</span> = &lt;unbound qt slot setBaseSize of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setBaseSize</span> = \<unbound qt slot setBaseSize of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setCellWidget"></a>
 
 ### `setCellWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setCellWidget</span> = &lt;unbound qt slot setCellWidget of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setCellWidget</span> = \<unbound qt slot setCellWidget of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setColumnCount"></a>
 
 ### `setColumnCount`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setColumnCount</span> = &lt;unbound qt slot setColumnCount of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setColumnCount</span> = \<unbound qt slot setColumnCount of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setColumnHidden"></a>
 
 ### `setColumnHidden`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setColumnHidden</span> = &lt;unbound qt slot setColumnHidden of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setColumnHidden</span> = \<unbound qt slot setColumnHidden of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setColumnWidth"></a>
 
 ### `setColumnWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setColumnWidth</span> = &lt;unbound qt slot setColumnWidth of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setColumnWidth</span> = \<unbound qt slot setColumnWidth of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setContentsMargins"></a>
 
 ### `setContentsMargins`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setContentsMargins</span> = &lt;unbound qt slot setContentsMargins of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setContentsMargins</span> = \<unbound qt slot setContentsMargins of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setContextMenuPolicy"></a>
 
 ### `setContextMenuPolicy`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setContextMenuPolicy</span> = &lt;unbound qt slot setContextMenuPolicy of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setContextMenuPolicy</span> = \<unbound qt slot setContextMenuPolicy of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setCornerButtonEnabled"></a>
 
 ### `setCornerButtonEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setCornerButtonEnabled</span> = &lt;unbound qt slot setCornerButtonEnabled of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setCornerButtonEnabled</span> = \<unbound qt slot setCornerButtonEnabled of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setCornerWidget"></a>
 
 ### `setCornerWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setCornerWidget</span> = &lt;unbound qt slot setCornerWidget of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setCornerWidget</span> = \<unbound qt slot setCornerWidget of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setCurrentCell"></a>
 
 ### `setCurrentCell`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setCurrentCell</span> = &lt;unbound qt slot setCurrentCell of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setCurrentCell</span> = \<unbound qt slot setCurrentCell of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setCurrentIndex"></a>
 
 ### `setCurrentIndex`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setCurrentIndex</span> = &lt;unbound qt slot setCurrentIndex of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setCurrentIndex</span> = \<unbound qt slot setCurrentIndex of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setCurrentItem"></a>
 
 ### `setCurrentItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setCurrentItem</span> = &lt;unbound qt slot setCurrentItem of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setCurrentItem</span> = \<unbound qt slot setCurrentItem of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setCursor"></a>
 
 ### `setCursor`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setCursor</span> = &lt;unbound qt slot setCursor of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setCursor</span> = \<unbound qt slot setCursor of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setDefaultDropAction"></a>
 
 ### `setDefaultDropAction`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setDefaultDropAction</span> = &lt;unbound qt slot setDefaultDropAction of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setDefaultDropAction</span> = \<unbound qt slot setDefaultDropAction of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setDirtyRegion"></a>
 
 ### `setDirtyRegion`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setDirtyRegion</span> = &lt;unbound qt slot setDirtyRegion of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setDirtyRegion</span> = \<unbound qt slot setDirtyRegion of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setDisabled"></a>
 
 ### `setDisabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setDisabled</span> = &lt;unbound qt slot setDisabled of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setDisabled</span> = \<unbound qt slot setDisabled of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setDragDropMode"></a>
 
 ### `setDragDropMode`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setDragDropMode</span> = &lt;unbound qt slot setDragDropMode of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setDragDropMode</span> = \<unbound qt slot setDragDropMode of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setDragDropOverwriteMode"></a>
 
 ### `setDragDropOverwriteMode`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setDragDropOverwriteMode</span> = &lt;unbound qt slot setDragDropOverwriteMode of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setDragDropOverwriteMode</span> = \<unbound qt slot setDragDropOverwriteMode of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setDragEnabled"></a>
 
 ### `setDragEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setDragEnabled</span> = &lt;unbound qt slot setDragEnabled of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setDragEnabled</span> = \<unbound qt slot setDragEnabled of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setDropIndicatorShown"></a>
 
 ### `setDropIndicatorShown`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setDropIndicatorShown</span> = &lt;unbound qt slot setDropIndicatorShown of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setDropIndicatorShown</span> = \<unbound qt slot setDropIndicatorShown of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setEditTriggers"></a>
 
 ### `setEditTriggers`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setEditTriggers</span> = &lt;unbound qt slot setEditTriggers of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setEditTriggers</span> = \<unbound qt slot setEditTriggers of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setEnabled"></a>
 
 ### `setEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setEnabled</span> = &lt;unbound qt slot setEnabled of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setEnabled</span> = \<unbound qt slot setEnabled of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setFixedHeight"></a>
 
 ### `setFixedHeight`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setFixedHeight</span> = &lt;unbound qt slot setFixedHeight of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setFixedHeight</span> = \<unbound qt slot setFixedHeight of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setFixedSize"></a>
 
 ### `setFixedSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setFixedSize</span> = &lt;unbound qt slot setFixedSize of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setFixedSize</span> = \<unbound qt slot setFixedSize of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setFixedWidth"></a>
 
 ### `setFixedWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setFixedWidth</span> = &lt;unbound qt slot setFixedWidth of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setFixedWidth</span> = \<unbound qt slot setFixedWidth of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setFocus"></a>
 
 ### `setFocus`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setFocus</span> = &lt;unbound qt slot setFocus of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setFocus</span> = \<unbound qt slot setFocus of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setFocusPolicy"></a>
 
 ### `setFocusPolicy`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setFocusPolicy</span> = &lt;unbound qt slot setFocusPolicy of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setFocusPolicy</span> = \<unbound qt slot setFocusPolicy of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setFocusProxy"></a>
 
 ### `setFocusProxy`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setFocusProxy</span> = &lt;unbound qt slot setFocusProxy of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setFocusProxy</span> = \<unbound qt slot setFocusProxy of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setFont"></a>
 
 ### `setFont`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setFont</span> = &lt;unbound qt slot setFont of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setFont</span> = \<unbound qt slot setFont of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setForegroundRole"></a>
 
 ### `setForegroundRole`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setForegroundRole</span> = &lt;unbound qt slot setForegroundRole of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setForegroundRole</span> = \<unbound qt slot setForegroundRole of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setFrameRect"></a>
 
 ### `setFrameRect`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setFrameRect</span> = &lt;unbound qt slot setFrameRect of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setFrameRect</span> = \<unbound qt slot setFrameRect of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setFrameShadow"></a>
 
 ### `setFrameShadow`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setFrameShadow</span> = &lt;unbound qt slot setFrameShadow of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setFrameShadow</span> = \<unbound qt slot setFrameShadow of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setFrameShape"></a>
 
 ### `setFrameShape`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setFrameShape</span> = &lt;unbound qt slot setFrameShape of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setFrameShape</span> = \<unbound qt slot setFrameShape of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setFrameStyle"></a>
 
 ### `setFrameStyle`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setFrameStyle</span> = &lt;unbound qt slot setFrameStyle of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setFrameStyle</span> = \<unbound qt slot setFrameStyle of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setGeometry"></a>
 
 ### `setGeometry`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setGeometry</span> = &lt;unbound qt slot setGeometry of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setGeometry</span> = \<unbound qt slot setGeometry of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setGraphicsEffect"></a>
 
 ### `setGraphicsEffect`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setGraphicsEffect</span> = &lt;unbound qt slot setGraphicsEffect of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setGraphicsEffect</span> = \<unbound qt slot setGraphicsEffect of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setGridStyle"></a>
 
 ### `setGridStyle`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setGridStyle</span> = &lt;unbound qt slot setGridStyle of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setGridStyle</span> = \<unbound qt slot setGridStyle of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setHidden"></a>
 
 ### `setHidden`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setHidden</span> = &lt;unbound qt slot setHidden of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setHidden</span> = \<unbound qt slot setHidden of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setHorizontalHeader"></a>
 
 ### `setHorizontalHeader`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setHorizontalHeader</span> = &lt;unbound qt slot setHorizontalHeader of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setHorizontalHeader</span> = \<unbound qt slot setHorizontalHeader of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setHorizontalHeaderItem"></a>
 
 ### `setHorizontalHeaderItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setHorizontalHeaderItem</span> = &lt;unbound qt slot setHorizontalHeaderItem of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setHorizontalHeaderItem</span> = \<unbound qt slot setHorizontalHeaderItem of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setHorizontalHeaderLabels"></a>
 
 ### `setHorizontalHeaderLabels`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setHorizontalHeaderLabels</span> = &lt;unbound qt slot setHorizontalHeaderLabels of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setHorizontalHeaderLabels</span> = \<unbound qt slot setHorizontalHeaderLabels of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setHorizontalScrollBar"></a>
 
 ### `setHorizontalScrollBar`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setHorizontalScrollBar</span> = &lt;unbound qt slot setHorizontalScrollBar of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setHorizontalScrollBar</span> = \<unbound qt slot setHorizontalScrollBar of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setHorizontalScrollBarPolicy"></a>
 
 ### `setHorizontalScrollBarPolicy`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setHorizontalScrollBarPolicy</span> = &lt;unbound qt slot setHorizontalScrollBarPolicy of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setHorizontalScrollBarPolicy</span> = \<unbound qt slot setHorizontalScrollBarPolicy of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setHorizontalScrollMode"></a>
 
 ### `setHorizontalScrollMode`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setHorizontalScrollMode</span> = &lt;unbound qt slot setHorizontalScrollMode of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setHorizontalScrollMode</span> = \<unbound qt slot setHorizontalScrollMode of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setIconSize"></a>
 
 ### `setIconSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setIconSize</span> = &lt;unbound qt slot setIconSize of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setIconSize</span> = \<unbound qt slot setIconSize of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setIndexWidget"></a>
 
 ### `setIndexWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setIndexWidget</span> = &lt;unbound qt slot setIndexWidget of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setIndexWidget</span> = \<unbound qt slot setIndexWidget of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setInputMethodHints"></a>
 
 ### `setInputMethodHints`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setInputMethodHints</span> = &lt;unbound qt slot setInputMethodHints of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setInputMethodHints</span> = \<unbound qt slot setInputMethodHints of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setItem"></a>
 
 ### `setItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setItem</span> = &lt;unbound qt slot setItem of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setItem</span> = \<unbound qt slot setItem of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setItemDelegate"></a>
 
 ### `setItemDelegate`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setItemDelegate</span> = &lt;unbound qt slot setItemDelegate of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setItemDelegate</span> = \<unbound qt slot setItemDelegate of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setItemDelegateForColumn"></a>
 
 ### `setItemDelegateForColumn`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setItemDelegateForColumn</span> = &lt;unbound qt slot setItemDelegateForColumn of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setItemDelegateForColumn</span> = \<unbound qt slot setItemDelegateForColumn of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setItemDelegateForRow"></a>
 
 ### `setItemDelegateForRow`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setItemDelegateForRow</span> = &lt;unbound qt slot setItemDelegateForRow of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setItemDelegateForRow</span> = \<unbound qt slot setItemDelegateForRow of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setItemPrototype"></a>
 
 ### `setItemPrototype`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setItemPrototype</span> = &lt;unbound qt slot setItemPrototype of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setItemPrototype</span> = \<unbound qt slot setItemPrototype of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setLayout"></a>
 
 ### `setLayout`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setLayout</span> = &lt;unbound qt slot setLayout of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setLayout</span> = \<unbound qt slot setLayout of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setLayoutDirection"></a>
 
 ### `setLayoutDirection`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setLayoutDirection</span> = &lt;unbound qt slot setLayoutDirection of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setLayoutDirection</span> = \<unbound qt slot setLayoutDirection of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setLineWidth"></a>
 
 ### `setLineWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setLineWidth</span> = &lt;unbound qt slot setLineWidth of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setLineWidth</span> = \<unbound qt slot setLineWidth of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setLocale"></a>
 
 ### `setLocale`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setLocale</span> = &lt;unbound qt slot setLocale of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setLocale</span> = \<unbound qt slot setLocale of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setMask"></a>
 
 ### `setMask`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setMask</span> = &lt;unbound qt slot setMask of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setMask</span> = \<unbound qt slot setMask of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setMaximumHeight"></a>
 
 ### `setMaximumHeight`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setMaximumHeight</span> = &lt;unbound qt slot setMaximumHeight of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setMaximumHeight</span> = \<unbound qt slot setMaximumHeight of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setMaximumSize"></a>
 
 ### `setMaximumSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setMaximumSize</span> = &lt;unbound qt slot setMaximumSize of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setMaximumSize</span> = \<unbound qt slot setMaximumSize of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setMaximumWidth"></a>
 
 ### `setMaximumWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setMaximumWidth</span> = &lt;unbound qt slot setMaximumWidth of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setMaximumWidth</span> = \<unbound qt slot setMaximumWidth of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setMidLineWidth"></a>
 
 ### `setMidLineWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setMidLineWidth</span> = &lt;unbound qt slot setMidLineWidth of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setMidLineWidth</span> = \<unbound qt slot setMidLineWidth of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setMinimumHeight"></a>
 
 ### `setMinimumHeight`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setMinimumHeight</span> = &lt;unbound qt slot setMinimumHeight of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setMinimumHeight</span> = \<unbound qt slot setMinimumHeight of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setMinimumSize"></a>
 
 ### `setMinimumSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setMinimumSize</span> = &lt;unbound qt slot setMinimumSize of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setMinimumSize</span> = \<unbound qt slot setMinimumSize of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setMinimumWidth"></a>
 
 ### `setMinimumWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setMinimumWidth</span> = &lt;unbound qt slot setMinimumWidth of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setMinimumWidth</span> = \<unbound qt slot setMinimumWidth of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setModel"></a>
 
 ### `setModel`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setModel</span> = &lt;unbound qt slot py_q_setModel of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setModel</span> = \<unbound qt slot py_q_setModel of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setMouseTracking"></a>
 
 ### `setMouseTracking`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setMouseTracking</span> = &lt;unbound qt slot setMouseTracking of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setMouseTracking</span> = \<unbound qt slot setMouseTracking of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setObjectName</span> = &lt;unbound qt slot setObjectName of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setObjectName</span> = \<unbound qt slot setObjectName of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setPalette"></a>
 
 ### `setPalette`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setPalette</span> = &lt;unbound qt slot setPalette of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setPalette</span> = \<unbound qt slot setPalette of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setParent</span> = &lt;unbound qt slot setParent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setParent</span> = \<unbound qt slot setParent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setProperty</span> = &lt;unbound qt slot setProperty of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setProperty</span> = \<unbound qt slot setProperty of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setRangeSelected"></a>
 
 ### `setRangeSelected`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setRangeSelected</span> = &lt;unbound qt slot setRangeSelected of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setRangeSelected</span> = \<unbound qt slot setRangeSelected of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setRootIndex"></a>
 
 ### `setRootIndex`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setRootIndex</span> = &lt;unbound qt slot py_q_setRootIndex of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setRootIndex</span> = \<unbound qt slot py_q_setRootIndex of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setRowCount"></a>
 
 ### `setRowCount`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setRowCount</span> = &lt;unbound qt slot setRowCount of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setRowCount</span> = \<unbound qt slot setRowCount of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setRowHeight"></a>
 
 ### `setRowHeight`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setRowHeight</span> = &lt;unbound qt slot setRowHeight of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setRowHeight</span> = \<unbound qt slot setRowHeight of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setRowHidden"></a>
 
 ### `setRowHidden`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setRowHidden</span> = &lt;unbound qt slot setRowHidden of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setRowHidden</span> = \<unbound qt slot setRowHidden of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setSelection"></a>
 
 ### `setSelection`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setSelection</span> = &lt;unbound qt slot py_q_setSelection of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setSelection</span> = \<unbound qt slot py_q_setSelection of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setSelectionBehavior"></a>
 
 ### `setSelectionBehavior`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setSelectionBehavior</span> = &lt;unbound qt slot setSelectionBehavior of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setSelectionBehavior</span> = \<unbound qt slot setSelectionBehavior of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setSelectionMode"></a>
 
 ### `setSelectionMode`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setSelectionMode</span> = &lt;unbound qt slot setSelectionMode of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setSelectionMode</span> = \<unbound qt slot setSelectionMode of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setSelectionModel"></a>
 
 ### `setSelectionModel`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setSelectionModel</span> = &lt;unbound qt slot py_q_setSelectionModel of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setSelectionModel</span> = \<unbound qt slot py_q_setSelectionModel of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setShortcutAutoRepeat"></a>
 
 ### `setShortcutAutoRepeat`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setShortcutAutoRepeat</span> = &lt;unbound qt slot setShortcutAutoRepeat of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setShortcutAutoRepeat</span> = \<unbound qt slot setShortcutAutoRepeat of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setShortcutEnabled"></a>
 
 ### `setShortcutEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setShortcutEnabled</span> = &lt;unbound qt slot setShortcutEnabled of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setShortcutEnabled</span> = \<unbound qt slot setShortcutEnabled of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setShowGrid"></a>
 
 ### `setShowGrid`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setShowGrid</span> = &lt;unbound qt slot setShowGrid of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setShowGrid</span> = \<unbound qt slot setShowGrid of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setSizeAdjustPolicy"></a>
 
 ### `setSizeAdjustPolicy`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setSizeAdjustPolicy</span> = &lt;unbound qt slot setSizeAdjustPolicy of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setSizeAdjustPolicy</span> = \<unbound qt slot setSizeAdjustPolicy of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setSizeIncrement"></a>
 
 ### `setSizeIncrement`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setSizeIncrement</span> = &lt;unbound qt slot setSizeIncrement of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setSizeIncrement</span> = \<unbound qt slot setSizeIncrement of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setSizePolicy"></a>
 
 ### `setSizePolicy`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setSizePolicy</span> = &lt;unbound qt slot setSizePolicy of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setSizePolicy</span> = \<unbound qt slot setSizePolicy of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setSortingEnabled"></a>
 
 ### `setSortingEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setSortingEnabled</span> = &lt;unbound qt slot setSortingEnabled of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setSortingEnabled</span> = \<unbound qt slot setSortingEnabled of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setSpan"></a>
 
 ### `setSpan`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setSpan</span> = &lt;unbound qt slot setSpan of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setSpan</span> = \<unbound qt slot setSpan of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setState"></a>
 
 ### `setState`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setState</span> = &lt;unbound qt slot setState of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setState</span> = \<unbound qt slot setState of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setStatusTip"></a>
 
 ### `setStatusTip`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setStatusTip</span> = &lt;unbound qt slot setStatusTip of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setStatusTip</span> = \<unbound qt slot setStatusTip of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setStyle"></a>
 
 ### `setStyle`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setStyle</span> = &lt;unbound qt slot setStyle of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setStyle</span> = \<unbound qt slot setStyle of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setStyleSheet"></a>
 
 ### `setStyleSheet`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setStyleSheet</span> = &lt;unbound qt slot setStyleSheet of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setStyleSheet</span> = \<unbound qt slot setStyleSheet of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setTabKeyNavigation"></a>
 
 ### `setTabKeyNavigation`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setTabKeyNavigation</span> = &lt;unbound qt slot setTabKeyNavigation of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setTabKeyNavigation</span> = \<unbound qt slot setTabKeyNavigation of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setTabOrder"></a>
 
 ### `setTabOrder`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setTabOrder</span> = &lt;unbound qt slot static_QWidget_setTabOrder of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setTabOrder</span> = \<unbound qt slot static_QWidget_setTabOrder of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setTextElideMode"></a>
 
 ### `setTextElideMode`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setTextElideMode</span> = &lt;unbound qt slot setTextElideMode of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setTextElideMode</span> = \<unbound qt slot setTextElideMode of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setToolTip"></a>
 
 ### `setToolTip`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setToolTip</span> = &lt;unbound qt slot setToolTip of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setToolTip</span> = \<unbound qt slot setToolTip of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setToolTipDuration"></a>
 
 ### `setToolTipDuration`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setToolTipDuration</span> = &lt;unbound qt slot setToolTipDuration of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setToolTipDuration</span> = \<unbound qt slot setToolTipDuration of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setUpdatesEnabled"></a>
 
 ### `setUpdatesEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setUpdatesEnabled</span> = &lt;unbound qt slot setUpdatesEnabled of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setUpdatesEnabled</span> = \<unbound qt slot setUpdatesEnabled of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setupViewport"></a>
 
 ### `setupViewport`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setupViewport</span> = &lt;unbound qt slot py_q_setupViewport of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setupViewport</span> = \<unbound qt slot py_q_setupViewport of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setVerticalHeader"></a>
 
 ### `setVerticalHeader`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setVerticalHeader</span> = &lt;unbound qt slot setVerticalHeader of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setVerticalHeader</span> = \<unbound qt slot setVerticalHeader of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setVerticalHeaderItem"></a>
 
 ### `setVerticalHeaderItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setVerticalHeaderItem</span> = &lt;unbound qt slot setVerticalHeaderItem of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setVerticalHeaderItem</span> = \<unbound qt slot setVerticalHeaderItem of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setVerticalHeaderLabels"></a>
 
 ### `setVerticalHeaderLabels`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setVerticalHeaderLabels</span> = &lt;unbound qt slot setVerticalHeaderLabels of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setVerticalHeaderLabels</span> = \<unbound qt slot setVerticalHeaderLabels of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setVerticalScrollBar"></a>
 
 ### `setVerticalScrollBar`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setVerticalScrollBar</span> = &lt;unbound qt slot setVerticalScrollBar of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setVerticalScrollBar</span> = \<unbound qt slot setVerticalScrollBar of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setVerticalScrollBarPolicy"></a>
 
 ### `setVerticalScrollBarPolicy`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setVerticalScrollBarPolicy</span> = &lt;unbound qt slot setVerticalScrollBarPolicy of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setVerticalScrollBarPolicy</span> = \<unbound qt slot setVerticalScrollBarPolicy of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setVerticalScrollMode"></a>
 
 ### `setVerticalScrollMode`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setVerticalScrollMode</span> = &lt;unbound qt slot setVerticalScrollMode of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setVerticalScrollMode</span> = \<unbound qt slot setVerticalScrollMode of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setViewport"></a>
 
 ### `setViewport`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setViewport</span> = &lt;unbound qt slot setViewport of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setViewport</span> = \<unbound qt slot setViewport of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setViewportMargins"></a>
 
 ### `setViewportMargins`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setViewportMargins</span> = &lt;unbound qt slot setViewportMargins of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setViewportMargins</span> = \<unbound qt slot setViewportMargins of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setVisible"></a>
 
 ### `setVisible`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setVisible</span> = &lt;unbound qt slot py_q_setVisible of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setVisible</span> = \<unbound qt slot py_q_setVisible of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setWhatsThis"></a>
 
 ### `setWhatsThis`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setWhatsThis</span> = &lt;unbound qt slot setWhatsThis of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setWhatsThis</span> = \<unbound qt slot setWhatsThis of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setWindowFilePath"></a>
 
 ### `setWindowFilePath`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setWindowFilePath</span> = &lt;unbound qt slot setWindowFilePath of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setWindowFilePath</span> = \<unbound qt slot setWindowFilePath of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setWindowFlags"></a>
 
 ### `setWindowFlags`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setWindowFlags</span> = &lt;unbound qt slot setWindowFlags of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setWindowFlags</span> = \<unbound qt slot setWindowFlags of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setWindowIcon"></a>
 
 ### `setWindowIcon`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setWindowIcon</span> = &lt;unbound qt slot setWindowIcon of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setWindowIcon</span> = \<unbound qt slot setWindowIcon of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setWindowIconText"></a>
 
 ### `setWindowIconText`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setWindowIconText</span> = &lt;unbound qt slot setWindowIconText of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setWindowIconText</span> = \<unbound qt slot setWindowIconText of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setWindowModality"></a>
 
 ### `setWindowModality`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setWindowModality</span> = &lt;unbound qt slot setWindowModality of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setWindowModality</span> = \<unbound qt slot setWindowModality of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setWindowModified"></a>
 
 ### `setWindowModified`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setWindowModified</span> = &lt;unbound qt slot setWindowModified of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setWindowModified</span> = \<unbound qt slot setWindowModified of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setWindowOpacity"></a>
 
 ### `setWindowOpacity`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setWindowOpacity</span> = &lt;unbound qt slot setWindowOpacity of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setWindowOpacity</span> = \<unbound qt slot setWindowOpacity of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setWindowRole"></a>
 
 ### `setWindowRole`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setWindowRole</span> = &lt;unbound qt slot setWindowRole of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setWindowRole</span> = \<unbound qt slot setWindowRole of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setWindowState"></a>
 
 ### `setWindowState`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setWindowState</span> = &lt;unbound qt slot setWindowState of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setWindowState</span> = \<unbound qt slot setWindowState of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setWindowTitle"></a>
 
 ### `setWindowTitle`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setWindowTitle</span> = &lt;unbound qt slot setWindowTitle of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setWindowTitle</span> = \<unbound qt slot setWindowTitle of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.setWordWrap"></a>
 
 ### `setWordWrap`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.setWordWrap</span> = &lt;unbound qt slot setWordWrap of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.setWordWrap</span> = \<unbound qt slot setWordWrap of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.sharedPainter"></a>
 
 ### `sharedPainter`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.sharedPainter</span> = &lt;unbound qt slot py_q_sharedPainter of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.sharedPainter</span> = \<unbound qt slot py_q_sharedPainter of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.show"></a>
 
 ### `show`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.show</span> = &lt;unbound qt slot show of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.show</span> = \<unbound qt slot show of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.showColumn"></a>
 
 ### `showColumn`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.showColumn</span> = &lt;unbound qt slot showColumn of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.showColumn</span> = \<unbound qt slot showColumn of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.showEvent"></a>
 
 ### `showEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.showEvent</span> = &lt;unbound qt slot py_q_showEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.showEvent</span> = \<unbound qt slot py_q_showEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.showFullScreen"></a>
 
 ### `showFullScreen`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.showFullScreen</span> = &lt;unbound qt slot showFullScreen of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.showFullScreen</span> = \<unbound qt slot showFullScreen of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.showMaximized"></a>
 
 ### `showMaximized`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.showMaximized</span> = &lt;unbound qt slot showMaximized of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.showMaximized</span> = \<unbound qt slot showMaximized of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.showMinimized"></a>
 
 ### `showMinimized`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.showMinimized</span> = &lt;unbound qt slot showMinimized of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.showMinimized</span> = \<unbound qt slot showMinimized of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.showNormal"></a>
 
 ### `showNormal`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.showNormal</span> = &lt;unbound qt slot showNormal of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.showNormal</span> = \<unbound qt slot showNormal of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.showRow"></a>
 
 ### `showRow`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.showRow</span> = &lt;unbound qt slot showRow of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.showRow</span> = \<unbound qt slot showRow of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.signalsBlocked</span> = \<unbound qt slot signalsBlocked of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.sizeHintForColumn"></a>
 
 ### `sizeHintForColumn`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.sizeHintForColumn</span> = &lt;unbound qt slot py_q_sizeHintForColumn of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.sizeHintForColumn</span> = \<unbound qt slot py_q_sizeHintForColumn of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.sizeHintForIndex"></a>
 
 ### `sizeHintForIndex`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.sizeHintForIndex</span> = &lt;unbound qt slot sizeHintForIndex of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.sizeHintForIndex</span> = \<unbound qt slot sizeHintForIndex of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.sizeHintForRow"></a>
 
 ### `sizeHintForRow`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.sizeHintForRow</span> = &lt;unbound qt slot py_q_sizeHintForRow of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.sizeHintForRow</span> = \<unbound qt slot py_q_sizeHintForRow of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.sortByColumn"></a>
 
 ### `sortByColumn`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.sortByColumn</span> = &lt;unbound qt slot sortByColumn of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.sortByColumn</span> = \<unbound qt slot sortByColumn of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.sortItems"></a>
 
 ### `sortItems`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.sortItems</span> = &lt;unbound qt slot sortItems of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.sortItems</span> = \<unbound qt slot sortItems of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.stackUnder"></a>
 
 ### `stackUnder`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.stackUnder</span> = &lt;unbound qt slot stackUnder of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.stackUnder</span> = \<unbound qt slot stackUnder of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.startAutoScroll"></a>
 
 ### `startAutoScroll`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.startAutoScroll</span> = &lt;unbound qt slot startAutoScroll of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.startAutoScroll</span> = \<unbound qt slot startAutoScroll of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.startDrag"></a>
 
 ### `startDrag`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.startDrag</span> = &lt;unbound qt slot py_q_startDrag of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.startDrag</span> = \<unbound qt slot py_q_startDrag of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.startTimer</span> = &lt;unbound qt slot startTimer of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.startTimer</span> = \<unbound qt slot startTimer of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.state"></a>
 
 ### `state`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.state</span> = &lt;unbound qt slot state of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.state</span> = \<unbound qt slot state of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.stopAutoScroll"></a>
 
 ### `stopAutoScroll`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.stopAutoScroll</span> = &lt;unbound qt slot stopAutoScroll of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.stopAutoScroll</span> = \<unbound qt slot stopAutoScroll of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.style"></a>
 
 ### `style`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.style</span> = &lt;unbound qt slot style of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.style</span> = \<unbound qt slot style of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.supportedDropActions"></a>
 
 ### `supportedDropActions`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.supportedDropActions</span> = &lt;unbound qt slot py_q_supportedDropActions of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.supportedDropActions</span> = \<unbound qt slot py_q_supportedDropActions of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.tabletEvent"></a>
 
 ### `tabletEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.tabletEvent</span> = &lt;unbound qt slot py_q_tabletEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.tabletEvent</span> = \<unbound qt slot py_q_tabletEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.takeHorizontalHeaderItem"></a>
 
 ### `takeHorizontalHeaderItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.takeHorizontalHeaderItem</span> = &lt;unbound qt slot takeHorizontalHeaderItem of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.takeHorizontalHeaderItem</span> = \<unbound qt slot takeHorizontalHeaderItem of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.takeItem"></a>
 
 ### `takeItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.takeItem</span> = &lt;unbound qt slot takeItem of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.takeItem</span> = \<unbound qt slot takeItem of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.takeVerticalHeaderItem"></a>
 
 ### `takeVerticalHeaderItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.takeVerticalHeaderItem</span> = &lt;unbound qt slot takeVerticalHeaderItem of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.takeVerticalHeaderItem</span> = \<unbound qt slot takeVerticalHeaderItem of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.testAttribute"></a>
 
 ### `testAttribute`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.testAttribute</span> = &lt;unbound qt slot testAttribute of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.testAttribute</span> = \<unbound qt slot testAttribute of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.thread</span> = &lt;unbound qt slot thread of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.thread</span> = \<unbound qt slot thread of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.timerEvent</span> = \<unbound qt slot py_q_timerEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.tr</span> = &lt;unbound qt slot tr of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.tr</span> = \<unbound qt slot tr of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.underMouse"></a>
 
 ### `underMouse`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.underMouse</span> = &lt;unbound qt slot underMouse of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.underMouse</span> = \<unbound qt slot underMouse of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.ungrabGesture"></a>
 
 ### `ungrabGesture`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.ungrabGesture</span> = &lt;unbound qt slot ungrabGesture of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.ungrabGesture</span> = \<unbound qt slot ungrabGesture of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.unsetCursor"></a>
 
 ### `unsetCursor`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.unsetCursor</span> = &lt;unbound qt slot unsetCursor of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.unsetCursor</span> = \<unbound qt slot unsetCursor of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.unsetLayoutDirection"></a>
 
 ### `unsetLayoutDirection`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.unsetLayoutDirection</span> = &lt;unbound qt slot unsetLayoutDirection of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.unsetLayoutDirection</span> = \<unbound qt slot unsetLayoutDirection of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.unsetLocale"></a>
 
 ### `unsetLocale`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.unsetLocale</span> = &lt;unbound qt slot unsetLocale of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.unsetLocale</span> = \<unbound qt slot unsetLocale of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.update"></a>
 
 ### `update`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.update</span> = &lt;unbound qt slot update of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.update</span> = \<unbound qt slot update of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.updateGeometry"></a>
 
 ### `updateGeometry`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.updateGeometry</span> = &lt;unbound qt slot updateGeometry of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.updateGeometry</span> = \<unbound qt slot updateGeometry of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.verticalHeader"></a>
 
 ### `verticalHeader`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.verticalHeader</span> = &lt;unbound qt slot verticalHeader of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.verticalHeader</span> = \<unbound qt slot verticalHeader of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.verticalHeaderItem"></a>
 
 ### `verticalHeaderItem`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.verticalHeaderItem</span> = &lt;unbound qt slot verticalHeaderItem of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.verticalHeaderItem</span> = \<unbound qt slot verticalHeaderItem of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.verticalOffset"></a>
 
 ### `verticalOffset`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.verticalOffset</span> = &lt;unbound qt slot py_q_verticalOffset of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.verticalOffset</span> = \<unbound qt slot py_q_verticalOffset of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.verticalScrollBar"></a>
 
 ### `verticalScrollBar`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.verticalScrollBar</span> = &lt;unbound qt slot verticalScrollBar of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.verticalScrollBar</span> = \<unbound qt slot verticalScrollBar of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.viewOptions"></a>
 
 ### `viewOptions`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.viewOptions</span> = &lt;unbound qt slot py_q_viewOptions of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.viewOptions</span> = \<unbound qt slot py_q_viewOptions of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.viewport"></a>
 
 ### `viewport`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.viewport</span> = &lt;unbound qt slot viewport of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.viewport</span> = \<unbound qt slot viewport of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.viewportEvent"></a>
 
 ### `viewportEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.viewportEvent</span> = &lt;unbound qt slot py_q_viewportEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.viewportEvent</span> = \<unbound qt slot py_q_viewportEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.viewportMargins"></a>
 
 ### `viewportMargins`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.viewportMargins</span> = &lt;unbound qt slot viewportMargins of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.viewportMargins</span> = \<unbound qt slot viewportMargins of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.viewportSizeHint"></a>
 
 ### `viewportSizeHint`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.viewportSizeHint</span> = &lt;unbound qt slot py_q_viewportSizeHint of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.viewportSizeHint</span> = \<unbound qt slot py_q_viewportSizeHint of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.visibleRegion"></a>
 
 ### `visibleRegion`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.visibleRegion</span> = &lt;unbound qt slot visibleRegion of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.visibleRegion</span> = \<unbound qt slot visibleRegion of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.visualColumn"></a>
 
 ### `visualColumn`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.visualColumn</span> = &lt;unbound qt slot visualColumn of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.visualColumn</span> = \<unbound qt slot visualColumn of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.visualItemRect"></a>
 
 ### `visualItemRect`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.visualItemRect</span> = &lt;unbound qt slot visualItemRect of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.visualItemRect</span> = \<unbound qt slot visualItemRect of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.visualRect"></a>
 
 ### `visualRect`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.visualRect</span> = &lt;unbound qt slot py_q_visualRect of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.visualRect</span> = \<unbound qt slot py_q_visualRect of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.visualRegionForSelection"></a>
 
 ### `visualRegionForSelection`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.visualRegionForSelection</span> = &lt;unbound qt slot py_q_visualRegionForSelection of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.visualRegionForSelection</span> = \<unbound qt slot py_q_visualRegionForSelection of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.visualRow"></a>
 
 ### `visualRow`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.visualRow</span> = &lt;unbound qt slot visualRow of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.visualRow</span> = \<unbound qt slot visualRow of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.wheelEvent"></a>
 
 ### `wheelEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.wheelEvent</span> = &lt;unbound qt slot py_q_wheelEvent of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.wheelEvent</span> = \<unbound qt slot py_q_wheelEvent of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.widthMM"></a>
 
 ### `widthMM`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.widthMM</span> = &lt;unbound qt slot widthMM of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.widthMM</span> = \<unbound qt slot widthMM of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.window"></a>
 
 ### `window`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.window</span> = &lt;unbound qt slot window of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.window</span> = \<unbound qt slot window of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.windowFlags"></a>
 
 ### `windowFlags`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.windowFlags</span> = &lt;unbound qt slot windowFlags of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.windowFlags</span> = \<unbound qt slot windowFlags of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.windowHandle"></a>
 
 ### `windowHandle`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.windowHandle</span> = &lt;unbound qt slot windowHandle of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.windowHandle</span> = \<unbound qt slot windowHandle of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.windowRole"></a>
 
 ### `windowRole`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.windowRole</span> = &lt;unbound qt slot windowRole of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.windowRole</span> = \<unbound qt slot windowRole of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.windowState"></a>
 
 ### `windowState`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.windowState</span> = &lt;unbound qt slot windowState of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.windowState</span> = \<unbound qt slot windowState of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.windowType"></a>
 
 ### `windowType`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.windowType</span> = &lt;unbound qt slot windowType of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.windowType</span> = \<unbound qt slot windowType of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRTableView.winId"></a>
 
 ### `winId`
 
-
-<span class="other-name">typerig.gui.widgets.TRTableView.winId</span> = &lt;unbound qt slot winId of QTableWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRTableView.winId</span> = \<unbound qt slot winId of QTableWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget"></a>
 
 ## `TRHTabWidget`
 
-
 <dt class="class"><h2><span class="class-name">typerig.gui.widgets.TRHTabWidget</span> = <a name="typerig.gui.widgets.TRHTabWidget" href="#typerig.gui.widgets.TRHTabWidget">class TRHTabWidget</a>(<a href="./PythonQt.QtGui.html#QTabWidget">PythonQt.QtGui.QTabWidget</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.gui.widgets.html#TRHTabWidget">TRHTabWidget</a></dd><dd><a href="./PythonQt.QtGui.html#QTabWidget">PythonQt.QtGui.QTabWidget</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="TRHTabWidget-__init__" href="#TRHTabWidget-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *args, **kwargs)</span></dt><dd>
 
@@ -21186,7 +19330,7 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
 <dl><dt><span class="other-name">DrawWindowBackground</span> = 1</dt></dl>
 <dl><dt><span class="other-name">East</span> = 3</dt></dl>
 <dl><dt><span class="other-name">IgnoreMask</span> = 4</dt></dl>
@@ -22709,7 +20853,7 @@ Returns:
 <dl><dt><span class="other-name">x</span> = None</dt></dl>
 <dl><dt><span class="other-name">y</span> = None</dt></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QTabWidget">PythonQt.QtGui.QTabWidget</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QTabWidget">PythonQt.QtGui.QTabWidget</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -22724,7 +20868,7 @@ Returns:
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TRHTabWidget-__delattr__" href="#TRHTabWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TRHTabWidget-__delattr__" href="#TRHTabWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#typerig.gui.widgets.TRHTabWidget-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -22790,130 +20934,100 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#typerig.gui.widgets.TRHTabWidget-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="typerig.gui.widgets.TRHTabWidget.actionEvent"></a>
 
 ### `actionEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.actionEvent</span> = &lt;unbound qt slot py_q_actionEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.actionEvent</span> = \<unbound qt slot py_q_actionEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.actions"></a>
 
 ### `actions`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.actions</span> = &lt;unbound qt slot actions of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.actions</span> = \<unbound qt slot actions of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.activateWindow"></a>
 
 ### `activateWindow`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.activateWindow</span> = &lt;unbound qt slot activateWindow of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.activateWindow</span> = \<unbound qt slot activateWindow of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.addAction"></a>
 
 ### `addAction`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.addAction</span> = &lt;unbound qt slot addAction of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.addAction</span> = \<unbound qt slot addAction of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.addActions"></a>
 
 ### `addActions`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.addActions</span> = &lt;unbound qt slot addActions of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.addActions</span> = \<unbound qt slot addActions of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.addTab"></a>
 
 ### `addTab`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.addTab</span> = &lt;unbound qt slot addTab of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.addTab</span> = \<unbound qt slot addTab of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.adjustSize"></a>
 
 ### `adjustSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.adjustSize</span> = &lt;unbound qt slot adjustSize of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.adjustSize</span> = \<unbound qt slot adjustSize of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.backgroundRole"></a>
 
 ### `backgroundRole`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.backgroundRole</span> = &lt;unbound qt slot backgroundRole of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.backgroundRole</span> = \<unbound qt slot backgroundRole of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.backingStore"></a>
 
 ### `backingStore`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.backingStore</span> = &lt;unbound qt slot backingStore of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.backingStore</span> = \<unbound qt slot backingStore of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.blockSignals</span> = &lt;unbound qt slot blockSignals of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.blockSignals</span> = \<unbound qt slot blockSignals of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.changeEvent"></a>
 
 ### `changeEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.changeEvent</span> = &lt;unbound qt slot py_q_changeEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.changeEvent</span> = \<unbound qt slot py_q_changeEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.childAt"></a>
 
 ### `childAt`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.childAt</span> = &lt;unbound qt slot childAt of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.childAt</span> = \<unbound qt slot childAt of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.childEvent</span> = &lt;unbound qt slot py_q_childEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.childEvent</span> = \<unbound qt slot py_q_childEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.children"></a>
 
 ### `children`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.children</span> = &lt;unbound qt slot children of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.children</span> = \<unbound qt slot children of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TRHTabWidget.className" href="#-typerig.gui.widgets.TRHTabWidget.className"><span class="function-name">typerig.gui.widgets.TRHTabWidget.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -22921,132 +21035,99 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRHTabWidget.clear"></a>
 
 ### `clear`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.clear</span> = &lt;unbound qt slot clear of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.clear</span> = \<unbound qt slot clear of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.clearFocus"></a>
 
 ### `clearFocus`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.clearFocus</span> = &lt;unbound qt slot clearFocus of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.clearFocus</span> = \<unbound qt slot clearFocus of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.clearMask"></a>
 
 ### `clearMask`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.clearMask</span> = &lt;unbound qt slot clearMask of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.clearMask</span> = \<unbound qt slot clearMask of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.close"></a>
 
 ### `close`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.close</span> = &lt;unbound qt slot close of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.close</span> = \<unbound qt slot close of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.closeEvent"></a>
 
 ### `closeEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.closeEvent</span> = &lt;unbound qt slot py_q_closeEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.closeEvent</span> = \<unbound qt slot py_q_closeEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.colorCount"></a>
 
 ### `colorCount`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.colorCount</span> = &lt;unbound qt slot colorCount of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.colorCount</span> = \<unbound qt slot colorCount of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.connect</span> = &lt;unbound qt slot connect of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.connect</span> = \<unbound qt slot connect of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.contentsMargins"></a>
 
 ### `contentsMargins`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.contentsMargins</span> = &lt;unbound qt slot contentsMargins of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.contentsMargins</span> = \<unbound qt slot contentsMargins of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.contentsRect"></a>
 
 ### `contentsRect`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.contentsRect</span> = &lt;unbound qt slot contentsRect of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.contentsRect</span> = \<unbound qt slot contentsRect of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.contextMenuEvent"></a>
 
 ### `contextMenuEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.contextMenuEvent</span> = &lt;unbound qt slot py_q_contextMenuEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.contextMenuEvent</span> = \<unbound qt slot py_q_contextMenuEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.cornerWidget"></a>
 
 ### `cornerWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.cornerWidget</span> = &lt;unbound qt slot cornerWidget of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.cornerWidget</span> = \<unbound qt slot cornerWidget of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.createWindowContainer"></a>
 
 ### `createWindowContainer`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.createWindowContainer</span> = &lt;unbound qt slot static_QWidget_createWindowContainer of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.createWindowContainer</span> = \<unbound qt slot static_QWidget_createWindowContainer of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.createWinId"></a>
 
 ### `createWinId`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.createWinId</span> = &lt;unbound qt slot createWinId of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.createWinId</span> = \<unbound qt slot createWinId of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.currentWidget"></a>
 
 ### `currentWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.currentWidget</span> = &lt;unbound qt slot currentWidget of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.currentWidget</span> = \<unbound qt slot currentWidget of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.customEvent</span> = &lt;unbound qt slot py_q_customEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.customEvent</span> = \<unbound qt slot py_q_customEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TRHTabWidget.delete" href="#-typerig.gui.widgets.TRHTabWidget.delete"><span class="function-name">typerig.gui.widgets.TRHTabWidget.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -23054,348 +21135,261 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRHTabWidget.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.deleteLater</span> = &lt;unbound qt slot deleteLater of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.deleteLater</span> = \<unbound qt slot deleteLater of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.depth"></a>
 
 ### `depth`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.depth</span> = &lt;unbound qt slot depth of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.depth</span> = \<unbound qt slot depth of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.destroy"></a>
 
 ### `destroy`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.destroy</span> = &lt;unbound qt slot destroy of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.destroy</span> = \<unbound qt slot destroy of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.devicePixelRatio"></a>
 
 ### `devicePixelRatio`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.devicePixelRatio</span> = &lt;unbound qt slot devicePixelRatio of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.devicePixelRatio</span> = \<unbound qt slot devicePixelRatio of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.devicePixelRatioF"></a>
 
 ### `devicePixelRatioF`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.devicePixelRatioF</span> = &lt;unbound qt slot devicePixelRatioF of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.devicePixelRatioF</span> = \<unbound qt slot devicePixelRatioF of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.devicePixelRatioFScale"></a>
 
 ### `devicePixelRatioFScale`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.devicePixelRatioFScale</span> = &lt;unbound qt slot static_QPaintDevice_devicePixelRatioFScale of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.devicePixelRatioFScale</span> = \<unbound qt slot static_QPaintDevice_devicePixelRatioFScale of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.devType"></a>
 
 ### `devType`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.devType</span> = &lt;unbound qt slot py_q_devType of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.devType</span> = \<unbound qt slot py_q_devType of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.disconnect</span> = &lt;unbound qt slot disconnect of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.disconnect</span> = \<unbound qt slot disconnect of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.dragEnterEvent"></a>
 
 ### `dragEnterEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.dragEnterEvent</span> = &lt;unbound qt slot py_q_dragEnterEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.dragEnterEvent</span> = \<unbound qt slot py_q_dragEnterEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.dragLeaveEvent"></a>
 
 ### `dragLeaveEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.dragLeaveEvent</span> = &lt;unbound qt slot py_q_dragLeaveEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.dragLeaveEvent</span> = \<unbound qt slot py_q_dragLeaveEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.dragMoveEvent"></a>
 
 ### `dragMoveEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.dragMoveEvent</span> = &lt;unbound qt slot py_q_dragMoveEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.dragMoveEvent</span> = \<unbound qt slot py_q_dragMoveEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.dropEvent"></a>
 
 ### `dropEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.dropEvent</span> = &lt;unbound qt slot py_q_dropEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.dropEvent</span> = \<unbound qt slot py_q_dropEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.effectiveWinId"></a>
 
 ### `effectiveWinId`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.effectiveWinId</span> = &lt;unbound qt slot effectiveWinId of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.effectiveWinId</span> = \<unbound qt slot effectiveWinId of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.ensurePolished"></a>
 
 ### `ensurePolished`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.ensurePolished</span> = &lt;unbound qt slot ensurePolished of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.ensurePolished</span> = \<unbound qt slot ensurePolished of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.enterEvent"></a>
 
 ### `enterEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.enterEvent</span> = &lt;unbound qt slot py_q_enterEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.enterEvent</span> = \<unbound qt slot py_q_enterEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.event"></a>
 
 ### `event`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.event</span> = &lt;unbound qt slot py_q_event of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.event</span> = \<unbound qt slot py_q_event of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.eventFilter</span> = \<unbound qt slot py_q_eventFilter of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.findChild</span> = &lt;unbound qt slot findChild of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.findChild</span> = \<unbound qt slot findChild of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.findChildren</span> = &lt;unbound qt slot findChildren of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.findChildren</span> = \<unbound qt slot findChildren of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.focusInEvent"></a>
 
 ### `focusInEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.focusInEvent</span> = &lt;unbound qt slot py_q_focusInEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.focusInEvent</span> = \<unbound qt slot py_q_focusInEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.focusNextChild"></a>
 
 ### `focusNextChild`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.focusNextChild</span> = &lt;unbound qt slot focusNextChild of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.focusNextChild</span> = \<unbound qt slot focusNextChild of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.focusNextPrevChild"></a>
 
 ### `focusNextPrevChild`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.focusNextPrevChild</span> = &lt;unbound qt slot py_q_focusNextPrevChild of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.focusNextPrevChild</span> = \<unbound qt slot py_q_focusNextPrevChild of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.focusOutEvent"></a>
 
 ### `focusOutEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.focusOutEvent</span> = &lt;unbound qt slot py_q_focusOutEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.focusOutEvent</span> = \<unbound qt slot py_q_focusOutEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.focusPreviousChild"></a>
 
 ### `focusPreviousChild`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.focusPreviousChild</span> = &lt;unbound qt slot focusPreviousChild of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.focusPreviousChild</span> = \<unbound qt slot focusPreviousChild of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.focusProxy"></a>
 
 ### `focusProxy`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.focusProxy</span> = &lt;unbound qt slot focusProxy of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.focusProxy</span> = \<unbound qt slot focusProxy of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.focusWidget"></a>
 
 ### `focusWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.focusWidget</span> = &lt;unbound qt slot focusWidget of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.focusWidget</span> = \<unbound qt slot focusWidget of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.foregroundRole"></a>
 
 ### `foregroundRole`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.foregroundRole</span> = &lt;unbound qt slot foregroundRole of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.foregroundRole</span> = \<unbound qt slot foregroundRole of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.grab"></a>
 
 ### `grab`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.grab</span> = &lt;unbound qt slot grab of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.grab</span> = \<unbound qt slot grab of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.grabGesture"></a>
 
 ### `grabGesture`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.grabGesture</span> = &lt;unbound qt slot grabGesture of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.grabGesture</span> = \<unbound qt slot grabGesture of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.grabKeyboard"></a>
 
 ### `grabKeyboard`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.grabKeyboard</span> = &lt;unbound qt slot grabKeyboard of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.grabKeyboard</span> = \<unbound qt slot grabKeyboard of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.grabMouse"></a>
 
 ### `grabMouse`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.grabMouse</span> = &lt;unbound qt slot grabMouse of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.grabMouse</span> = \<unbound qt slot grabMouse of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.grabShortcut"></a>
 
 ### `grabShortcut`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.grabShortcut</span> = &lt;unbound qt slot grabShortcut of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.grabShortcut</span> = \<unbound qt slot grabShortcut of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.graphicsEffect"></a>
 
 ### `graphicsEffect`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.graphicsEffect</span> = &lt;unbound qt slot graphicsEffect of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.graphicsEffect</span> = \<unbound qt slot graphicsEffect of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.graphicsProxyWidget"></a>
 
 ### `graphicsProxyWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.graphicsProxyWidget</span> = &lt;unbound qt slot graphicsProxyWidget of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.graphicsProxyWidget</span> = \<unbound qt slot graphicsProxyWidget of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.hasFocus"></a>
 
 ### `hasFocus`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.hasFocus</span> = &lt;unbound qt slot hasFocus of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.hasFocus</span> = \<unbound qt slot hasFocus of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.hasHeightForWidth"></a>
 
 ### `hasHeightForWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.hasHeightForWidth</span> = &lt;unbound qt slot py_q_hasHeightForWidth of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.hasHeightForWidth</span> = \<unbound qt slot py_q_hasHeightForWidth of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.hasMouseTracking"></a>
 
 ### `hasMouseTracking`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.hasMouseTracking</span> = &lt;unbound qt slot hasMouseTracking of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.hasMouseTracking</span> = \<unbound qt slot hasMouseTracking of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.heightForWidth"></a>
 
 ### `heightForWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.heightForWidth</span> = &lt;unbound qt slot py_q_heightForWidth of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.heightForWidth</span> = \<unbound qt slot py_q_heightForWidth of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.heightMM"></a>
 
 ### `heightMM`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.heightMM</span> = &lt;unbound qt slot heightMM of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.heightMM</span> = \<unbound qt slot heightMM of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TRHTabWidget.help" href="#-typerig.gui.widgets.TRHTabWidget.help"><span class="function-name">typerig.gui.widgets.TRHTabWidget.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -23403,36 +21397,27 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRHTabWidget.hide"></a>
 
 ### `hide`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.hide</span> = &lt;unbound qt slot hide of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.hide</span> = \<unbound qt slot hide of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.hideEvent"></a>
 
 ### `hideEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.hideEvent</span> = &lt;unbound qt slot py_q_hideEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.hideEvent</span> = \<unbound qt slot py_q_hideEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.indexOf"></a>
 
 ### `indexOf`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.indexOf</span> = &lt;unbound qt slot indexOf of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.indexOf</span> = \<unbound qt slot indexOf of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TRHTabWidget.inherits" href="#-typerig.gui.widgets.TRHTabWidget.inherits"><span class="function-name">typerig.gui.widgets.TRHTabWidget.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -23440,1658 +21425,1243 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRHTabWidget.initPainter"></a>
 
 ### `initPainter`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.initPainter</span> = &lt;unbound qt slot py_q_initPainter of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.initPainter</span> = \<unbound qt slot py_q_initPainter of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.initStyleOption"></a>
 
 ### `initStyleOption`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.initStyleOption</span> = &lt;unbound qt slot initStyleOption of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.initStyleOption</span> = \<unbound qt slot initStyleOption of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.inputMethodEvent"></a>
 
 ### `inputMethodEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.inputMethodEvent</span> = &lt;unbound qt slot py_q_inputMethodEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.inputMethodEvent</span> = \<unbound qt slot py_q_inputMethodEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.inputMethodQuery"></a>
 
 ### `inputMethodQuery`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.inputMethodQuery</span> = &lt;unbound qt slot py_q_inputMethodQuery of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.inputMethodQuery</span> = \<unbound qt slot py_q_inputMethodQuery of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.insertAction"></a>
 
 ### `insertAction`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.insertAction</span> = &lt;unbound qt slot insertAction of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.insertAction</span> = \<unbound qt slot insertAction of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.insertActions"></a>
 
 ### `insertActions`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.insertActions</span> = &lt;unbound qt slot insertActions of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.insertActions</span> = \<unbound qt slot insertActions of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.insertTab"></a>
 
 ### `insertTab`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.insertTab</span> = &lt;unbound qt slot insertTab of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.insertTab</span> = \<unbound qt slot insertTab of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.installEventFilter</span> = &lt;unbound qt slot installEventFilter of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.installEventFilter</span> = \<unbound qt slot installEventFilter of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.isAncestorOf"></a>
 
 ### `isAncestorOf`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.isAncestorOf</span> = &lt;unbound qt slot isAncestorOf of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.isAncestorOf</span> = \<unbound qt slot isAncestorOf of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.isEnabled"></a>
 
 ### `isEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.isEnabled</span> = &lt;unbound qt slot isEnabled of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.isEnabled</span> = \<unbound qt slot isEnabled of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.isEnabledTo"></a>
 
 ### `isEnabledTo`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.isEnabledTo</span> = &lt;unbound qt slot isEnabledTo of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.isEnabledTo</span> = \<unbound qt slot isEnabledTo of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.isFullScreen"></a>
 
 ### `isFullScreen`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.isFullScreen</span> = &lt;unbound qt slot isFullScreen of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.isFullScreen</span> = \<unbound qt slot isFullScreen of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.isHidden"></a>
 
 ### `isHidden`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.isHidden</span> = &lt;unbound qt slot isHidden of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.isHidden</span> = \<unbound qt slot isHidden of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.isLeftToRight"></a>
 
 ### `isLeftToRight`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.isLeftToRight</span> = &lt;unbound qt slot isLeftToRight of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.isLeftToRight</span> = \<unbound qt slot isLeftToRight of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.isMaximized"></a>
 
 ### `isMaximized`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.isMaximized</span> = &lt;unbound qt slot isMaximized of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.isMaximized</span> = \<unbound qt slot isMaximized of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.isMinimized"></a>
 
 ### `isMinimized`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.isMinimized</span> = &lt;unbound qt slot isMinimized of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.isMinimized</span> = \<unbound qt slot isMinimized of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.isModal"></a>
 
 ### `isModal`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.isModal</span> = &lt;unbound qt slot isModal of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.isModal</span> = \<unbound qt slot isModal of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.isMovable"></a>
 
 ### `isMovable`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.isMovable</span> = &lt;unbound qt slot isMovable of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.isMovable</span> = \<unbound qt slot isMovable of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.isRightToLeft"></a>
 
 ### `isRightToLeft`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.isRightToLeft</span> = &lt;unbound qt slot isRightToLeft of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.isRightToLeft</span> = \<unbound qt slot isRightToLeft of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.isSignalConnected</span> = \<unbound qt slot isSignalConnected of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.isTabEnabled"></a>
 
 ### `isTabEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.isTabEnabled</span> = &lt;unbound qt slot isTabEnabled of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.isTabEnabled</span> = \<unbound qt slot isTabEnabled of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.isVisible"></a>
 
 ### `isVisible`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.isVisible</span> = &lt;unbound qt slot isVisible of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.isVisible</span> = \<unbound qt slot isVisible of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.isVisibleTo"></a>
 
 ### `isVisibleTo`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.isVisibleTo</span> = &lt;unbound qt slot isVisibleTo of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.isVisibleTo</span> = \<unbound qt slot isVisibleTo of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.isWidgetType</span> = &lt;unbound qt slot isWidgetType of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.isWidgetType</span> = \<unbound qt slot isWidgetType of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.isWindow"></a>
 
 ### `isWindow`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.isWindow</span> = &lt;unbound qt slot isWindow of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.isWindow</span> = \<unbound qt slot isWindow of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.isWindowModified"></a>
 
 ### `isWindowModified`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.isWindowModified</span> = &lt;unbound qt slot isWindowModified of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.isWindowModified</span> = \<unbound qt slot isWindowModified of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.isWindowType</span> = &lt;unbound qt slot isWindowType of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.isWindowType</span> = \<unbound qt slot isWindowType of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.keyboardGrabber"></a>
 
 ### `keyboardGrabber`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.keyboardGrabber</span> = &lt;unbound qt slot static_QWidget_keyboardGrabber of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.keyboardGrabber</span> = \<unbound qt slot static_QWidget_keyboardGrabber of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.keyPressEvent"></a>
 
 ### `keyPressEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.keyPressEvent</span> = &lt;unbound qt slot py_q_keyPressEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.keyPressEvent</span> = \<unbound qt slot py_q_keyPressEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.keyReleaseEvent"></a>
 
 ### `keyReleaseEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.keyReleaseEvent</span> = &lt;unbound qt slot py_q_keyReleaseEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.keyReleaseEvent</span> = \<unbound qt slot py_q_keyReleaseEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.killTimer</span> = &lt;unbound qt slot killTimer of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.killTimer</span> = \<unbound qt slot killTimer of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.layout"></a>
 
 ### `layout`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.layout</span> = &lt;unbound qt slot layout of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.layout</span> = \<unbound qt slot layout of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.leaveEvent"></a>
 
 ### `leaveEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.leaveEvent</span> = &lt;unbound qt slot py_q_leaveEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.leaveEvent</span> = \<unbound qt slot py_q_leaveEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.logicalDpiX"></a>
 
 ### `logicalDpiX`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.logicalDpiX</span> = &lt;unbound qt slot logicalDpiX of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.logicalDpiX</span> = \<unbound qt slot logicalDpiX of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.logicalDpiY"></a>
 
 ### `logicalDpiY`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.logicalDpiY</span> = &lt;unbound qt slot logicalDpiY of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.logicalDpiY</span> = \<unbound qt slot logicalDpiY of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.lower"></a>
 
 ### `lower`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.lower</span> = &lt;unbound qt slot lower of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.lower</span> = \<unbound qt slot lower of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.mapFrom"></a>
 
 ### `mapFrom`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.mapFrom</span> = &lt;unbound qt slot mapFrom of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.mapFrom</span> = \<unbound qt slot mapFrom of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.mapFromGlobal"></a>
 
 ### `mapFromGlobal`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.mapFromGlobal</span> = &lt;unbound qt slot mapFromGlobal of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.mapFromGlobal</span> = \<unbound qt slot mapFromGlobal of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.mapFromParent"></a>
 
 ### `mapFromParent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.mapFromParent</span> = &lt;unbound qt slot mapFromParent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.mapFromParent</span> = \<unbound qt slot mapFromParent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.mapTo"></a>
 
 ### `mapTo`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.mapTo</span> = &lt;unbound qt slot mapTo of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.mapTo</span> = \<unbound qt slot mapTo of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.mapToGlobal"></a>
 
 ### `mapToGlobal`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.mapToGlobal</span> = &lt;unbound qt slot mapToGlobal of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.mapToGlobal</span> = \<unbound qt slot mapToGlobal of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.mapToParent"></a>
 
 ### `mapToParent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.mapToParent</span> = &lt;unbound qt slot mapToParent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.mapToParent</span> = \<unbound qt slot mapToParent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.mask"></a>
 
 ### `mask`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.mask</span> = &lt;unbound qt slot mask of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.mask</span> = \<unbound qt slot mask of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.metaObject</span> = &lt;unbound qt slot metaObject of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.metaObject</span> = \<unbound qt slot metaObject of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.metric"></a>
 
 ### `metric`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.metric</span> = &lt;unbound qt slot py_q_metric of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.metric</span> = \<unbound qt slot py_q_metric of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.mouseDoubleClickEvent"></a>
 
 ### `mouseDoubleClickEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.mouseDoubleClickEvent</span> = &lt;unbound qt slot py_q_mouseDoubleClickEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.mouseDoubleClickEvent</span> = \<unbound qt slot py_q_mouseDoubleClickEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.mouseGrabber"></a>
 
 ### `mouseGrabber`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.mouseGrabber</span> = &lt;unbound qt slot static_QWidget_mouseGrabber of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.mouseGrabber</span> = \<unbound qt slot static_QWidget_mouseGrabber of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.mouseMoveEvent"></a>
 
 ### `mouseMoveEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.mouseMoveEvent</span> = &lt;unbound qt slot py_q_mouseMoveEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.mouseMoveEvent</span> = \<unbound qt slot py_q_mouseMoveEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.mousePressEvent"></a>
 
 ### `mousePressEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.mousePressEvent</span> = &lt;unbound qt slot py_q_mousePressEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.mousePressEvent</span> = \<unbound qt slot py_q_mousePressEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.mouseReleaseEvent"></a>
 
 ### `mouseReleaseEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.mouseReleaseEvent</span> = &lt;unbound qt slot py_q_mouseReleaseEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.mouseReleaseEvent</span> = \<unbound qt slot py_q_mouseReleaseEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.move"></a>
 
 ### `move`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.move</span> = &lt;unbound qt slot move of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.move</span> = \<unbound qt slot move of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.moveEvent"></a>
 
 ### `moveEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.moveEvent</span> = &lt;unbound qt slot py_q_moveEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.moveEvent</span> = \<unbound qt slot py_q_moveEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.moveToThread</span> = &lt;unbound qt slot moveToThread of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.moveToThread</span> = \<unbound qt slot moveToThread of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.nativeEvent"></a>
 
 ### `nativeEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.nativeEvent</span> = &lt;unbound qt slot py_q_nativeEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.nativeEvent</span> = \<unbound qt slot py_q_nativeEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.nativeParentWidget"></a>
 
 ### `nativeParentWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.nativeParentWidget</span> = &lt;unbound qt slot nativeParentWidget of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.nativeParentWidget</span> = \<unbound qt slot nativeParentWidget of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.nextInFocusChain"></a>
 
 ### `nextInFocusChain`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.nextInFocusChain</span> = &lt;unbound qt slot nextInFocusChain of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.nextInFocusChain</span> = \<unbound qt slot nextInFocusChain of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.overrideWindowFlags"></a>
 
 ### `overrideWindowFlags`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.overrideWindowFlags</span> = &lt;unbound qt slot overrideWindowFlags of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.overrideWindowFlags</span> = \<unbound qt slot overrideWindowFlags of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.overrideWindowState"></a>
 
 ### `overrideWindowState`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.overrideWindowState</span> = &lt;unbound qt slot overrideWindowState of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.overrideWindowState</span> = \<unbound qt slot overrideWindowState of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.paintEngine"></a>
 
 ### `paintEngine`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.paintEngine</span> = &lt;unbound qt slot py_q_paintEngine of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.paintEngine</span> = \<unbound qt slot py_q_paintEngine of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.paintEvent"></a>
 
 ### `paintEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.paintEvent</span> = &lt;unbound qt slot py_q_paintEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.paintEvent</span> = \<unbound qt slot py_q_paintEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.paintingActive"></a>
 
 ### `paintingActive`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.paintingActive</span> = &lt;unbound qt slot paintingActive of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.paintingActive</span> = \<unbound qt slot paintingActive of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.parent"></a>
 
 ### `parent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.parent</span> = &lt;unbound qt slot parent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.parent</span> = \<unbound qt slot parent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.parentWidget"></a>
 
 ### `parentWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.parentWidget</span> = &lt;unbound qt slot parentWidget of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.parentWidget</span> = \<unbound qt slot parentWidget of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.physicalDpiX"></a>
 
 ### `physicalDpiX`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.physicalDpiX</span> = &lt;unbound qt slot physicalDpiX of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.physicalDpiX</span> = \<unbound qt slot physicalDpiX of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.physicalDpiY"></a>
 
 ### `physicalDpiY`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.physicalDpiY</span> = &lt;unbound qt slot physicalDpiY of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.physicalDpiY</span> = \<unbound qt slot physicalDpiY of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.previousInFocusChain"></a>
 
 ### `previousInFocusChain`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.previousInFocusChain</span> = &lt;unbound qt slot previousInFocusChain of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.previousInFocusChain</span> = \<unbound qt slot previousInFocusChain of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.property"></a>
 
 ### `property`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.property</span> = &lt;unbound qt slot property of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.property</span> = \<unbound qt slot property of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.raise"></a>
 
 ### `raise`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.raise</span> = &lt;unbound qt slot raise of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.raise</span> = \<unbound qt slot raise of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.redirected"></a>
 
 ### `redirected`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.redirected</span> = &lt;unbound qt slot py_q_redirected of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.redirected</span> = \<unbound qt slot py_q_redirected of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.releaseKeyboard"></a>
 
 ### `releaseKeyboard`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.releaseKeyboard</span> = &lt;unbound qt slot releaseKeyboard of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.releaseKeyboard</span> = \<unbound qt slot releaseKeyboard of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.releaseMouse"></a>
 
 ### `releaseMouse`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.releaseMouse</span> = &lt;unbound qt slot releaseMouse of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.releaseMouse</span> = \<unbound qt slot releaseMouse of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.releaseShortcut"></a>
 
 ### `releaseShortcut`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.releaseShortcut</span> = &lt;unbound qt slot releaseShortcut of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.releaseShortcut</span> = \<unbound qt slot releaseShortcut of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.removeAction"></a>
 
 ### `removeAction`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.removeAction</span> = &lt;unbound qt slot removeAction of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.removeAction</span> = \<unbound qt slot removeAction of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.removeEventFilter</span> = \<unbound qt slot removeEventFilter of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.removeTab"></a>
 
 ### `removeTab`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.removeTab</span> = &lt;unbound qt slot removeTab of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.removeTab</span> = \<unbound qt slot removeTab of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.render"></a>
 
 ### `render`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.render</span> = &lt;unbound qt slot render of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.render</span> = \<unbound qt slot render of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.repaint"></a>
 
 ### `repaint`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.repaint</span> = &lt;unbound qt slot repaint of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.repaint</span> = \<unbound qt slot repaint of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.resize"></a>
 
 ### `resize`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.resize</span> = &lt;unbound qt slot resize of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.resize</span> = \<unbound qt slot resize of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.resizeEvent"></a>
 
 ### `resizeEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.resizeEvent</span> = &lt;unbound qt slot py_q_resizeEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.resizeEvent</span> = \<unbound qt slot py_q_resizeEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.restoreGeometry"></a>
 
 ### `restoreGeometry`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.restoreGeometry</span> = &lt;unbound qt slot restoreGeometry of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.restoreGeometry</span> = \<unbound qt slot restoreGeometry of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.saveGeometry"></a>
 
 ### `saveGeometry`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.saveGeometry</span> = &lt;unbound qt slot saveGeometry of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.saveGeometry</span> = \<unbound qt slot saveGeometry of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.scroll"></a>
 
 ### `scroll`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.scroll</span> = &lt;unbound qt slot scroll of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.scroll</span> = \<unbound qt slot scroll of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.sender</span> = &lt;unbound qt slot sender of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.sender</span> = \<unbound qt slot sender of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setAcceptDrops"></a>
 
 ### `setAcceptDrops`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setAcceptDrops</span> = &lt;unbound qt slot setAcceptDrops of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setAcceptDrops</span> = \<unbound qt slot setAcceptDrops of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setAccessibleDescription"></a>
 
 ### `setAccessibleDescription`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setAccessibleDescription</span> = &lt;unbound qt slot setAccessibleDescription of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setAccessibleDescription</span> = \<unbound qt slot setAccessibleDescription of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setAccessibleName"></a>
 
 ### `setAccessibleName`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setAccessibleName</span> = &lt;unbound qt slot setAccessibleName of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setAccessibleName</span> = \<unbound qt slot setAccessibleName of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setAttribute"></a>
 
 ### `setAttribute`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setAttribute</span> = &lt;unbound qt slot setAttribute of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setAttribute</span> = \<unbound qt slot setAttribute of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setAutoFillBackground"></a>
 
 ### `setAutoFillBackground`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setAutoFillBackground</span> = &lt;unbound qt slot setAutoFillBackground of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setAutoFillBackground</span> = \<unbound qt slot setAutoFillBackground of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setBackgroundRole"></a>
 
 ### `setBackgroundRole`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setBackgroundRole</span> = &lt;unbound qt slot setBackgroundRole of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setBackgroundRole</span> = \<unbound qt slot setBackgroundRole of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setBaseSize"></a>
 
 ### `setBaseSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setBaseSize</span> = &lt;unbound qt slot setBaseSize of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setBaseSize</span> = \<unbound qt slot setBaseSize of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setContentsMargins"></a>
 
 ### `setContentsMargins`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setContentsMargins</span> = &lt;unbound qt slot setContentsMargins of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setContentsMargins</span> = \<unbound qt slot setContentsMargins of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setContextMenuPolicy"></a>
 
 ### `setContextMenuPolicy`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setContextMenuPolicy</span> = &lt;unbound qt slot setContextMenuPolicy of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setContextMenuPolicy</span> = \<unbound qt slot setContextMenuPolicy of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setCornerWidget"></a>
 
 ### `setCornerWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setCornerWidget</span> = &lt;unbound qt slot setCornerWidget of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setCornerWidget</span> = \<unbound qt slot setCornerWidget of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setCurrentIndex"></a>
 
 ### `setCurrentIndex`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setCurrentIndex</span> = &lt;unbound qt slot setCurrentIndex of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setCurrentIndex</span> = \<unbound qt slot setCurrentIndex of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setCurrentWidget"></a>
 
 ### `setCurrentWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setCurrentWidget</span> = &lt;unbound qt slot setCurrentWidget of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setCurrentWidget</span> = \<unbound qt slot setCurrentWidget of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setCursor"></a>
 
 ### `setCursor`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setCursor</span> = &lt;unbound qt slot setCursor of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setCursor</span> = \<unbound qt slot setCursor of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setDisabled"></a>
 
 ### `setDisabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setDisabled</span> = &lt;unbound qt slot setDisabled of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setDisabled</span> = \<unbound qt slot setDisabled of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setDocumentMode"></a>
 
 ### `setDocumentMode`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setDocumentMode</span> = &lt;unbound qt slot setDocumentMode of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setDocumentMode</span> = \<unbound qt slot setDocumentMode of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setElideMode"></a>
 
 ### `setElideMode`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setElideMode</span> = &lt;unbound qt slot setElideMode of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setElideMode</span> = \<unbound qt slot setElideMode of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setEnabled"></a>
 
 ### `setEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setEnabled</span> = &lt;unbound qt slot setEnabled of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setEnabled</span> = \<unbound qt slot setEnabled of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setFixedHeight"></a>
 
 ### `setFixedHeight`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setFixedHeight</span> = &lt;unbound qt slot setFixedHeight of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setFixedHeight</span> = \<unbound qt slot setFixedHeight of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setFixedSize"></a>
 
 ### `setFixedSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setFixedSize</span> = &lt;unbound qt slot setFixedSize of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setFixedSize</span> = \<unbound qt slot setFixedSize of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setFixedWidth"></a>
 
 ### `setFixedWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setFixedWidth</span> = &lt;unbound qt slot setFixedWidth of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setFixedWidth</span> = \<unbound qt slot setFixedWidth of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setFocus"></a>
 
 ### `setFocus`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setFocus</span> = &lt;unbound qt slot setFocus of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setFocus</span> = \<unbound qt slot setFocus of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setFocusPolicy"></a>
 
 ### `setFocusPolicy`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setFocusPolicy</span> = &lt;unbound qt slot setFocusPolicy of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setFocusPolicy</span> = \<unbound qt slot setFocusPolicy of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setFocusProxy"></a>
 
 ### `setFocusProxy`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setFocusProxy</span> = &lt;unbound qt slot setFocusProxy of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setFocusProxy</span> = \<unbound qt slot setFocusProxy of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setFont"></a>
 
 ### `setFont`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setFont</span> = &lt;unbound qt slot setFont of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setFont</span> = \<unbound qt slot setFont of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setForegroundRole"></a>
 
 ### `setForegroundRole`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setForegroundRole</span> = &lt;unbound qt slot setForegroundRole of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setForegroundRole</span> = \<unbound qt slot setForegroundRole of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setGeometry"></a>
 
 ### `setGeometry`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setGeometry</span> = &lt;unbound qt slot setGeometry of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setGeometry</span> = \<unbound qt slot setGeometry of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setGraphicsEffect"></a>
 
 ### `setGraphicsEffect`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setGraphicsEffect</span> = &lt;unbound qt slot setGraphicsEffect of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setGraphicsEffect</span> = \<unbound qt slot setGraphicsEffect of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setHidden"></a>
 
 ### `setHidden`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setHidden</span> = &lt;unbound qt slot setHidden of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setHidden</span> = \<unbound qt slot setHidden of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setIconSize"></a>
 
 ### `setIconSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setIconSize</span> = &lt;unbound qt slot setIconSize of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setIconSize</span> = \<unbound qt slot setIconSize of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setInputMethodHints"></a>
 
 ### `setInputMethodHints`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setInputMethodHints</span> = &lt;unbound qt slot setInputMethodHints of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setInputMethodHints</span> = \<unbound qt slot setInputMethodHints of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setLayout"></a>
 
 ### `setLayout`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setLayout</span> = &lt;unbound qt slot setLayout of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setLayout</span> = \<unbound qt slot setLayout of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setLayoutDirection"></a>
 
 ### `setLayoutDirection`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setLayoutDirection</span> = &lt;unbound qt slot setLayoutDirection of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setLayoutDirection</span> = \<unbound qt slot setLayoutDirection of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setLocale"></a>
 
 ### `setLocale`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setLocale</span> = &lt;unbound qt slot setLocale of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setLocale</span> = \<unbound qt slot setLocale of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setMask"></a>
 
 ### `setMask`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setMask</span> = &lt;unbound qt slot setMask of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setMask</span> = \<unbound qt slot setMask of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setMaximumHeight"></a>
 
 ### `setMaximumHeight`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setMaximumHeight</span> = &lt;unbound qt slot setMaximumHeight of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setMaximumHeight</span> = \<unbound qt slot setMaximumHeight of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setMaximumSize"></a>
 
 ### `setMaximumSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setMaximumSize</span> = &lt;unbound qt slot setMaximumSize of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setMaximumSize</span> = \<unbound qt slot setMaximumSize of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setMaximumWidth"></a>
 
 ### `setMaximumWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setMaximumWidth</span> = &lt;unbound qt slot setMaximumWidth of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setMaximumWidth</span> = \<unbound qt slot setMaximumWidth of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setMinimumHeight"></a>
 
 ### `setMinimumHeight`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setMinimumHeight</span> = &lt;unbound qt slot setMinimumHeight of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setMinimumHeight</span> = \<unbound qt slot setMinimumHeight of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setMinimumSize"></a>
 
 ### `setMinimumSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setMinimumSize</span> = &lt;unbound qt slot setMinimumSize of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setMinimumSize</span> = \<unbound qt slot setMinimumSize of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setMinimumWidth"></a>
 
 ### `setMinimumWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setMinimumWidth</span> = &lt;unbound qt slot setMinimumWidth of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setMinimumWidth</span> = \<unbound qt slot setMinimumWidth of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setMouseTracking"></a>
 
 ### `setMouseTracking`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setMouseTracking</span> = &lt;unbound qt slot setMouseTracking of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setMouseTracking</span> = \<unbound qt slot setMouseTracking of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setMovable"></a>
 
 ### `setMovable`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setMovable</span> = &lt;unbound qt slot setMovable of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setMovable</span> = \<unbound qt slot setMovable of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setObjectName</span> = &lt;unbound qt slot setObjectName of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setObjectName</span> = \<unbound qt slot setObjectName of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setPalette"></a>
 
 ### `setPalette`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setPalette</span> = &lt;unbound qt slot setPalette of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setPalette</span> = \<unbound qt slot setPalette of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setParent</span> = &lt;unbound qt slot setParent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setParent</span> = \<unbound qt slot setParent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setProperty</span> = &lt;unbound qt slot setProperty of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setProperty</span> = \<unbound qt slot setProperty of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setShortcutAutoRepeat"></a>
 
 ### `setShortcutAutoRepeat`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setShortcutAutoRepeat</span> = &lt;unbound qt slot setShortcutAutoRepeat of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setShortcutAutoRepeat</span> = \<unbound qt slot setShortcutAutoRepeat of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setShortcutEnabled"></a>
 
 ### `setShortcutEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setShortcutEnabled</span> = &lt;unbound qt slot setShortcutEnabled of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setShortcutEnabled</span> = \<unbound qt slot setShortcutEnabled of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setSizeIncrement"></a>
 
 ### `setSizeIncrement`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setSizeIncrement</span> = &lt;unbound qt slot setSizeIncrement of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setSizeIncrement</span> = \<unbound qt slot setSizeIncrement of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setSizePolicy"></a>
 
 ### `setSizePolicy`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setSizePolicy</span> = &lt;unbound qt slot setSizePolicy of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setSizePolicy</span> = \<unbound qt slot setSizePolicy of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setStatusTip"></a>
 
 ### `setStatusTip`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setStatusTip</span> = &lt;unbound qt slot setStatusTip of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setStatusTip</span> = \<unbound qt slot setStatusTip of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setStyle"></a>
 
 ### `setStyle`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setStyle</span> = &lt;unbound qt slot setStyle of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setStyle</span> = \<unbound qt slot setStyle of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setStyleSheet"></a>
 
 ### `setStyleSheet`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setStyleSheet</span> = &lt;unbound qt slot setStyleSheet of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setStyleSheet</span> = \<unbound qt slot setStyleSheet of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setTabBar"></a>
 
 ### `setTabBar`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabBar</span> = &lt;unbound qt slot setTabBar of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabBar</span> = \<unbound qt slot setTabBar of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setTabBarAutoHide"></a>
 
 ### `setTabBarAutoHide`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabBarAutoHide</span> = &lt;unbound qt slot setTabBarAutoHide of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabBarAutoHide</span> = \<unbound qt slot setTabBarAutoHide of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setTabEnabled"></a>
 
 ### `setTabEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabEnabled</span> = &lt;unbound qt slot setTabEnabled of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabEnabled</span> = \<unbound qt slot setTabEnabled of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setTabIcon"></a>
 
 ### `setTabIcon`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabIcon</span> = &lt;unbound qt slot setTabIcon of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabIcon</span> = \<unbound qt slot setTabIcon of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setTabOrder"></a>
 
 ### `setTabOrder`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabOrder</span> = &lt;unbound qt slot static_QWidget_setTabOrder of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabOrder</span> = \<unbound qt slot static_QWidget_setTabOrder of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setTabPosition"></a>
 
 ### `setTabPosition`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabPosition</span> = &lt;unbound qt slot setTabPosition of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabPosition</span> = \<unbound qt slot setTabPosition of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setTabsClosable"></a>
 
 ### `setTabsClosable`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabsClosable</span> = &lt;unbound qt slot setTabsClosable of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabsClosable</span> = \<unbound qt slot setTabsClosable of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setTabShape"></a>
 
 ### `setTabShape`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabShape</span> = &lt;unbound qt slot setTabShape of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabShape</span> = \<unbound qt slot setTabShape of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setTabText"></a>
 
 ### `setTabText`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabText</span> = &lt;unbound qt slot setTabText of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabText</span> = \<unbound qt slot setTabText of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setTabToolTip"></a>
 
 ### `setTabToolTip`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabToolTip</span> = &lt;unbound qt slot setTabToolTip of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabToolTip</span> = \<unbound qt slot setTabToolTip of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setTabWhatsThis"></a>
 
 ### `setTabWhatsThis`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabWhatsThis</span> = &lt;unbound qt slot setTabWhatsThis of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setTabWhatsThis</span> = \<unbound qt slot setTabWhatsThis of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setToolTip"></a>
 
 ### `setToolTip`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setToolTip</span> = &lt;unbound qt slot setToolTip of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setToolTip</span> = \<unbound qt slot setToolTip of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setToolTipDuration"></a>
 
 ### `setToolTipDuration`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setToolTipDuration</span> = &lt;unbound qt slot setToolTipDuration of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setToolTipDuration</span> = \<unbound qt slot setToolTipDuration of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setUpdatesEnabled"></a>
 
 ### `setUpdatesEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setUpdatesEnabled</span> = &lt;unbound qt slot setUpdatesEnabled of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setUpdatesEnabled</span> = \<unbound qt slot setUpdatesEnabled of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setUsesScrollButtons"></a>
 
 ### `setUsesScrollButtons`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setUsesScrollButtons</span> = &lt;unbound qt slot setUsesScrollButtons of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setUsesScrollButtons</span> = \<unbound qt slot setUsesScrollButtons of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setVisible"></a>
 
 ### `setVisible`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setVisible</span> = &lt;unbound qt slot py_q_setVisible of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setVisible</span> = \<unbound qt slot py_q_setVisible of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setWhatsThis"></a>
 
 ### `setWhatsThis`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWhatsThis</span> = &lt;unbound qt slot setWhatsThis of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWhatsThis</span> = \<unbound qt slot setWhatsThis of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setWindowFilePath"></a>
 
 ### `setWindowFilePath`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWindowFilePath</span> = &lt;unbound qt slot setWindowFilePath of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWindowFilePath</span> = \<unbound qt slot setWindowFilePath of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setWindowFlags"></a>
 
 ### `setWindowFlags`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWindowFlags</span> = &lt;unbound qt slot setWindowFlags of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWindowFlags</span> = \<unbound qt slot setWindowFlags of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setWindowIcon"></a>
 
 ### `setWindowIcon`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWindowIcon</span> = &lt;unbound qt slot setWindowIcon of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWindowIcon</span> = \<unbound qt slot setWindowIcon of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setWindowIconText"></a>
 
 ### `setWindowIconText`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWindowIconText</span> = &lt;unbound qt slot setWindowIconText of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWindowIconText</span> = \<unbound qt slot setWindowIconText of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setWindowModality"></a>
 
 ### `setWindowModality`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWindowModality</span> = &lt;unbound qt slot setWindowModality of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWindowModality</span> = \<unbound qt slot setWindowModality of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setWindowModified"></a>
 
 ### `setWindowModified`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWindowModified</span> = &lt;unbound qt slot setWindowModified of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWindowModified</span> = \<unbound qt slot setWindowModified of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setWindowOpacity"></a>
 
 ### `setWindowOpacity`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWindowOpacity</span> = &lt;unbound qt slot setWindowOpacity of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWindowOpacity</span> = \<unbound qt slot setWindowOpacity of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setWindowRole"></a>
 
 ### `setWindowRole`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWindowRole</span> = &lt;unbound qt slot setWindowRole of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWindowRole</span> = \<unbound qt slot setWindowRole of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setWindowState"></a>
 
 ### `setWindowState`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWindowState</span> = &lt;unbound qt slot setWindowState of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWindowState</span> = \<unbound qt slot setWindowState of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.setWindowTitle"></a>
 
 ### `setWindowTitle`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWindowTitle</span> = &lt;unbound qt slot setWindowTitle of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.setWindowTitle</span> = \<unbound qt slot setWindowTitle of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.sharedPainter"></a>
 
 ### `sharedPainter`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.sharedPainter</span> = &lt;unbound qt slot py_q_sharedPainter of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.sharedPainter</span> = \<unbound qt slot py_q_sharedPainter of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.show"></a>
 
 ### `show`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.show</span> = &lt;unbound qt slot show of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.show</span> = \<unbound qt slot show of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.showEvent"></a>
 
 ### `showEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.showEvent</span> = &lt;unbound qt slot py_q_showEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.showEvent</span> = \<unbound qt slot py_q_showEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.showFullScreen"></a>
 
 ### `showFullScreen`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.showFullScreen</span> = &lt;unbound qt slot showFullScreen of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.showFullScreen</span> = \<unbound qt slot showFullScreen of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.showMaximized"></a>
 
 ### `showMaximized`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.showMaximized</span> = &lt;unbound qt slot showMaximized of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.showMaximized</span> = \<unbound qt slot showMaximized of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.showMinimized"></a>
 
 ### `showMinimized`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.showMinimized</span> = &lt;unbound qt slot showMinimized of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.showMinimized</span> = \<unbound qt slot showMinimized of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.showNormal"></a>
 
 ### `showNormal`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.showNormal</span> = &lt;unbound qt slot showNormal of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.showNormal</span> = \<unbound qt slot showNormal of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.signalsBlocked</span> = \<unbound qt slot signalsBlocked of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.stackUnder"></a>
 
 ### `stackUnder`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.stackUnder</span> = &lt;unbound qt slot stackUnder of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.stackUnder</span> = \<unbound qt slot stackUnder of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.startTimer</span> = &lt;unbound qt slot startTimer of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.startTimer</span> = \<unbound qt slot startTimer of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.style"></a>
 
 ### `style`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.style</span> = &lt;unbound qt slot style of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.style</span> = \<unbound qt slot style of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.tabBar"></a>
 
 ### `tabBar`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.tabBar</span> = &lt;unbound qt slot tabBar of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.tabBar</span> = \<unbound qt slot tabBar of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.tabIcon"></a>
 
 ### `tabIcon`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.tabIcon</span> = &lt;unbound qt slot tabIcon of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.tabIcon</span> = \<unbound qt slot tabIcon of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.tabInserted"></a>
 
 ### `tabInserted`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.tabInserted</span> = &lt;unbound qt slot py_q_tabInserted of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.tabInserted</span> = \<unbound qt slot py_q_tabInserted of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.tabletEvent"></a>
 
 ### `tabletEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.tabletEvent</span> = &lt;unbound qt slot py_q_tabletEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.tabletEvent</span> = \<unbound qt slot py_q_tabletEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.tabRemoved"></a>
 
 ### `tabRemoved`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.tabRemoved</span> = &lt;unbound qt slot py_q_tabRemoved of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.tabRemoved</span> = \<unbound qt slot py_q_tabRemoved of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.tabText"></a>
 
 ### `tabText`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.tabText</span> = &lt;unbound qt slot tabText of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.tabText</span> = \<unbound qt slot tabText of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.tabToolTip"></a>
 
 ### `tabToolTip`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.tabToolTip</span> = &lt;unbound qt slot tabToolTip of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.tabToolTip</span> = \<unbound qt slot tabToolTip of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.tabWhatsThis"></a>
 
 ### `tabWhatsThis`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.tabWhatsThis</span> = &lt;unbound qt slot tabWhatsThis of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.tabWhatsThis</span> = \<unbound qt slot tabWhatsThis of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.testAttribute"></a>
 
 ### `testAttribute`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.testAttribute</span> = &lt;unbound qt slot testAttribute of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.testAttribute</span> = \<unbound qt slot testAttribute of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.thread</span> = &lt;unbound qt slot thread of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.thread</span> = \<unbound qt slot thread of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.timerEvent</span> = \<unbound qt slot py_q_timerEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.tr</span> = &lt;unbound qt slot tr of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.tr</span> = \<unbound qt slot tr of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.underMouse"></a>
 
 ### `underMouse`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.underMouse</span> = &lt;unbound qt slot underMouse of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.underMouse</span> = \<unbound qt slot underMouse of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.ungrabGesture"></a>
 
 ### `ungrabGesture`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.ungrabGesture</span> = &lt;unbound qt slot ungrabGesture of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.ungrabGesture</span> = \<unbound qt slot ungrabGesture of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.unsetCursor"></a>
 
 ### `unsetCursor`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.unsetCursor</span> = &lt;unbound qt slot unsetCursor of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.unsetCursor</span> = \<unbound qt slot unsetCursor of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.unsetLayoutDirection"></a>
 
 ### `unsetLayoutDirection`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.unsetLayoutDirection</span> = &lt;unbound qt slot unsetLayoutDirection of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.unsetLayoutDirection</span> = \<unbound qt slot unsetLayoutDirection of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.unsetLocale"></a>
 
 ### `unsetLocale`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.unsetLocale</span> = &lt;unbound qt slot unsetLocale of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.unsetLocale</span> = \<unbound qt slot unsetLocale of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.update"></a>
 
 ### `update`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.update</span> = &lt;unbound qt slot update of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.update</span> = \<unbound qt slot update of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.updateGeometry"></a>
 
 ### `updateGeometry`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.updateGeometry</span> = &lt;unbound qt slot updateGeometry of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.updateGeometry</span> = \<unbound qt slot updateGeometry of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.visibleRegion"></a>
 
 ### `visibleRegion`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.visibleRegion</span> = &lt;unbound qt slot visibleRegion of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.visibleRegion</span> = \<unbound qt slot visibleRegion of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.wheelEvent"></a>
 
 ### `wheelEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.wheelEvent</span> = &lt;unbound qt slot py_q_wheelEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.wheelEvent</span> = \<unbound qt slot py_q_wheelEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.widget"></a>
 
 ### `widget`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.widget</span> = &lt;unbound qt slot widget of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.widget</span> = \<unbound qt slot widget of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.widthMM"></a>
 
 ### `widthMM`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.widthMM</span> = &lt;unbound qt slot widthMM of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.widthMM</span> = \<unbound qt slot widthMM of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.window"></a>
 
 ### `window`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.window</span> = &lt;unbound qt slot window of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.window</span> = \<unbound qt slot window of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.windowFlags"></a>
 
 ### `windowFlags`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.windowFlags</span> = &lt;unbound qt slot windowFlags of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.windowFlags</span> = \<unbound qt slot windowFlags of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.windowHandle"></a>
 
 ### `windowHandle`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.windowHandle</span> = &lt;unbound qt slot windowHandle of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.windowHandle</span> = \<unbound qt slot windowHandle of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.windowRole"></a>
 
 ### `windowRole`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.windowRole</span> = &lt;unbound qt slot windowRole of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.windowRole</span> = \<unbound qt slot windowRole of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.windowState"></a>
 
 ### `windowState`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.windowState</span> = &lt;unbound qt slot windowState of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.windowState</span> = \<unbound qt slot windowState of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.windowType"></a>
 
 ### `windowType`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.windowType</span> = &lt;unbound qt slot windowType of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.windowType</span> = \<unbound qt slot windowType of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRHTabWidget.winId"></a>
 
 ### `winId`
 
-
-<span class="other-name">typerig.gui.widgets.TRHTabWidget.winId</span> = &lt;unbound qt slot winId of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRHTabWidget.winId</span> = \<unbound qt slot winId of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget"></a>
 
 ## `TRVTabWidget`
 
-
 <dt class="class"><h2><span class="class-name">typerig.gui.widgets.TRVTabWidget</span> = <a name="typerig.gui.widgets.TRVTabWidget" href="#typerig.gui.widgets.TRVTabWidget">class TRVTabWidget</a>(<a href="./PythonQt.QtGui.html#QTabWidget">PythonQt.QtGui.QTabWidget</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.gui.widgets.html#TRVTabWidget">TRVTabWidget</a></dd><dd><a href="./PythonQt.QtGui.html#QTabWidget">PythonQt.QtGui.QTabWidget</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="TRVTabWidget-__init__" href="#TRVTabWidget-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *args, **kwargs)</span></dt><dd>
 
@@ -25099,7 +22669,7 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">DrawChildren</span> = 2</dt></dl>
 <dl><dt><span class="other-name">DrawWindowBackground</span> = 1</dt></dl>
 <dl><dt><span class="other-name">East</span> = 3</dt></dl>
 <dl><dt><span class="other-name">IgnoreMask</span> = 4</dt></dl>
@@ -26622,7 +24192,7 @@ Returns:
 <dl><dt><span class="other-name">x</span> = None</dt></dl>
 <dl><dt><span class="other-name">y</span> = None</dt></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QTabWidget">PythonQt.QtGui.QTabWidget</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./PythonQt.QtGui.html#QTabWidget">PythonQt.QtGui.QTabWidget</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -26637,7 +24207,7 @@ Returns:
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TRVTabWidget-__delattr__" href="#TRVTabWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="TRVTabWidget-__delattr__" href="#TRVTabWidget-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#typerig.gui.widgets.TRVTabWidget-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -26703,130 +24273,100 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#typerig.gui.widgets.TRVTabWidget-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="typerig.gui.widgets.TRVTabWidget.actionEvent"></a>
 
 ### `actionEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.actionEvent</span> = &lt;unbound qt slot py_q_actionEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.actionEvent</span> = \<unbound qt slot py_q_actionEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.actions"></a>
 
 ### `actions`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.actions</span> = &lt;unbound qt slot actions of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.actions</span> = \<unbound qt slot actions of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.activateWindow"></a>
 
 ### `activateWindow`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.activateWindow</span> = &lt;unbound qt slot activateWindow of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.activateWindow</span> = \<unbound qt slot activateWindow of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.addAction"></a>
 
 ### `addAction`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.addAction</span> = &lt;unbound qt slot addAction of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.addAction</span> = \<unbound qt slot addAction of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.addActions"></a>
 
 ### `addActions`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.addActions</span> = &lt;unbound qt slot addActions of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.addActions</span> = \<unbound qt slot addActions of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.addTab"></a>
 
 ### `addTab`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.addTab</span> = &lt;unbound qt slot addTab of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.addTab</span> = \<unbound qt slot addTab of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.adjustSize"></a>
 
 ### `adjustSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.adjustSize</span> = &lt;unbound qt slot adjustSize of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.adjustSize</span> = \<unbound qt slot adjustSize of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.backgroundRole"></a>
 
 ### `backgroundRole`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.backgroundRole</span> = &lt;unbound qt slot backgroundRole of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.backgroundRole</span> = \<unbound qt slot backgroundRole of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.backingStore"></a>
 
 ### `backingStore`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.backingStore</span> = &lt;unbound qt slot backingStore of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.backingStore</span> = \<unbound qt slot backingStore of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.blockSignals"></a>
 
 ### `blockSignals`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.blockSignals</span> = &lt;unbound qt slot blockSignals of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.blockSignals</span> = \<unbound qt slot blockSignals of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.changeEvent"></a>
 
 ### `changeEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.changeEvent</span> = &lt;unbound qt slot py_q_changeEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.changeEvent</span> = \<unbound qt slot py_q_changeEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.childAt"></a>
 
 ### `childAt`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.childAt</span> = &lt;unbound qt slot childAt of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.childAt</span> = \<unbound qt slot childAt of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.childEvent"></a>
 
 ### `childEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.childEvent</span> = &lt;unbound qt slot py_q_childEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.childEvent</span> = \<unbound qt slot py_q_childEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.children"></a>
 
 ### `children`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.children</span> = &lt;unbound qt slot children of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.children</span> = \<unbound qt slot children of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.className"></a>
 
 ### `className`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TRVTabWidget.className" href="#-typerig.gui.widgets.TRVTabWidget.className"><span class="function-name">typerig.gui.widgets.TRVTabWidget.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -26834,132 +24374,99 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRVTabWidget.clear"></a>
 
 ### `clear`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.clear</span> = &lt;unbound qt slot clear of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.clear</span> = \<unbound qt slot clear of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.clearFocus"></a>
 
 ### `clearFocus`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.clearFocus</span> = &lt;unbound qt slot clearFocus of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.clearFocus</span> = \<unbound qt slot clearFocus of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.clearMask"></a>
 
 ### `clearMask`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.clearMask</span> = &lt;unbound qt slot clearMask of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.clearMask</span> = \<unbound qt slot clearMask of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.close"></a>
 
 ### `close`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.close</span> = &lt;unbound qt slot close of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.close</span> = \<unbound qt slot close of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.closeEvent"></a>
 
 ### `closeEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.closeEvent</span> = &lt;unbound qt slot py_q_closeEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.closeEvent</span> = \<unbound qt slot py_q_closeEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.colorCount"></a>
 
 ### `colorCount`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.colorCount</span> = &lt;unbound qt slot colorCount of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.colorCount</span> = \<unbound qt slot colorCount of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.connect"></a>
 
 ### `connect`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.connect</span> = &lt;unbound qt slot connect of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.connect</span> = \<unbound qt slot connect of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.contentsMargins"></a>
 
 ### `contentsMargins`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.contentsMargins</span> = &lt;unbound qt slot contentsMargins of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.contentsMargins</span> = \<unbound qt slot contentsMargins of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.contentsRect"></a>
 
 ### `contentsRect`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.contentsRect</span> = &lt;unbound qt slot contentsRect of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.contentsRect</span> = \<unbound qt slot contentsRect of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.contextMenuEvent"></a>
 
 ### `contextMenuEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.contextMenuEvent</span> = &lt;unbound qt slot py_q_contextMenuEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.contextMenuEvent</span> = \<unbound qt slot py_q_contextMenuEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.cornerWidget"></a>
 
 ### `cornerWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.cornerWidget</span> = &lt;unbound qt slot cornerWidget of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.cornerWidget</span> = \<unbound qt slot cornerWidget of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.createWindowContainer"></a>
 
 ### `createWindowContainer`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.createWindowContainer</span> = &lt;unbound qt slot static_QWidget_createWindowContainer of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.createWindowContainer</span> = \<unbound qt slot static_QWidget_createWindowContainer of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.createWinId"></a>
 
 ### `createWinId`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.createWinId</span> = &lt;unbound qt slot createWinId of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.createWinId</span> = \<unbound qt slot createWinId of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.currentWidget"></a>
 
 ### `currentWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.currentWidget</span> = &lt;unbound qt slot currentWidget of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.currentWidget</span> = \<unbound qt slot currentWidget of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.customEvent"></a>
 
 ### `customEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.customEvent</span> = &lt;unbound qt slot py_q_customEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.customEvent</span> = \<unbound qt slot py_q_customEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.delete"></a>
 
 ### `delete`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TRVTabWidget.delete" href="#-typerig.gui.widgets.TRVTabWidget.delete"><span class="function-name">typerig.gui.widgets.TRVTabWidget.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -26967,348 +24474,261 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRVTabWidget.deleteLater"></a>
 
 ### `deleteLater`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.deleteLater</span> = &lt;unbound qt slot deleteLater of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.deleteLater</span> = \<unbound qt slot deleteLater of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.depth"></a>
 
 ### `depth`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.depth</span> = &lt;unbound qt slot depth of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.depth</span> = \<unbound qt slot depth of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.destroy"></a>
 
 ### `destroy`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.destroy</span> = &lt;unbound qt slot destroy of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.destroy</span> = \<unbound qt slot destroy of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.devicePixelRatio"></a>
 
 ### `devicePixelRatio`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.devicePixelRatio</span> = &lt;unbound qt slot devicePixelRatio of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.devicePixelRatio</span> = \<unbound qt slot devicePixelRatio of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.devicePixelRatioF"></a>
 
 ### `devicePixelRatioF`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.devicePixelRatioF</span> = &lt;unbound qt slot devicePixelRatioF of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.devicePixelRatioF</span> = \<unbound qt slot devicePixelRatioF of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.devicePixelRatioFScale"></a>
 
 ### `devicePixelRatioFScale`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.devicePixelRatioFScale</span> = &lt;unbound qt slot static_QPaintDevice_devicePixelRatioFScale of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.devicePixelRatioFScale</span> = \<unbound qt slot static_QPaintDevice_devicePixelRatioFScale of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.devType"></a>
 
 ### `devType`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.devType</span> = &lt;unbound qt slot py_q_devType of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.devType</span> = \<unbound qt slot py_q_devType of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.disconnect"></a>
 
 ### `disconnect`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.disconnect</span> = &lt;unbound qt slot disconnect of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.disconnect</span> = \<unbound qt slot disconnect of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.dragEnterEvent"></a>
 
 ### `dragEnterEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.dragEnterEvent</span> = &lt;unbound qt slot py_q_dragEnterEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.dragEnterEvent</span> = \<unbound qt slot py_q_dragEnterEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.dragLeaveEvent"></a>
 
 ### `dragLeaveEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.dragLeaveEvent</span> = &lt;unbound qt slot py_q_dragLeaveEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.dragLeaveEvent</span> = \<unbound qt slot py_q_dragLeaveEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.dragMoveEvent"></a>
 
 ### `dragMoveEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.dragMoveEvent</span> = &lt;unbound qt slot py_q_dragMoveEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.dragMoveEvent</span> = \<unbound qt slot py_q_dragMoveEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.dropEvent"></a>
 
 ### `dropEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.dropEvent</span> = &lt;unbound qt slot py_q_dropEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.dropEvent</span> = \<unbound qt slot py_q_dropEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.dumpObjectInfo"></a>
 
 ### `dumpObjectInfo`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.dumpObjectTree"></a>
 
 ### `dumpObjectTree`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.dynamicPropertyNames"></a>
 
 ### `dynamicPropertyNames`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.effectiveWinId"></a>
 
 ### `effectiveWinId`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.effectiveWinId</span> = &lt;unbound qt slot effectiveWinId of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.effectiveWinId</span> = \<unbound qt slot effectiveWinId of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.ensurePolished"></a>
 
 ### `ensurePolished`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.ensurePolished</span> = &lt;unbound qt slot ensurePolished of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.ensurePolished</span> = \<unbound qt slot ensurePolished of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.enterEvent"></a>
 
 ### `enterEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.enterEvent</span> = &lt;unbound qt slot py_q_enterEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.enterEvent</span> = \<unbound qt slot py_q_enterEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.event"></a>
 
 ### `event`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.event</span> = &lt;unbound qt slot py_q_event of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.event</span> = \<unbound qt slot py_q_event of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.eventFilter"></a>
 
 ### `eventFilter`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.eventFilter</span> = \<unbound qt slot py_q_eventFilter of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.findChild"></a>
 
 ### `findChild`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.findChild</span> = &lt;unbound qt slot findChild of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.findChild</span> = \<unbound qt slot findChild of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.findChildren"></a>
 
 ### `findChildren`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.findChildren</span> = &lt;unbound qt slot findChildren of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.findChildren</span> = \<unbound qt slot findChildren of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.focusInEvent"></a>
 
 ### `focusInEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.focusInEvent</span> = &lt;unbound qt slot py_q_focusInEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.focusInEvent</span> = \<unbound qt slot py_q_focusInEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.focusNextChild"></a>
 
 ### `focusNextChild`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.focusNextChild</span> = &lt;unbound qt slot focusNextChild of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.focusNextChild</span> = \<unbound qt slot focusNextChild of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.focusNextPrevChild"></a>
 
 ### `focusNextPrevChild`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.focusNextPrevChild</span> = &lt;unbound qt slot py_q_focusNextPrevChild of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.focusNextPrevChild</span> = \<unbound qt slot py_q_focusNextPrevChild of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.focusOutEvent"></a>
 
 ### `focusOutEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.focusOutEvent</span> = &lt;unbound qt slot py_q_focusOutEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.focusOutEvent</span> = \<unbound qt slot py_q_focusOutEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.focusPreviousChild"></a>
 
 ### `focusPreviousChild`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.focusPreviousChild</span> = &lt;unbound qt slot focusPreviousChild of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.focusPreviousChild</span> = \<unbound qt slot focusPreviousChild of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.focusProxy"></a>
 
 ### `focusProxy`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.focusProxy</span> = &lt;unbound qt slot focusProxy of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.focusProxy</span> = \<unbound qt slot focusProxy of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.focusWidget"></a>
 
 ### `focusWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.focusWidget</span> = &lt;unbound qt slot focusWidget of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.focusWidget</span> = \<unbound qt slot focusWidget of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.foregroundRole"></a>
 
 ### `foregroundRole`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.foregroundRole</span> = &lt;unbound qt slot foregroundRole of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.foregroundRole</span> = \<unbound qt slot foregroundRole of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.grab"></a>
 
 ### `grab`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.grab</span> = &lt;unbound qt slot grab of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.grab</span> = \<unbound qt slot grab of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.grabGesture"></a>
 
 ### `grabGesture`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.grabGesture</span> = &lt;unbound qt slot grabGesture of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.grabGesture</span> = \<unbound qt slot grabGesture of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.grabKeyboard"></a>
 
 ### `grabKeyboard`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.grabKeyboard</span> = &lt;unbound qt slot grabKeyboard of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.grabKeyboard</span> = \<unbound qt slot grabKeyboard of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.grabMouse"></a>
 
 ### `grabMouse`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.grabMouse</span> = &lt;unbound qt slot grabMouse of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.grabMouse</span> = \<unbound qt slot grabMouse of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.grabShortcut"></a>
 
 ### `grabShortcut`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.grabShortcut</span> = &lt;unbound qt slot grabShortcut of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.grabShortcut</span> = \<unbound qt slot grabShortcut of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.graphicsEffect"></a>
 
 ### `graphicsEffect`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.graphicsEffect</span> = &lt;unbound qt slot graphicsEffect of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.graphicsEffect</span> = \<unbound qt slot graphicsEffect of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.graphicsProxyWidget"></a>
 
 ### `graphicsProxyWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.graphicsProxyWidget</span> = &lt;unbound qt slot graphicsProxyWidget of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.graphicsProxyWidget</span> = \<unbound qt slot graphicsProxyWidget of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.hasFocus"></a>
 
 ### `hasFocus`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.hasFocus</span> = &lt;unbound qt slot hasFocus of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.hasFocus</span> = \<unbound qt slot hasFocus of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.hasHeightForWidth"></a>
 
 ### `hasHeightForWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.hasHeightForWidth</span> = &lt;unbound qt slot py_q_hasHeightForWidth of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.hasHeightForWidth</span> = \<unbound qt slot py_q_hasHeightForWidth of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.hasMouseTracking"></a>
 
 ### `hasMouseTracking`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.hasMouseTracking</span> = &lt;unbound qt slot hasMouseTracking of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.hasMouseTracking</span> = \<unbound qt slot hasMouseTracking of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.heightForWidth"></a>
 
 ### `heightForWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.heightForWidth</span> = &lt;unbound qt slot py_q_heightForWidth of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.heightForWidth</span> = \<unbound qt slot py_q_heightForWidth of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.heightMM"></a>
 
 ### `heightMM`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.heightMM</span> = &lt;unbound qt slot heightMM of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.heightMM</span> = \<unbound qt slot heightMM of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.help"></a>
 
 ### `help`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TRVTabWidget.help" href="#-typerig.gui.widgets.TRVTabWidget.help"><span class="function-name">typerig.gui.widgets.TRVTabWidget.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -27316,36 +24736,27 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRVTabWidget.hide"></a>
 
 ### `hide`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.hide</span> = &lt;unbound qt slot hide of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.hide</span> = \<unbound qt slot hide of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.hideEvent"></a>
 
 ### `hideEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.hideEvent</span> = &lt;unbound qt slot py_q_hideEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.hideEvent</span> = \<unbound qt slot py_q_hideEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.indexOf"></a>
 
 ### `indexOf`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.indexOf</span> = &lt;unbound qt slot indexOf of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.indexOf</span> = \<unbound qt slot indexOf of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.inherits"></a>
 
 ### `inherits`
-
 
 <dl class="function"><dt><a name="-typerig.gui.widgets.TRVTabWidget.inherits" href="#-typerig.gui.widgets.TRVTabWidget.inherits"><span class="function-name">typerig.gui.widgets.TRVTabWidget.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -27353,1643 +24764,1232 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.gui.widgets.TRVTabWidget.initPainter"></a>
 
 ### `initPainter`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.initPainter</span> = &lt;unbound qt slot py_q_initPainter of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.initPainter</span> = \<unbound qt slot py_q_initPainter of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.initStyleOption"></a>
 
 ### `initStyleOption`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.initStyleOption</span> = &lt;unbound qt slot initStyleOption of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.initStyleOption</span> = \<unbound qt slot initStyleOption of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.inputMethodEvent"></a>
 
 ### `inputMethodEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.inputMethodEvent</span> = &lt;unbound qt slot py_q_inputMethodEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.inputMethodEvent</span> = \<unbound qt slot py_q_inputMethodEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.inputMethodQuery"></a>
 
 ### `inputMethodQuery`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.inputMethodQuery</span> = &lt;unbound qt slot py_q_inputMethodQuery of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.inputMethodQuery</span> = \<unbound qt slot py_q_inputMethodQuery of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.insertAction"></a>
 
 ### `insertAction`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.insertAction</span> = &lt;unbound qt slot insertAction of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.insertAction</span> = \<unbound qt slot insertAction of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.insertActions"></a>
 
 ### `insertActions`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.insertActions</span> = &lt;unbound qt slot insertActions of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.insertActions</span> = \<unbound qt slot insertActions of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.insertTab"></a>
 
 ### `insertTab`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.insertTab</span> = &lt;unbound qt slot insertTab of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.insertTab</span> = \<unbound qt slot insertTab of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.installEventFilter"></a>
 
 ### `installEventFilter`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.installEventFilter</span> = &lt;unbound qt slot installEventFilter of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.installEventFilter</span> = \<unbound qt slot installEventFilter of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.isAncestorOf"></a>
 
 ### `isAncestorOf`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.isAncestorOf</span> = &lt;unbound qt slot isAncestorOf of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.isAncestorOf</span> = \<unbound qt slot isAncestorOf of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.isEnabled"></a>
 
 ### `isEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.isEnabled</span> = &lt;unbound qt slot isEnabled of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.isEnabled</span> = \<unbound qt slot isEnabled of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.isEnabledTo"></a>
 
 ### `isEnabledTo`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.isEnabledTo</span> = &lt;unbound qt slot isEnabledTo of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.isEnabledTo</span> = \<unbound qt slot isEnabledTo of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.isFullScreen"></a>
 
 ### `isFullScreen`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.isFullScreen</span> = &lt;unbound qt slot isFullScreen of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.isFullScreen</span> = \<unbound qt slot isFullScreen of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.isHidden"></a>
 
 ### `isHidden`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.isHidden</span> = &lt;unbound qt slot isHidden of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.isHidden</span> = \<unbound qt slot isHidden of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.isLeftToRight"></a>
 
 ### `isLeftToRight`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.isLeftToRight</span> = &lt;unbound qt slot isLeftToRight of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.isLeftToRight</span> = \<unbound qt slot isLeftToRight of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.isMaximized"></a>
 
 ### `isMaximized`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.isMaximized</span> = &lt;unbound qt slot isMaximized of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.isMaximized</span> = \<unbound qt slot isMaximized of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.isMinimized"></a>
 
 ### `isMinimized`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.isMinimized</span> = &lt;unbound qt slot isMinimized of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.isMinimized</span> = \<unbound qt slot isMinimized of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.isModal"></a>
 
 ### `isModal`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.isModal</span> = &lt;unbound qt slot isModal of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.isModal</span> = \<unbound qt slot isModal of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.isMovable"></a>
 
 ### `isMovable`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.isMovable</span> = &lt;unbound qt slot isMovable of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.isMovable</span> = \<unbound qt slot isMovable of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.isRightToLeft"></a>
 
 ### `isRightToLeft`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.isRightToLeft</span> = &lt;unbound qt slot isRightToLeft of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.isRightToLeft</span> = \<unbound qt slot isRightToLeft of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.isSignalConnected"></a>
 
 ### `isSignalConnected`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.isSignalConnected</span> = \<unbound qt slot isSignalConnected of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.isTabEnabled"></a>
 
 ### `isTabEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.isTabEnabled</span> = &lt;unbound qt slot isTabEnabled of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.isTabEnabled</span> = \<unbound qt slot isTabEnabled of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.isVisible"></a>
 
 ### `isVisible`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.isVisible</span> = &lt;unbound qt slot isVisible of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.isVisible</span> = \<unbound qt slot isVisible of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.isVisibleTo"></a>
 
 ### `isVisibleTo`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.isVisibleTo</span> = &lt;unbound qt slot isVisibleTo of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.isVisibleTo</span> = \<unbound qt slot isVisibleTo of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.isWidgetType"></a>
 
 ### `isWidgetType`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.isWidgetType</span> = &lt;unbound qt slot isWidgetType of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.isWidgetType</span> = \<unbound qt slot isWidgetType of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.isWindow"></a>
 
 ### `isWindow`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.isWindow</span> = &lt;unbound qt slot isWindow of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.isWindow</span> = \<unbound qt slot isWindow of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.isWindowModified"></a>
 
 ### `isWindowModified`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.isWindowModified</span> = &lt;unbound qt slot isWindowModified of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.isWindowModified</span> = \<unbound qt slot isWindowModified of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.isWindowType"></a>
 
 ### `isWindowType`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.isWindowType</span> = &lt;unbound qt slot isWindowType of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.isWindowType</span> = \<unbound qt slot isWindowType of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.keyboardGrabber"></a>
 
 ### `keyboardGrabber`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.keyboardGrabber</span> = &lt;unbound qt slot static_QWidget_keyboardGrabber of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.keyboardGrabber</span> = \<unbound qt slot static_QWidget_keyboardGrabber of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.keyPressEvent"></a>
 
 ### `keyPressEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.keyPressEvent</span> = &lt;unbound qt slot py_q_keyPressEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.keyPressEvent</span> = \<unbound qt slot py_q_keyPressEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.keyReleaseEvent"></a>
 
 ### `keyReleaseEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.keyReleaseEvent</span> = &lt;unbound qt slot py_q_keyReleaseEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.keyReleaseEvent</span> = \<unbound qt slot py_q_keyReleaseEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.killTimer"></a>
 
 ### `killTimer`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.killTimer</span> = &lt;unbound qt slot killTimer of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.killTimer</span> = \<unbound qt slot killTimer of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.layout"></a>
 
 ### `layout`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.layout</span> = &lt;unbound qt slot layout of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.layout</span> = \<unbound qt slot layout of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.leaveEvent"></a>
 
 ### `leaveEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.leaveEvent</span> = &lt;unbound qt slot py_q_leaveEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.leaveEvent</span> = \<unbound qt slot py_q_leaveEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.logicalDpiX"></a>
 
 ### `logicalDpiX`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.logicalDpiX</span> = &lt;unbound qt slot logicalDpiX of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.logicalDpiX</span> = \<unbound qt slot logicalDpiX of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.logicalDpiY"></a>
 
 ### `logicalDpiY`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.logicalDpiY</span> = &lt;unbound qt slot logicalDpiY of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.logicalDpiY</span> = \<unbound qt slot logicalDpiY of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.lower"></a>
 
 ### `lower`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.lower</span> = &lt;unbound qt slot lower of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.lower</span> = \<unbound qt slot lower of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.mapFrom"></a>
 
 ### `mapFrom`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.mapFrom</span> = &lt;unbound qt slot mapFrom of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.mapFrom</span> = \<unbound qt slot mapFrom of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.mapFromGlobal"></a>
 
 ### `mapFromGlobal`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.mapFromGlobal</span> = &lt;unbound qt slot mapFromGlobal of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.mapFromGlobal</span> = \<unbound qt slot mapFromGlobal of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.mapFromParent"></a>
 
 ### `mapFromParent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.mapFromParent</span> = &lt;unbound qt slot mapFromParent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.mapFromParent</span> = \<unbound qt slot mapFromParent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.mapTo"></a>
 
 ### `mapTo`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.mapTo</span> = &lt;unbound qt slot mapTo of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.mapTo</span> = \<unbound qt slot mapTo of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.mapToGlobal"></a>
 
 ### `mapToGlobal`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.mapToGlobal</span> = &lt;unbound qt slot mapToGlobal of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.mapToGlobal</span> = \<unbound qt slot mapToGlobal of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.mapToParent"></a>
 
 ### `mapToParent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.mapToParent</span> = &lt;unbound qt slot mapToParent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.mapToParent</span> = \<unbound qt slot mapToParent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.mask"></a>
 
 ### `mask`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.mask</span> = &lt;unbound qt slot mask of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.mask</span> = \<unbound qt slot mask of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.metaObject"></a>
 
 ### `metaObject`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.metaObject</span> = &lt;unbound qt slot metaObject of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.metaObject</span> = \<unbound qt slot metaObject of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.metric"></a>
 
 ### `metric`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.metric</span> = &lt;unbound qt slot py_q_metric of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.metric</span> = \<unbound qt slot py_q_metric of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.mouseDoubleClickEvent"></a>
 
 ### `mouseDoubleClickEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.mouseDoubleClickEvent</span> = &lt;unbound qt slot py_q_mouseDoubleClickEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.mouseDoubleClickEvent</span> = \<unbound qt slot py_q_mouseDoubleClickEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.mouseGrabber"></a>
 
 ### `mouseGrabber`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.mouseGrabber</span> = &lt;unbound qt slot static_QWidget_mouseGrabber of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.mouseGrabber</span> = \<unbound qt slot static_QWidget_mouseGrabber of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.mouseMoveEvent"></a>
 
 ### `mouseMoveEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.mouseMoveEvent</span> = &lt;unbound qt slot py_q_mouseMoveEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.mouseMoveEvent</span> = \<unbound qt slot py_q_mouseMoveEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.mousePressEvent"></a>
 
 ### `mousePressEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.mousePressEvent</span> = &lt;unbound qt slot py_q_mousePressEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.mousePressEvent</span> = \<unbound qt slot py_q_mousePressEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.mouseReleaseEvent"></a>
 
 ### `mouseReleaseEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.mouseReleaseEvent</span> = &lt;unbound qt slot py_q_mouseReleaseEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.mouseReleaseEvent</span> = \<unbound qt slot py_q_mouseReleaseEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.move"></a>
 
 ### `move`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.move</span> = &lt;unbound qt slot move of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.move</span> = \<unbound qt slot move of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.moveEvent"></a>
 
 ### `moveEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.moveEvent</span> = &lt;unbound qt slot py_q_moveEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.moveEvent</span> = \<unbound qt slot py_q_moveEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.moveToThread"></a>
 
 ### `moveToThread`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.moveToThread</span> = &lt;unbound qt slot moveToThread of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.moveToThread</span> = \<unbound qt slot moveToThread of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.nativeEvent"></a>
 
 ### `nativeEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.nativeEvent</span> = &lt;unbound qt slot py_q_nativeEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.nativeEvent</span> = \<unbound qt slot py_q_nativeEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.nativeParentWidget"></a>
 
 ### `nativeParentWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.nativeParentWidget</span> = &lt;unbound qt slot nativeParentWidget of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.nativeParentWidget</span> = \<unbound qt slot nativeParentWidget of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.nextInFocusChain"></a>
 
 ### `nextInFocusChain`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.nextInFocusChain</span> = &lt;unbound qt slot nextInFocusChain of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.nextInFocusChain</span> = \<unbound qt slot nextInFocusChain of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.overrideWindowFlags"></a>
 
 ### `overrideWindowFlags`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.overrideWindowFlags</span> = &lt;unbound qt slot overrideWindowFlags of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.overrideWindowFlags</span> = \<unbound qt slot overrideWindowFlags of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.overrideWindowState"></a>
 
 ### `overrideWindowState`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.overrideWindowState</span> = &lt;unbound qt slot overrideWindowState of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.overrideWindowState</span> = \<unbound qt slot overrideWindowState of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.paintEngine"></a>
 
 ### `paintEngine`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.paintEngine</span> = &lt;unbound qt slot py_q_paintEngine of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.paintEngine</span> = \<unbound qt slot py_q_paintEngine of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.paintEvent"></a>
 
 ### `paintEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.paintEvent</span> = &lt;unbound qt slot py_q_paintEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.paintEvent</span> = \<unbound qt slot py_q_paintEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.paintingActive"></a>
 
 ### `paintingActive`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.paintingActive</span> = &lt;unbound qt slot paintingActive of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.paintingActive</span> = \<unbound qt slot paintingActive of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.parent"></a>
 
 ### `parent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.parent</span> = &lt;unbound qt slot parent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.parent</span> = \<unbound qt slot parent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.parentWidget"></a>
 
 ### `parentWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.parentWidget</span> = &lt;unbound qt slot parentWidget of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.parentWidget</span> = \<unbound qt slot parentWidget of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.physicalDpiX"></a>
 
 ### `physicalDpiX`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.physicalDpiX</span> = &lt;unbound qt slot physicalDpiX of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.physicalDpiX</span> = \<unbound qt slot physicalDpiX of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.physicalDpiY"></a>
 
 ### `physicalDpiY`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.physicalDpiY</span> = &lt;unbound qt slot physicalDpiY of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.physicalDpiY</span> = \<unbound qt slot physicalDpiY of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.previousInFocusChain"></a>
 
 ### `previousInFocusChain`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.previousInFocusChain</span> = &lt;unbound qt slot previousInFocusChain of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.previousInFocusChain</span> = \<unbound qt slot previousInFocusChain of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.property"></a>
 
 ### `property`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.property</span> = &lt;unbound qt slot property of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.property</span> = \<unbound qt slot property of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.raise"></a>
 
 ### `raise`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.raise</span> = &lt;unbound qt slot raise of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.raise</span> = \<unbound qt slot raise of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.redirected"></a>
 
 ### `redirected`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.redirected</span> = &lt;unbound qt slot py_q_redirected of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.redirected</span> = \<unbound qt slot py_q_redirected of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.releaseKeyboard"></a>
 
 ### `releaseKeyboard`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.releaseKeyboard</span> = &lt;unbound qt slot releaseKeyboard of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.releaseKeyboard</span> = \<unbound qt slot releaseKeyboard of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.releaseMouse"></a>
 
 ### `releaseMouse`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.releaseMouse</span> = &lt;unbound qt slot releaseMouse of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.releaseMouse</span> = \<unbound qt slot releaseMouse of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.releaseShortcut"></a>
 
 ### `releaseShortcut`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.releaseShortcut</span> = &lt;unbound qt slot releaseShortcut of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.releaseShortcut</span> = \<unbound qt slot releaseShortcut of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.removeAction"></a>
 
 ### `removeAction`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.removeAction</span> = &lt;unbound qt slot removeAction of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.removeAction</span> = \<unbound qt slot removeAction of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.removeEventFilter"></a>
 
 ### `removeEventFilter`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.removeEventFilter</span> = \<unbound qt slot removeEventFilter of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.removeTab"></a>
 
 ### `removeTab`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.removeTab</span> = &lt;unbound qt slot removeTab of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.removeTab</span> = \<unbound qt slot removeTab of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.render"></a>
 
 ### `render`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.render</span> = &lt;unbound qt slot render of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.render</span> = \<unbound qt slot render of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.repaint"></a>
 
 ### `repaint`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.repaint</span> = &lt;unbound qt slot repaint of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.repaint</span> = \<unbound qt slot repaint of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.resize"></a>
 
 ### `resize`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.resize</span> = &lt;unbound qt slot resize of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.resize</span> = \<unbound qt slot resize of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.resizeEvent"></a>
 
 ### `resizeEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.resizeEvent</span> = &lt;unbound qt slot py_q_resizeEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.resizeEvent</span> = \<unbound qt slot py_q_resizeEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.restoreGeometry"></a>
 
 ### `restoreGeometry`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.restoreGeometry</span> = &lt;unbound qt slot restoreGeometry of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.restoreGeometry</span> = \<unbound qt slot restoreGeometry of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.saveGeometry"></a>
 
 ### `saveGeometry`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.saveGeometry</span> = &lt;unbound qt slot saveGeometry of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.saveGeometry</span> = \<unbound qt slot saveGeometry of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.scroll"></a>
 
 ### `scroll`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.scroll</span> = &lt;unbound qt slot scroll of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.scroll</span> = \<unbound qt slot scroll of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.sender"></a>
 
 ### `sender`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.sender</span> = &lt;unbound qt slot sender of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.sender</span> = \<unbound qt slot sender of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.senderSignalIndex"></a>
 
 ### `senderSignalIndex`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setAcceptDrops"></a>
 
 ### `setAcceptDrops`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setAcceptDrops</span> = &lt;unbound qt slot setAcceptDrops of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setAcceptDrops</span> = \<unbound qt slot setAcceptDrops of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setAccessibleDescription"></a>
 
 ### `setAccessibleDescription`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setAccessibleDescription</span> = &lt;unbound qt slot setAccessibleDescription of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setAccessibleDescription</span> = \<unbound qt slot setAccessibleDescription of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setAccessibleName"></a>
 
 ### `setAccessibleName`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setAccessibleName</span> = &lt;unbound qt slot setAccessibleName of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setAccessibleName</span> = \<unbound qt slot setAccessibleName of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setAttribute"></a>
 
 ### `setAttribute`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setAttribute</span> = &lt;unbound qt slot setAttribute of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setAttribute</span> = \<unbound qt slot setAttribute of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setAutoFillBackground"></a>
 
 ### `setAutoFillBackground`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setAutoFillBackground</span> = &lt;unbound qt slot setAutoFillBackground of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setAutoFillBackground</span> = \<unbound qt slot setAutoFillBackground of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setBackgroundRole"></a>
 
 ### `setBackgroundRole`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setBackgroundRole</span> = &lt;unbound qt slot setBackgroundRole of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setBackgroundRole</span> = \<unbound qt slot setBackgroundRole of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setBaseSize"></a>
 
 ### `setBaseSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setBaseSize</span> = &lt;unbound qt slot setBaseSize of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setBaseSize</span> = \<unbound qt slot setBaseSize of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setContentsMargins"></a>
 
 ### `setContentsMargins`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setContentsMargins</span> = &lt;unbound qt slot setContentsMargins of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setContentsMargins</span> = \<unbound qt slot setContentsMargins of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setContextMenuPolicy"></a>
 
 ### `setContextMenuPolicy`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setContextMenuPolicy</span> = &lt;unbound qt slot setContextMenuPolicy of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setContextMenuPolicy</span> = \<unbound qt slot setContextMenuPolicy of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setCornerWidget"></a>
 
 ### `setCornerWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setCornerWidget</span> = &lt;unbound qt slot setCornerWidget of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setCornerWidget</span> = \<unbound qt slot setCornerWidget of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setCurrentIndex"></a>
 
 ### `setCurrentIndex`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setCurrentIndex</span> = &lt;unbound qt slot setCurrentIndex of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setCurrentIndex</span> = \<unbound qt slot setCurrentIndex of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setCurrentWidget"></a>
 
 ### `setCurrentWidget`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setCurrentWidget</span> = &lt;unbound qt slot setCurrentWidget of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setCurrentWidget</span> = \<unbound qt slot setCurrentWidget of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setCursor"></a>
 
 ### `setCursor`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setCursor</span> = &lt;unbound qt slot setCursor of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setCursor</span> = \<unbound qt slot setCursor of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setDisabled"></a>
 
 ### `setDisabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setDisabled</span> = &lt;unbound qt slot setDisabled of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setDisabled</span> = \<unbound qt slot setDisabled of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setDocumentMode"></a>
 
 ### `setDocumentMode`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setDocumentMode</span> = &lt;unbound qt slot setDocumentMode of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setDocumentMode</span> = \<unbound qt slot setDocumentMode of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setElideMode"></a>
 
 ### `setElideMode`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setElideMode</span> = &lt;unbound qt slot setElideMode of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setElideMode</span> = \<unbound qt slot setElideMode of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setEnabled"></a>
 
 ### `setEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setEnabled</span> = &lt;unbound qt slot setEnabled of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setEnabled</span> = \<unbound qt slot setEnabled of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setFixedHeight"></a>
 
 ### `setFixedHeight`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setFixedHeight</span> = &lt;unbound qt slot setFixedHeight of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setFixedHeight</span> = \<unbound qt slot setFixedHeight of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setFixedSize"></a>
 
 ### `setFixedSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setFixedSize</span> = &lt;unbound qt slot setFixedSize of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setFixedSize</span> = \<unbound qt slot setFixedSize of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setFixedWidth"></a>
 
 ### `setFixedWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setFixedWidth</span> = &lt;unbound qt slot setFixedWidth of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setFixedWidth</span> = \<unbound qt slot setFixedWidth of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setFocus"></a>
 
 ### `setFocus`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setFocus</span> = &lt;unbound qt slot setFocus of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setFocus</span> = \<unbound qt slot setFocus of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setFocusPolicy"></a>
 
 ### `setFocusPolicy`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setFocusPolicy</span> = &lt;unbound qt slot setFocusPolicy of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setFocusPolicy</span> = \<unbound qt slot setFocusPolicy of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setFocusProxy"></a>
 
 ### `setFocusProxy`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setFocusProxy</span> = &lt;unbound qt slot setFocusProxy of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setFocusProxy</span> = \<unbound qt slot setFocusProxy of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setFont"></a>
 
 ### `setFont`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setFont</span> = &lt;unbound qt slot setFont of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setFont</span> = \<unbound qt slot setFont of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setForegroundRole"></a>
 
 ### `setForegroundRole`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setForegroundRole</span> = &lt;unbound qt slot setForegroundRole of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setForegroundRole</span> = \<unbound qt slot setForegroundRole of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setGeometry"></a>
 
 ### `setGeometry`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setGeometry</span> = &lt;unbound qt slot setGeometry of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setGeometry</span> = \<unbound qt slot setGeometry of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setGraphicsEffect"></a>
 
 ### `setGraphicsEffect`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setGraphicsEffect</span> = &lt;unbound qt slot setGraphicsEffect of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setGraphicsEffect</span> = \<unbound qt slot setGraphicsEffect of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setHidden"></a>
 
 ### `setHidden`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setHidden</span> = &lt;unbound qt slot setHidden of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setHidden</span> = \<unbound qt slot setHidden of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setIconSize"></a>
 
 ### `setIconSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setIconSize</span> = &lt;unbound qt slot setIconSize of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setIconSize</span> = \<unbound qt slot setIconSize of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setInputMethodHints"></a>
 
 ### `setInputMethodHints`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setInputMethodHints</span> = &lt;unbound qt slot setInputMethodHints of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setInputMethodHints</span> = \<unbound qt slot setInputMethodHints of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setLayout"></a>
 
 ### `setLayout`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setLayout</span> = &lt;unbound qt slot setLayout of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setLayout</span> = \<unbound qt slot setLayout of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setLayoutDirection"></a>
 
 ### `setLayoutDirection`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setLayoutDirection</span> = &lt;unbound qt slot setLayoutDirection of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setLayoutDirection</span> = \<unbound qt slot setLayoutDirection of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setLocale"></a>
 
 ### `setLocale`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setLocale</span> = &lt;unbound qt slot setLocale of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setLocale</span> = \<unbound qt slot setLocale of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setMask"></a>
 
 ### `setMask`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setMask</span> = &lt;unbound qt slot setMask of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setMask</span> = \<unbound qt slot setMask of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setMaximumHeight"></a>
 
 ### `setMaximumHeight`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setMaximumHeight</span> = &lt;unbound qt slot setMaximumHeight of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setMaximumHeight</span> = \<unbound qt slot setMaximumHeight of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setMaximumSize"></a>
 
 ### `setMaximumSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setMaximumSize</span> = &lt;unbound qt slot setMaximumSize of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setMaximumSize</span> = \<unbound qt slot setMaximumSize of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setMaximumWidth"></a>
 
 ### `setMaximumWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setMaximumWidth</span> = &lt;unbound qt slot setMaximumWidth of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setMaximumWidth</span> = \<unbound qt slot setMaximumWidth of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setMinimumHeight"></a>
 
 ### `setMinimumHeight`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setMinimumHeight</span> = &lt;unbound qt slot setMinimumHeight of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setMinimumHeight</span> = \<unbound qt slot setMinimumHeight of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setMinimumSize"></a>
 
 ### `setMinimumSize`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setMinimumSize</span> = &lt;unbound qt slot setMinimumSize of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setMinimumSize</span> = \<unbound qt slot setMinimumSize of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setMinimumWidth"></a>
 
 ### `setMinimumWidth`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setMinimumWidth</span> = &lt;unbound qt slot setMinimumWidth of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setMinimumWidth</span> = \<unbound qt slot setMinimumWidth of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setMouseTracking"></a>
 
 ### `setMouseTracking`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setMouseTracking</span> = &lt;unbound qt slot setMouseTracking of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setMouseTracking</span> = \<unbound qt slot setMouseTracking of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setMovable"></a>
 
 ### `setMovable`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setMovable</span> = &lt;unbound qt slot setMovable of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setMovable</span> = \<unbound qt slot setMovable of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setObjectName"></a>
 
 ### `setObjectName`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setObjectName</span> = &lt;unbound qt slot setObjectName of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setObjectName</span> = \<unbound qt slot setObjectName of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setPalette"></a>
 
 ### `setPalette`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setPalette</span> = &lt;unbound qt slot setPalette of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setPalette</span> = \<unbound qt slot setPalette of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setParent"></a>
 
 ### `setParent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setParent</span> = &lt;unbound qt slot setParent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setParent</span> = \<unbound qt slot setParent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setProperty"></a>
 
 ### `setProperty`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setProperty</span> = &lt;unbound qt slot setProperty of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setProperty</span> = \<unbound qt slot setProperty of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setShortcutAutoRepeat"></a>
 
 ### `setShortcutAutoRepeat`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setShortcutAutoRepeat</span> = &lt;unbound qt slot setShortcutAutoRepeat of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setShortcutAutoRepeat</span> = \<unbound qt slot setShortcutAutoRepeat of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setShortcutEnabled"></a>
 
 ### `setShortcutEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setShortcutEnabled</span> = &lt;unbound qt slot setShortcutEnabled of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setShortcutEnabled</span> = \<unbound qt slot setShortcutEnabled of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setSizeIncrement"></a>
 
 ### `setSizeIncrement`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setSizeIncrement</span> = &lt;unbound qt slot setSizeIncrement of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setSizeIncrement</span> = \<unbound qt slot setSizeIncrement of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setSizePolicy"></a>
 
 ### `setSizePolicy`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setSizePolicy</span> = &lt;unbound qt slot setSizePolicy of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setSizePolicy</span> = \<unbound qt slot setSizePolicy of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setStatusTip"></a>
 
 ### `setStatusTip`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setStatusTip</span> = &lt;unbound qt slot setStatusTip of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setStatusTip</span> = \<unbound qt slot setStatusTip of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setStyle"></a>
 
 ### `setStyle`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setStyle</span> = &lt;unbound qt slot setStyle of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setStyle</span> = \<unbound qt slot setStyle of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setStyleSheet"></a>
 
 ### `setStyleSheet`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setStyleSheet</span> = &lt;unbound qt slot setStyleSheet of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setStyleSheet</span> = \<unbound qt slot setStyleSheet of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setTabBar"></a>
 
 ### `setTabBar`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabBar</span> = &lt;unbound qt slot setTabBar of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabBar</span> = \<unbound qt slot setTabBar of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setTabBarAutoHide"></a>
 
 ### `setTabBarAutoHide`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabBarAutoHide</span> = &lt;unbound qt slot setTabBarAutoHide of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabBarAutoHide</span> = \<unbound qt slot setTabBarAutoHide of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setTabEnabled"></a>
 
 ### `setTabEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabEnabled</span> = &lt;unbound qt slot setTabEnabled of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabEnabled</span> = \<unbound qt slot setTabEnabled of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setTabIcon"></a>
 
 ### `setTabIcon`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabIcon</span> = &lt;unbound qt slot setTabIcon of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabIcon</span> = \<unbound qt slot setTabIcon of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setTabOrder"></a>
 
 ### `setTabOrder`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabOrder</span> = &lt;unbound qt slot static_QWidget_setTabOrder of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabOrder</span> = \<unbound qt slot static_QWidget_setTabOrder of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setTabPosition"></a>
 
 ### `setTabPosition`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabPosition</span> = &lt;unbound qt slot setTabPosition of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabPosition</span> = \<unbound qt slot setTabPosition of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setTabsClosable"></a>
 
 ### `setTabsClosable`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabsClosable</span> = &lt;unbound qt slot setTabsClosable of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabsClosable</span> = \<unbound qt slot setTabsClosable of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setTabShape"></a>
 
 ### `setTabShape`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabShape</span> = &lt;unbound qt slot setTabShape of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabShape</span> = \<unbound qt slot setTabShape of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setTabText"></a>
 
 ### `setTabText`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabText</span> = &lt;unbound qt slot setTabText of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabText</span> = \<unbound qt slot setTabText of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setTabToolTip"></a>
 
 ### `setTabToolTip`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabToolTip</span> = &lt;unbound qt slot setTabToolTip of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabToolTip</span> = \<unbound qt slot setTabToolTip of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setTabWhatsThis"></a>
 
 ### `setTabWhatsThis`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabWhatsThis</span> = &lt;unbound qt slot setTabWhatsThis of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setTabWhatsThis</span> = \<unbound qt slot setTabWhatsThis of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setToolTip"></a>
 
 ### `setToolTip`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setToolTip</span> = &lt;unbound qt slot setToolTip of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setToolTip</span> = \<unbound qt slot setToolTip of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setToolTipDuration"></a>
 
 ### `setToolTipDuration`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setToolTipDuration</span> = &lt;unbound qt slot setToolTipDuration of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setToolTipDuration</span> = \<unbound qt slot setToolTipDuration of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setUpdatesEnabled"></a>
 
 ### `setUpdatesEnabled`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setUpdatesEnabled</span> = &lt;unbound qt slot setUpdatesEnabled of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setUpdatesEnabled</span> = \<unbound qt slot setUpdatesEnabled of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setUsesScrollButtons"></a>
 
 ### `setUsesScrollButtons`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setUsesScrollButtons</span> = &lt;unbound qt slot setUsesScrollButtons of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setUsesScrollButtons</span> = \<unbound qt slot setUsesScrollButtons of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setVisible"></a>
 
 ### `setVisible`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setVisible</span> = &lt;unbound qt slot py_q_setVisible of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setVisible</span> = \<unbound qt slot py_q_setVisible of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setWhatsThis"></a>
 
 ### `setWhatsThis`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWhatsThis</span> = &lt;unbound qt slot setWhatsThis of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWhatsThis</span> = \<unbound qt slot setWhatsThis of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setWindowFilePath"></a>
 
 ### `setWindowFilePath`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWindowFilePath</span> = &lt;unbound qt slot setWindowFilePath of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWindowFilePath</span> = \<unbound qt slot setWindowFilePath of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setWindowFlags"></a>
 
 ### `setWindowFlags`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWindowFlags</span> = &lt;unbound qt slot setWindowFlags of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWindowFlags</span> = \<unbound qt slot setWindowFlags of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setWindowIcon"></a>
 
 ### `setWindowIcon`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWindowIcon</span> = &lt;unbound qt slot setWindowIcon of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWindowIcon</span> = \<unbound qt slot setWindowIcon of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setWindowIconText"></a>
 
 ### `setWindowIconText`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWindowIconText</span> = &lt;unbound qt slot setWindowIconText of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWindowIconText</span> = \<unbound qt slot setWindowIconText of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setWindowModality"></a>
 
 ### `setWindowModality`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWindowModality</span> = &lt;unbound qt slot setWindowModality of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWindowModality</span> = \<unbound qt slot setWindowModality of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setWindowModified"></a>
 
 ### `setWindowModified`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWindowModified</span> = &lt;unbound qt slot setWindowModified of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWindowModified</span> = \<unbound qt slot setWindowModified of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setWindowOpacity"></a>
 
 ### `setWindowOpacity`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWindowOpacity</span> = &lt;unbound qt slot setWindowOpacity of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWindowOpacity</span> = \<unbound qt slot setWindowOpacity of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setWindowRole"></a>
 
 ### `setWindowRole`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWindowRole</span> = &lt;unbound qt slot setWindowRole of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWindowRole</span> = \<unbound qt slot setWindowRole of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setWindowState"></a>
 
 ### `setWindowState`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWindowState</span> = &lt;unbound qt slot setWindowState of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWindowState</span> = \<unbound qt slot setWindowState of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.setWindowTitle"></a>
 
 ### `setWindowTitle`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWindowTitle</span> = &lt;unbound qt slot setWindowTitle of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.setWindowTitle</span> = \<unbound qt slot setWindowTitle of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.sharedPainter"></a>
 
 ### `sharedPainter`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.sharedPainter</span> = &lt;unbound qt slot py_q_sharedPainter of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.sharedPainter</span> = \<unbound qt slot py_q_sharedPainter of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.show"></a>
 
 ### `show`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.show</span> = &lt;unbound qt slot show of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.show</span> = \<unbound qt slot show of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.showEvent"></a>
 
 ### `showEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.showEvent</span> = &lt;unbound qt slot py_q_showEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.showEvent</span> = \<unbound qt slot py_q_showEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.showFullScreen"></a>
 
 ### `showFullScreen`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.showFullScreen</span> = &lt;unbound qt slot showFullScreen of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.showFullScreen</span> = \<unbound qt slot showFullScreen of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.showMaximized"></a>
 
 ### `showMaximized`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.showMaximized</span> = &lt;unbound qt slot showMaximized of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.showMaximized</span> = \<unbound qt slot showMaximized of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.showMinimized"></a>
 
 ### `showMinimized`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.showMinimized</span> = &lt;unbound qt slot showMinimized of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.showMinimized</span> = \<unbound qt slot showMinimized of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.showNormal"></a>
 
 ### `showNormal`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.showNormal</span> = &lt;unbound qt slot showNormal of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.showNormal</span> = \<unbound qt slot showNormal of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.signalsBlocked"></a>
 
 ### `signalsBlocked`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.signalsBlocked</span> = \<unbound qt slot signalsBlocked of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.stackUnder"></a>
 
 ### `stackUnder`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.stackUnder</span> = &lt;unbound qt slot stackUnder of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.stackUnder</span> = \<unbound qt slot stackUnder of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.startTimer"></a>
 
 ### `startTimer`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.startTimer</span> = &lt;unbound qt slot startTimer of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.startTimer</span> = \<unbound qt slot startTimer of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.style"></a>
 
 ### `style`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.style</span> = &lt;unbound qt slot style of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.style</span> = \<unbound qt slot style of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.tabBar"></a>
 
 ### `tabBar`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.tabBar</span> = &lt;unbound qt slot tabBar of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.tabBar</span> = \<unbound qt slot tabBar of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.tabIcon"></a>
 
 ### `tabIcon`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.tabIcon</span> = &lt;unbound qt slot tabIcon of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.tabIcon</span> = \<unbound qt slot tabIcon of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.tabInserted"></a>
 
 ### `tabInserted`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.tabInserted</span> = &lt;unbound qt slot py_q_tabInserted of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.tabInserted</span> = \<unbound qt slot py_q_tabInserted of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.tabletEvent"></a>
 
 ### `tabletEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.tabletEvent</span> = &lt;unbound qt slot py_q_tabletEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.tabletEvent</span> = \<unbound qt slot py_q_tabletEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.tabRemoved"></a>
 
 ### `tabRemoved`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.tabRemoved</span> = &lt;unbound qt slot py_q_tabRemoved of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.tabRemoved</span> = \<unbound qt slot py_q_tabRemoved of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.tabText"></a>
 
 ### `tabText`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.tabText</span> = &lt;unbound qt slot tabText of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.tabText</span> = \<unbound qt slot tabText of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.tabToolTip"></a>
 
 ### `tabToolTip`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.tabToolTip</span> = &lt;unbound qt slot tabToolTip of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.tabToolTip</span> = \<unbound qt slot tabToolTip of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.tabWhatsThis"></a>
 
 ### `tabWhatsThis`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.tabWhatsThis</span> = &lt;unbound qt slot tabWhatsThis of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.tabWhatsThis</span> = \<unbound qt slot tabWhatsThis of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.testAttribute"></a>
 
 ### `testAttribute`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.testAttribute</span> = &lt;unbound qt slot testAttribute of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.testAttribute</span> = \<unbound qt slot testAttribute of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.thread"></a>
 
 ### `thread`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.thread</span> = &lt;unbound qt slot thread of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.thread</span> = \<unbound qt slot thread of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.timerEvent"></a>
 
 ### `timerEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.timerEvent</span> = \<unbound qt slot py_q_timerEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.tr"></a>
 
 ### `tr`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.tr</span> = &lt;unbound qt slot tr of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.tr</span> = \<unbound qt slot tr of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.underMouse"></a>
 
 ### `underMouse`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.underMouse</span> = &lt;unbound qt slot underMouse of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.underMouse</span> = \<unbound qt slot underMouse of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.ungrabGesture"></a>
 
 ### `ungrabGesture`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.ungrabGesture</span> = &lt;unbound qt slot ungrabGesture of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.ungrabGesture</span> = \<unbound qt slot ungrabGesture of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.unsetCursor"></a>
 
 ### `unsetCursor`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.unsetCursor</span> = &lt;unbound qt slot unsetCursor of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.unsetCursor</span> = \<unbound qt slot unsetCursor of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.unsetLayoutDirection"></a>
 
 ### `unsetLayoutDirection`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.unsetLayoutDirection</span> = &lt;unbound qt slot unsetLayoutDirection of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.unsetLayoutDirection</span> = \<unbound qt slot unsetLayoutDirection of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.unsetLocale"></a>
 
 ### `unsetLocale`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.unsetLocale</span> = &lt;unbound qt slot unsetLocale of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.unsetLocale</span> = \<unbound qt slot unsetLocale of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.update"></a>
 
 ### `update`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.update</span> = &lt;unbound qt slot update of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.update</span> = \<unbound qt slot update of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.updateGeometry"></a>
 
 ### `updateGeometry`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.updateGeometry</span> = &lt;unbound qt slot updateGeometry of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.updateGeometry</span> = \<unbound qt slot updateGeometry of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.visibleRegion"></a>
 
 ### `visibleRegion`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.visibleRegion</span> = &lt;unbound qt slot visibleRegion of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.visibleRegion</span> = \<unbound qt slot visibleRegion of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.wheelEvent"></a>
 
 ### `wheelEvent`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.wheelEvent</span> = &lt;unbound qt slot py_q_wheelEvent of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.wheelEvent</span> = \<unbound qt slot py_q_wheelEvent of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.widget"></a>
 
 ### `widget`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.widget</span> = &lt;unbound qt slot widget of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.widget</span> = \<unbound qt slot widget of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.widthMM"></a>
 
 ### `widthMM`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.widthMM</span> = &lt;unbound qt slot widthMM of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.widthMM</span> = \<unbound qt slot widthMM of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.window"></a>
 
 ### `window`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.window</span> = &lt;unbound qt slot window of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.window</span> = \<unbound qt slot window of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.windowFlags"></a>
 
 ### `windowFlags`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.windowFlags</span> = &lt;unbound qt slot windowFlags of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.windowFlags</span> = \<unbound qt slot windowFlags of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.windowHandle"></a>
 
 ### `windowHandle`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.windowHandle</span> = &lt;unbound qt slot windowHandle of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.windowHandle</span> = \<unbound qt slot windowHandle of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.windowRole"></a>
 
 ### `windowRole`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.windowRole</span> = &lt;unbound qt slot windowRole of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.windowRole</span> = \<unbound qt slot windowRole of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.windowState"></a>
 
 ### `windowState`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.windowState</span> = &lt;unbound qt slot windowState of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.windowState</span> = \<unbound qt slot windowState of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.windowType"></a>
 
 ### `windowType`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.windowType</span> = &lt;unbound qt slot windowType of QTabWidget type&gt;
-
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.windowType</span> = \<unbound qt slot windowType of QTabWidget type>
 
 <a name="typerig.gui.widgets.TRVTabWidget.winId"></a>
 
 ### `winId`
 
-
-<span class="other-name">typerig.gui.widgets.TRVTabWidget.winId</span> = &lt;unbound qt slot winId of QTabWidget type&gt;
+<span class="other-name">typerig.gui.widgets.TRVTabWidget.winId</span> = \<unbound qt slot winId of QTabWidget type>

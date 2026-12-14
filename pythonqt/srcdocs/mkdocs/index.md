@@ -1,4 +1,3 @@
-
 # FontLab 7 PythonQt API
 
 Version: 2020-08-09

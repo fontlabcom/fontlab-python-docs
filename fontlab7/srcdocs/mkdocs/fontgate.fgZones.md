@@ -1,15 +1,10 @@
-
-
 <a name="fontgate.fgZones"></a>
 
 # `fgZones`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgZones</span> = <a name="fontgate.fgZones" href="#fontgate.fgZones">class fgZones</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgZone objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgZones-__add__" href="#fgZones-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -123,18 +118,16 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgZones-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgZones.append"></a>
 
 ## `append`
-
 
 <dl class="function"><dt><a name="-fontgate.fgZones.append" href="#-fontgate.fgZones.append"><span class="function-name">fontgate.fgZones.append</span></a> = append<span class="argspec">(...)</span></dt><dd>
 
@@ -142,12 +135,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgZones.asList"></a>
 
 ## `asList`
-
 
 <dl class="function"><dt><a name="-fontgate.fgZones.asList" href="#-fontgate.fgZones.asList"><span class="function-name">fontgate.fgZones.asList</span></a> = asList<span class="argspec">(...)</span></dt><dd>
 
@@ -155,12 +145,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgZones.clean"></a>
 
 ## `clean`
-
 
 <dl class="function"><dt><a name="-fontgate.fgZones.clean" href="#-fontgate.fgZones.clean"><span class="function-name">fontgate.fgZones.clean</span></a> = clean<span class="argspec">(...)</span></dt><dd>
 
@@ -168,12 +155,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgZones.del"></a>
 
 ## `del`
-
 
 <dl class="function"><dt><a name="-fontgate.fgZones.del" href="#-fontgate.fgZones.del"><span class="function-name">fontgate.fgZones.del</span></a> = del<span class="argspec">(...)</span></dt><dd>
 
@@ -181,16 +165,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgZones.insert"></a>
 
 ## `insert`
-
 
 <dl class="function"><dt><a name="-fontgate.fgZones.insert" href="#-fontgate.fgZones.insert"><span class="function-name">fontgate.fgZones.insert</span></a> = insert<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">insert(position, item) - insert item into list at specified position</pre>
 
 </dd></dl>
-

@@ -20,12 +20,7 @@
  * IN THE SOFTWARE.
  */
 
-import {
-  Observable,
-  fromEvent,
-  map,
-  startWith
-} from "rxjs"
+import { Observable, fromEvent, map, startWith } from "rxjs";
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -35,8 +30,8 @@ import {
  * Viewport size
  */
 export interface ViewportSize {
-  width: number                        /* Viewport width */
-  height: number                       /* Viewport height */
+	width: number /* Viewport width */;
+	height: number /* Viewport height */;
 }
 
 /* ----------------------------------------------------------------------------
@@ -49,10 +44,10 @@ export interface ViewportSize {
  * @returns Viewport size
  */
 export function getViewportSize(): ViewportSize {
-  return {
-    width:  innerWidth,
-    height: innerHeight
-  }
+	return {
+		width: innerWidth,
+		height: innerHeight,
+	};
 }
 
 /* ------------------------------------------------------------------------- */
@@ -63,9 +58,8 @@ export function getViewportSize(): ViewportSize {
  * @returns Viewport size observable
  */
 export function watchViewportSize(): Observable<ViewportSize> {
-  return fromEvent(window, "resize", { passive: true })
-    .pipe(
-      map(getViewportSize),
-      startWith(getViewportSize())
-    )
+	return fromEvent(window, "resize", { passive: true }).pipe(
+		map(getViewportSize),
+		startWith(getViewportSize()),
+	);
 }

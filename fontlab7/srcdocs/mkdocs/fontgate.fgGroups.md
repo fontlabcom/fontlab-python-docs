@@ -1,19 +1,14 @@
-
-
 <a name="fontgate.fgGroups"></a>
 
 # `fgGroups`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgGroups</span> = <a name="fontgate.fgGroups" href="#fontgate.fgGroups">class fgGroups</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Glyph groups list
 
 Constructors:
   fgGroups() - default
   fgGroups(fgDataOwnerData) - parametric</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGroups-__add__" href="#fgGroups-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -162,18 +157,16 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgGroups-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgGroups.asDict"></a>
 
 ## `asDict`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGroups.asDict" href="#-fontgate.fgGroups.asDict"><span class="function-name">fontgate.fgGroups.asDict</span></a> = asDict<span class="argspec">(...)</span></dt><dd>
 
@@ -181,12 +174,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGroups.clear"></a>
 
 ## `clear`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGroups.clear" href="#-fontgate.fgGroups.clear"><span class="function-name">fontgate.fgGroups.clear</span></a> = clear<span class="argspec">(...)</span></dt><dd>
 
@@ -194,12 +184,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGroups.fromDict"></a>
 
 ## `fromDict`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGroups.fromDict" href="#-fontgate.fgGroups.fromDict"><span class="function-name">fontgate.fgGroups.fromDict</span></a> = fromDict<span class="argspec">(...)</span></dt><dd>
 
@@ -207,12 +194,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGroups.get"></a>
 
 ## `get`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGroups.get" href="#-fontgate.fgGroups.get"><span class="function-name">fontgate.fgGroups.get</span></a> = get<span class="argspec">(...)</span></dt><dd>
 
@@ -220,12 +204,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGroups.getCompiled"></a>
 
 ## `getCompiled`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGroups.getCompiled" href="#-fontgate.fgGroups.getCompiled"><span class="function-name">fontgate.fgGroups.getCompiled</span></a> = getCompiled<span class="argspec">(...)</span></dt><dd>
 
@@ -233,12 +214,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGroups.has_key"></a>
 
 ## `has_key`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGroups.has_key" href="#-fontgate.fgGroups.has_key"><span class="function-name">fontgate.fgGroups.has_key</span></a> = has_key<span class="argspec">(...)</span></dt><dd>
 
@@ -246,12 +224,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGroups.items"></a>
 
 ## `items`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGroups.items" href="#-fontgate.fgGroups.items"><span class="function-name">fontgate.fgGroups.items</span></a> = items<span class="argspec">(...)</span></dt><dd>
 
@@ -259,12 +234,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGroups.keys"></a>
 
 ## `keys`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGroups.keys" href="#-fontgate.fgGroups.keys"><span class="function-name">fontgate.fgGroups.keys</span></a> = keys<span class="argspec">(...)</span></dt><dd>
 
@@ -272,12 +244,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGroups.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGroups.remove" href="#-fontgate.fgGroups.remove"><span class="function-name">fontgate.fgGroups.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -285,12 +254,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGroups.rename"></a>
 
 ## `rename`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGroups.rename" href="#-fontgate.fgGroups.rename"><span class="function-name">fontgate.fgGroups.rename</span></a> = rename<span class="argspec">(...)</span></dt><dd>
 
@@ -298,16 +264,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGroups.values"></a>
 
 ## `values`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGroups.values" href="#-fontgate.fgGroups.values"><span class="function-name">fontgate.fgGroups.values</span></a> = values<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">list(fgGroup) values()</pre>
 
 </dd></dl>
-

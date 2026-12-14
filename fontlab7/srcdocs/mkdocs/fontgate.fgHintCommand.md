@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgHintCommand"></a>
 
 # `fgHintCommand`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgHintCommand</span> = <a name="fontgate.fgHintCommand" href="#fontgate.fgHintCommand">class fgHintCommand</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">HintCommand representation
 
@@ -14,7 +10,6 @@ Constructors:
   fgHintCommand() - default
   fgHintCommand(fgHintCommand) - copy
   fgHintCommand(code, index) - parametric, possible values for code are 'none'/'hintH'/'hintV'/'replace'</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgHintCommand-__cmp__" href="#fgHintCommand-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -52,7 +47,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>code</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>code</dt>
 <dd>
 
 <pre class="doc" markdown="0">('none'/'hintH'/'hintV'/'replace') code</pre>
@@ -81,18 +76,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgHintCommand-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgHintCommand.code"></a>
 
 ## `code`
-
 
 <dl class="descriptor"><dt>fontgate.fgHintCommand.code</dt>
 <dd>
@@ -102,12 +95,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgHintCommand.index"></a>
 
 ## `index`
-
 
 <dl class="descriptor"><dt>fontgate.fgHintCommand.index</dt>
 <dd>
@@ -117,12 +107,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgHintCommand.pointName"></a>
 
 ## `pointName`
-
 
 <dl class="descriptor"><dt>fontgate.fgHintCommand.pointName</dt>
 <dd>
@@ -132,12 +119,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgHintCommand.subrIndex"></a>
 
 ## `subrIndex`
-
 
 <dl class="descriptor"><dt>fontgate.fgHintCommand.subrIndex</dt>
 <dd>
@@ -146,4 +130,3 @@ Constructors:
 
 </dd>
 </dl>
-

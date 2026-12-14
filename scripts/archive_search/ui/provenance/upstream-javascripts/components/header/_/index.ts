@@ -21,39 +21,39 @@
  */
 
 import {
-  Observable,
-  Subject,
-  bufferCount,
-  combineLatest,
-  combineLatestWith,
-  defer,
-  distinctUntilChanged,
-  distinctUntilKeyChanged,
-  endWith,
-  filter,
-  from,
-  ignoreElements,
-  map,
-  mergeMap,
-  mergeWith,
-  of,
-  shareReplay,
-  startWith,
-  switchMap,
-  takeUntil
-} from "rxjs"
+	Observable,
+	Subject,
+	bufferCount,
+	combineLatest,
+	combineLatestWith,
+	defer,
+	distinctUntilChanged,
+	distinctUntilKeyChanged,
+	endWith,
+	filter,
+	from,
+	ignoreElements,
+	map,
+	mergeMap,
+	mergeWith,
+	of,
+	shareReplay,
+	startWith,
+	switchMap,
+	takeUntil,
+} from "rxjs";
 
-import { feature } from "~/_"
+import { feature } from "~/_";
 import {
-  Viewport,
-  getElements,
-  watchElementSize,
-  watchToggle
-} from "~/browser"
+	Viewport,
+	getElements,
+	watchElementSize,
+	watchToggle,
+} from "~/browser";
 
-import { Component } from "../../_"
-import { Main } from "../../main"
-import { Tooltip, mountTooltip } from "../../tooltip"
+import { Component } from "../../_";
+import { Main } from "../../main";
+import { Tooltip, mountTooltip } from "../../tooltip";
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -63,8 +63,8 @@ import { Tooltip, mountTooltip } from "../../tooltip"
  * Header
  */
 export interface Header {
-  height: number                       /* Header visible height */
-  hidden: boolean                      /* Header is hidden */
+	height: number /* Header visible height */;
+	hidden: boolean /* Header is hidden */;
 }
 
 /* ----------------------------------------------------------------------------
@@ -75,9 +75,9 @@ export interface Header {
  * Dependencies
  */
 interface Dependencies {
-  viewport$: Observable<Viewport>      /* Viewport observable */
-  header$: Observable<Header>          /* Header observable */
-  main$: Observable<Main>              /* Main area observable */
+	viewport$: Observable<Viewport> /* Viewport observable */;
+	header$: Observable<Header> /* Header observable */;
+	main$: Observable<Main> /* Main area observable */;
 }
 
 /* ----------------------------------------------------------------------------
@@ -94,38 +94,34 @@ interface Dependencies {
  *
  * @returns Toggle observable
  */
-function isHidden(
-  { viewport$ }: Pick<Dependencies, "viewport$">
-): Observable<boolean> {
-  if (!feature("header.autohide"))
-    return of(false)
+function isHidden({
+	viewport$,
+}: Pick<Dependencies, "viewport$">): Observable<boolean> {
+	if (!feature("header.autohide")) return of(false);
 
-  /* Compute direction and turning point */
-  const direction$ = viewport$
-    .pipe(
-      map(({ offset: { y } }) => y),
-      bufferCount(2, 1),
-      map(([a, b]) => [a < b, b] as const),
-      distinctUntilKeyChanged(0)
-    )
+	/* Compute direction and turning point */
+	const direction$ = viewport$.pipe(
+		map(({ offset: { y } }) => y),
+		bufferCount(2, 1),
+		map(([a, b]) => [a < b, b] as const),
+		distinctUntilKeyChanged(0),
+	);
 
-  /* Compute whether header should be hidden */
-  const hidden$ = combineLatest([viewport$, direction$])
-    .pipe(
-      filter(([{ offset }, [, y]]) => Math.abs(y - offset.y) > 100),
-      map(([, [direction]]) => direction),
-      distinctUntilChanged()
-    )
+	/* Compute whether header should be hidden */
+	const hidden$ = combineLatest([viewport$, direction$]).pipe(
+		filter(([{ offset }, [, y]]) => Math.abs(y - offset.y) > 100),
+		map(([, [direction]]) => direction),
+		distinctUntilChanged(),
+	);
 
-  /* Compute threshold for hiding */
-  const search$ = watchToggle("search")
-  return combineLatest([viewport$, search$])
-    .pipe(
-      map(([{ offset }, search]) => offset.y > 400 && !search),
-      distinctUntilChanged(),
-      switchMap(active => active ? hidden$ : of(false)),
-      startWith(false)
-    )
+	/* Compute threshold for hiding */
+	const search$ = watchToggle("search");
+	return combineLatest([viewport$, search$]).pipe(
+		map(([{ offset }, search]) => offset.y > 400 && !search),
+		distinctUntilChanged(),
+		switchMap((active) => (active ? hidden$ : of(false))),
+		startWith(false),
+	);
 }
 
 /* ----------------------------------------------------------------------------
@@ -141,23 +137,21 @@ function isHidden(
  * @returns Header observable
  */
 export function watchHeader(
-  el: HTMLElement, dependencies: Pick<Dependencies, "viewport$">
+	el: HTMLElement,
+	dependencies: Pick<Dependencies, "viewport$">,
 ): Observable<Header> {
-  return defer(() => combineLatest([
-    watchElementSize(el),
-    isHidden(dependencies)
-  ]))
-    .pipe(
-      map(([{ height }, hidden]) => ({
-        height,
-        hidden
-      })),
-      distinctUntilChanged((a, b) => (
-        a.height === b.height &&
-        a.hidden === b.hidden
-      )),
-      shareReplay(1)
-    )
+	return defer(() =>
+		combineLatest([watchElementSize(el), isHidden(dependencies)]),
+	).pipe(
+		map(([{ height }, hidden]) => ({
+			height,
+			hidden,
+		})),
+		distinctUntilChanged(
+			(a, b) => a.height === b.height && a.hidden === b.hidden,
+		),
+		shareReplay(1),
+	);
 }
 
 /**
@@ -172,37 +166,33 @@ export function watchHeader(
  * @returns Header component observable
  */
 export function mountHeader(
-  el: HTMLElement, { header$, main$ }: Dependencies
+	el: HTMLElement,
+	{ header$, main$ }: Dependencies,
 ): Observable<Component<Header | Tooltip>> {
-  return defer(() => {
-    const push$ = new Subject<Main>()
-    const done$ = push$.pipe(ignoreElements(), endWith(true))
-    push$
-      .pipe(
-        distinctUntilKeyChanged("active"),
-        combineLatestWith(header$)
-      )
-        .subscribe(([{ active }, { hidden }]) => {
-          el.classList.toggle("md-header--shadow", active && !hidden)
-          el.hidden = hidden
-        })
+	return defer(() => {
+		const push$ = new Subject<Main>();
+		const done$ = push$.pipe(ignoreElements(), endWith(true));
+		push$
+			.pipe(distinctUntilKeyChanged("active"), combineLatestWith(header$))
+			.subscribe(([{ active }, { hidden }]) => {
+				el.classList.toggle("md-header--shadow", active && !hidden);
+				el.hidden = hidden;
+			});
 
-    /* Mount tooltips, if enabled */
-    const tooltips = from(getElements("[title]", el))
-      .pipe(
-        filter(() => feature("content.tooltips")),
-        mergeMap(child => mountTooltip(child))
-      )
+		/* Mount tooltips, if enabled */
+		const tooltips = from(getElements("[title]", el)).pipe(
+			filter(() => feature("content.tooltips")),
+			mergeMap((child) => mountTooltip(child)),
+		);
 
-    /* Link to main area */
-    main$.subscribe(push$)
+		/* Link to main area */
+		main$.subscribe(push$);
 
-    /* Create and return component */
-    return header$
-      .pipe(
-        takeUntil(done$),
-        map(state => ({ ref: el, ...state })),
-        mergeWith(tooltips.pipe(takeUntil(done$)))
-      )
-  })
+		/* Create and return component */
+		return header$.pipe(
+			takeUntil(done$),
+			map((state) => ({ ref: el, ...state })),
+			mergeWith(tooltips.pipe(takeUntil(done$))),
+		);
+	});
 }

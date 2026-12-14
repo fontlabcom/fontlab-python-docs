@@ -107,7 +107,9 @@ def run(monkeypatch, tmp_path, page):
     driver = FakePlaywright(page)
     monkeypatch.setattr(browser_smoke, "sync_playwright", lambda: driver)
     monkeypatch.setattr(browser_smoke, "open_page", fake_open_page)
-    monkeypatch.setattr(sys, "argv", ["browser_smoke", "--url", "http://x/", "--output", str(tmp_path)])
+    monkeypatch.setattr(
+        sys, "argv", ["browser_smoke", "--url", "http://x/", "--output", str(tmp_path)]
+    )
     return driver
 
 
@@ -119,7 +121,9 @@ def test_search_when_target_attached_then_reports_href():
     assert result["seconds"] >= 0
 
 
-def test_main_when_site_is_clean_then_writes_passing_report(monkeypatch, tmp_path, capsys):
+def test_main_when_site_is_clean_then_writes_passing_report(
+    monkeypatch, tmp_path, capsys
+):
     page = FakePage()
     driver = run(monkeypatch, tmp_path, page)
     browser_smoke.main()
@@ -127,7 +131,11 @@ def test_main_when_site_is_clean_then_writes_passing_report(monkeypatch, tmp_pat
     assert report["passed"] is True and driver.closed
     assert len(report["queries"]) == len(browser_smoke.QUERIES)
     assert [(v["width"], v["scheme"]) for v in report["viewports"]] == [
-        (1440, "default"), (1440, "slate"), (390, "default"), (390, "slate")]
+        (1440, "default"),
+        (1440, "slate"),
+        (390, "default"),
+        (390, "slate"),
+    ]
     assert len([a for a in page.actions if a[0] == "screenshot"]) == 4
     assert '"passed": true' in capsys.readouterr().out
 
@@ -140,7 +148,9 @@ def test_main_when_site_is_clean_then_writes_passing_report(monkeypatch, tmp_pat
         (FakePage(error="boom"), "browser errors"),
     ],
 )
-def test_main_when_check_fails_then_raises_and_still_writes_report(monkeypatch, tmp_path, page, message):
+def test_main_when_check_fails_then_raises_and_still_writes_report(
+    monkeypatch, tmp_path, page, message
+):
     driver = run(monkeypatch, tmp_path, page)
     with pytest.raises(AssertionError, match=message):
         browser_smoke.main()

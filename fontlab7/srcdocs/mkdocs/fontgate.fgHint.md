@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgHint"></a>
 
 # `fgHint`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgHint</span> = <a name="fontgate.fgHint" href="#fontgate.fgHint">class fgHint</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Hint representation
 
@@ -14,7 +10,6 @@ Constructors:
   fgHint() - default
   fgHint(fgHint) - copy
   fgHint(name= , v= , dv= , point0= , point1= , p0= , p1= , points0= , points1= , horizontal= )</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgHint-__cmp__" href="#fgHint-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -52,7 +47,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>dv</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>dv</dt>
 <dd>
 
 <pre class="doc" markdown="0">(float)</pre>
@@ -130,18 +125,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgHint-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgHint.dv"></a>
 
 ## `dv`
-
 
 <dl class="descriptor"><dt>fontgate.fgHint.dv</dt>
 <dd>
@@ -151,12 +144,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgHint.horizontal"></a>
 
 ## `horizontal`
-
 
 <dl class="descriptor"><dt>fontgate.fgHint.horizontal</dt>
 <dd>
@@ -166,12 +156,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgHint.index"></a>
 
 ## `index`
-
 
 <dl class="descriptor"><dt>fontgate.fgHint.index</dt>
 <dd>
@@ -181,12 +168,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgHint.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontgate.fgHint.name</dt>
 <dd>
@@ -196,12 +180,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgHint.p0"></a>
 
 ## `p0`
-
 
 <dl class="descriptor"><dt>fontgate.fgHint.p0</dt>
 <dd>
@@ -211,12 +192,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgHint.p1"></a>
 
 ## `p1`
-
 
 <dl class="descriptor"><dt>fontgate.fgHint.p1</dt>
 <dd>
@@ -226,12 +204,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgHint.point0"></a>
 
 ## `point0`
-
 
 <dl class="descriptor"><dt>fontgate.fgHint.point0</dt>
 <dd>
@@ -241,12 +216,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgHint.point1"></a>
 
 ## `point1`
-
 
 <dl class="descriptor"><dt>fontgate.fgHint.point1</dt>
 <dd>
@@ -256,12 +228,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgHint.points0"></a>
 
 ## `points0`
-
 
 <dl class="descriptor"><dt>fontgate.fgHint.points0</dt>
 <dd>
@@ -271,12 +240,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgHint.points1"></a>
 
 ## `points1`
-
 
 <dl class="descriptor"><dt>fontgate.fgHint.points1</dt>
 <dd>
@@ -286,12 +252,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgHint.v"></a>
 
 ## `v`
-
 
 <dl class="descriptor"><dt>fontgate.fgHint.v</dt>
 <dd>
@@ -300,4 +263,3 @@ Constructors:
 
 </dd>
 </dl>
-

@@ -1,19 +1,14 @@
-
-
 <a name="fontgate.fgBitmapsData"></a>
 
 # `fgBitmapsData`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgBitmapsData</span> = <a name="fontgate.fgBitmapsData" href="#fontgate.fgBitmapsData">class fgBitmapsData</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">BitmapsData representation
 
 Constructors:
   fgBitmapsData() - default
   fgBitmapsData(fgBitmapsData) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgBitmapsData-OK" href="#fgBitmapsData-OK"><span class="function-name">OK</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -131,7 +126,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bitmaps</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bitmaps</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgBitmaps) - list of fgRendered objects</pre>
@@ -139,18 +134,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgBitmapsData-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgBitmapsData.bad"></a>
 
 ## `bad`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmapsData.bad" href="#-fontgate.fgBitmapsData.bad"><span class="function-name">fontgate.fgBitmapsData.bad</span></a> = bad<span class="argspec">(...)</span></dt><dd>
 
@@ -158,12 +151,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmapsData.bitmaps"></a>
 
 ## `bitmaps`
-
 
 <dl class="descriptor"><dt>fontgate.fgBitmapsData.bitmaps</dt>
 <dd>
@@ -173,12 +163,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgBitmapsData.boundingBox"></a>
 
 ## `boundingBox`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmapsData.boundingBox" href="#-fontgate.fgBitmapsData.boundingBox"><span class="function-name">fontgate.fgBitmapsData.boundingBox</span></a> = boundingBox<span class="argspec">(...)</span></dt><dd>
 
@@ -186,12 +173,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmapsData.copy"></a>
 
 ## `copy`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmapsData.copy" href="#-fontgate.fgBitmapsData.copy"><span class="function-name">fontgate.fgBitmapsData.copy</span></a> = copy<span class="argspec">(...)</span></dt><dd>
 
@@ -199,12 +183,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmapsData.countPictures"></a>
 
 ## `countPictures`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmapsData.countPictures" href="#-fontgate.fgBitmapsData.countPictures"><span class="function-name">fontgate.fgBitmapsData.countPictures</span></a> = countPictures<span class="argspec">(...)</span></dt><dd>
 
@@ -212,12 +193,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmapsData.getFontGateData"></a>
 
 ## `getFontGateData`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmapsData.getFontGateData" href="#-fontgate.fgBitmapsData.getFontGateData"><span class="function-name">fontgate.fgBitmapsData.getFontGateData</span></a> = getFontGateData<span class="argspec">(...)</span></dt><dd>
 
@@ -225,12 +203,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmapsData.getType"></a>
 
 ## `getType`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmapsData.getType" href="#-fontgate.fgBitmapsData.getType"><span class="function-name">fontgate.fgBitmapsData.getType</span></a> = getType<span class="argspec">(...)</span></dt><dd>
 
@@ -238,12 +213,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmapsData.hasBody"></a>
 
 ## `hasBody`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmapsData.hasBody" href="#-fontgate.fgBitmapsData.hasBody"><span class="function-name">fontgate.fgBitmapsData.hasBody</span></a> = hasBody<span class="argspec">(...)</span></dt><dd>
 
@@ -251,12 +223,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmapsData.hasColors"></a>
 
 ## `hasColors`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmapsData.hasColors" href="#-fontgate.fgBitmapsData.hasColors"><span class="function-name">fontgate.fgBitmapsData.hasColors</span></a> = hasColors<span class="argspec">(...)</span></dt><dd>
 
@@ -264,12 +233,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmapsData.hasHints"></a>
 
 ## `hasHints`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmapsData.hasHints" href="#-fontgate.fgBitmapsData.hasHints"><span class="function-name">fontgate.fgBitmapsData.hasHints</span></a> = hasHints<span class="argspec">(...)</span></dt><dd>
 
@@ -277,12 +243,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmapsData.hasPictures"></a>
 
 ## `hasPictures`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmapsData.hasPictures" href="#-fontgate.fgBitmapsData.hasPictures"><span class="function-name">fontgate.fgBitmapsData.hasPictures</span></a> = hasPictures<span class="argspec">(...)</span></dt><dd>
 
@@ -290,12 +253,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmapsData.modified"></a>
 
 ## `modified`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmapsData.modified" href="#-fontgate.fgBitmapsData.modified"><span class="function-name">fontgate.fgBitmapsData.modified</span></a> = modified<span class="argspec">(...)</span></dt><dd>
 
@@ -303,12 +263,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmapsData.OK"></a>
 
 ## `OK`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmapsData.OK" href="#-fontgate.fgBitmapsData.OK"><span class="function-name">fontgate.fgBitmapsData.OK</span></a> = OK<span class="argspec">(...)</span></dt><dd>
 
@@ -316,12 +273,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmapsData.setParent"></a>
 
 ## `setParent`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmapsData.setParent" href="#-fontgate.fgBitmapsData.setParent"><span class="function-name">fontgate.fgBitmapsData.setParent</span></a> = setParent<span class="argspec">(...)</span></dt><dd>
 
@@ -329,12 +283,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmapsData.status"></a>
 
 ## `status`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmapsData.status" href="#-fontgate.fgBitmapsData.status"><span class="function-name">fontgate.fgBitmapsData.status</span></a> = status<span class="argspec">(...)</span></dt><dd>
 
@@ -342,12 +293,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmapsData.transform"></a>
 
 ## `transform`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmapsData.transform" href="#-fontgate.fgBitmapsData.transform"><span class="function-name">fontgate.fgBitmapsData.transform</span></a> = transform<span class="argspec">(...)</span></dt><dd>
 
@@ -355,16 +303,12 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgBitmapsData.updated"></a>
 
 ## `updated`
-
 
 <dl class="function"><dt><a name="-fontgate.fgBitmapsData.updated" href="#-fontgate.fgBitmapsData.updated"><span class="function-name">fontgate.fgBitmapsData.updated</span></a> = updated<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">updated() - mark data as changed, reset internal caches</pre>
 
 </dd></dl>
-

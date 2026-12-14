@@ -21,16 +21,16 @@
  */
 
 import {
-  Observable,
-  animationFrameScheduler,
-  auditTime,
-  fromEvent,
-  map,
-  merge,
-  startWith
-} from "rxjs"
+	Observable,
+	animationFrameScheduler,
+	auditTime,
+	fromEvent,
+	map,
+	merge,
+	startWith,
+} from "rxjs";
 
-import { ElementOffset } from "../_"
+import { ElementOffset } from "../_";
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -43,13 +43,11 @@ import { ElementOffset } from "../_"
  *
  * @returns Element content offset
  */
-export function getElementContentOffset(
-  el: HTMLElement
-): ElementOffset {
-  return {
-    x: el.scrollLeft,
-    y: el.scrollTop
-  }
+export function getElementContentOffset(el: HTMLElement): ElementOffset {
+	return {
+		x: el.scrollLeft,
+		y: el.scrollTop,
+	};
 }
 
 /* ------------------------------------------------------------------------- */
@@ -62,16 +60,15 @@ export function getElementContentOffset(
  * @returns Element content offset observable
  */
 export function watchElementContentOffset(
-  el: HTMLElement
+	el: HTMLElement,
 ): Observable<ElementOffset> {
-  return merge(
-    fromEvent(el, "scroll"),
-    fromEvent(window, "scroll"),
-    fromEvent(window, "resize")
-  )
-    .pipe(
-      auditTime(0, animationFrameScheduler),
-      map(() => getElementContentOffset(el)),
-      startWith(getElementContentOffset(el))
-    )
+	return merge(
+		fromEvent(el, "scroll"),
+		fromEvent(window, "scroll"),
+		fromEvent(window, "resize"),
+	).pipe(
+		auditTime(0, animationFrameScheduler),
+		map(() => getElementContentOffset(el)),
+		startWith(getElementContentOffset(el)),
+	);
 }

@@ -1,12 +1,8 @@
-
-
 <a name="fontlab.flGlyph"></a>
 
 # `flGlyph`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flGlyph</span> = <a name="fontlab.flGlyph" href="#fontlab.flGlyph">class flGlyph</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flGlyph representation
 
@@ -15,7 +11,6 @@ Constructors:
   flGlyph(flGlyph)
   flGlyph(flObject)
   flGlyph(fgGlyph, fgFont)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flGlyph-__delattr__" href="#flGlyph-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -428,7 +423,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flGlyph-clearUpdateFgGlyphs" href="#flGlyph-clearUpdateFgGlyphs"><span class="function-name">clearUpdateFgGlyphs</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flGlyph-clearUpdateFgGlyphs" href="#flGlyph-clearUpdateFgGlyphs"><span class="function-name">clearUpdateFgGlyphs</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0"><a href="#fontlab.flGlyph-clearUpdateFgGlyphs">clearUpdateFgGlyphs</a>()</pre>
 
@@ -484,7 +479,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>activeLayer</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>activeLayer</dt>
 <dd>
 
 <pre class="doc" markdown="0">flLayer</pre>
@@ -744,7 +739,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flGlyph-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -752,11 +747,9 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 
-
 <a name="fontlab.flGlyph.activeLayer"></a>
 
 ## `activeLayer`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.activeLayer</dt>
 <dd>
@@ -766,12 +759,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.addLayer"></a>
 
 ## `addLayer`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.addLayer" href="#-fontlab.flGlyph.addLayer"><span class="function-name">fontlab.flGlyph.addLayer</span></a> = addLayer<span class="argspec">(...)</span></dt><dd>
 
@@ -779,12 +769,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.addLayers"></a>
 
 ## `addLayers`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.addLayers" href="#-fontlab.flGlyph.addLayers"><span class="function-name">fontlab.flGlyph.addLayers</span></a> = addLayers<span class="argspec">(...)</span></dt><dd>
 
@@ -792,12 +779,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.advanceWidth"></a>
 
 ## `advanceWidth`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.advanceWidth</dt>
 <dd>
@@ -807,12 +791,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.applyTransform"></a>
 
 ## `applyTransform`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.applyTransform" href="#-fontlab.flGlyph.applyTransform"><span class="function-name">fontlab.flGlyph.applyTransform</span></a> = applyTransform<span class="argspec">(...)</span></dt><dd>
 
@@ -820,12 +801,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.ascender"></a>
 
 ## `ascender`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.ascender</dt>
 <dd>
@@ -835,12 +813,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.assignFontGateData"></a>
 
 ## `assignFontGateData`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.assignFontGateData" href="#-fontlab.flGlyph.assignFontGateData"><span class="function-name">fontlab.flGlyph.assignFontGateData</span></a> = assignFontGateData<span class="argspec">(...)</span></dt><dd>
 
@@ -848,12 +823,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.bindDependencies"></a>
 
 ## `bindDependencies`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.bindDependencies" href="#-fontlab.flGlyph.bindDependencies"><span class="function-name">fontlab.flGlyph.bindDependencies</span></a> = bindDependencies<span class="argspec">(...)</span></dt><dd>
 
@@ -861,12 +833,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.bodyLayer"></a>
 
 ## `bodyLayer`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.bodyLayer</dt>
 <dd>
@@ -876,12 +845,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.bodyRect"></a>
 
 ## `bodyRect`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.bodyRect</dt>
 <dd>
@@ -891,12 +857,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.boundingBox"></a>
 
 ## `boundingBox`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.boundingBox</dt>
 <dd>
@@ -906,12 +869,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.changed"></a>
 
 ## `changed`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.changed" href="#-fontlab.flGlyph.changed"><span class="function-name">fontlab.flGlyph.changed</span></a> = changed<span class="argspec">(...)</span></dt><dd>
 
@@ -919,12 +879,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.checkInitHistoryState"></a>
 
 ## `checkInitHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.checkInitHistoryState" href="#-fontlab.flGlyph.checkInitHistoryState"><span class="function-name">fontlab.flGlyph.checkInitHistoryState</span></a> = checkInitHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -932,12 +889,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.clearAboveHistory"></a>
 
 ## `clearAboveHistory`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.clearAboveHistory" href="#-fontlab.flGlyph.clearAboveHistory"><span class="function-name">fontlab.flGlyph.clearAboveHistory</span></a> = clearAboveHistory<span class="argspec">(...)</span></dt><dd>
 
@@ -945,12 +899,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.clearFlag"></a>
 
 ## `clearFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.clearFlag" href="#-fontlab.flGlyph.clearFlag"><span class="function-name">fontlab.flGlyph.clearFlag</span></a> = clearFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -958,12 +909,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.clearFlags"></a>
 
 ## `clearFlags`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.clearFlags" href="#-fontlab.flGlyph.clearFlags"><span class="function-name">fontlab.flGlyph.clearFlags</span></a> = clearFlags<span class="argspec">(...)</span></dt><dd>
 
@@ -971,12 +919,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.clearUpdateFgGlyphs"></a>
 
 ## `clearUpdateFgGlyphs`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.clearUpdateFgGlyphs" href="#-fontlab.flGlyph.clearUpdateFgGlyphs"><span class="function-name">fontlab.flGlyph.clearUpdateFgGlyphs</span></a> = clearUpdateFgGlyphs<span class="argspec">(...)</span></dt><dd>
 
@@ -984,12 +929,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.clone"></a>
 
 ## `clone`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.clone" href="#-fontlab.flGlyph.clone"><span class="function-name">fontlab.flGlyph.clone</span></a> = clone<span class="argspec">(...)</span></dt><dd>
 
@@ -997,12 +939,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.cloneObject"></a>
 
 ## `cloneObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.cloneObject" href="#-fontlab.flGlyph.cloneObject"><span class="function-name">fontlab.flGlyph.cloneObject</span></a> = cloneObject<span class="argspec">(...)</span></dt><dd>
 
@@ -1010,12 +949,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.createHistoryState"></a>
 
 ## `createHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.createHistoryState" href="#-fontlab.flGlyph.createHistoryState"><span class="function-name">fontlab.flGlyph.createHistoryState</span></a> = createHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1023,12 +959,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.createInstance"></a>
 
 ## `createInstance`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.createInstance" href="#-fontlab.flGlyph.createInstance"><span class="function-name">fontlab.flGlyph.createInstance</span></a> = createInstance<span class="argspec">(...)</span></dt><dd>
 
@@ -1036,12 +969,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.createObject"></a>
 
 ## `createObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.createObject" href="#-fontlab.flGlyph.createObject"><span class="function-name">fontlab.flGlyph.createObject</span></a> = createObject<span class="argspec">(...)</span></dt><dd>
 
@@ -1049,12 +979,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.currentHistoryState"></a>
 
 ## `currentHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.currentHistoryState" href="#-fontlab.flGlyph.currentHistoryState"><span class="function-name">fontlab.flGlyph.currentHistoryState</span></a> = currentHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1062,12 +989,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.deactivateAll"></a>
 
 ## `deactivateAll`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.deactivateAll" href="#-fontlab.flGlyph.deactivateAll"><span class="function-name">fontlab.flGlyph.deactivateAll</span></a> = deactivateAll<span class="argspec">(...)</span></dt><dd>
 
@@ -1075,12 +999,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.descender"></a>
 
 ## `descender`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.descender</dt>
 <dd>
@@ -1090,12 +1011,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.ensureFgData"></a>
 
 ## `ensureFgData`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.ensureFgData" href="#-fontlab.flGlyph.ensureFgData"><span class="function-name">fontlab.flGlyph.ensureFgData</span></a> = ensureFgData<span class="argspec">(...)</span></dt><dd>
 
@@ -1103,12 +1021,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.ensureMaskLayer"></a>
 
 ## `ensureMaskLayer`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.ensureMaskLayer" href="#-fontlab.flGlyph.ensureMaskLayer"><span class="function-name">fontlab.flGlyph.ensureMaskLayer</span></a> = ensureMaskLayer<span class="argspec">(...)</span></dt><dd>
 
@@ -1116,12 +1031,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.fgGlyph"></a>
 
 ## `fgGlyph`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.fgGlyph</dt>
 <dd>
@@ -1131,12 +1043,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.fgGlyphId"></a>
 
 ## `fgGlyphId`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.fgGlyphId</dt>
 <dd>
@@ -1146,12 +1055,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.fgPackage"></a>
 
 ## `fgPackage`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.fgPackage</dt>
 <dd>
@@ -1161,12 +1067,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.fillFgData"></a>
 
 ## `fillFgData`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.fillFgData" href="#-fontlab.flGlyph.fillFgData"><span class="function-name">fontlab.flGlyph.fillFgData</span></a> = fillFgData<span class="argspec">(...)</span></dt><dd>
 
@@ -1174,12 +1077,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.findLayer"></a>
 
 ## `findLayer`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.findLayer" href="#-fontlab.flGlyph.findLayer"><span class="function-name">fontlab.flGlyph.findLayer</span></a> = findLayer<span class="argspec">(...)</span></dt><dd>
 
@@ -1187,12 +1087,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.findLayerCreate"></a>
 
 ## `findLayerCreate`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.findLayerCreate" href="#-fontlab.flGlyph.findLayerCreate"><span class="function-name">fontlab.flGlyph.findLayerCreate</span></a> = findLayerCreate<span class="argspec">(...)</span></dt><dd>
 
@@ -1200,12 +1097,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.findVerticalGuideline"></a>
 
 ## `findVerticalGuideline`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.findVerticalGuideline" href="#-fontlab.flGlyph.findVerticalGuideline"><span class="function-name">fontlab.flGlyph.findVerticalGuideline</span></a> = findVerticalGuideline<span class="argspec">(...)</span></dt><dd>
 
@@ -1213,12 +1107,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.flag"></a>
 
 ## `flag`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.flag" href="#-fontlab.flGlyph.flag"><span class="function-name">fontlab.flGlyph.flag</span></a> = flag<span class="argspec">(...)</span></dt><dd>
 
@@ -1226,20 +1117,15 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.flObjectFlags"></a>
 
 ## `flObjectFlags`
 
-
 <span class="other-name">fontlab.flGlyph.flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}
-
 
 <a name="fontlab.flGlyph.getAuditInfo"></a>
 
 ## `getAuditInfo`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.getAuditInfo" href="#-fontlab.flGlyph.getAuditInfo"><span class="function-name">fontlab.flGlyph.getAuditInfo</span></a> = getAuditInfo<span class="argspec">(...)</span></dt><dd>
 
@@ -1247,12 +1133,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.getFastFontGateData"></a>
 
 ## `getFastFontGateData`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.getFastFontGateData" href="#-fontlab.flGlyph.getFastFontGateData"><span class="function-name">fontlab.flGlyph.getFastFontGateData</span></a> = getFastFontGateData<span class="argspec">(...)</span></dt><dd>
 
@@ -1260,12 +1143,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.getLayerByName"></a>
 
 ## `getLayerByName`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.getLayerByName" href="#-fontlab.flGlyph.getLayerByName"><span class="function-name">fontlab.flGlyph.getLayerByName</span></a> = getLayerByName<span class="argspec">(...)</span></dt><dd>
 
@@ -1273,12 +1153,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.getLSB"></a>
 
 ## `getLSB`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.getLSB" href="#-fontlab.flGlyph.getLSB"><span class="function-name">fontlab.flGlyph.getLSB</span></a> = getLSB<span class="argspec">(...)</span></dt><dd>
 
@@ -1286,12 +1163,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.getProperties"></a>
 
 ## `getProperties`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.getProperties" href="#-fontlab.flGlyph.getProperties"><span class="function-name">fontlab.flGlyph.getProperties</span></a> = getProperties<span class="argspec">(...)</span></dt><dd>
 
@@ -1299,12 +1173,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.getProperty"></a>
 
 ## `getProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.getProperty" href="#-fontlab.flGlyph.getProperty"><span class="function-name">fontlab.flGlyph.getProperty</span></a> = getProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -1312,12 +1183,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.getPropertyFloat"></a>
 
 ## `getPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.getPropertyFloat" href="#-fontlab.flGlyph.getPropertyFloat"><span class="function-name">fontlab.flGlyph.getPropertyFloat</span></a> = getPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -1325,12 +1193,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.getPropertyInt"></a>
 
 ## `getPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.getPropertyInt" href="#-fontlab.flGlyph.getPropertyInt"><span class="function-name">fontlab.flGlyph.getPropertyInt</span></a> = getPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -1338,12 +1203,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.getRSB"></a>
 
 ## `getRSB`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.getRSB" href="#-fontlab.flGlyph.getRSB"><span class="function-name">fontlab.flGlyph.getRSB</span></a> = getRSB<span class="argspec">(...)</span></dt><dd>
 
@@ -1351,12 +1213,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.getSB"></a>
 
 ## `getSB`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.getSB" href="#-fontlab.flGlyph.getSB"><span class="function-name">fontlab.flGlyph.getSB</span></a> = getSB<span class="argspec">(...)</span></dt><dd>
 
@@ -1364,12 +1223,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.getStateObject"></a>
 
 ## `getStateObject`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.getStateObject</dt>
 <dd>
@@ -1379,12 +1235,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.glyphName"></a>
 
 ## `glyphName`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.glyphName" href="#-fontlab.flGlyph.glyphName"><span class="function-name">fontlab.flGlyph.glyphName</span></a> = glyphName<span class="argspec">(...)</span></dt><dd>
 
@@ -1392,12 +1245,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.glyphRect"></a>
 
 ## `glyphRect`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.glyphRect</dt>
 <dd>
@@ -1407,12 +1257,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.hasBody"></a>
 
 ## `hasBody`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.hasBody</dt>
 <dd>
@@ -1422,12 +1269,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.hasChanges"></a>
 
 ## `hasChanges`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.hasChanges</dt>
 <dd>
@@ -1437,12 +1281,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.hasFontAudit"></a>
 
 ## `hasFontAudit`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.hasFontAudit" href="#-fontlab.flGlyph.hasFontAudit"><span class="function-name">fontlab.flGlyph.hasFontAudit</span></a> = hasFontAudit<span class="argspec">(...)</span></dt><dd>
 
@@ -1450,12 +1291,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.hasHistoryState"></a>
 
 ## `hasHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.hasHistoryState" href="#-fontlab.flGlyph.hasHistoryState"><span class="function-name">fontlab.flGlyph.hasHistoryState</span></a> = hasHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1463,12 +1301,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.hasHistoryStates"></a>
 
 ## `hasHistoryStates`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.hasHistoryStates</dt>
 <dd>
@@ -1478,12 +1313,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.hasInstance"></a>
 
 ## `hasInstance`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.hasInstance" href="#-fontlab.flGlyph.hasInstance"><span class="function-name">fontlab.flGlyph.hasInstance</span></a> = hasInstance<span class="argspec">(...)</span></dt><dd>
 
@@ -1491,12 +1323,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.haveObject"></a>
 
 ## `haveObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.haveObject" href="#-fontlab.flGlyph.haveObject"><span class="function-name">fontlab.flGlyph.haveObject</span></a> = haveObject<span class="argspec">(...)</span></dt><dd>
 
@@ -1504,12 +1333,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.haveSelected"></a>
 
 ## `haveSelected`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.haveSelected" href="#-fontlab.flGlyph.haveSelected"><span class="function-name">fontlab.flGlyph.haveSelected</span></a> = haveSelected<span class="argspec">(...)</span></dt><dd>
 
@@ -1517,12 +1343,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.historyStates"></a>
 
 ## `historyStates`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.historyStates" href="#-fontlab.flGlyph.historyStates"><span class="function-name">fontlab.flGlyph.historyStates</span></a> = historyStates<span class="argspec">(...)</span></dt><dd>
 
@@ -1530,12 +1353,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.horzReflection"></a>
 
 ## `horzReflection`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.horzReflection" href="#-fontlab.flGlyph.horzReflection"><span class="function-name">fontlab.flGlyph.horzReflection</span></a> = horzReflection<span class="argspec">(...)</span></dt><dd>
 
@@ -1543,12 +1363,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.id"></a>
 
 ## `id`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.id</dt>
 <dd>
@@ -1558,12 +1375,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.independedAll"></a>
 
 ## `independedAll`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.independedAll" href="#-fontlab.flGlyph.independedAll"><span class="function-name">fontlab.flGlyph.independedAll</span></a> = independedAll<span class="argspec">(...)</span></dt><dd>
 
@@ -1571,12 +1385,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.initialHistoryState"></a>
 
 ## `initialHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.initialHistoryState" href="#-fontlab.flGlyph.initialHistoryState"><span class="function-name">fontlab.flGlyph.initialHistoryState</span></a> = initialHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1584,12 +1395,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.inkBox"></a>
 
 ## `inkBox`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.inkBox" href="#-fontlab.flGlyph.inkBox"><span class="function-name">fontlab.flGlyph.inkBox</span></a> = inkBox<span class="argspec">(...)</span></dt><dd>
 
@@ -1597,12 +1405,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.instanceType"></a>
 
 ## `instanceType`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.instanceType" href="#-fontlab.flGlyph.instanceType"><span class="function-name">fontlab.flGlyph.instanceType</span></a> = instanceType<span class="argspec">(...)</span></dt><dd>
 
@@ -1610,12 +1415,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.isChanged"></a>
 
 ## `isChanged`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.isChanged</dt>
 <dd>
@@ -1625,12 +1427,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.isEqual"></a>
 
 ## `isEqual`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.isEqual" href="#-fontlab.flGlyph.isEqual"><span class="function-name">fontlab.flGlyph.isEqual</span></a> = isEqual<span class="argspec">(...)</span></dt><dd>
 
@@ -1638,12 +1437,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.isNull"></a>
 
 ## `isNull`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.isNull</dt>
 <dd>
@@ -1653,12 +1449,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.isPresent"></a>
 
 ## `isPresent`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.isPresent</dt>
 <dd>
@@ -1668,12 +1461,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.isReleased"></a>
 
 ## `isReleased`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.isReleased</dt>
 <dd>
@@ -1683,12 +1473,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.issele"></a>
 
 ## `issele`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.issele" href="#-fontlab.flGlyph.issele"><span class="function-name">fontlab.flGlyph.issele</span></a> = issele<span class="argspec">(...)</span></dt><dd>
 
@@ -1696,12 +1483,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.isUnbindedDependecies"></a>
 
 ## `isUnbindedDependecies`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.isUnbindedDependecies" href="#-fontlab.flGlyph.isUnbindedDependecies"><span class="function-name">fontlab.flGlyph.isUnbindedDependecies</span></a> = isUnbindedDependecies<span class="argspec">(...)</span></dt><dd>
 
@@ -1709,12 +1493,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.isValid"></a>
 
 ## `isValid`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.isValid</dt>
 <dd>
@@ -1724,12 +1505,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.lastModified"></a>
 
 ## `lastModified`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.lastModified</dt>
 <dd>
@@ -1739,12 +1517,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.layers"></a>
 
 ## `layers`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.layers</dt>
 <dd>
@@ -1754,12 +1529,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.leftMetric"></a>
 
 ## `leftMetric`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.leftMetric</dt>
 <dd>
@@ -1769,12 +1541,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.linkInstances"></a>
 
 ## `linkInstances`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.linkInstances" href="#-fontlab.flGlyph.linkInstances"><span class="function-name">fontlab.flGlyph.linkInstances</span></a> = linkInstances<span class="argspec">(...)</span></dt><dd>
 
@@ -1782,12 +1551,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.mark"></a>
 
 ## `mark`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.mark</dt>
 <dd>
@@ -1797,12 +1563,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.measurementLine"></a>
 
 ## `measurementLine`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.measurementLine" href="#-fontlab.flGlyph.measurementLine"><span class="function-name">fontlab.flGlyph.measurementLine</span></a> = measurementLine<span class="argspec">(...)</span></dt><dd>
 
@@ -1810,12 +1573,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.metricsLeft"></a>
 
 ## `metricsLeft`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.metricsLeft</dt>
 <dd>
@@ -1825,12 +1585,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.metricsRect"></a>
 
 ## `metricsRect`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.metricsRect</dt>
 <dd>
@@ -1840,12 +1597,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.metricsRight"></a>
 
 ## `metricsRight`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.metricsRight</dt>
 <dd>
@@ -1855,12 +1609,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.metricsWidth"></a>
 
 ## `metricsWidth`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.metricsWidth</dt>
 <dd>
@@ -1870,12 +1621,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.name</dt>
 <dd>
@@ -1885,12 +1633,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.nodesCount"></a>
 
 ## `nodesCount`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.nodesCount</dt>
 <dd>
@@ -1900,12 +1645,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.note"></a>
 
 ## `note`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.note</dt>
 <dd>
@@ -1915,12 +1657,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.package"></a>
 
 ## `package`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.package</dt>
 <dd>
@@ -1930,12 +1669,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.prepareTransformationData"></a>
 
 ## `prepareTransformationData`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.prepareTransformationData" href="#-fontlab.flGlyph.prepareTransformationData"><span class="function-name">fontlab.flGlyph.prepareTransformationData</span></a> = prepareTransformationData<span class="argspec">(...)</span></dt><dd>
 
@@ -1943,12 +1679,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.refCnt"></a>
 
 ## `refCnt`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.refCnt</dt>
 <dd>
@@ -1958,12 +1691,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.release"></a>
 
 ## `release`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.release" href="#-fontlab.flGlyph.release"><span class="function-name">fontlab.flGlyph.release</span></a> = release<span class="argspec">(...)</span></dt><dd>
 
@@ -1971,12 +1701,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.remove" href="#-fontlab.flGlyph.remove"><span class="function-name">fontlab.flGlyph.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -1984,12 +1711,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.removeChild"></a>
 
 ## `removeChild`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.removeChild" href="#-fontlab.flGlyph.removeChild"><span class="function-name">fontlab.flGlyph.removeChild</span></a> = removeChild<span class="argspec">(...)</span></dt><dd>
 
@@ -1997,12 +1721,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.removeEmptyShapes"></a>
 
 ## `removeEmptyShapes`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.removeEmptyShapes" href="#-fontlab.flGlyph.removeEmptyShapes"><span class="function-name">fontlab.flGlyph.removeEmptyShapes</span></a> = removeEmptyShapes<span class="argspec">(...)</span></dt><dd>
 
@@ -2010,12 +1731,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.removeLayer"></a>
 
 ## `removeLayer`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.removeLayer" href="#-fontlab.flGlyph.removeLayer"><span class="function-name">fontlab.flGlyph.removeLayer</span></a> = removeLayer<span class="argspec">(...)</span></dt><dd>
 
@@ -2023,12 +1741,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.removeProperty"></a>
 
 ## `removeProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.removeProperty" href="#-fontlab.flGlyph.removeProperty"><span class="function-name">fontlab.flGlyph.removeProperty</span></a> = removeProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -2036,12 +1751,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.resetInkBox"></a>
 
 ## `resetInkBox`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.resetInkBox" href="#-fontlab.flGlyph.resetInkBox"><span class="function-name">fontlab.flGlyph.resetInkBox</span></a> = resetInkBox<span class="argspec">(...)</span></dt><dd>
 
@@ -2049,12 +1761,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.resetTransformationData"></a>
 
 ## `resetTransformationData`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.resetTransformationData" href="#-fontlab.flGlyph.resetTransformationData"><span class="function-name">fontlab.flGlyph.resetTransformationData</span></a> = resetTransformationData<span class="argspec">(...)</span></dt><dd>
 
@@ -2062,12 +1771,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.restoreHistoryState"></a>
 
 ## `restoreHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.restoreHistoryState" href="#-fontlab.flGlyph.restoreHistoryState"><span class="function-name">fontlab.flGlyph.restoreHistoryState</span></a> = restoreHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -2075,12 +1781,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.rightMetric"></a>
 
 ## `rightMetric`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.rightMetric</dt>
 <dd>
@@ -2090,12 +1793,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.setAllShapesSelected"></a>
 
 ## `setAllShapesSelected`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.setAllShapesSelected" href="#-fontlab.flGlyph.setAllShapesSelected"><span class="function-name">fontlab.flGlyph.setAllShapesSelected</span></a> = setAllShapesSelected<span class="argspec">(...)</span></dt><dd>
 
@@ -2103,12 +1803,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.setFlag"></a>
 
 ## `setFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.setFlag" href="#-fontlab.flGlyph.setFlag"><span class="function-name">fontlab.flGlyph.setFlag</span></a> = setFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -2116,12 +1813,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.setLayers"></a>
 
 ## `setLayers`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.setLayers" href="#-fontlab.flGlyph.setLayers"><span class="function-name">fontlab.flGlyph.setLayers</span></a> = setLayers<span class="argspec">(...)</span></dt><dd>
 
@@ -2129,12 +1823,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.setLSB"></a>
 
 ## `setLSB`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.setLSB" href="#-fontlab.flGlyph.setLSB"><span class="function-name">fontlab.flGlyph.setLSB</span></a> = setLSB<span class="argspec">(...)</span></dt><dd>
 
@@ -2142,12 +1833,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.setProperty"></a>
 
 ## `setProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.setProperty" href="#-fontlab.flGlyph.setProperty"><span class="function-name">fontlab.flGlyph.setProperty</span></a> = setProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -2155,12 +1843,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.setPropertyFloat"></a>
 
 ## `setPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.setPropertyFloat" href="#-fontlab.flGlyph.setPropertyFloat"><span class="function-name">fontlab.flGlyph.setPropertyFloat</span></a> = setPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -2168,12 +1853,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.setPropertyInt"></a>
 
 ## `setPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.setPropertyInt" href="#-fontlab.flGlyph.setPropertyInt"><span class="function-name">fontlab.flGlyph.setPropertyInt</span></a> = setPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -2181,12 +1863,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.setReflected"></a>
 
 ## `setReflected`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.setReflected" href="#-fontlab.flGlyph.setReflected"><span class="function-name">fontlab.flGlyph.setReflected</span></a> = setReflected<span class="argspec">(...)</span></dt><dd>
 
@@ -2194,12 +1873,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.setRSB"></a>
 
 ## `setRSB`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.setRSB" href="#-fontlab.flGlyph.setRSB"><span class="function-name">fontlab.flGlyph.setRSB</span></a> = setRSB<span class="argspec">(...)</span></dt><dd>
 
@@ -2207,12 +1883,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.setSB"></a>
 
 ## `setSB`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.setSB" href="#-fontlab.flGlyph.setSB"><span class="function-name">fontlab.flGlyph.setSB</span></a> = setSB<span class="argspec">(...)</span></dt><dd>
 
@@ -2220,12 +1893,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.tag"></a>
 
 ## `tag`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.tag" href="#-fontlab.flGlyph.tag"><span class="function-name">fontlab.flGlyph.tag</span></a> = tag<span class="argspec">(...)</span></dt><dd>
 
@@ -2233,12 +1903,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.tags"></a>
 
 ## `tags`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.tags</dt>
 <dd>
@@ -2248,12 +1915,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.type"></a>
 
 ## `type`
-
 
 <dl class="descriptor"><dt>fontlab.flGlyph.type</dt>
 <dd>
@@ -2263,12 +1927,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGlyph.unselectAllNodes"></a>
 
 ## `unselectAllNodes`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.unselectAllNodes" href="#-fontlab.flGlyph.unselectAllNodes"><span class="function-name">fontlab.flGlyph.unselectAllNodes</span></a> = unselectAllNodes<span class="argspec">(...)</span></dt><dd>
 
@@ -2276,12 +1937,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.update"></a>
 
 ## `update`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.update" href="#-fontlab.flGlyph.update"><span class="function-name">fontlab.flGlyph.update</span></a> = update<span class="argspec">(...)</span></dt><dd>
 
@@ -2289,12 +1947,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.updateActiveLayer"></a>
 
 ## `updateActiveLayer`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.updateActiveLayer" href="#-fontlab.flGlyph.updateActiveLayer"><span class="function-name">fontlab.flGlyph.updateActiveLayer</span></a> = updateActiveLayer<span class="argspec">(...)</span></dt><dd>
 
@@ -2302,12 +1957,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.updateAudit"></a>
 
 ## `updateAudit`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.updateAudit" href="#-fontlab.flGlyph.updateAudit"><span class="function-name">fontlab.flGlyph.updateAudit</span></a> = updateAudit<span class="argspec">(...)</span></dt><dd>
 
@@ -2315,12 +1967,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.updatedFgGlyphs"></a>
 
 ## `updatedFgGlyphs`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.updatedFgGlyphs" href="#-fontlab.flGlyph.updatedFgGlyphs"><span class="function-name">fontlab.flGlyph.updatedFgGlyphs</span></a> = updatedFgGlyphs<span class="argspec">(...)</span></dt><dd>
 
@@ -2328,12 +1977,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.updateFgGlyph"></a>
 
 ## `updateFgGlyph`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.updateFgGlyph" href="#-fontlab.flGlyph.updateFgGlyph"><span class="function-name">fontlab.flGlyph.updateFgGlyph</span></a> = updateFgGlyph<span class="argspec">(...)</span></dt><dd>
 
@@ -2341,12 +1987,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.updateSidebearings"></a>
 
 ## `updateSidebearings`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.updateSidebearings" href="#-fontlab.flGlyph.updateSidebearings"><span class="function-name">fontlab.flGlyph.updateSidebearings</span></a> = updateSidebearings<span class="argspec">(...)</span></dt><dd>
 
@@ -2354,12 +1997,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.vertReflection"></a>
 
 ## `vertReflection`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.vertReflection" href="#-fontlab.flGlyph.vertReflection"><span class="function-name">fontlab.flGlyph.vertReflection</span></a> = vertReflection<span class="argspec">(...)</span></dt><dd>
 
@@ -2367,16 +2007,12 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGlyph.virtualTags"></a>
 
 ## `virtualTags`
-
 
 <dl class="function"><dt><a name="-fontlab.flGlyph.virtualTags" href="#-fontlab.flGlyph.virtualTags"><span class="function-name">fontlab.flGlyph.virtualTags</span></a> = virtualTags<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">QSet<QString>/Nothing virtualTags()</pre>
 
 </dd></dl>
-

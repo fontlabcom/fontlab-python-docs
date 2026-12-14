@@ -1,9 +1,6 @@
-
-
 <a name="typerig.core.func.math"></a>
 
 # `math`
-
 
 <h2>math</h2> <a class="official-docs" href="https://docs.python.org/library/math" target="_blank" rel="noreferrer noopener">Module Docs</a><div class="module">  <div class="docstring">
 
@@ -341,11 +338,9 @@ Truncates x to the nearest Integral toward 0. Uses the __trunc__ magic method.</
 </dd></dl>
 </dl></div></div>
 
-
 <a name="typerig.core.func.math.acos"></a>
 
 ## `acos`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.acos" href="#-typerig.core.func.math.acos"><span class="function-name">typerig.core.func.math.acos</span></a> = acos<span class="argspec">(...)</span></dt><dd>
 
@@ -355,12 +350,9 @@ Return the arc cosine (measured in radians) of x.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.acosh"></a>
 
 ## `acosh`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.acosh" href="#-typerig.core.func.math.acosh"><span class="function-name">typerig.core.func.math.acosh</span></a> = acosh<span class="argspec">(...)</span></dt><dd>
 
@@ -370,12 +362,9 @@ Return the inverse hyperbolic cosine of x.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.asin"></a>
 
 ## `asin`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.asin" href="#-typerig.core.func.math.asin"><span class="function-name">typerig.core.func.math.asin</span></a> = asin<span class="argspec">(...)</span></dt><dd>
 
@@ -385,12 +374,9 @@ Return the arc sine (measured in radians) of x.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.asinh"></a>
 
 ## `asinh`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.asinh" href="#-typerig.core.func.math.asinh"><span class="function-name">typerig.core.func.math.asinh</span></a> = asinh<span class="argspec">(...)</span></dt><dd>
 
@@ -400,12 +386,9 @@ Return the inverse hyperbolic sine of x.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.atan"></a>
 
 ## `atan`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.atan" href="#-typerig.core.func.math.atan"><span class="function-name">typerig.core.func.math.atan</span></a> = atan<span class="argspec">(...)</span></dt><dd>
 
@@ -415,12 +398,9 @@ Return the arc tangent (measured in radians) of x.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.atan2"></a>
 
 ## `atan2`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.atan2" href="#-typerig.core.func.math.atan2"><span class="function-name">typerig.core.func.math.atan2</span></a> = atan2<span class="argspec">(...)</span></dt><dd>
 
@@ -431,12 +411,9 @@ Unlike atan(y/x), the signs of both x and y are considered.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.atanh"></a>
 
 ## `atanh`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.atanh" href="#-typerig.core.func.math.atanh"><span class="function-name">typerig.core.func.math.atanh</span></a> = atanh<span class="argspec">(...)</span></dt><dd>
 
@@ -446,12 +423,9 @@ Return the inverse hyperbolic tangent of x.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.ceil"></a>
 
 ## `ceil`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.ceil" href="#-typerig.core.func.math.ceil"><span class="function-name">typerig.core.func.math.ceil</span></a> = ceil<span class="argspec">(...)</span></dt><dd>
 
@@ -462,12 +436,9 @@ This is the smallest integral value >= x.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.copysign"></a>
 
 ## `copysign`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.copysign" href="#-typerig.core.func.math.copysign"><span class="function-name">typerig.core.func.math.copysign</span></a> = copysign<span class="argspec">(...)</span></dt><dd>
 
@@ -477,12 +448,9 @@ Return x with the sign of y.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.cos"></a>
 
 ## `cos`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.cos" href="#-typerig.core.func.math.cos"><span class="function-name">typerig.core.func.math.cos</span></a> = cos<span class="argspec">(...)</span></dt><dd>
 
@@ -492,12 +460,9 @@ Return the cosine of x (measured in radians).</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.cosh"></a>
 
 ## `cosh`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.cosh" href="#-typerig.core.func.math.cosh"><span class="function-name">typerig.core.func.math.cosh</span></a> = cosh<span class="argspec">(...)</span></dt><dd>
 
@@ -507,12 +472,9 @@ Return the hyperbolic cosine of x.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.degrees"></a>
 
 ## `degrees`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.degrees" href="#-typerig.core.func.math.degrees"><span class="function-name">typerig.core.func.math.degrees</span></a> = degrees<span class="argspec">(...)</span></dt><dd>
 
@@ -522,12 +484,9 @@ Convert angle x from radians to degrees.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.erf"></a>
 
 ## `erf`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.erf" href="#-typerig.core.func.math.erf"><span class="function-name">typerig.core.func.math.erf</span></a> = erf<span class="argspec">(...)</span></dt><dd>
 
@@ -537,12 +496,9 @@ Error function at x.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.erfc"></a>
 
 ## `erfc`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.erfc" href="#-typerig.core.func.math.erfc"><span class="function-name">typerig.core.func.math.erfc</span></a> = erfc<span class="argspec">(...)</span></dt><dd>
 
@@ -552,12 +508,9 @@ Complementary error function at x.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.exp"></a>
 
 ## `exp`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.exp" href="#-typerig.core.func.math.exp"><span class="function-name">typerig.core.func.math.exp</span></a> = exp<span class="argspec">(...)</span></dt><dd>
 
@@ -567,12 +520,9 @@ Return e raised to the power of x.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.expm1"></a>
 
 ## `expm1`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.expm1" href="#-typerig.core.func.math.expm1"><span class="function-name">typerig.core.func.math.expm1</span></a> = expm1<span class="argspec">(...)</span></dt><dd>
 
@@ -583,12 +533,9 @@ This function avoids the loss of precision involved in the direct evaluation of 
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.fabs"></a>
 
 ## `fabs`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.fabs" href="#-typerig.core.func.math.fabs"><span class="function-name">typerig.core.func.math.fabs</span></a> = fabs<span class="argspec">(...)</span></dt><dd>
 
@@ -598,12 +545,9 @@ Return the absolute value of the float x.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.factorial"></a>
 
 ## `factorial`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.factorial" href="#-typerig.core.func.math.factorial"><span class="function-name">typerig.core.func.math.factorial</span></a> = factorial<span class="argspec">(...)</span></dt><dd>
 
@@ -613,12 +557,9 @@ Find x!. Raise a ValueError if x is negative or non-integral.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.floor"></a>
 
 ## `floor`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.floor" href="#-typerig.core.func.math.floor"><span class="function-name">typerig.core.func.math.floor</span></a> = floor<span class="argspec">(...)</span></dt><dd>
 
@@ -629,12 +570,9 @@ This is the largest integral value <= x.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.fmod"></a>
 
 ## `fmod`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.fmod" href="#-typerig.core.func.math.fmod"><span class="function-name">typerig.core.func.math.fmod</span></a> = fmod<span class="argspec">(...)</span></dt><dd>
 
@@ -644,12 +582,9 @@ Return fmod(x, y), according to platform C.  x % y may differ.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.frexp"></a>
 
 ## `frexp`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.frexp" href="#-typerig.core.func.math.frexp"><span class="function-name">typerig.core.func.math.frexp</span></a> = frexp<span class="argspec">(...)</span></dt><dd>
 
@@ -661,12 +596,9 @@ If x is 0, m and e are both 0.  Else 0.5 <= abs(m) < 1.0.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.fsum"></a>
 
 ## `fsum`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.fsum" href="#-typerig.core.func.math.fsum"><span class="function-name">typerig.core.func.math.fsum</span></a> = fsum<span class="argspec">(...)</span></dt><dd>
 
@@ -677,12 +609,9 @@ Assumes IEEE-754 floating point arithmetic.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.gamma"></a>
 
 ## `gamma`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.gamma" href="#-typerig.core.func.math.gamma"><span class="function-name">typerig.core.func.math.gamma</span></a> = gamma<span class="argspec">(...)</span></dt><dd>
 
@@ -692,12 +621,9 @@ Gamma function at x.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.hypot"></a>
 
 ## `hypot`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.hypot" href="#-typerig.core.func.math.hypot"><span class="function-name">typerig.core.func.math.hypot</span></a> = hypot<span class="argspec">(...)</span></dt><dd>
 
@@ -707,12 +633,9 @@ Return the Euclidean distance, sqrt(x*x + y*y).</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.isinf"></a>
 
 ## `isinf`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.isinf" href="#-typerig.core.func.math.isinf"><span class="function-name">typerig.core.func.math.isinf</span></a> = isinf<span class="argspec">(...)</span></dt><dd>
 
@@ -722,12 +645,9 @@ Check if float x is infinite (positive or negative).</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.isnan"></a>
 
 ## `isnan`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.isnan" href="#-typerig.core.func.math.isnan"><span class="function-name">typerig.core.func.math.isnan</span></a> = isnan<span class="argspec">(...)</span></dt><dd>
 
@@ -737,12 +657,9 @@ Check if float x is not a number (NaN).</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.ldexp"></a>
 
 ## `ldexp`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.ldexp" href="#-typerig.core.func.math.ldexp"><span class="function-name">typerig.core.func.math.ldexp</span></a> = ldexp<span class="argspec">(...)</span></dt><dd>
 
@@ -752,12 +669,9 @@ Return x * (2**i).</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.lgamma"></a>
 
 ## `lgamma`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.lgamma" href="#-typerig.core.func.math.lgamma"><span class="function-name">typerig.core.func.math.lgamma</span></a> = lgamma<span class="argspec">(...)</span></dt><dd>
 
@@ -767,12 +681,9 @@ Natural logarithm of absolute value of Gamma function at x.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.log"></a>
 
 ## `log`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.log" href="#-typerig.core.func.math.log"><span class="function-name">typerig.core.func.math.log</span></a> = log<span class="argspec">(...)</span></dt><dd>
 
@@ -783,12 +694,9 @@ If the base not specified, returns the natural logarithm (base e) of x.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.log10"></a>
 
 ## `log10`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.log10" href="#-typerig.core.func.math.log10"><span class="function-name">typerig.core.func.math.log10</span></a> = log10<span class="argspec">(...)</span></dt><dd>
 
@@ -798,12 +706,9 @@ Return the base 10 logarithm of x.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.log1p"></a>
 
 ## `log1p`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.log1p" href="#-typerig.core.func.math.log1p"><span class="function-name">typerig.core.func.math.log1p</span></a> = log1p<span class="argspec">(...)</span></dt><dd>
 
@@ -814,12 +719,9 @@ The result is computed in a way which is accurate for x near zero.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.modf"></a>
 
 ## `modf`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.modf" href="#-typerig.core.func.math.modf"><span class="function-name">typerig.core.func.math.modf</span></a> = modf<span class="argspec">(...)</span></dt><dd>
 
@@ -830,12 +732,9 @@ of x and are floats.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.pow"></a>
 
 ## `pow`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.pow" href="#-typerig.core.func.math.pow"><span class="function-name">typerig.core.func.math.pow</span></a> = pow<span class="argspec">(...)</span></dt><dd>
 
@@ -845,12 +744,9 @@ Return x**y (x to the power of y).</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.radians"></a>
 
 ## `radians`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.radians" href="#-typerig.core.func.math.radians"><span class="function-name">typerig.core.func.math.radians</span></a> = radians<span class="argspec">(...)</span></dt><dd>
 
@@ -860,12 +756,9 @@ Convert angle x from degrees to radians.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.sin"></a>
 
 ## `sin`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.sin" href="#-typerig.core.func.math.sin"><span class="function-name">typerig.core.func.math.sin</span></a> = sin<span class="argspec">(...)</span></dt><dd>
 
@@ -875,12 +768,9 @@ Return the sine of x (measured in radians).</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.sinh"></a>
 
 ## `sinh`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.sinh" href="#-typerig.core.func.math.sinh"><span class="function-name">typerig.core.func.math.sinh</span></a> = sinh<span class="argspec">(...)</span></dt><dd>
 
@@ -890,12 +780,9 @@ Return the hyperbolic sine of x.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.sqrt"></a>
 
 ## `sqrt`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.sqrt" href="#-typerig.core.func.math.sqrt"><span class="function-name">typerig.core.func.math.sqrt</span></a> = sqrt<span class="argspec">(...)</span></dt><dd>
 
@@ -905,12 +792,9 @@ Return the square root of x.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.tan"></a>
 
 ## `tan`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.tan" href="#-typerig.core.func.math.tan"><span class="function-name">typerig.core.func.math.tan</span></a> = tan<span class="argspec">(...)</span></dt><dd>
 
@@ -920,12 +804,9 @@ Return the tangent of x (measured in radians).</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.tanh"></a>
 
 ## `tanh`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.tanh" href="#-typerig.core.func.math.tanh"><span class="function-name">typerig.core.func.math.tanh</span></a> = tanh<span class="argspec">(...)</span></dt><dd>
 
@@ -935,12 +816,9 @@ Return the hyperbolic tangent of x.</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.math.trunc"></a>
 
 ## `trunc`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.math.trunc" href="#-typerig.core.func.math.trunc"><span class="function-name">typerig.core.func.math.trunc</span></a> = trunc<span class="argspec">(...)</span></dt><dd>
 
@@ -949,4 +827,3 @@ Return the hyperbolic tangent of x.</pre>
 Truncates x to the nearest Integral toward 0. Uses the __trunc__ magic method.</pre>
 
 </dd></dl>
-

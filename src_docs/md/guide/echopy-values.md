@@ -1,6 +1,7 @@
 ---
 this_file: src_docs/md/guide/echopy-values.md
 ---
+
 # Echopy module values and their documentation
 
 Echopy keeps a native module value connected to its owner. A read through the
@@ -19,14 +20,14 @@ examples do not authorize copying invented assignments into FontLab.
 
 ## Follow a value through the pipeline
 
-| Stage | What it supplies | What it does not establish |
-| --- | --- | --- |
-| Capture metadata | Names, recorded types, docs and inspection failures | Complete getter/setter behavior or safe arbitrary introspection |
-| Raw generation | Source-safe annotated names, adjacent docs and alias metadata | Concrete offline values |
-| Maintained JSON overlays | Targeted doc/type enrichment with explicit source attribution | New measured native semantics |
-| Merged `.pyi` | Full declarations and adjacent attribute documentation | A runtime implementation |
-| Tiny `.py` facade | Current native dispatch, or offline declarations | Emulation of FontLab |
-| Griffe static visitor | What a documentation consumer reads from source | Native argument conversion or execution |
+| Stage                    | What it supplies                                              | What it does not establish                                      |
+| ------------------------ | ------------------------------------------------------------- | --------------------------------------------------------------- |
+| Capture metadata         | Names, recorded types, docs and inspection failures           | Complete getter/setter behavior or safe arbitrary introspection |
+| Raw generation           | Source-safe annotated names, adjacent docs and alias metadata | Concrete offline values                                         |
+| Maintained JSON overlays | Targeted doc/type enrichment with explicit source attribution | New measured native semantics                                   |
+| Merged `.pyi`            | Full declarations and adjacent attribute documentation        | A runtime implementation                                        |
+| Tiny `.py` facade        | Current native dispatch, or offline declarations              | Emulation of FontLab                                            |
+| Griffe static visitor    | What a documentation consumer reads from source               | Native argument conversion or execution                         |
 
 `from module import value` follows normal Python binding rules: the local name
 refers to the object obtained at that moment. Keep reading `module.value` when
@@ -52,6 +53,7 @@ invented module registrations, even if an assertion fails. The helper calls the
 real capture/generation/merge/runtime code rather than reproducing its logic.
 
 <!-- setup: echopy-owned-values -->
+
 ```python
 import ast
 from contextlib import contextmanager
@@ -117,6 +119,7 @@ the facade, then changes the native owner directly. Both module reads follow
 the owner. The earlier local reference keeps ordinary Python snapshot semantics.
 
 <!-- example: echopy-live-value -->
+
 ```python
 initial, replacement, final = object(), object(), object()
 scope = {"attributes": [{"name": "value", "type": "Any"}]}
@@ -147,6 +150,7 @@ supports ordinary attribute syntax. Both routes must reach the same object.
 Deletion must remove both visible spellings, and re-creation must reconnect them.
 
 <!-- example: echopy-sanitized-value -->
+
 ```python
 native_name = "value-with-dash"
 alias = source_name(native_name)
@@ -189,6 +193,7 @@ generation selects another private import alias when that name is occupied.
 None of these spellings is asserted to exist in the running FontLab.
 
 <!-- example: echopy-prefix-values -->
+
 ```python
 for stage in ("raw", "merged"):
     for native_name in ("_echopy_value", "_echopy-value",
@@ -219,6 +224,7 @@ the annotation while attribute reads fail. A type or doc overlay must not
 materialize a sentinel, `None` or a fabricated constant.
 
 <!-- example: echopy-offline-absence -->
+
 ```python
 native_name = "_echopy-value"
 alias = source_name(native_name)
@@ -249,6 +255,7 @@ boundary testable. This is not a claim that every native module `getattr` is
 side-effect free, nor permission to run a fresh capture against a live host.
 
 <!-- example: echopy-captured-value-doc -->
+
 ```python
 calls = []
 def forbidden_getter(owner):
@@ -283,6 +290,7 @@ docstring. The adjacent string belongs to the annotated value for documentation
 consumers; moving it to the module header loses that association.
 
 <!-- example: echopy-value-collections -->
+
 ```python
 for collection in ("attributes", "constants", "modules"):
     captured_doc = f"Owned {collection} documentation."
@@ -318,6 +326,7 @@ The later doc replaces the earlier supplemental doc; the earlier `float` type
 survives. Captured documentation remains first and appears once.
 
 <!-- example: echopy-overlay-precedence -->
+
 ```python
 scope = {"attributes": [{"name": "value-with-dash", "type": "int", "doc": "Captured value."}]}
 first = {f"{OWNED_NATIVE}.value_with_dash":
@@ -352,6 +361,7 @@ execute the sidecar. Griffe documents the API in its
 [agents reference](https://mkdocstrings.github.io/griffe/reference/api/agents/#griffe.visit).
 
 <!-- example: echopy-griffe-value-doc -->
+
 ```python
 from griffe import visit
 
@@ -381,6 +391,7 @@ owned native module remains registered. If native binding required the sidecar,
 this would fail. The descriptor-free live value still has exact identity.
 
 <!-- example: echopy-lazy-facade -->
+
 ```python
 initial = object()
 scope = {"attributes": [{"name": "value", "type": "Any", "doc": "Owned sidecar detail."}]}

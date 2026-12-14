@@ -1,12 +1,8 @@
-
-
 <a name="FL.Rect"></a>
 
 # `Rect`
 
-
 <dt class="class"><h2><span class="class-name">FL.Rect</span> = <a name="FL.Rect" href="#FL.Rect">class Rect</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">===============================================
   Rect - base class to represent rectangle
@@ -41,7 +37,6 @@ METHODS
   Check(Rect r) - returns True if r overlaps current rectangle
   Check(Point p) - returns True if p is insude current rectangle
   Validate() - corrents rectangle's orientation</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="Rect-Assign" href="#Rect-Assign"><span class="function-name">Assign</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -125,7 +120,7 @@ METHODS
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>height</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>height</dt>
 </dl>
 <dl class="descriptor"><dt>ll</dt>
 </dl>
@@ -138,18 +133,16 @@ METHODS
 <dl class="descriptor"><dt>y</dt>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#FL.Rect-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="FL.Rect.Assign"></a>
 
 ## `Assign`
-
 
 <dl class="function"><dt><a name="-FL.Rect.Assign" href="#-FL.Rect.Assign"><span class="function-name">FL.Rect.Assign</span></a> = Assign<span class="argspec">(...)</span></dt><dd>
 
@@ -157,12 +150,9 @@ METHODS
 
 </dd></dl>
 
-
-
 <a name="FL.Rect.Check"></a>
 
 ## `Check`
-
 
 <dl class="function"><dt><a name="-FL.Rect.Check" href="#-FL.Rect.Check"><span class="function-name">FL.Rect.Check</span></a> = Check<span class="argspec">(...)</span></dt><dd>
 
@@ -171,12 +161,9 @@ Check(Point p) - returns True if p is insude current rectangle</pre>
 
 </dd></dl>
 
-
-
 <a name="FL.Rect.Include"></a>
 
 ## `Include`
-
 
 <dl class="function"><dt><a name="-FL.Rect.Include" href="#-FL.Rect.Include"><span class="function-name">FL.Rect.Include</span></a> = Include<span class="argspec">(...)</span></dt><dd>
 
@@ -184,12 +171,9 @@ Check(Point p) - returns True if p is insude current rectangle</pre>
 
 </dd></dl>
 
-
-
 <a name="FL.Rect.Resize"></a>
 
 ## `Resize`
-
 
 <dl class="function"><dt><a name="-FL.Rect.Resize" href="#-FL.Rect.Resize"><span class="function-name">FL.Rect.Resize</span></a> = Resize<span class="argspec">(...)</span></dt><dd>
 
@@ -197,12 +181,9 @@ Check(Point p) - returns True if p is insude current rectangle</pre>
 
 </dd></dl>
 
-
-
 <a name="FL.Rect.Shift"></a>
 
 ## `Shift`
-
 
 <dl class="function"><dt><a name="-FL.Rect.Shift" href="#-FL.Rect.Shift"><span class="function-name">FL.Rect.Shift</span></a> = Shift<span class="argspec">(...)</span></dt><dd>
 
@@ -210,12 +191,9 @@ Check(Point p) - returns True if p is insude current rectangle</pre>
 
 </dd></dl>
 
-
-
 <a name="FL.Rect.Transform"></a>
 
 ## `Transform`
-
 
 <dl class="function"><dt><a name="-FL.Rect.Transform" href="#-FL.Rect.Transform"><span class="function-name">FL.Rect.Transform</span></a> = Transform<span class="argspec">(...)</span></dt><dd>
 
@@ -223,16 +201,12 @@ Check(Point p) - returns True if p is insude current rectangle</pre>
 
 </dd></dl>
 
-
-
 <a name="FL.Rect.Validate"></a>
 
 ## `Validate`
-
 
 <dl class="function"><dt><a name="-FL.Rect.Validate" href="#-FL.Rect.Validate"><span class="function-name">FL.Rect.Validate</span></a> = Validate<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">Validate() - corrents rectangle's orientation</pre>
 
 </dd></dl>
-

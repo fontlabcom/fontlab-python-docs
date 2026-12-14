@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgPointU"></a>
 
 # `fgPointU`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgPointU</span> = <a name="fontgate.fgPointU" href="#fontgate.fgPointU">class fgPointU</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">PointU representation
 
@@ -27,7 +23,6 @@ Math Operations:
   fgPointU << fgPointU - True if first point is less or equal to second
   fgPointU >> fgPointU - True if first point is greater or equal to second
   fgPointU ^ fgPointU - scalar product</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgPointU-__add__" href="#fgPointU-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -346,7 +341,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>u</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>u</dt>
 <dd>
 
 <pre class="doc" markdown="0">(float)</pre>
@@ -368,18 +363,16 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgPointU-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgPointU.angleDiff"></a>
 
 ## `angleDiff`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.angleDiff" href="#-fontgate.fgPointU.angleDiff"><span class="function-name">fontgate.fgPointU.angleDiff</span></a> = angleDiff<span class="argspec">(...)</span></dt><dd>
 
@@ -387,12 +380,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.angleSum"></a>
 
 ## `angleSum`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.angleSum" href="#-fontgate.fgPointU.angleSum"><span class="function-name">fontgate.fgPointU.angleSum</span></a> = angleSum<span class="argspec">(...)</span></dt><dd>
 
@@ -400,12 +390,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.asDict"></a>
 
 ## `asDict`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.asDict" href="#-fontgate.fgPointU.asDict"><span class="function-name">fontgate.fgPointU.asDict</span></a> = asDict<span class="argspec">(...)</span></dt><dd>
 
@@ -413,12 +400,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.assign"></a>
 
 ## `assign`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.assign" href="#-fontgate.fgPointU.assign"><span class="function-name">fontgate.fgPointU.assign</span></a> = assign<span class="argspec">(...)</span></dt><dd>
 
@@ -426,12 +410,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.asTuple"></a>
 
 ## `asTuple`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.asTuple" href="#-fontgate.fgPointU.asTuple"><span class="function-name">fontgate.fgPointU.asTuple</span></a> = asTuple<span class="argspec">(...)</span></dt><dd>
 
@@ -439,12 +420,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.clear"></a>
 
 ## `clear`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.clear" href="#-fontgate.fgPointU.clear"><span class="function-name">fontgate.fgPointU.clear</span></a> = clear<span class="argspec">(...)</span></dt><dd>
 
@@ -452,12 +430,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.close_to"></a>
 
 ## `close_to`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.close_to" href="#-fontgate.fgPointU.close_to"><span class="function-name">fontgate.fgPointU.close_to</span></a> = close_to<span class="argspec">(...)</span></dt><dd>
 
@@ -465,12 +440,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.collinear"></a>
 
 ## `collinear`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.collinear" href="#-fontgate.fgPointU.collinear"><span class="function-name">fontgate.fgPointU.collinear</span></a> = collinear<span class="argspec">(...)</span></dt><dd>
 
@@ -478,12 +450,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.direction"></a>
 
 ## `direction`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.direction" href="#-fontgate.fgPointU.direction"><span class="function-name">fontgate.fgPointU.direction</span></a> = direction<span class="argspec">(...)</span></dt><dd>
 
@@ -491,12 +460,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.dist"></a>
 
 ## `dist`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.dist" href="#-fontgate.fgPointU.dist"><span class="function-name">fontgate.fgPointU.dist</span></a> = dist<span class="argspec">(...)</span></dt><dd>
 
@@ -504,12 +470,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.dist2"></a>
 
 ## `dist2`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.dist2" href="#-fontgate.fgPointU.dist2"><span class="function-name">fontgate.fgPointU.dist2</span></a> = dist2<span class="argspec">(...)</span></dt><dd>
 
@@ -517,12 +480,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.distance"></a>
 
 ## `distance`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.distance" href="#-fontgate.fgPointU.distance"><span class="function-name">fontgate.fgPointU.distance</span></a> = distance<span class="argspec">(...)</span></dt><dd>
 
@@ -530,12 +490,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.doubleScale"></a>
 
 ## `doubleScale`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.doubleScale" href="#-fontgate.fgPointU.doubleScale"><span class="function-name">fontgate.fgPointU.doubleScale</span></a> = doubleScale<span class="argspec">(...)</span></dt><dd>
 
@@ -543,12 +500,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.flip"></a>
 
 ## `flip`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.flip" href="#-fontgate.fgPointU.flip"><span class="function-name">fontgate.fgPointU.flip</span></a> = flip<span class="argspec">(...)</span></dt><dd>
 
@@ -556,12 +510,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.flipped"></a>
 
 ## `flipped`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.flipped" href="#-fontgate.fgPointU.flipped"><span class="function-name">fontgate.fgPointU.flipped</span></a> = flipped<span class="argspec">(...)</span></dt><dd>
 
@@ -569,12 +520,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.ix"></a>
 
 ## `ix`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.ix" href="#-fontgate.fgPointU.ix"><span class="function-name">fontgate.fgPointU.ix</span></a> = ix<span class="argspec">(...)</span></dt><dd>
 
@@ -582,12 +530,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.iy"></a>
 
 ## `iy`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.iy" href="#-fontgate.fgPointU.iy"><span class="function-name">fontgate.fgPointU.iy</span></a> = iy<span class="argspec">(...)</span></dt><dd>
 
@@ -595,12 +540,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.len"></a>
 
 ## `len`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.len" href="#-fontgate.fgPointU.len"><span class="function-name">fontgate.fgPointU.len</span></a> = len<span class="argspec">(...)</span></dt><dd>
 
@@ -608,12 +550,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.len2"></a>
 
 ## `len2`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.len2" href="#-fontgate.fgPointU.len2"><span class="function-name">fontgate.fgPointU.len2</span></a> = len2<span class="argspec">(...)</span></dt><dd>
 
@@ -621,12 +560,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.normal"></a>
 
 ## `normal`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.normal" href="#-fontgate.fgPointU.normal"><span class="function-name">fontgate.fgPointU.normal</span></a> = normal<span class="argspec">(...)</span></dt><dd>
 
@@ -634,12 +570,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.rotate"></a>
 
 ## `rotate`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.rotate" href="#-fontgate.fgPointU.rotate"><span class="function-name">fontgate.fgPointU.rotate</span></a> = rotate<span class="argspec">(...)</span></dt><dd>
 
@@ -647,12 +580,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.round"></a>
 
 ## `round`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.round" href="#-fontgate.fgPointU.round"><span class="function-name">fontgate.fgPointU.round</span></a> = round<span class="argspec">(...)</span></dt><dd>
 
@@ -660,12 +590,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.rx"></a>
 
 ## `rx`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.rx" href="#-fontgate.fgPointU.rx"><span class="function-name">fontgate.fgPointU.rx</span></a> = rx<span class="argspec">(...)</span></dt><dd>
 
@@ -673,12 +600,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.ry"></a>
 
 ## `ry`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.ry" href="#-fontgate.fgPointU.ry"><span class="function-name">fontgate.fgPointU.ry</span></a> = ry<span class="argspec">(...)</span></dt><dd>
 
@@ -686,12 +610,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.transform"></a>
 
 ## `transform`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.transform" href="#-fontgate.fgPointU.transform"><span class="function-name">fontgate.fgPointU.transform</span></a> = transform<span class="argspec">(...)</span></dt><dd>
 
@@ -699,12 +620,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.transformed"></a>
 
 ## `transformed`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.transformed" href="#-fontgate.fgPointU.transformed"><span class="function-name">fontgate.fgPointU.transformed</span></a> = transformed<span class="argspec">(...)</span></dt><dd>
 
@@ -712,12 +630,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.u"></a>
 
 ## `u`
-
 
 <dl class="descriptor"><dt>fontgate.fgPointU.u</dt>
 <dd>
@@ -727,12 +642,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgPointU.value"></a>
 
 ## `value`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.value" href="#-fontgate.fgPointU.value"><span class="function-name">fontgate.fgPointU.value</span></a> = value<span class="argspec">(...)</span></dt><dd>
 
@@ -740,12 +652,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgPointU.x"></a>
 
 ## `x`
-
 
 <dl class="descriptor"><dt>fontgate.fgPointU.x</dt>
 <dd>
@@ -755,12 +664,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgPointU.y"></a>
 
 ## `y`
-
 
 <dl class="descriptor"><dt>fontgate.fgPointU.y</dt>
 <dd>
@@ -770,16 +676,12 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgPointU.zero"></a>
 
 ## `zero`
-
 
 <dl class="function"><dt><a name="-fontgate.fgPointU.zero" href="#-fontgate.fgPointU.zero"><span class="function-name">fontgate.fgPointU.zero</span></a> = zero<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">bool zero()</pre>
 
 </dd></dl>
-

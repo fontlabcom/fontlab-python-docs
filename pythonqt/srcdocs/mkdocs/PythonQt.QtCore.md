@@ -1,7 +1,6 @@
-
 # PythonQt.QtCore
 
-The automatic documentation of this module fails, so we’re including the contents of the `help` function instead. 
+The automatic documentation of this module fails, so we’re including the contents of the `help` function instead.
 
 ```
 NAME

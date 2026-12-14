@@ -1,19 +1,14 @@
-
-
 <a name="fontgate.fgFontHinting"></a>
 
 # `fgFontHinting`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgFontHinting</span> = <a name="fontgate.fgFontHinting" href="#fontgate.fgFontHinting">class fgFontHinting</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Font Hinting data representation
 
 Constructors:
   fgFontHinting() - default
   fgFontHinting(fgFontHinting) - copy</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgFontHinting-__cmp__" href="#fgFontHinting-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -86,7 +81,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>blueFuzz</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>blueFuzz</dt>
 <dd>
 
 <pre class="doc" markdown="0">(int)</pre>
@@ -276,18 +271,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgFontHinting-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgFontHinting.blueFuzz"></a>
 
 ## `blueFuzz`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.blueFuzz</dt>
 <dd>
@@ -297,12 +290,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.blueScale"></a>
 
 ## `blueScale`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.blueScale</dt>
 <dd>
@@ -312,12 +302,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.blueShift"></a>
 
 ## `blueShift`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.blueShift</dt>
 <dd>
@@ -327,12 +314,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.codePPM"></a>
 
 ## `codePPM`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.codePPM</dt>
 <dd>
@@ -342,12 +326,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.cvt"></a>
 
 ## `cvt`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.cvt</dt>
 <dd>
@@ -357,12 +338,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.dict"></a>
 
 ## `dict`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.dict</dt>
 <dd>
@@ -372,12 +350,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.dropoutPPM"></a>
 
 ## `dropoutPPM`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.dropoutPPM</dt>
 <dd>
@@ -387,12 +362,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.familyZones"></a>
 
 ## `familyZones`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.familyZones</dt>
 <dd>
@@ -402,12 +374,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.flex"></a>
 
 ## `flex`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.flex</dt>
 <dd>
@@ -417,12 +386,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.forceBold"></a>
 
 ## `forceBold`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.forceBold</dt>
 <dd>
@@ -432,12 +398,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.forceBoldTreshold"></a>
 
 ## `forceBoldTreshold`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.forceBoldTreshold</dt>
 <dd>
@@ -447,12 +410,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.fpgm"></a>
 
 ## `fpgm`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.fpgm</dt>
 <dd>
@@ -462,12 +422,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.gasp"></a>
 
 ## `gasp`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.gasp</dt>
 <dd>
@@ -477,12 +434,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.generateStemsProgram"></a>
 
 ## `generateStemsProgram`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontHinting.generateStemsProgram" href="#-fontgate.fgFontHinting.generateStemsProgram"><span class="function-name">fontgate.fgFontHinting.generateStemsProgram</span></a> = generateStemsProgram<span class="argspec">(...)</span></dt><dd>
 
@@ -490,12 +444,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontHinting.getBlueValues"></a>
 
 ## `getBlueValues`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontHinting.getBlueValues" href="#-fontgate.fgFontHinting.getBlueValues"><span class="function-name">fontgate.fgFontHinting.getBlueValues</span></a> = getBlueValues<span class="argspec">(...)</span></dt><dd>
 
@@ -503,12 +454,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontHinting.getFamilyBlues"></a>
 
 ## `getFamilyBlues`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontHinting.getFamilyBlues" href="#-fontgate.fgFontHinting.getFamilyBlues"><span class="function-name">fontgate.fgFontHinting.getFamilyBlues</span></a> = getFamilyBlues<span class="argspec">(...)</span></dt><dd>
 
@@ -516,12 +464,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontHinting.getFamilyOtherBlues"></a>
 
 ## `getFamilyOtherBlues`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontHinting.getFamilyOtherBlues" href="#-fontgate.fgFontHinting.getFamilyOtherBlues"><span class="function-name">fontgate.fgFontHinting.getFamilyOtherBlues</span></a> = getFamilyOtherBlues<span class="argspec">(...)</span></dt><dd>
 
@@ -529,12 +474,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontHinting.getOtherBlues"></a>
 
 ## `getOtherBlues`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontHinting.getOtherBlues" href="#-fontgate.fgFontHinting.getOtherBlues"><span class="function-name">fontgate.fgFontHinting.getOtherBlues</span></a> = getOtherBlues<span class="argspec">(...)</span></dt><dd>
 
@@ -542,12 +484,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontHinting.getZone"></a>
 
 ## `getZone`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontHinting.getZone" href="#-fontgate.fgFontHinting.getZone"><span class="function-name">fontgate.fgFontHinting.getZone</span></a> = getZone<span class="argspec">(...)</span></dt><dd>
 
@@ -555,12 +494,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontHinting.getZonesCount"></a>
 
 ## `getZonesCount`
-
 
 <dl class="function"><dt><a name="-fontgate.fgFontHinting.getZonesCount" href="#-fontgate.fgFontHinting.getZonesCount"><span class="function-name">fontgate.fgFontHinting.getZonesCount</span></a> = getZonesCount<span class="argspec">(...)</span></dt><dd>
 
@@ -568,12 +504,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgFontHinting.hdmx"></a>
 
 ## `hdmx`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.hdmx</dt>
 <dd>
@@ -583,12 +516,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.maxp"></a>
 
 ## `maxp`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.maxp</dt>
 <dd>
@@ -598,12 +528,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.prep"></a>
 
 ## `prep`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.prep</dt>
 <dd>
@@ -613,12 +540,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.stemH"></a>
 
 ## `stemH`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.stemH</dt>
 <dd>
@@ -628,12 +552,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.stemsH"></a>
 
 ## `stemsH`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.stemsH</dt>
 <dd>
@@ -643,12 +564,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.stemSnapLimit"></a>
 
 ## `stemSnapLimit`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.stemSnapLimit</dt>
 <dd>
@@ -658,12 +576,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.stemsV"></a>
 
 ## `stemsV`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.stemsV</dt>
 <dd>
@@ -673,12 +588,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.stemV"></a>
 
 ## `stemV`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.stemV</dt>
 <dd>
@@ -688,12 +600,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.t1stemsH"></a>
 
 ## `t1stemsH`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.t1stemsH</dt>
 <dd>
@@ -703,12 +612,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.t1stemsV"></a>
 
 ## `t1stemsV`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.t1stemsV</dt>
 <dd>
@@ -718,12 +624,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.t1zones"></a>
 
 ## `t1zones`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.t1zones</dt>
 <dd>
@@ -733,12 +636,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.vdmx"></a>
 
 ## `vdmx`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.vdmx</dt>
 <dd>
@@ -748,12 +648,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.zonePPM"></a>
 
 ## `zonePPM`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.zonePPM</dt>
 <dd>
@@ -763,12 +660,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgFontHinting.zones"></a>
 
 ## `zones`
-
 
 <dl class="descriptor"><dt>fontgate.fgFontHinting.zones</dt>
 <dd>
@@ -777,4 +671,3 @@ Constructors:
 
 </dd>
 </dl>
-

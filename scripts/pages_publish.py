@@ -19,8 +19,13 @@ PAGES_ATTEMPTS = 120
 
 
 def git(root: Path, *args: str) -> str:
-    return subprocess.run(["git", "-C", str(root), *args], check=True,
-                          capture_output=True, text=True, timeout=120).stdout.strip()
+    return subprocess.run(
+        ["git", "-C", str(root), *args],
+        check=True,
+        capture_output=True,
+        text=True,
+        timeout=120,
+    ).stdout.strip()
 
 
 def remote_main(root: Path) -> str:
@@ -38,7 +43,9 @@ def output(name: str, value: str) -> None:
 
 def publish(root: Path, source: str) -> str:
     """Push exactly docs/, preserving an ordinary hook-respecting Git path."""
-    if git(root, "rev-parse", "HEAD") != source or git(root, "diff", "--cached", "--name-only"):
+    if git(root, "rev-parse", "HEAD") != source or git(
+        root, "diff", "--cached", "--name-only"
+    ):
         raise ValueError("Unexpected source identity or staged changes")
     changed = git(root, "diff", "--name-only").splitlines()
     if any(not name.startswith("docs/") for name in changed):
@@ -47,9 +54,16 @@ def publish(root: Path, source: str) -> str:
         return ""
     git(root, "add", "--", "docs")
     if git(root, "diff", "--cached", "--name-only"):
-        git(root, "-c", "user.name=github-actions[bot]", "-c",
+        git(
+            root,
+            "-c",
+            "user.name=github-actions[bot]",
+            "-c",
             "user.email=41898282+github-actions[bot]@users.noreply.github.com",
-            "commit", "-m", "docs: rebuild generated site")
+            "commit",
+            "-m",
+            "docs: rebuild generated site",
+        )
         git(root, "push", "origin", "HEAD:refs/heads/main")
     return git(root, "rev-parse", "HEAD")
 
@@ -74,9 +88,13 @@ def parity(root: Path) -> None:
 def api(method: str, endpoint: str) -> dict:
     """Only the current job's repository-scoped GITHUB_TOKEN reaches GitHub."""
     request = urllib.request.Request(
-        f"https://api.github.com/repos/{REPOSITORY}/{endpoint}", method=method,
-        headers={"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"],
-                 "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2026-03-10"},
+        f"https://api.github.com/repos/{REPOSITORY}/{endpoint}",
+        method=method,
+        headers={
+            "Authorization": "Bearer " + os.environ["GITHUB_TOKEN"],
+            "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2026-03-10",
+        },
     )
     with urllib.request.urlopen(request, timeout=60) as response:
         if response.status != (201 if method == "POST" else 200):

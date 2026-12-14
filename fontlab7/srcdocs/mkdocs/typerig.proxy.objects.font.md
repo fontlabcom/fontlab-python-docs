@@ -1,9 +1,6 @@
-
-
 <a name="typerig.proxy.objects.font"></a>
 
 # `typerig.proxy.objects.font`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.proxy.html">proxy</a>.<a href="./typerig.proxy.objects.html">objects</a>.font (<span class="info">version 0.27.4)</h2> <div class="module">  <div class="docstring">
 
@@ -16,13 +13,11 @@
 
 </div>  <div class="modules"><h3>Modules</h3><ul class="list"><li>fontgate</li><li>fontlab</li><li>json</li><li>FL</li><li>math</li><li>PythonQt</li><li>fontTools.pens.statisticsPen</li></ul></div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name"><a href="./__builtin__.html#object">__builtin__.object</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.proxy.objects.font.html#jFont">jFont</a></span></li><li><span class="class-name"><a href="./typerig.proxy.objects.font.html#pDesignSpace">pDesignSpace</a></span></li><li><span class="class-name"><a href="./typerig.proxy.objects.font.html#pFont">pFont</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.proxy.objects.font.html#eFont">eFont</a></span></li></ul></li><li><span class="class-name"><a href="./typerig.proxy.objects.font.html#pFontMetrics">pFontMetrics</a></span></li><li><span class="class-name"><a href="./typerig.proxy.objects.font.html#pMasters">pMasters</a></span></li></ul></li><li><span class="class-name"><a href="./typerig.core.objects.collection.html#treeDict">typerig.core.objects.collection.treeDict</a></span>(<span class="bases">collections.defaultdict</span>)</li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.proxy.objects.font.html#pMaster">pMaster</a></span></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="eFont" href="#eFont">class <span class="class-name">eFont</span></a>(<a href="./typerig.proxy.objects.font.html#pFont">pFont</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Proxy Font extension, packing some useful tools.
 
 Constructor:
         eFont() - default represents the current glyph and current font
         eFont(fgFont)</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.proxy.objects.font.html#eFont">eFont</a></dd><dd><a href="./typerig.proxy.objects.font.html#pFont">pFont</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="eFont-copyZones" href="#eFont-copyZones"><span class="function-name">copyZones</span></a><span class="argspec">(self, font)</span></dt><dd>
 
@@ -30,7 +25,7 @@ Constructor:
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.proxy.objects.font.html#pFont">pFont</a></h4><dl class="function"><dt><a name="eFont-__init__" href="#eFont-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, font<span class="parameter-default">=None</span>)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.proxy.objects.font.html#pFont">pFont</a></h4><dl class="function"><dt><a name="eFont-__init__" href="#eFont-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, font<span class="parameter-default">=None</span>)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -448,7 +443,7 @@ Args:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.proxy.objects.font.html#pFont">pFont</a></h4><dl class="descriptor"><dt>OTfullName</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.proxy.objects.font.html#pFont">pFont</a></h4><dl class="descriptor"><dt>OTfullName</dt>
 </dl>
 <dl class="descriptor"><dt>PSfullName</dt>
 </dl>
@@ -479,7 +474,6 @@ Args:
 </dd>
 <dt class="class"><h2><a name="jFont" href="#jFont">class <span class="class-name">jFont</span></a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Proxy VFJ Font (Fontlab JSON Font format)
 
 Constructor:
@@ -492,7 +486,6 @@ Methods:
         .load(file_path): Load VFJ font from path
         .save_as(file_path): Save VFJ font to path
         .save(): Save VFJ (overwrite)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="jFont-__init__" href="#jFont-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, source<span class="parameter-default">=None</span>)</span></dt><dd>
 
@@ -515,7 +508,7 @@ Methods:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -532,9 +525,7 @@ Methods:
 </dd>
 <dt class="class"><h2><a name="pDesignSpace" href="#pDesignSpace">class <span class="class-name">pDesignSpace</span></a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pDesignSpace-__init__" href="#pDesignSpace-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, parent)</span></dt><dd>
 
@@ -547,7 +538,7 @@ Methods:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -570,14 +561,12 @@ Methods:
 </dd>
 <dt class="class"><h2><a name="pFont" href="#pFont">class <span class="class-name">pFont</span></a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">A Proxy Font representation of Fonlab fgFont and flPackage.
 
 Constructor:
         pFont(None) : Default represents the current glyph and current font
         pFont(fgFont) : Creates a pFont object from FontGate fgFont object
         pFont(file_path) : Loats a existing font form file_path (str) and creates a pFont object</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pFont-__init__" href="#pFont-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, font<span class="parameter-default">=None</span>)</span></dt><dd>
 
@@ -997,7 +986,7 @@ Args:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>OTfullName</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>OTfullName</dt>
 </dl>
 <dl class="descriptor"><dt>PSfullName</dt>
 </dl>
@@ -1028,13 +1017,11 @@ Args:
 </dd>
 <dt class="class"><h2><a name="pFontMetrics" href="#pFontMetrics">class <span class="class-name">pFontMetrics</span></a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">An Abstract Font Metrics getter/setter of a flPackage.
 
 Constructor:
         pFontMetrics() - default represents the current glyph and current font
         pFontMetrics(flPackage)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pFontMetrics-__init__" href="#pFontMetrics-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, font)</span></dt><dd>
 
@@ -1122,7 +1109,7 @@ Constructor:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1139,9 +1126,7 @@ Constructor:
 </dd>
 <dt class="class"><h2><a name="pMaster" href="#pMaster">class <span class="class-name">pMaster</span></a>(<a href="./typerig.core.objects.collection.html#treeDict">typerig.core.objects.collection.treeDict</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.proxy.objects.font.html#pMaster">pMaster</a></dd><dd><a href="./typerig.core.objects.collection.html#treeDict">typerig.core.objects.collection.treeDict</a></dd><dd><a href="./collections.html#defaultdict">collections.defaultdict</a></dd><dd><a href="./__builtin__.html#dict">__builtin__.dict</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pMaster-__init__" href="#pMaster-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, *args, **kwargs)</span></dt><dd>
 
@@ -1154,7 +1139,7 @@ Constructor:
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.core.objects.collection.html#treeDict">typerig.core.objects.collection.treeDict</a></h4><dl class="function"><dt><a name="pMaster-__getattribute__" href="#pMaster-__getattribute__"><span class="function-name">__getattribute__</span></a><span class="argspec">(self, name)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.core.objects.collection.html#treeDict">typerig.core.objects.collection.treeDict</a></h4><dl class="function"><dt><a name="pMaster-__getattribute__" href="#pMaster-__getattribute__"><span class="function-name">__getattribute__</span></a><span class="argspec">(self, name)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -1165,7 +1150,7 @@ Constructor:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.collection.html#treeDict">typerig.core.objects.collection.treeDict</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.core.objects.collection.html#treeDict">typerig.core.objects.collection.treeDict</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1180,7 +1165,7 @@ Constructor:
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="function"><dt><a name="pMaster-__copy__" href="#pMaster-__copy__"><span class="function-name">__copy__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="function"><dt><a name="pMaster-__copy__" href="#pMaster-__copy__"><span class="function-name">__copy__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">D.<a href="#pMaster-copy">copy</a>() -> a shallow copy of D.</pre>
 
@@ -1204,7 +1189,7 @@ return value</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="descriptor"><dt>default_factory</dt>
+<h4 class="head-desc">Descriptors from <a href="./collections.html#defaultdict">collections.defaultdict</a></h4><dl class="descriptor"><dt>default_factory</dt>
 <dd>
 
 <pre class="doc" markdown="0">Factory for default value called by __missing__().</pre>
@@ -1212,7 +1197,7 @@ return value</pre>
 </dd>
 </dl>
 
-  <h4 class="head-methods">Methods from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl class="function"><dt><a name="pMaster-__cmp__" href="#pMaster-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl class="function"><dt><a name="pMaster-__cmp__" href="#pMaster-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#pMaster-__cmp__">__cmp__</a>(y) <==> cmp(x,y)</pre>
 
@@ -1374,7 +1359,7 @@ In either case, this is followed by: for k in F: D[k] = F[k]</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
+<h4 class="head-attrs">Attributes from <a href="./__builtin__.html#dict">__builtin__.dict</a></h4><dl><dt><span class="other-name">__hash__</span> = None</dt></dl>
 <dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#pMaster-__new__">__new__</a>(S, ...) -> a new <a href="./__builtin__.html#object">object</a> with type S, a subtype of T</pre>
@@ -1383,9 +1368,7 @@ In either case, this is followed by: for k in F: D[k] = F[k]</pre>
 </dd>
 <dt class="class"><h2><a name="pMasters" href="#pMasters">class <span class="class-name">pMasters</span></a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pMasters-__init__" href="#pMasters-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, parent)</span></dt><dd>
 
@@ -1413,7 +1396,7 @@ In either case, this is followed by: for k in F: D[k] = F[k]</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1431,21 +1414,17 @@ In either case, this is followed by: for k in F: D[k] = F[k]</pre>
 </dl>
 </dd></dl></div></div>
 
-
 <a name="typerig.proxy.objects.font.pFontMetrics"></a>
 
 ## `pFontMetrics`
 
-
 <dt class="class"><h2><span class="class-name">typerig.proxy.objects.font.pFontMetrics</span> = <a name="typerig.proxy.objects.font.pFontMetrics" href="#typerig.proxy.objects.font.pFontMetrics">class pFontMetrics</a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">An Abstract Font Metrics getter/setter of a flPackage.
 
 Constructor:
         pFontMetrics() - default represents the current glyph and current font
         pFontMetrics(flPackage)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pFontMetrics-__init__" href="#pFontMetrics-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, font)</span></dt><dd>
 
@@ -1533,7 +1512,7 @@ Constructor:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -1549,14 +1528,11 @@ Constructor:
 </dl>
 </dd>
 
-
 <a name="typerig.proxy.objects.font.pFont"></a>
 
 ## `pFont`
 
-
 <dt class="class"><h2><span class="class-name">typerig.proxy.objects.font.pFont</span> = <a name="typerig.proxy.objects.font.pFont" href="#typerig.proxy.objects.font.pFont">class pFont</a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">A Proxy Font representation of Fonlab fgFont and flPackage.
 
@@ -1564,7 +1540,6 @@ Constructor:
         pFont(None) : Default represents the current glyph and current font
         pFont(fgFont) : Creates a pFont object from FontGate fgFont object
         pFont(file_path) : Loats a existing font form file_path (str) and creates a pFont object</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pFont-__init__" href="#pFont-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, font<span class="parameter-default">=None</span>)</span></dt><dd>
 
@@ -1984,7 +1959,7 @@ Args:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>OTfullName</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>OTfullName</dt>
 </dl>
 <dl class="descriptor"><dt>PSfullName</dt>
 </dl>
@@ -2014,11 +1989,9 @@ Args:
 </dl>
 </dd>
 
-
 <a name="typerig.proxy.objects.font.pFont.selected_pGlyphs"></a>
 
 ### `selected_pGlyphs`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.selected_pGlyphs" href="#-typerig.proxy.objects.font.pFont.selected_pGlyphs"><span class="function-name">typerig.proxy.objects.font.pFont.selected_pGlyphs</span></a> = selected_pGlyphs<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2026,12 +1999,9 @@ Args:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.selectedGlyphs"></a>
 
 ### `selectedGlyphs`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.selectedGlyphs" href="#-typerig.proxy.objects.font.pFont.selectedGlyphs"><span class="function-name">typerig.proxy.objects.font.pFont.selectedGlyphs</span></a> = selectedGlyphs<span class="argspec">(self, extend<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2039,12 +2009,9 @@ Args:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.glyph"></a>
 
 ### `glyph`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.glyph" href="#-typerig.proxy.objects.font.pFont.glyph"><span class="function-name">typerig.proxy.objects.font.pFont.glyph</span></a> = glyph<span class="argspec">(self, glyph, extend<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2052,12 +2019,9 @@ Args:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.symbol"></a>
 
 ### `symbol`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.symbol" href="#-typerig.proxy.objects.font.pFont.symbol"><span class="function-name">typerig.proxy.objects.font.pFont.symbol</span></a> = symbol<span class="argspec">(self, gID)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2065,12 +2029,9 @@ Args:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.glyphs"></a>
 
 ### `glyphs`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.glyphs" href="#-typerig.proxy.objects.font.pFont.glyphs"><span class="function-name">typerig.proxy.objects.font.pFont.glyphs</span></a> = glyphs<span class="argspec">(self, indexList<span class="parameter-default">=[]</span>, extend<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2078,12 +2039,9 @@ Args:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.pGlyphs"></a>
 
 ### `pGlyphs`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.pGlyphs" href="#-typerig.proxy.objects.font.pFont.pGlyphs"><span class="function-name">typerig.proxy.objects.font.pFont.pGlyphs</span></a> = pGlyphs<span class="argspec">(self, fgGlyphList<span class="parameter-default">=[]</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2091,12 +2049,9 @@ Args:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.findShape"></a>
 
 ### `findShape`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.findShape" href="#-typerig.proxy.objects.font.pFont.findShape"><span class="function-name">typerig.proxy.objects.font.pFont.findShape</span></a> = findShape<span class="argspec">(self, shapeName, master<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2104,12 +2059,9 @@ Args:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.fontMetricsInfo"></a>
 
 ### `fontMetricsInfo`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.fontMetricsInfo" href="#-typerig.proxy.objects.font.pFont.fontMetricsInfo"><span class="function-name">typerig.proxy.objects.font.pFont.fontMetricsInfo</span></a> = fontMetricsInfo<span class="argspec">(self, layer)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2121,12 +2073,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.fontMetrics"></a>
 
 ### `fontMetrics`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.fontMetrics" href="#-typerig.proxy.objects.font.pFont.fontMetrics"><span class="function-name">typerig.proxy.objects.font.pFont.fontMetrics</span></a> = fontMetrics<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2134,12 +2083,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.updateObject"></a>
 
 ### `updateObject`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.updateObject" href="#-typerig.proxy.objects.font.pFont.updateObject"><span class="function-name">typerig.proxy.objects.font.pFont.updateObject</span></a> = updateObject<span class="argspec">(self, flObject, undoMessage<span class="parameter-default">='TypeRig'</span>, verbose<span class="parameter-default">=True</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2150,12 +2096,9 @@ Args:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.guidelines"></a>
 
 ### `guidelines`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.guidelines" href="#-typerig.proxy.objects.font.pFont.guidelines"><span class="function-name">typerig.proxy.objects.font.pFont.guidelines</span></a> = guidelines<span class="argspec">(self, hostInf<span class="parameter-default">=False</span>, fontgate<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2168,12 +2111,9 @@ Returns
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.addGuideline"></a>
 
 ### `addGuideline`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.addGuideline" href="#-typerig.proxy.objects.font.pFont.addGuideline"><span class="function-name">typerig.proxy.objects.font.pFont.addGuideline</span></a> = addGuideline<span class="argspec">(self, flGuide)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2181,12 +2121,9 @@ Returns
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.delGuideline"></a>
 
 ### `delGuideline`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.delGuideline" href="#-typerig.proxy.objects.font.pFont.delGuideline"><span class="function-name">typerig.proxy.objects.font.pFont.delGuideline</span></a> = delGuideline<span class="argspec">(self, flGuide)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2194,12 +2131,9 @@ Returns
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.clearGuidelines"></a>
 
 ### `clearGuidelines`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.clearGuidelines" href="#-typerig.proxy.objects.font.pFont.clearGuidelines"><span class="function-name">typerig.proxy.objects.font.pFont.clearGuidelines</span></a> = clearGuidelines<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2207,12 +2141,9 @@ Returns
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.getZones"></a>
 
 ### `getZones`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.getZones" href="#-typerig.proxy.objects.font.pFont.getZones"><span class="function-name">typerig.proxy.objects.font.pFont.getZones</span></a> = getZones<span class="argspec">(self, layer<span class="parameter-default">=None</span>, HintingDataType<span class="parameter-default">=0</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2220,12 +2151,9 @@ Returns
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.addZone"></a>
 
 ### `addZone`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.addZone" href="#-typerig.proxy.objects.font.pFont.addZone"><span class="function-name">typerig.proxy.objects.font.pFont.addZone</span></a> = addZone<span class="argspec">(self, position, width, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2233,12 +2161,9 @@ Returns
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.hinting"></a>
 
 ### `hinting`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.hinting" href="#-typerig.proxy.objects.font.pFont.hinting"><span class="function-name">typerig.proxy.objects.font.pFont.hinting</span></a> = hinting<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2246,12 +2171,9 @@ Returns
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.uppercase"></a>
 
 ### `uppercase`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.uppercase" href="#-typerig.proxy.objects.font.pFont.uppercase"><span class="function-name">typerig.proxy.objects.font.pFont.uppercase</span></a> = uppercase<span class="argspec">(self, namesOnly<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2259,12 +2181,9 @@ Returns
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.lowercase"></a>
 
 ### `lowercase`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.lowercase" href="#-typerig.proxy.objects.font.pFont.lowercase"><span class="function-name">typerig.proxy.objects.font.pFont.lowercase</span></a> = lowercase<span class="argspec">(self, namesOnly<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2272,12 +2191,9 @@ Returns
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.figures"></a>
 
 ### `figures`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.figures" href="#-typerig.proxy.objects.font.pFont.figures"><span class="function-name">typerig.proxy.objects.font.pFont.figures</span></a> = figures<span class="argspec">(self, namesOnly<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2285,12 +2201,9 @@ Returns
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.symbols"></a>
 
 ### `symbols`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.symbols" href="#-typerig.proxy.objects.font.pFont.symbols"><span class="function-name">typerig.proxy.objects.font.pFont.symbols</span></a> = symbols<span class="argspec">(self, namesOnly<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2298,12 +2211,9 @@ Returns
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.ligatures"></a>
 
 ### `ligatures`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.ligatures" href="#-typerig.proxy.objects.font.pFont.ligatures"><span class="function-name">typerig.proxy.objects.font.pFont.ligatures</span></a> = ligatures<span class="argspec">(self, namesOnly<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2311,12 +2221,9 @@ Returns
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.alternates"></a>
 
 ### `alternates`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.alternates" href="#-typerig.proxy.objects.font.pFont.alternates"><span class="function-name">typerig.proxy.objects.font.pFont.alternates</span></a> = alternates<span class="argspec">(self, namesOnly<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2324,12 +2231,9 @@ Returns
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.addGlyph"></a>
 
 ### `addGlyph`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.addGlyph" href="#-typerig.proxy.objects.font.pFont.addGlyph"><span class="function-name">typerig.proxy.objects.font.pFont.addGlyph</span></a> = addGlyph<span class="argspec">(self, glyph)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2337,12 +2241,9 @@ Returns
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.addGlyphList"></a>
 
 ### `addGlyphList`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.addGlyphList" href="#-typerig.proxy.objects.font.pFont.addGlyphList"><span class="function-name">typerig.proxy.objects.font.pFont.addGlyphList</span></a> = addGlyphList<span class="argspec">(self, glyphList)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2350,12 +2251,9 @@ Returns
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.newGlyph"></a>
 
 ### `newGlyph`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.newGlyph" href="#-typerig.proxy.objects.font.pFont.newGlyph"><span class="function-name">typerig.proxy.objects.font.pFont.newGlyph</span></a> = newGlyph<span class="argspec">(self, glyph_name, layers<span class="parameter-default">=[]</span>, unicode_int<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2369,12 +2267,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.newGlyphFromRecipe"></a>
 
 ### `newGlyphFromRecipe`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.newGlyphFromRecipe" href="#-typerig.proxy.objects.font.pFont.newGlyphFromRecipe"><span class="function-name">typerig.proxy.objects.font.pFont.newGlyphFromRecipe</span></a> = newGlyphFromRecipe<span class="argspec">(self, glyph_name, recipe, layers<span class="parameter-default">=[]</span>, unicode_int<span class="parameter-default">=None</span>, rtl<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2390,12 +2285,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.duplicateGlyph"></a>
 
 ### `duplicateGlyph`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.duplicateGlyph" href="#-typerig.proxy.objects.font.pFont.duplicateGlyph"><span class="function-name">typerig.proxy.objects.font.pFont.duplicateGlyph</span></a> = duplicateGlyph<span class="argspec">(self, src_name, dst_name, dst_unicode<span class="parameter-default">=None</span>, options<span class="parameter-default">={'adv': True, 'anc': True, 'flg': True, 'gui': True, 'lnk': True, 'lsb': True, 'out': True, 'ref': True, 'rsb': True, 'tag': True}</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2409,12 +2301,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.kerning"></a>
 
 ### `kerning`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.kerning" href="#-typerig.proxy.objects.font.pFont.kerning"><span class="function-name">typerig.proxy.objects.font.pFont.kerning</span></a> = kerning<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2422,12 +2311,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.kerning_dump"></a>
 
 ### `kerning_dump`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.kerning_dump" href="#-typerig.proxy.objects.font.pFont.kerning_dump"><span class="function-name">typerig.proxy.objects.font.pFont.kerning_dump</span></a> = kerning_dump<span class="argspec">(self, layer<span class="parameter-default">=None</span>, mark_groups<span class="parameter-default">='@'</span>, pairs_only<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2443,12 +2329,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.kerning_groups"></a>
 
 ### `kerning_groups`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.kerning_groups" href="#-typerig.proxy.objects.font.pFont.kerning_groups"><span class="function-name">typerig.proxy.objects.font.pFont.kerning_groups</span></a> = kerning_groups<span class="argspec">(self, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2456,12 +2339,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.kerning_groups_to_dict"></a>
 
 ### `kerning_groups_to_dict`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.kerning_groups_to_dict" href="#-typerig.proxy.objects.font.pFont.kerning_groups_to_dict"><span class="function-name">typerig.proxy.objects.font.pFont.kerning_groups_to_dict</span></a> = kerning_groups_to_dict<span class="argspec">(self, layer<span class="parameter-default">=None</span>, byPosition<span class="parameter-default">=False</span>, sortUnicode<span class="parameter-default">=False</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2476,12 +2356,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.add_kerning_group"></a>
 
 ### `add_kerning_group`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.add_kerning_group" href="#-typerig.proxy.objects.font.pFont.add_kerning_group"><span class="function-name">typerig.proxy.objects.font.pFont.add_kerning_group</span></a> = add_kerning_group<span class="argspec">(self, key, glyphNameList, type, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2497,12 +2374,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.remove_kerning_group"></a>
 
 ### `remove_kerning_group`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.remove_kerning_group" href="#-typerig.proxy.objects.font.pFont.remove_kerning_group"><span class="function-name">typerig.proxy.objects.font.pFont.remove_kerning_group</span></a> = remove_kerning_group<span class="argspec">(self, key, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2510,12 +2384,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.pFont.rename_kerning_group"></a>
 
 ### `rename_kerning_group`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.font.pFont.rename_kerning_group" href="#-typerig.proxy.objects.font.pFont.rename_kerning_group"><span class="function-name">typerig.proxy.objects.font.pFont.rename_kerning_group</span></a> = rename_kerning_group<span class="argspec">(self, oldkey, newkey, layer<span class="parameter-default">=None</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.font.html#pFont">typerig.proxy.objects.font.pFont</a> method</span></dt><dd>
 
@@ -2523,15 +2394,11 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.font.eFont"></a>
 
 ## `eFont`
 
-
 <dt class="class"><h2><span class="class-name">typerig.proxy.objects.font.eFont</span> = <a name="typerig.proxy.objects.font.eFont" href="#typerig.proxy.objects.font.eFont">class eFont</a>(<a href="./typerig.proxy.objects.font.html#pFont">pFont</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Proxy Font extension, packing some useful tools.
 
@@ -2539,14 +2406,13 @@ Constructor:
         eFont() - default represents the current glyph and current font
         eFont(fgFont)</pre>
 
-
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.proxy.objects.font.html#eFont">eFont</a></dd><dd><a href="./typerig.proxy.objects.font.html#pFont">pFont</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="eFont-copyZones" href="#eFont-copyZones"><span class="function-name">copyZones</span></a><span class="argspec">(self, font)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.proxy.objects.font.html#pFont">pFont</a></h4><dl class="function"><dt><a name="eFont-__init__" href="#eFont-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, font<span class="parameter-default">=None</span>)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.proxy.objects.font.html#pFont">pFont</a></h4><dl class="function"><dt><a name="eFont-__init__" href="#eFont-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, font<span class="parameter-default">=None</span>)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -2964,7 +2830,7 @@ Args:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.proxy.objects.font.html#pFont">pFont</a></h4><dl class="descriptor"><dt>OTfullName</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.proxy.objects.font.html#pFont">pFont</a></h4><dl class="descriptor"><dt>OTfullName</dt>
 </dl>
 <dl class="descriptor"><dt>PSfullName</dt>
 </dl>
@@ -2994,14 +2860,11 @@ Args:
 </dl>
 </dd>
 
-
 <a name="typerig.proxy.objects.font.jFont"></a>
 
 ## `jFont`
 
-
 <dt class="class"><h2><span class="class-name">typerig.proxy.objects.font.jFont</span> = <a name="typerig.proxy.objects.font.jFont" href="#typerig.proxy.objects.font.jFont">class jFont</a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Proxy VFJ Font (Fontlab JSON Font format)
 
@@ -3015,7 +2878,6 @@ Methods:
         .load(file_path): Load VFJ font from path
         .save_as(file_path): Save VFJ font to path
         .save(): Save VFJ (overwrite)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="jFont-__init__" href="#jFont-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, source<span class="parameter-default">=None</span>)</span></dt><dd>
 
@@ -3038,7 +2900,7 @@ Methods:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>

@@ -1,19 +1,14 @@
-
-
 <a name="fontlab.LocationValue"></a>
 
 # `LocationValue`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.LocationValue</span> = <a name="fontlab.LocationValue" href="#fontlab.LocationValue">class LocationValue</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">LocationValue representation
 
 Constructors:
   LocationValue(flLocation)
   LocationValue(double)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="LocationValue-__delattr__" href="#LocationValue-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -41,7 +36,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.LocationValue-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 

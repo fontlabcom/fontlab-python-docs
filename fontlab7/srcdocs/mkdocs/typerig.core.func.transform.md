@@ -1,9 +1,6 @@
-
-
 <a name="typerig.core.func.transform"></a>
 
 # `typerig.core.func.transform`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.core.html">core</a>.<a href="./typerig.core.func.html">func</a>.transform (<span class="info">version 0.26.1)</h2> <div class="module">  <div class="docstring">
 
@@ -87,11 +84,9 @@ Returns:
 </dd></dl>
 </dl></div></div>
 
-
 <a name="typerig.core.func.transform.timer"></a>
 
 ## `timer`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.transform.timer" href="#-typerig.core.func.transform.timer"><span class="function-name">typerig.core.func.transform.timer</span></a> = timer<span class="argspec">(sw_c, sw_0, sw_1, fix_boundry<span class="parameter-default">=False</span>)</span></dt><dd>
 
@@ -104,12 +99,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.transform.adjuster"></a>
 
 ## `adjuster`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.transform.adjuster" href="#-typerig.core.func.transform.adjuster"><span class="function-name">typerig.core.func.transform.adjuster</span></a> = adjuster<span class="argspec">(v, w, h, t, d, st)</span></dt><dd>
 
@@ -126,12 +118,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.transform.adaptive_scale"></a>
 
 ## `adaptive_scale`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.transform.adaptive_scale" href="#-typerig.core.func.transform.adaptive_scale"><span class="function-name">typerig.core.func.transform.adaptive_scale</span></a> = adaptive_scale<span class="argspec">(v, s, d, t, c, i, st)</span></dt><dd>
 
@@ -150,12 +139,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.transform.adaptive_scale_array"></a>
 
 ## `adaptive_scale_array`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.transform.adaptive_scale_array" href="#-typerig.core.func.transform.adaptive_scale_array"><span class="function-name">typerig.core.func.transform.adaptive_scale_array</span></a> = adaptive_scale_array<span class="argspec">(a, s, d, t, c, i, st)</span></dt><dd>
 
@@ -173,4 +159,3 @@ Returns:
         list(tuple(float, float)): Transformed coordinate data</pre>
 
 </dd></dl>
-

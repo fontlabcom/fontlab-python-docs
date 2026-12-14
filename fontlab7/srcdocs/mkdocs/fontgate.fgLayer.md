@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgLayer"></a>
 
 # `fgLayer`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgLayer</span> = <a name="fontgate.fgLayer" href="#fontgate.fgLayer">class fgLayer</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Layer representation
 
@@ -18,7 +14,6 @@ Constructors:
 Math operation:
   fgLayer + fgLayer
   fgLayer - fgLayer</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgLayer-__add__" href="#fgLayer-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -222,7 +217,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>active</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>active</dt>
 <dd>
 
 <pre class="doc" markdown="0">(bool)</pre>
@@ -314,18 +309,16 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgLayer-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgLayer.active"></a>
 
 ## `active`
-
 
 <dl class="descriptor"><dt>fontgate.fgLayer.active</dt>
 <dd>
@@ -335,12 +328,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgLayer.addContour"></a>
 
 ## `addContour`
-
 
 <dl class="function"><dt><a name="-fontgate.fgLayer.addContour" href="#-fontgate.fgLayer.addContour"><span class="function-name">fontgate.fgLayer.addContour</span></a> = addContour<span class="argspec">(...)</span></dt><dd>
 
@@ -348,12 +338,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgLayer.anchors"></a>
 
 ## `anchors`
-
 
 <dl class="descriptor"><dt>fontgate.fgLayer.anchors</dt>
 <dd>
@@ -363,12 +350,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgLayer.boundingBox"></a>
 
 ## `boundingBox`
-
 
 <dl class="function"><dt><a name="-fontgate.fgLayer.boundingBox" href="#-fontgate.fgLayer.boundingBox"><span class="function-name">fontgate.fgLayer.boundingBox</span></a> = boundingBox<span class="argspec">(...)</span></dt><dd>
 
@@ -376,12 +360,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgLayer.checkContours"></a>
 
 ## `checkContours`
-
 
 <dl class="function"><dt><a name="-fontgate.fgLayer.checkContours" href="#-fontgate.fgLayer.checkContours"><span class="function-name">fontgate.fgLayer.checkContours</span></a> = checkContours<span class="argspec">(...)</span></dt><dd>
 
@@ -389,12 +370,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgLayer.countContours"></a>
 
 ## `countContours`
-
 
 <dl class="function"><dt><a name="-fontgate.fgLayer.countContours" href="#-fontgate.fgLayer.countContours"><span class="function-name">fontgate.fgLayer.countContours</span></a> = countContours<span class="argspec">(...)</span></dt><dd>
 
@@ -402,12 +380,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgLayer.countHints"></a>
 
 ## `countHints`
-
 
 <dl class="function"><dt><a name="-fontgate.fgLayer.countHints" href="#-fontgate.fgLayer.countHints"><span class="function-name">fontgate.fgLayer.countHints</span></a> = countHints<span class="argspec">(...)</span></dt><dd>
 
@@ -415,12 +390,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgLayer.countNodes"></a>
 
 ## `countNodes`
-
 
 <dl class="function"><dt><a name="-fontgate.fgLayer.countNodes" href="#-fontgate.fgLayer.countNodes"><span class="function-name">fontgate.fgLayer.countNodes</span></a> = countNodes<span class="argspec">(...)</span></dt><dd>
 
@@ -428,12 +400,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgLayer.countPictures"></a>
 
 ## `countPictures`
-
 
 <dl class="function"><dt><a name="-fontgate.fgLayer.countPictures" href="#-fontgate.fgLayer.countPictures"><span class="function-name">fontgate.fgLayer.countPictures</span></a> = countPictures<span class="argspec">(...)</span></dt><dd>
 
@@ -441,12 +410,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgLayer.countShapes"></a>
 
 ## `countShapes`
-
 
 <dl class="function"><dt><a name="-fontgate.fgLayer.countShapes" href="#-fontgate.fgLayer.countShapes"><span class="function-name">fontgate.fgLayer.countShapes</span></a> = countShapes<span class="argspec">(...)</span></dt><dd>
 
@@ -454,12 +420,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgLayer.findHint"></a>
 
 ## `findHint`
-
 
 <dl class="function"><dt><a name="-fontgate.fgLayer.findHint" href="#-fontgate.fgLayer.findHint"><span class="function-name">fontgate.fgLayer.findHint</span></a> = findHint<span class="argspec">(...)</span></dt><dd>
 
@@ -467,12 +430,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgLayer.findNode"></a>
 
 ## `findNode`
-
 
 <dl class="function"><dt><a name="-fontgate.fgLayer.findNode" href="#-fontgate.fgLayer.findNode"><span class="function-name">fontgate.fgLayer.findNode</span></a> = findNode<span class="argspec">(...)</span></dt><dd>
 
@@ -480,12 +440,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgLayer.guides"></a>
 
 ## `guides`
-
 
 <dl class="descriptor"><dt>fontgate.fgLayer.guides</dt>
 <dd>
@@ -495,12 +452,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgLayer.hasColors"></a>
 
 ## `hasColors`
-
 
 <dl class="function"><dt><a name="-fontgate.fgLayer.hasColors" href="#-fontgate.fgLayer.hasColors"><span class="function-name">fontgate.fgLayer.hasColors</span></a> = hasColors<span class="argspec">(...)</span></dt><dd>
 
@@ -508,12 +462,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgLayer.hasHints"></a>
 
 ## `hasHints`
-
 
 <dl class="function"><dt><a name="-fontgate.fgLayer.hasHints" href="#-fontgate.fgLayer.hasHints"><span class="function-name">fontgate.fgLayer.hasHints</span></a> = hasHints<span class="argspec">(...)</span></dt><dd>
 
@@ -521,12 +472,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgLayer.hasPictures"></a>
 
 ## `hasPictures`
-
 
 <dl class="function"><dt><a name="-fontgate.fgLayer.hasPictures" href="#-fontgate.fgLayer.hasPictures"><span class="function-name">fontgate.fgLayer.hasPictures</span></a> = hasPictures<span class="argspec">(...)</span></dt><dd>
 
@@ -534,12 +482,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgLayer.hints"></a>
 
 ## `hints`
-
 
 <dl class="descriptor"><dt>fontgate.fgLayer.hints</dt>
 <dd>
@@ -549,12 +494,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgLayer.hints2links"></a>
 
 ## `hints2links`
-
 
 <dl class="function"><dt><a name="-fontgate.fgLayer.hints2links" href="#-fontgate.fgLayer.hints2links"><span class="function-name">fontgate.fgLayer.hints2links</span></a> = hints2links<span class="argspec">(...)</span></dt><dd>
 
@@ -562,12 +504,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgLayer.hintsProgram"></a>
 
 ## `hintsProgram`
-
 
 <dl class="descriptor"><dt>fontgate.fgLayer.hintsProgram</dt>
 <dd>
@@ -577,12 +516,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgLayer.indexToName"></a>
 
 ## `indexToName`
-
 
 <dl class="function"><dt><a name="-fontgate.fgLayer.indexToName" href="#-fontgate.fgLayer.indexToName"><span class="function-name">fontgate.fgLayer.indexToName</span></a> = indexToName<span class="argspec">(...)</span></dt><dd>
 
@@ -590,12 +526,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgLayer.isCompatible"></a>
 
 ## `isCompatible`
-
 
 <dl class="function"><dt><a name="-fontgate.fgLayer.isCompatible" href="#-fontgate.fgLayer.isCompatible"><span class="function-name">fontgate.fgLayer.isCompatible</span></a> = isCompatible<span class="argspec">(...)</span></dt><dd>
 
@@ -603,12 +536,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgLayer.locked"></a>
 
 ## `locked`
-
 
 <dl class="descriptor"><dt>fontgate.fgLayer.locked</dt>
 <dd>
@@ -618,12 +548,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgLayer.matrix"></a>
 
 ## `matrix`
-
 
 <dl class="descriptor"><dt>fontgate.fgLayer.matrix</dt>
 <dd>
@@ -633,12 +560,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgLayer.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontgate.fgLayer.name</dt>
 <dd>
@@ -648,12 +572,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgLayer.nameToIndex"></a>
 
 ## `nameToIndex`
-
 
 <dl class="function"><dt><a name="-fontgate.fgLayer.nameToIndex" href="#-fontgate.fgLayer.nameToIndex"><span class="function-name">fontgate.fgLayer.nameToIndex</span></a> = nameToIndex<span class="argspec">(...)</span></dt><dd>
 
@@ -661,12 +582,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgLayer.opacity"></a>
 
 ## `opacity`
-
 
 <dl class="descriptor"><dt>fontgate.fgLayer.opacity</dt>
 <dd>
@@ -676,12 +594,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgLayer.prepareNodeNames"></a>
 
 ## `prepareNodeNames`
-
 
 <dl class="function"><dt><a name="-fontgate.fgLayer.prepareNodeNames" href="#-fontgate.fgLayer.prepareNodeNames"><span class="function-name">fontgate.fgLayer.prepareNodeNames</span></a> = prepareNodeNames<span class="argspec">(...)</span></dt><dd>
 
@@ -689,12 +604,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgLayer.reference"></a>
 
 ## `reference`
-
 
 <dl class="descriptor"><dt>fontgate.fgLayer.reference</dt>
 <dd>
@@ -704,12 +616,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgLayer.removeHints"></a>
 
 ## `removeHints`
-
 
 <dl class="function"><dt><a name="-fontgate.fgLayer.removeHints" href="#-fontgate.fgLayer.removeHints"><span class="function-name">fontgate.fgLayer.removeHints</span></a> = removeHints<span class="argspec">(...)</span></dt><dd>
 
@@ -717,12 +626,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgLayer.service"></a>
 
 ## `service`
-
 
 <dl class="descriptor"><dt>fontgate.fgLayer.service</dt>
 <dd>
@@ -732,12 +638,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgLayer.transform"></a>
 
 ## `transform`
-
 
 <dl class="function"><dt><a name="-fontgate.fgLayer.transform" href="#-fontgate.fgLayer.transform"><span class="function-name">fontgate.fgLayer.transform</span></a> = transform<span class="argspec">(...)</span></dt><dd>
 
@@ -745,12 +648,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgLayer.visible"></a>
 
 ## `visible`
-
 
 <dl class="descriptor"><dt>fontgate.fgLayer.visible</dt>
 <dd>
@@ -760,12 +660,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgLayer.wireframe"></a>
 
 ## `wireframe`
-
 
 <dl class="descriptor"><dt>fontgate.fgLayer.wireframe</dt>
 <dd>
@@ -774,4 +671,3 @@ Use  of negative indices is not supported.</pre>
 
 </dd>
 </dl>
-

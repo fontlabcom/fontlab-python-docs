@@ -25,6 +25,7 @@ afresh before each tagged body.
 ## Prepare owned boundary objects
 
 <!-- setup: glyport-owned-layer-identities -->
+
 ```python
 from types import SimpleNamespace as NS
 from fontlab_glyport.model import Model
@@ -81,6 +82,7 @@ The finder selects stored30 for Regular and60 for Bold. Stored50 and40 remain
 separate auxiliaries, even though every foreground's native master flag is true.
 
 <!-- example: glyport-layer-repeated-names -->
+
 ```python
 scene = owned_scene()
 layers = list(scene.proxy.layers)
@@ -94,6 +96,7 @@ assert len({layer.layerId for layer in layers}) == 4
 ## Use IDs, not display names, for lookup
 
 <!-- example: glyport-layer-id-lookup -->
+
 ```python
 scene = owned_scene()
 layers = list(scene.proxy.layers)
@@ -112,6 +115,7 @@ persistent native UUIDs.
 ## Repeated reads do not edit storage
 
 <!-- example: glyport-layer-readonly-repeat -->
+
 ```python
 scene = owned_scene()
 before = tuple(scene.glyph.layers)
@@ -125,6 +129,7 @@ assert [layer.advanceWidth for layer in before] == [1, 701.25, 802.5, 903.75, 50
 ## Preserve nondeclared interpolation records
 
 <!-- example: glyport-layer-interpolating-foreground -->
+
 ```python
 scene = owned_scene()
 scene.other_regular.name = "Intermediate [500]"
@@ -142,6 +147,7 @@ semantics from its name, nor authorize every generated/interpolating layer edit.
 ## Keep mask and service filtering
 
 <!-- example: glyport-layer-protected-records -->
+
 ```python
 for role in ("isMaskLayer", "isService"):
     scene = owned_scene()
@@ -153,6 +159,7 @@ for role in ("isMaskLayer", "isService"):
 ## Distinguish pending master slots from stored layers
 
 <!-- example: glyport-layer-pending-master -->
+
 ```python
 scene = owned_scene()
 scene.glyph.layers.remove(scene.bold)
@@ -173,6 +180,7 @@ image/anchor/PS/TT payload behavior and native preservation/history proof.
 ## Rebind a retained identity after a history change
 
 <!-- example: glyport-layer-history-wrapper -->
+
 ```python
 scene = owned_scene()
 auxiliary = list(scene.proxy.layers)[2]
@@ -195,6 +203,7 @@ FontLab Undo/Redo. Native changes without observable history remain a limit.
 ## Retire an auxiliary that becomes the master winner
 
 <!-- example: glyport-layer-slot-transition -->
+
 ```python
 scene = owned_scene()
 auxiliary = list(scene.proxy.layers)[2]

@@ -9,7 +9,6 @@ show raw container identity, retained rank caches, debug/shared construction,
 observer cleanup and source-derived font/error control flow over visible owned
 primitives. Actual native fonts/defaults/resources remain separately qualified.
 
-
 A sidebar tree is a view of current font data, saved visibility preferences and
 filter resources. Its rows also hold mutable parent, count and scheduling state.
 These experiments show which objects survive each operation, when work actually
@@ -50,6 +49,7 @@ reverse order. Empty folders and nil-array no-op handling are explicit fixture
 choices. None establishes a native Foundation policy.
 
 <!-- setup: glyport-owned-sidebar -->
+
 ```python
 import copy
 import gc
@@ -252,6 +252,7 @@ identifier. A missing provider is a capability error, rather than a hidden or
 visible default. This makes a renamed identifier a different preference key.
 
 <!-- example: glyport-sidebar-hidden-defaults -->
+
 ```python
 p = SidebarPrimitives()
 item = row(p, "OwnedGreek")
@@ -277,11 +278,12 @@ else:
 Filtering first locks the font, reads the script collection and constructs the
 owned set, even for an empty group. Hidden rows with no predicate disappear.
 The exact `script == ` prefix takes the UTF16 range `(11, length - 12)` unless
-the format contains the exact string ` OR `. It does not parse a predicate
+the format contains the exact string `OR`. It does not parse a predicate
 grammar. The emoji below occupies two UTF16 units; lowercase `or` still takes
 the shortcut. General counts use option `1` inside their own lock/unlock pair.
 
 <!-- example: glyport-sidebar-predicate-paths -->
+
 ```python
 p = SidebarPrimitives()
 manager, state = dynamic_manager(p)
@@ -320,6 +322,7 @@ codes or the old badge is not part of this projection. The original group still
 contains the same child whose parent now points to the projection.
 
 <!-- example: glyport-sidebar-projection-identity -->
+
 ```python
 p = SidebarPrimitives()
 manager, state = dynamic_manager(p)
@@ -351,6 +354,7 @@ comparison primitive. The mapping changes icon names; no mapping entry leaves
 the category name as the icon name. No native image is loaded here.
 
 <!-- example: glyport-sidebar-category-order -->
+
 ```python
 p = SidebarPrimitives()
 manager, state = dynamic_manager(p)
@@ -379,6 +383,7 @@ that same returned dictionary remain visible. The isolated cache context keeps
 these experiments from contaminating other source examples.
 
 <!-- example: glyport-sidebar-once-mapping -->
+
 ```python
 first, later = SidebarPrimitives(), SidebarPrimitives()
 first.mapping = {"Mark": "base", "Retained": "keep"}
@@ -409,6 +414,7 @@ stored icon name alone does not clear that image. These owned image objects
 are plain tokens; no image registry or native UI is consulted.
 
 <!-- example: glyport-sidebar-icon-cache -->
+
 ```python
 p = SidebarPrimitives()
 image, calls = object(), []
@@ -434,6 +440,7 @@ coverage object and schedule actual count work. Prefix construction stops at the
 first nil item, while later languages/tags/filters can still be appended.
 
 <!-- example: glyport-sidebar-current-tree -->
+
 ```python
 p = SidebarPrimitives()
 manager, state = dynamic_manager(p)
@@ -470,6 +477,7 @@ although new filter rows are returned. The example invokes the real file-list
 loader and group processor, with only the property-list read supplied.
 
 <!-- example: glyport-sidebar-filter-reload -->
+
 ```python
 p = SidebarPrimitives()
 manager, state = dynamic_manager(p)
@@ -508,6 +516,7 @@ and badge. Bulk insertion outside the current array bounds inserts at zero.
 Removing a child removes duplicate occurrences but retains its old parent field.
 
 <!-- example: glyport-sidebar-copy-insert -->
+
 ```python
 p = SidebarPrimitives()
 parent = row(p, "Parent", coverage=["A"])
@@ -543,6 +552,7 @@ reads that current reference, so it counts the second font. A collected font
 becomes nil; nil-font count work does not clear calculating state.
 
 <!-- example: glyport-sidebar-weak-delayed -->
+
 ```python
 p = SidebarPrimitives()
 item = row(p, "Codes")
@@ -577,6 +587,7 @@ token and the new-record primitive. A nil record inside a valid range raises,
 preserving old infos and original coverage.
 
 <!-- example: glyport-sidebar-expand-ranges -->
+
 ```python
 p = SidebarPrimitives()
 a, b, c = record("A", "0041"), record("B", "0042"), record("C", "0043")
@@ -608,6 +619,7 @@ list member clears stored coverage and warns once per item name, but expansion
 continues over the original array. Later valid members are still included.
 
 <!-- example: glyport-sidebar-alias-collision -->
+
 ```python
 p = SidebarPrimitives()
 locked, mutable = record("canonical", locked=True), record("mutable")
@@ -635,6 +647,7 @@ Only changed tuples emit `hasShallHaveCount` notifications. Repeating a successf
 publication still clears calculating and updates the badge.
 
 <!-- example: glyport-sidebar-count-publication -->
+
 ```python
 p = SidebarPrimitives()
 item = row(p, "Count", predicate=p.compile_predicate("must not count"))
@@ -668,6 +681,7 @@ but leaves old infos and the base count in place. Ordinary Python errors are not
 swallowed by this marked native-exception analogue.
 
 <!-- example: glyport-sidebar-smallcaps -->
+
 ```python
 p = SidebarPrimitives()
 item = row(p, "Smallcaps")
@@ -702,6 +716,7 @@ QoS 17. A second call retains the first queue object. This queue is independent
 of a manager's queue and does not itself replace the delayed scheduler primitive.
 
 <!-- example: glyport-sidebar-queue-initialize -->
+
 ```python
 from fontlab_glyport.glyphsapp import info_sidebar_support
 
@@ -743,6 +758,7 @@ instead report error 992 and publish `(-2, -2)`. They deduplicate by the current
 predicate format; an ordinary error still propagates before publication.
 
 <!-- example: glyport-sidebar-predicate-failures -->
+
 ```python
 p = SidebarPrimitives()
 item = row(p, "Owned count failure")
@@ -777,6 +793,7 @@ setter only. Optional observer methods on the owned subclass record their order;
 they do not watch the filesystem. All font data lives in a temporary owned tree.
 
 <!-- setup: glyport-owned-document -->
+
 ```python
 class OwnedURL:
     def __init__(self, name, parent=None):
@@ -821,6 +838,7 @@ invalid XML experiment keeps the source's non-atomic loaded state and reported
 error; it does not invent an exception or rollback.
 
 <!-- example: glyport-sidebar-document-loading -->
+
 ```python
 with owned_lifecycle() as (provider, folder_url, data):
     font = OwnedFont(SidebarPrimitives(), types=(0, 0, 0))
@@ -861,6 +879,7 @@ Likewise the current FontLab `GSFont` has no qualified `fontType()` mapping for
 these algorithms: ordinary model access must not silently assume type zero.
 
 <!-- example: glyport-sidebar-document-refusals -->
+
 ```python
 manager, canonical = owned_manager()
 exports, font = owned_exports(manager)

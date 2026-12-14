@@ -28,28 +28,39 @@ FIXTURES = Path(__file__).parent / "fixtures/interactions"
 
 
 @pytest.mark.parametrize("broken", [False, True])
-def test_open_search_when_shadow_button_then_requires_real_native_field(browser, broken):
+def test_open_search_when_shadow_button_then_requires_real_native_field(
+    browser, broken
+):
     page = new_page(browser)
     page.set_default_timeout(500)
     with serve_site(FIXTURES.parent / "a11y") as url:
         page.goto(url + "shadow_menu.html")
         if broken:
-            page.evaluate("document.querySelector('fontlab-menu').shadowRoot.querySelector('button').onclick=()=>{}")
+            page.evaluate(
+                "document.querySelector('fontlab-menu').shadowRoot.querySelector('button').onclick=()=>{}"
+            )
             with pytest.raises(PlaywrightError, match="Timeout"):
                 open_search(page)
         else:
             open_search(page)
-            assert page.locator('.md-search__input').is_visible()
+            assert page.locator(".md-search__input").is_visible()
             assert page.evaluate("document.activeElement.matches('.md-search__input')")
 
 
 @pytest.mark.parametrize("broken", [False, True])
-def test_keyboard_when_shadow_menu_then_each_real_control_must_be_reachable(browser, broken):
+def test_keyboard_when_shadow_menu_then_each_real_control_must_be_reachable(
+    browser, broken
+):
     page = new_page(browser)
     if broken:
         source = (FIXTURES.parent / "a11y/shadow_menu.html").read_text()
-        source = source.replace('aria-controls="drawer"', 'aria-controls="drawer" tabindex="-1"')
-        page.route("**/shadow_menu.html", lambda route: route.fulfill(body=source, content_type="text/html"))
+        source = source.replace(
+            'aria-controls="drawer"', 'aria-controls="drawer" tabindex="-1"'
+        )
+        page.route(
+            "**/shadow_menu.html",
+            lambda route: route.fulfill(body=source, content_type="text/html"),
+        )
     with serve_site(FIXTURES.parent / "a11y") as url:
         result = check_keyboard(page, url, {"page": "shadow_menu.html"})
     if broken:
@@ -57,6 +68,8 @@ def test_keyboard_when_shadow_menu_then_each_real_control_must_be_reachable(brow
     else:
         assert result["passed"], result
         assert {"skip", "search", "nav"}.issubset(result["reached_at_tab"])
+
+
 ALIAS = {
     "name": "alias.T",
     "canonical": "m.T",
@@ -381,7 +394,12 @@ def test_open_result_when_list_rerenders_after_find_then_refinds_and_clicks(
 
     monkeypatch.setattr(interaction_check, "find_result", find_then_rerender)
     result = {"case": "alias", "failures": []}
-    assert interaction_check.open_result(page, result, expected, 500, interaction_check.no_shot) is True
+    assert (
+        interaction_check.open_result(
+            page, result, expected, 500, interaction_check.no_shot
+        )
+        is True
+    )
     assert page.url == expected and len(calls) == rerenders + 1
 
 
@@ -407,8 +425,16 @@ def test_open_result_when_every_find_is_stale_then_raises_after_bounded_attempts
 
     monkeypatch.setattr(interaction_check, "find_result", counting_stale)
     with pytest.raises(PlaywrightError, match="not attached"):
-        interaction_check.open_result(page, {"case": "x", "failures": []}, expected, 500, interaction_check.no_shot)
-    assert len(finds) == interaction_check.RERENDER_ATTEMPTS == 3, "bounded at three attempts"
+        interaction_check.open_result(
+            page,
+            {"case": "x", "failures": []},
+            expected,
+            500,
+            interaction_check.no_shot,
+        )
+    assert len(finds) == interaction_check.RERENDER_ATTEMPTS == 3, (
+        "bounded at three attempts"
+    )
 
 
 def test_open_result_when_click_fails_for_another_reason_then_not_retried(monkeypatch):

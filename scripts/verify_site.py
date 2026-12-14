@@ -122,7 +122,9 @@ def verify_site(
         "missing_anchors": missing,
         "missing_inventory": sorted(absent_inventory),
         "largest_api_page_bytes": largest,
-        "search_bytes": sharding["aggregate_bytes"] if sharding else search_path.stat().st_size,
+        "search_bytes": sharding["aggregate_bytes"]
+        if sharding
+        else search_path.stat().st_size,
         "search_gzip_bytes": compressed,
         "initial_search_static_bytes": sharding["initial_static_bytes"]
         if sharding

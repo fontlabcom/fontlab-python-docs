@@ -1,9 +1,6 @@
-
-
 <a name="typerig.proxy.objects.shape"></a>
 
 # `typerig.proxy.objects.shape`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.proxy.html">proxy</a>.<a href="./typerig.proxy.objects.html">objects</a>.shape (<span class="info">version 0.26.5)</h2> <div class="module">  <div class="docstring">
 
@@ -16,12 +13,10 @@
 
 </div>  <div class="modules"><h3>Modules</h3><ul class="list"><li>fontgate</li><li>fontlab</li><li>math</li><li>PythonQt</li><li>random</li><li>typerig.core.objects</li></ul></div>  <div class="classes"><h3>Classes</h3><ul class="tree"><li><span class="class-name"><a href="./__builtin__.html#object">__builtin__.object</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.proxy.objects.shape.html#pShape">pShape</a></span></li><li><ul class="tree"><li><span class="class-name"><a href="./typerig.proxy.objects.shape.html#eShape">eShape</a></span></li></ul></li></ul></li></ul><dl class="classes"><dt class="class"><h2><a name="eShape" href="#eShape">class <span class="class-name">eShape</span></a>(<a href="./typerig.proxy.objects.shape.html#pShape">pShape</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Extended representation of the Proxy Shape, adding some advanced functionality.
 
 Constructor:
         eShape(flShape)</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.proxy.objects.shape.html#eShape">eShape</a></dd><dd><a href="./typerig.proxy.objects.shape.html#pShape">pShape</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="eShape-alignTo" href="#eShape-alignTo"><span class="function-name">alignTo</span></a><span class="argspec">(self, entity, alignMode<span class="parameter-default">=''</span>, align<span class="parameter-default">=(True, True)</span>)</span></dt><dd>
 
@@ -61,7 +56,7 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.proxy.objects.shape.html#pShape">pShape</a></h4><dl class="function"><dt><a name="eShape-__init__" href="#eShape-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, shape, layer<span class="parameter-default">=None</span>, glyph<span class="parameter-default">=None</span>)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.proxy.objects.shape.html#pShape">pShape</a></h4><dl class="function"><dt><a name="eShape-__init__" href="#eShape-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, shape, layer<span class="parameter-default">=None</span>, glyph<span class="parameter-default">=None</span>)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -202,7 +197,7 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.proxy.objects.shape.html#pShape">pShape</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.proxy.objects.shape.html#pShape">pShape</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -219,7 +214,6 @@ Returns:
 </dd>
 <dt class="class"><h2><a name="pShape" href="#pShape">class <span class="class-name">pShape</span></a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">Proxy to flShape, flShapeData and flShapeInfo objects
 
 Constructor:
@@ -229,7 +223,6 @@ Attributes:
         .fl (flNode): Original flNode 
         .parent (flContour): parent contour
         .contour (flContour): parent contour</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pShape-__init__" href="#pShape-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, shape, layer<span class="parameter-default">=None</span>, glyph<span class="parameter-default">=None</span>)</span></dt><dd>
 
@@ -372,7 +365,7 @@ Attributes:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -388,14 +381,11 @@ Attributes:
 </dl>
 </dd></dl></div></div>
 
-
 <a name="typerig.proxy.objects.shape.pShape"></a>
 
 ## `pShape`
 
-
 <dt class="class"><h2><span class="class-name">typerig.proxy.objects.shape.pShape</span> = <a name="typerig.proxy.objects.shape.pShape" href="#typerig.proxy.objects.shape.pShape">class pShape</a>(<a href="./__builtin__.html#object">__builtin__.object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Proxy to flShape, flShapeData and flShapeInfo objects
 
@@ -406,7 +396,6 @@ Attributes:
         .fl (flNode): Original flNode 
         .parent (flContour): parent contour
         .contour (flContour): parent contour</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="pShape-__init__" href="#pShape-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, shape, layer<span class="parameter-default">=None</span>, glyph<span class="parameter-default">=None</span>)</span></dt><dd>
 
@@ -549,7 +538,7 @@ Attributes:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -565,11 +554,9 @@ Attributes:
 </dl>
 </dd>
 
-
 <a name="typerig.proxy.objects.shape.pShape.data"></a>
 
 ### `data`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.shape.pShape.data" href="#-typerig.proxy.objects.shape.pShape.data"><span class="function-name">typerig.proxy.objects.shape.pShape.data</span></a> = data<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.proxy.objects.shape.html#pShape">typerig.proxy.objects.shape.pShape</a> method</span></dt><dd>
 
@@ -577,12 +564,9 @@ Attributes:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.shape.pShape.info"></a>
 
 ### `info`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.shape.pShape.info" href="#-typerig.proxy.objects.shape.pShape.info"><span class="function-name">typerig.proxy.objects.shape.pShape.info</span></a> = info<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.proxy.objects.shape.html#pShape">typerig.proxy.objects.shape.pShape</a> method</span></dt><dd>
 
@@ -590,12 +574,9 @@ Attributes:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.shape.pShape.builder"></a>
 
 ### `builder`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.shape.pShape.builder" href="#-typerig.proxy.objects.shape.pShape.builder"><span class="function-name">typerig.proxy.objects.shape.pShape.builder</span></a> = builder<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.proxy.objects.shape.html#pShape">typerig.proxy.objects.shape.pShape</a> method</span></dt><dd>
 
@@ -603,12 +584,9 @@ Attributes:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.shape.pShape.container"></a>
 
 ### `container`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.shape.pShape.container" href="#-typerig.proxy.objects.shape.pShape.container"><span class="function-name">typerig.proxy.objects.shape.pShape.container</span></a> = container<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.proxy.objects.shape.html#pShape">typerig.proxy.objects.shape.pShape</a> method</span></dt><dd>
 
@@ -616,12 +594,9 @@ Attributes:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.shape.pShape.draw"></a>
 
 ### `draw`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.shape.pShape.draw" href="#-typerig.proxy.objects.shape.pShape.draw"><span class="function-name">typerig.proxy.objects.shape.pShape.draw</span></a> = draw<span class="argspec">(self, pen)</span><span class="note"> unbound <a href="./typerig.proxy.objects.shape.html#pShape">typerig.proxy.objects.shape.pShape</a> method</span></dt><dd>
 
@@ -629,21 +604,16 @@ Attributes:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.shape.eShape"></a>
 
 ## `eShape`
 
-
 <dt class="class"><h2><span class="class-name">typerig.proxy.objects.shape.eShape</span> = <a name="typerig.proxy.objects.shape.eShape" href="#typerig.proxy.objects.shape.eShape">class eShape</a>(<a href="./typerig.proxy.objects.shape.html#pShape">pShape</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Extended representation of the Proxy Shape, adding some advanced functionality.
 
 Constructor:
         eShape(flShape)</pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./typerig.proxy.objects.shape.html#eShape">eShape</a></dd><dd><a href="./typerig.proxy.objects.shape.html#pShape">pShape</a></dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="eShape-alignTo" href="#eShape-alignTo"><span class="function-name">alignTo</span></a><span class="argspec">(self, entity, alignMode<span class="parameter-default">=''</span>, align<span class="parameter-default">=(True, True)</span>)</span></dt><dd>
 
@@ -683,7 +653,7 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from <a href="./typerig.proxy.objects.shape.html#pShape">pShape</a></h4><dl class="function"><dt><a name="eShape-__init__" href="#eShape-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, shape, layer<span class="parameter-default">=None</span>, glyph<span class="parameter-default">=None</span>)</span></dt><dd>
+<h4 class="head-methods">Methods from <a href="./typerig.proxy.objects.shape.html#pShape">pShape</a></h4><dl class="function"><dt><a name="eShape-__init__" href="#eShape-__init__"><span class="function-name">__init__</span></a><span class="argspec">(self, shape, layer<span class="parameter-default">=None</span>, glyph<span class="parameter-default">=None</span>)</span></dt><dd>
 
 <pre class="doc" markdown="0"></pre>
 
@@ -824,7 +794,7 @@ Returns:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors from <a href="./typerig.proxy.objects.shape.html#pShape">pShape</a></h4><dl class="descriptor"><dt>__dict__</dt>
+<h4 class="head-desc">Descriptors from <a href="./typerig.proxy.objects.shape.html#pShape">pShape</a></h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
 
 <pre class="doc" markdown="0">dictionary for instance variables (if defined)</pre>
@@ -840,11 +810,9 @@ Returns:
 </dl>
 </dd>
 
-
 <a name="typerig.proxy.objects.shape.eShape.asCoord"></a>
 
 ### `asCoord`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.shape.eShape.asCoord" href="#-typerig.proxy.objects.shape.eShape.asCoord"><span class="function-name">typerig.proxy.objects.shape.eShape.asCoord</span></a> = asCoord<span class="argspec">(self)</span><span class="note"> unbound <a href="./typerig.proxy.objects.shape.html#eShape">typerig.proxy.objects.shape.eShape</a> method</span></dt><dd>
 
@@ -852,12 +820,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.shape.eShape.contourOrder"></a>
 
 ### `contourOrder`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.shape.eShape.contourOrder" href="#-typerig.proxy.objects.shape.eShape.contourOrder"><span class="function-name">typerig.proxy.objects.shape.eShape.contourOrder</span></a> = contourOrder<span class="argspec">(self, order<span class="parameter-default">=(True, True)</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.shape.html#eShape">typerig.proxy.objects.shape.eShape</a> method</span></dt><dd>
 
@@ -869,12 +834,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.proxy.objects.shape.eShape.alignTo"></a>
 
 ### `alignTo`
-
 
 <dl class="function"><dt><a name="-typerig.proxy.objects.shape.eShape.alignTo" href="#-typerig.proxy.objects.shape.eShape.alignTo"><span class="function-name">typerig.proxy.objects.shape.eShape.alignTo</span></a> = alignTo<span class="argspec">(self, entity, alignMode<span class="parameter-default">=''</span>, align<span class="parameter-default">=(True, True)</span>)</span><span class="note"> unbound <a href="./typerig.proxy.objects.shape.html#eShape">typerig.proxy.objects.shape.eShape</a> method</span></dt><dd>
 
@@ -884,4 +846,3 @@ Args:
         alignMode (String) : L(left), R(right), C(center), T(top), B(bottom), E(vertical center) !ORDER MATTERS</pre>
 
 </dd></dl>
-

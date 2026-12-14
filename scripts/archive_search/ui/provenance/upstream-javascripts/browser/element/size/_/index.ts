@@ -21,22 +21,22 @@
  */
 
 import {
-  NEVER,
-  Observable,
-  Subject,
-  defer,
-  filter,
-  finalize,
-  map,
-  merge,
-  of,
-  shareReplay,
-  startWith,
-  switchMap,
-  tap
-} from "rxjs"
+	NEVER,
+	Observable,
+	Subject,
+	defer,
+	filter,
+	finalize,
+	map,
+	merge,
+	of,
+	shareReplay,
+	startWith,
+	switchMap,
+	tap,
+} from "rxjs";
 
-import { watchScript } from "../../../script"
+import { watchScript } from "../../../script";
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -46,8 +46,8 @@ import { watchScript } from "../../../script"
  * Element offset
  */
 export interface ElementSize {
-  width: number                        /* Element width */
-  height: number                       /* Element height */
+	width: number /* Element width */;
+	height: number /* Element height */;
 }
 
 /* ----------------------------------------------------------------------------
@@ -57,7 +57,7 @@ export interface ElementSize {
 /**
  * Resize observer entry subject
  */
-const entry$ = new Subject<ResizeObserverEntry>()
+const entry$ = new Subject<ResizeObserverEntry>();
 
 /**
  * Resize observer observable
@@ -74,20 +74,22 @@ const entry$ = new Subject<ResizeObserverEntry>()
  *
  * @see https://bit.ly/3iIYfEm - Google Groups on performance
  */
-const observer$ = defer(() => (
-  typeof ResizeObserver === "undefined"
-    ? watchScript("https://unpkg.com/resize-observer-polyfill")
-    : of(undefined)
-))
-  .pipe(
-    map(() => new ResizeObserver(entries => (
-      entries.forEach(entry => entry$.next(entry))
-    ))),
-    switchMap(observer => merge(NEVER, of(observer)).pipe(
-      finalize(() => observer.disconnect())
-    )),
-    shareReplay(1)
-  )
+const observer$ = defer(() =>
+	typeof ResizeObserver === "undefined"
+		? watchScript("https://unpkg.com/resize-observer-polyfill")
+		: of(undefined),
+).pipe(
+	map(
+		() =>
+			new ResizeObserver((entries) =>
+				entries.forEach((entry) => entry$.next(entry)),
+			),
+	),
+	switchMap((observer) =>
+		merge(NEVER, of(observer)).pipe(finalize(() => observer.disconnect())),
+	),
+	shareReplay(1),
+);
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -100,13 +102,11 @@ const observer$ = defer(() => (
  *
  * @returns Element size
  */
-export function getElementSize(
-  el: HTMLElement
-): ElementSize {
-  return {
-    width:  el.offsetWidth,
-    height: el.offsetHeight
-  }
+export function getElementSize(el: HTMLElement): ElementSize {
+	return {
+		width: el.offsetWidth,
+		height: el.offsetHeight,
+	};
 }
 
 /* ------------------------------------------------------------------------- */
@@ -130,30 +130,27 @@ export function getElementSize(
  *
  * @returns Element size observable
  */
-export function watchElementSize(
-  el: HTMLElement
-): Observable<ElementSize> {
+export function watchElementSize(el: HTMLElement): Observable<ElementSize> {
+	// Compute target element - since inline elements cannot be observed by the
+	// current `ResizeObserver` implementation as provided by browsers, we need
+	// to determine the first containing parent element and use that one as a
+	// target, while we always compute the actual size from the element.
+	let target = el;
+	while (target.clientWidth === 0)
+		if (target.parentElement) target = target.parentElement;
+		else break;
 
-  // Compute target element - since inline elements cannot be observed by the
-  // current `ResizeObserver` implementation as provided by browsers, we need
-  // to determine the first containing parent element and use that one as a
-  // target, while we always compute the actual size from the element.
-  let target = el
-  while (target.clientWidth === 0)
-    if (target.parentElement)
-      target = target.parentElement
-    else
-      break
-
-  // Observe target element and recompute element size on resize - as described
-  // above, the target element is not necessarily the element of interest
-  return observer$.pipe(
-    tap(observer => observer.observe(target)),
-    switchMap(observer => entry$.pipe(
-      filter(entry => entry.target === target),
-      finalize(() => observer.unobserve(target))
-    )),
-    map(() => getElementSize(el)),
-    startWith(getElementSize(el))
-  )
+	// Observe target element and recompute element size on resize - as described
+	// above, the target element is not necessarily the element of interest
+	return observer$.pipe(
+		tap((observer) => observer.observe(target)),
+		switchMap((observer) =>
+			entry$.pipe(
+				filter((entry) => entry.target === target),
+				finalize(() => observer.unobserve(target)),
+			),
+		),
+		map(() => getElementSize(el)),
+		startWith(getElementSize(el)),
+	);
 }

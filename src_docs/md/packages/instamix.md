@@ -1,6 +1,7 @@
 ---
 this_file: src_docs/md/packages/instamix.md
 ---
+
 # Instamix
 
 Instamix installs Python distributions, source projects and ready extensions into

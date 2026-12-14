@@ -1,12 +1,8 @@
-
-
 <a name="fontlab.flStem"></a>
 
 # `flStem`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flStem</span> = <a name="fontlab.flStem" href="#fontlab.flStem">class flStem</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flStem representation
 
@@ -14,7 +10,6 @@ Constructors:
   flStem()
   flStem(double _v[, QString _n = ])
   flStem(fgStem)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flStem-__delattr__" href="#flStem-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -67,7 +62,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>name</dt>
 <dd>
 
 <pre class="doc" markdown="0">string</pre>
@@ -103,18 +98,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flStem-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.flStem.guaranteeName"></a>
 
 ## `guaranteeName`
-
 
 <dl class="function"><dt><a name="-fontlab.flStem.guaranteeName" href="#-fontlab.flStem.guaranteeName"><span class="function-name">fontlab.flStem.guaranteeName</span></a> = guaranteeName<span class="argspec">(...)</span></dt><dd>
 
@@ -122,12 +115,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flStem.linear"></a>
 
 ## `linear`
-
 
 <dl class="function"><dt><a name="-fontlab.flStem.linear" href="#-fontlab.flStem.linear"><span class="function-name">fontlab.flStem.linear</span></a> = linear<span class="argspec">(...)</span></dt><dd>
 
@@ -135,12 +125,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flStem.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontlab.flStem.name</dt>
 <dd>
@@ -150,12 +137,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flStem.ppm"></a>
 
 ## `ppm`
-
 
 <dl class="function"><dt><a name="-fontlab.flStem.ppm" href="#-fontlab.flStem.ppm"><span class="function-name">fontlab.flStem.ppm</span></a> = ppm<span class="argspec">(...)</span></dt><dd>
 
@@ -163,12 +147,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flStem.program"></a>
 
 ## `program`
-
 
 <dl class="descriptor"><dt>fontlab.flStem.program</dt>
 <dd>
@@ -178,12 +159,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flStem.programText"></a>
 
 ## `programText`
-
 
 <dl class="descriptor"><dt>fontlab.flStem.programText</dt>
 <dd>
@@ -193,12 +171,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flStem.tags"></a>
 
 ## `tags`
-
 
 <dl class="descriptor"><dt>fontlab.flStem.tags</dt>
 <dd>
@@ -208,12 +183,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flStem.tagsSet"></a>
 
 ## `tagsSet`
-
 
 <dl class="function"><dt><a name="-fontlab.flStem.tagsSet" href="#-fontlab.flStem.tagsSet"><span class="function-name">fontlab.flStem.tagsSet</span></a> = tagsSet<span class="argspec">(...)</span></dt><dd>
 
@@ -221,12 +193,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flStem.toStem"></a>
 
 ## `toStem`
-
 
 <dl class="function"><dt><a name="-fontlab.flStem.toStem" href="#-fontlab.flStem.toStem"><span class="function-name">fontlab.flStem.toStem</span></a> = toStem<span class="argspec">(...)</span></dt><dd>
 
@@ -234,12 +203,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flStem.value"></a>
 
 ## `value`
-
 
 <dl class="descriptor"><dt>fontlab.flStem.value</dt>
 <dd>
@@ -248,4 +214,3 @@ Constructors:
 
 </dd>
 </dl>
-

@@ -1,15 +1,10 @@
-
-
 <a name="fontlab.YPanelManager"></a>
 
 # `YPanelManager`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.YPanelManager</span> = <a name="fontlab.YPanelManager" href="#fontlab.YPanelManager">class YPanelManager</a>(PythonQt.PythonQtInstanceWrapper)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0"></pre>
-
 
 </dd>  <div class="mro"><dl class="mro"><dt>Method resolution order:</dt><dd><a href="./fontlab.html#YPanelManager">YPanelManager</a></dd><dd>PythonQt.PythonQtInstanceWrapper</dd><dd><a href="./__builtin__.html#object">__builtin__.object</a></dd></dl></div><h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>__dict__</dt>
 <dd>
@@ -26,7 +21,7 @@
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of YPanelManager type&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">blockSignals</span> = &lt;unbound qt slot blockSignals of YPanelManager type&gt;<dd>
 
 <pre class="doc" markdown="0">X.<a href="#fontlab.YPanelManager-blockSignals">blockSignals</a>(a, b) -> bool</pre>
 
@@ -225,7 +220,7 @@
 
 </dd></dl>
 
-  <h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="YPanelManager-__delattr__" href="#YPanelManager-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-methods">Methods from PythonQt.PythonQtInstanceWrapper</h4><dl class="function"><dt><a name="YPanelManager-__delattr__" href="#YPanelManager-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">x.<a href="#fontlab.YPanelManager-__delattr__">__delattr__</a>('name') <==> del x.name</pre>
 
@@ -296,42 +291,34 @@
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
+<h4 class="head-attrs">Attributes from PythonQt.PythonQtInstanceWrapper</h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of PythonQt.PythonQtClassWrapper object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.YPanelManager-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.YPanelManager.blockSignals"></a>
 
 ## `blockSignals`
 
-
-<span class="other-name">fontlab.YPanelManager.blockSignals</span> = &lt;unbound qt slot blockSignals of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.blockSignals</span> = \<unbound qt slot blockSignals of YPanelManager type>
 
 <a name="fontlab.YPanelManager.childEvent"></a>
 
 ## `childEvent`
 
-
-<span class="other-name">fontlab.YPanelManager.childEvent</span> = &lt;unbound qt slot py_q_childEvent of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.childEvent</span> = \<unbound qt slot py_q_childEvent of YPanelManager type>
 
 <a name="fontlab.YPanelManager.children"></a>
 
 ## `children`
 
-
-<span class="other-name">fontlab.YPanelManager.children</span> = &lt;unbound qt slot children of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.children</span> = \<unbound qt slot children of YPanelManager type>
 
 <a name="fontlab.YPanelManager.className"></a>
 
 ## `className`
-
 
 <dl class="function"><dt><a name="-fontlab.YPanelManager.className" href="#-fontlab.YPanelManager.className"><span class="function-name">fontlab.YPanelManager.className</span></a> = className<span class="argspec">(...)</span></dt><dd>
 
@@ -339,28 +326,21 @@
 
 </dd></dl>
 
-
-
 <a name="fontlab.YPanelManager.connect"></a>
 
 ## `connect`
 
-
-<span class="other-name">fontlab.YPanelManager.connect</span> = &lt;unbound qt slot connect of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.connect</span> = \<unbound qt slot connect of YPanelManager type>
 
 <a name="fontlab.YPanelManager.customEvent"></a>
 
 ## `customEvent`
 
-
-<span class="other-name">fontlab.YPanelManager.customEvent</span> = &lt;unbound qt slot py_q_customEvent of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.customEvent</span> = \<unbound qt slot py_q_customEvent of YPanelManager type>
 
 <a name="fontlab.YPanelManager.delete"></a>
 
 ## `delete`
-
 
 <dl class="function"><dt><a name="-fontlab.YPanelManager.delete" href="#-fontlab.YPanelManager.delete"><span class="function-name">fontlab.YPanelManager.delete</span></a> = delete<span class="argspec">(...)</span></dt><dd>
 
@@ -368,84 +348,63 @@
 
 </dd></dl>
 
-
-
 <a name="fontlab.YPanelManager.deleteLater"></a>
 
 ## `deleteLater`
 
-
-<span class="other-name">fontlab.YPanelManager.deleteLater</span> = &lt;unbound qt slot deleteLater of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.deleteLater</span> = \<unbound qt slot deleteLater of YPanelManager type>
 
 <a name="fontlab.YPanelManager.disconnect"></a>
 
 ## `disconnect`
 
-
-<span class="other-name">fontlab.YPanelManager.disconnect</span> = &lt;unbound qt slot disconnect of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.disconnect</span> = \<unbound qt slot disconnect of YPanelManager type>
 
 <a name="fontlab.YPanelManager.dumpObjectInfo"></a>
 
 ## `dumpObjectInfo`
 
-
-<span class="other-name">fontlab.YPanelManager.dumpObjectInfo</span> = &lt;unbound qt slot dumpObjectInfo of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.dumpObjectInfo</span> = \<unbound qt slot dumpObjectInfo of YPanelManager type>
 
 <a name="fontlab.YPanelManager.dumpObjectTree"></a>
 
 ## `dumpObjectTree`
 
-
-<span class="other-name">fontlab.YPanelManager.dumpObjectTree</span> = &lt;unbound qt slot dumpObjectTree of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.dumpObjectTree</span> = \<unbound qt slot dumpObjectTree of YPanelManager type>
 
 <a name="fontlab.YPanelManager.dynamicPropertyNames"></a>
 
 ## `dynamicPropertyNames`
 
-
-<span class="other-name">fontlab.YPanelManager.dynamicPropertyNames</span> = &lt;unbound qt slot dynamicPropertyNames of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.dynamicPropertyNames</span> = \<unbound qt slot dynamicPropertyNames of YPanelManager type>
 
 <a name="fontlab.YPanelManager.event"></a>
 
 ## `event`
 
-
-<span class="other-name">fontlab.YPanelManager.event</span> = &lt;unbound qt slot py_q_event of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.event</span> = \<unbound qt slot py_q_event of YPanelManager type>
 
 <a name="fontlab.YPanelManager.eventFilter"></a>
 
 ## `eventFilter`
 
-
-<span class="other-name">fontlab.YPanelManager.eventFilter</span> = &lt;unbound qt slot py_q_eventFilter of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.eventFilter</span> = \<unbound qt slot py_q_eventFilter of YPanelManager type>
 
 <a name="fontlab.YPanelManager.findChild"></a>
 
 ## `findChild`
 
-
-<span class="other-name">fontlab.YPanelManager.findChild</span> = &lt;unbound qt slot findChild of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.findChild</span> = \<unbound qt slot findChild of YPanelManager type>
 
 <a name="fontlab.YPanelManager.findChildren"></a>
 
 ## `findChildren`
 
-
-<span class="other-name">fontlab.YPanelManager.findChildren</span> = &lt;unbound qt slot findChildren of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.findChildren</span> = \<unbound qt slot findChildren of YPanelManager type>
 
 <a name="fontlab.YPanelManager.help"></a>
 
 ## `help`
-
 
 <dl class="function"><dt><a name="-fontlab.YPanelManager.help" href="#-fontlab.YPanelManager.help"><span class="function-name">fontlab.YPanelManager.help</span></a> = help<span class="argspec">(...)</span></dt><dd>
 
@@ -453,12 +412,9 @@
 
 </dd></dl>
 
-
-
 <a name="fontlab.YPanelManager.inherits"></a>
 
 ## `inherits`
-
 
 <dl class="function"><dt><a name="-fontlab.YPanelManager.inherits" href="#-fontlab.YPanelManager.inherits"><span class="function-name">fontlab.YPanelManager.inherits</span></a> = inherits<span class="argspec">(...)</span></dt><dd>
 
@@ -466,163 +422,122 @@
 
 </dd></dl>
 
-
-
 <a name="fontlab.YPanelManager.installEventFilter"></a>
 
 ## `installEventFilter`
 
-
-<span class="other-name">fontlab.YPanelManager.installEventFilter</span> = &lt;unbound qt slot installEventFilter of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.installEventFilter</span> = \<unbound qt slot installEventFilter of YPanelManager type>
 
 <a name="fontlab.YPanelManager.isSignalConnected"></a>
 
 ## `isSignalConnected`
 
-
-<span class="other-name">fontlab.YPanelManager.isSignalConnected</span> = &lt;unbound qt slot isSignalConnected of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.isSignalConnected</span> = \<unbound qt slot isSignalConnected of YPanelManager type>
 
 <a name="fontlab.YPanelManager.isWidgetType"></a>
 
 ## `isWidgetType`
 
-
-<span class="other-name">fontlab.YPanelManager.isWidgetType</span> = &lt;unbound qt slot isWidgetType of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.isWidgetType</span> = \<unbound qt slot isWidgetType of YPanelManager type>
 
 <a name="fontlab.YPanelManager.isWindowType"></a>
 
 ## `isWindowType`
 
-
-<span class="other-name">fontlab.YPanelManager.isWindowType</span> = &lt;unbound qt slot isWindowType of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.isWindowType</span> = \<unbound qt slot isWindowType of YPanelManager type>
 
 <a name="fontlab.YPanelManager.killTimer"></a>
 
 ## `killTimer`
 
-
-<span class="other-name">fontlab.YPanelManager.killTimer</span> = &lt;unbound qt slot killTimer of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.killTimer</span> = \<unbound qt slot killTimer of YPanelManager type>
 
 <a name="fontlab.YPanelManager.metaObject"></a>
 
 ## `metaObject`
 
-
-<span class="other-name">fontlab.YPanelManager.metaObject</span> = &lt;unbound qt slot metaObject of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.metaObject</span> = \<unbound qt slot metaObject of YPanelManager type>
 
 <a name="fontlab.YPanelManager.moveToThread"></a>
 
 ## `moveToThread`
 
-
-<span class="other-name">fontlab.YPanelManager.moveToThread</span> = &lt;unbound qt slot moveToThread of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.moveToThread</span> = \<unbound qt slot moveToThread of YPanelManager type>
 
 <a name="fontlab.YPanelManager.parent"></a>
 
 ## `parent`
 
-
-<span class="other-name">fontlab.YPanelManager.parent</span> = &lt;unbound qt slot parent of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.parent</span> = \<unbound qt slot parent of YPanelManager type>
 
 <a name="fontlab.YPanelManager.property"></a>
 
 ## `property`
 
-
-<span class="other-name">fontlab.YPanelManager.property</span> = &lt;unbound qt slot property of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.property</span> = \<unbound qt slot property of YPanelManager type>
 
 <a name="fontlab.YPanelManager.removeEventFilter"></a>
 
 ## `removeEventFilter`
 
-
-<span class="other-name">fontlab.YPanelManager.removeEventFilter</span> = &lt;unbound qt slot removeEventFilter of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.removeEventFilter</span> = \<unbound qt slot removeEventFilter of YPanelManager type>
 
 <a name="fontlab.YPanelManager.sender"></a>
 
 ## `sender`
 
-
-<span class="other-name">fontlab.YPanelManager.sender</span> = &lt;unbound qt slot sender of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.sender</span> = \<unbound qt slot sender of YPanelManager type>
 
 <a name="fontlab.YPanelManager.senderSignalIndex"></a>
 
 ## `senderSignalIndex`
 
-
-<span class="other-name">fontlab.YPanelManager.senderSignalIndex</span> = &lt;unbound qt slot senderSignalIndex of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.senderSignalIndex</span> = \<unbound qt slot senderSignalIndex of YPanelManager type>
 
 <a name="fontlab.YPanelManager.setObjectName"></a>
 
 ## `setObjectName`
 
-
-<span class="other-name">fontlab.YPanelManager.setObjectName</span> = &lt;unbound qt slot setObjectName of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.setObjectName</span> = \<unbound qt slot setObjectName of YPanelManager type>
 
 <a name="fontlab.YPanelManager.setParent"></a>
 
 ## `setParent`
 
-
-<span class="other-name">fontlab.YPanelManager.setParent</span> = &lt;unbound qt slot setParent of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.setParent</span> = \<unbound qt slot setParent of YPanelManager type>
 
 <a name="fontlab.YPanelManager.setProperty"></a>
 
 ## `setProperty`
 
-
-<span class="other-name">fontlab.YPanelManager.setProperty</span> = &lt;unbound qt slot setProperty of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.setProperty</span> = \<unbound qt slot setProperty of YPanelManager type>
 
 <a name="fontlab.YPanelManager.signalsBlocked"></a>
 
 ## `signalsBlocked`
 
-
-<span class="other-name">fontlab.YPanelManager.signalsBlocked</span> = &lt;unbound qt slot signalsBlocked of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.signalsBlocked</span> = \<unbound qt slot signalsBlocked of YPanelManager type>
 
 <a name="fontlab.YPanelManager.startTimer"></a>
 
 ## `startTimer`
 
-
-<span class="other-name">fontlab.YPanelManager.startTimer</span> = &lt;unbound qt slot startTimer of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.startTimer</span> = \<unbound qt slot startTimer of YPanelManager type>
 
 <a name="fontlab.YPanelManager.thread"></a>
 
 ## `thread`
 
-
-<span class="other-name">fontlab.YPanelManager.thread</span> = &lt;unbound qt slot thread of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.thread</span> = \<unbound qt slot thread of YPanelManager type>
 
 <a name="fontlab.YPanelManager.timerEvent"></a>
 
 ## `timerEvent`
 
-
-<span class="other-name">fontlab.YPanelManager.timerEvent</span> = &lt;unbound qt slot py_q_timerEvent of YPanelManager type&gt;
-
+<span class="other-name">fontlab.YPanelManager.timerEvent</span> = \<unbound qt slot py_q_timerEvent of YPanelManager type>
 
 <a name="fontlab.YPanelManager.tr"></a>
 
 ## `tr`
 
-
-<span class="other-name">fontlab.YPanelManager.tr</span> = &lt;unbound qt slot tr of YPanelManager type&gt;
+<span class="other-name">fontlab.YPanelManager.tr</span> = \<unbound qt slot tr of YPanelManager type>

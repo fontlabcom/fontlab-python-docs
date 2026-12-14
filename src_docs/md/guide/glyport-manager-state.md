@@ -44,6 +44,7 @@ contracts; they are not native pointers. No font file, framework, defaults
 database, application or workspace is accessed.
 
 <!-- setup: glyport-owned-manager-state -->
+
 ```python
 from contextlib import contextmanager
 from tempfile import TemporaryDirectory
@@ -169,6 +170,7 @@ These getters return exact current storage. A read through `name2Info` sees
 later mutations to that same dictionary; it does not build a detached snapshot.
 
 <!-- example: glyport-manager-raw-identity -->
+
 ```python
 manager, state = owned_state_manager()
 row = SimpleNamespace(name="owned.raw")
@@ -194,6 +196,7 @@ The list and group setters neither copy nor normalize. Each getter returns the
 identical assigned object. Python `None` represents the owned model's nil.
 
 <!-- example: glyport-manager-setter-identity -->
+
 ```python
 manager, state = owned_state_manager()
 pairs = [
@@ -221,6 +224,7 @@ category reads the current subcategory-order dictionary and returns its value
 without copying it.
 
 <!-- example: glyport-manager-subcategory-identity -->
+
 ```python
 uninitialized = GSGlyphsInfo.alloc()
 assert uninitialized._subcategoriesForSidebarCategory_(None) is None
@@ -241,6 +245,7 @@ Repeated keys overwrite earlier positions. A missing key returns the retained
 NSNotFound value, `2**63 - 1`, rather than `-1` or a new appended rank.
 
 <!-- example: glyport-manager-script-ranks -->
+
 ```python
 manager, state = owned_state_manager()
 state.scriptIDs = ["latin", "owned", "latin"]
@@ -258,6 +263,7 @@ categories, the algorithm assigns Icon, SF-Symbol, Private Use and Corner
 successive terminal positions. Their exact spellings matter.
 
 <!-- example: glyport-manager-category-ranks -->
+
 ```python
 manager, state = owned_state_manager()
 state.categories = ["Wrong list"]
@@ -278,6 +284,7 @@ The experiment observes that state; it does not recommend assigning private
 cache fields in an application.
 
 <!-- example: glyport-manager-retained-ranks -->
+
 ```python
 manager, state = owned_state_manager()
 state.scriptIDs, state.sidebarCategories = ["latin"], ["Letter"]
@@ -311,6 +318,7 @@ glyph data, create sidebar groups or register an observer. name2Group is not
 name2Info.
 
 <!-- example: glyport-manager-debug-initial -->
+
 ```python
 provider, manager = ManagerPrimitives(), GSGlyphsInfo.alloc()
 with using_info_provider(provider):
@@ -331,6 +339,7 @@ local URL, rank cache and observer flag survive. Changing the explicit provider
 changes the primitives used by later source operations.
 
 <!-- example: glyport-manager-debug-reinitialize -->
+
 ```python
 old_provider, provider = ManagerPrimitives("first"), ManagerPrimitives("second")
 manager, state = owned_state_manager(old_provider)
@@ -361,6 +370,7 @@ precomputed parsed result. The parser installs its row/name/Unicode containers
 while retaining the group dictionary created by debug initialization.
 
 <!-- example: glyport-manager-debug-base-adoption -->
+
 ```python
 provider, manager = ManagerPrimitives(), GSGlyphsInfo.alloc()
 with using_info_provider(provider):
@@ -389,6 +399,7 @@ capability; an arbitrary malformed string is not evidence of an ordinary
 parser error.
 
 <!-- example: glyport-manager-debug-base-failure -->
+
 ```python
 provider, manager = ManagerPrimitives(), GSGlyphsInfo.alloc()
 with using_info_provider(provider):
@@ -416,6 +427,7 @@ replacement. A missing queue primitive is an explicit capability gap, not a
 successful empty initialization.
 
 <!-- example: glyport-manager-debug-partial-failure -->
+
 ```python
 provider = ManagerPrimitives()
 manager, state = owned_state_manager(provider)
@@ -452,6 +464,7 @@ resource/queue primitives come from that setup. Observer registration follows
 the final queue drain.
 
 <!-- example: glyport-manager-shared-drain-register -->
+
 ```python
 with owned_lifecycle() as (provider, url, data):
     manager = GSGlyphsInfo.sharedManager()
@@ -478,6 +491,7 @@ URL and state identity. Flag3 already has the low bit set, so registration is
 skipped. Exact-1 removal is a different condition, shown next.
 
 <!-- example: glyport-manager-shared-existing-state -->
+
 ```python
 with owned_lifecycle() as (provider, url, data):
     manager, state = owned_state_manager(provider)
@@ -499,6 +513,7 @@ receiver. Every successful path then sends the explicit superclass primitive.
 The fixture records this dispatch without performing native destruction.
 
 <!-- example: glyport-manager-dealloc-current-shared -->
+
 ```python
 provider = ManagerPrimitives()
 manager, state = owned_state_manager(provider)
@@ -525,6 +540,7 @@ Failure order matters for recovery. The superclass primitive must not run after
 a failing observer-removal primitive; unrelated state remains available.
 
 <!-- example: glyport-manager-dealloc-failure -->
+
 ```python
 provider = ManagerPrimitives()
 manager, state = owned_state_manager(provider)
@@ -555,6 +571,7 @@ graphics font is stored before its release. Missing files leave prior successful
 entries intact. The result below is an owned sized-font token.
 
 <!-- example: glyport-manager-font-duplicates -->
+
 ```python
 provider = ManagerPrimitives()
 first, second = object(), object()
@@ -582,6 +599,7 @@ uses the surviving nonnil cache; merely fixing the provider input does not
 restart enumeration.
 
 <!-- example: glyport-manager-font-partial-cache -->
+
 ```python
 provider, font = ManagerPrimitives(), object()
 provider.rows = [["latin", "first"], ["greek", "broken"]]
@@ -609,6 +627,7 @@ the old dictionary or its values. The earlier per-font releases remain recorded;
 there is no invented extra ownership operation.
 
 <!-- example: glyport-manager-font-invalidate -->
+
 ```python
 provider, first, second = ManagerPrimitives(), object(), object()
 provider.rows, provider.font_files = [["latin", "first"]], {"first": first}
@@ -633,6 +652,7 @@ An explicit empty list is a fixture choice; it does not authorize a missing
 defaults or CF primitive to succeed. No framework is imported to fill that gap.
 
 <!-- example: glyport-manager-font-missing-primitive -->
+
 ```python
 with owned_placeholder_cache(), using_info_provider(object()):
     try:
@@ -658,6 +678,7 @@ the provider current at that call. A populated cache does not retain the first
 call's provider as an implicit default.
 
 <!-- example: glyport-manager-font-current-provider -->
+
 ```python
 first, second, font = ManagerPrimitives("first"), ManagerPrimitives("second"), object()
 first.rows, first.font_files = [["latin", "owned"]], {"owned": font}
@@ -679,6 +700,7 @@ An unrelated or differently capitalized key leaves the pointer alone. The exact
 key dispatches the overridable invalidation selector and performs no font load.
 
 <!-- example: glyport-manager-observer-key -->
+
 ```python
 provider, font = ManagerPrimitives(), object()
 provider.rows, provider.font_files = [["latin", "owned"]], {"owned": font}
@@ -710,6 +732,7 @@ presentation return value. The error below is an owned InfoError subclass;
 native NSError identity and localization remain unqualified.
 
 <!-- example: glyport-manager-error-presentation -->
+
 ```python
 provider = ManagerPrimitives()
 manager, state = owned_state_manager(provider)
@@ -730,6 +753,7 @@ primitive result is ignored; the manager still returns true after that call.
 Other options do not read userInfo or require a reveal primitive.
 
 <!-- example: glyport-manager-recovery-options -->
+
 ```python
 provider = ManagerPrimitives()
 manager, state = owned_state_manager(provider)
@@ -754,6 +778,7 @@ option. A dynamic error can therefore select0x8702 on the second read. This
 experiment exposes that order instead of caching or normalizing the first code.
 
 <!-- example: glyport-manager-recovery-repeated-code -->
+
 ```python
 provider = ManagerPrimitives()
 manager, state = owned_state_manager(provider)
@@ -782,6 +807,7 @@ working directory. A failing workspace primitive propagates before a successful
 return. No real file-viewer action occurs in this owned experiment.
 
 <!-- example: glyport-manager-recovery-nil-failure -->
+
 ```python
 provider = ManagerPrimitives()
 manager, state = owned_state_manager(provider)

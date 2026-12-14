@@ -1,6 +1,7 @@
 ---
 this_file: src_docs/md/packages/index.md
 ---
+
 # Packages
 
 FontLab 9 runs Python 3.11 with its own PythonQt (Qt 5). These packages extend
@@ -8,24 +9,24 @@ it. [Ecosystem and package boundaries](ecosystem.md) explains which package owns
 what. Each page below gives an overview, installation, a quick start, examples and
 the current limits; the API reference links lead to every documented member.
 
-| Package | Import | Use it to |
-| --- | --- | --- |
-| [Instamix](instamix.md) | `fontlab_instamix` | Bootstrap and install distributions, scripts and extensions |
-| [Echopy](echopy.md) | `echopy`, `fontlab_echopy` | Read FontLab's native API as typed, documented Python |
-| [Fly](fly.md) | `fly` | Import FontLab-related modules under short aliases |
-| [Fontlabapp](fontlabapp.md) | `fontlabapp` | Drive menus, panels, preferences, windows and drawing overlays |
-| [Remopy](remopy.md) | `fontlab_remopy` | Control a running FontLab from another Python process |
-| [Grablab](grablab.md) | `grablab` | Capture panels, windows, menus and canvases as PNG, SVG or PDF |
-| [Pythonqtside](pythonqtside.md) | `pythonqtside` | Run PySide2-style Qt code on FontLab's PythonQt |
-| [Glyport](glyport.md) | `fontlab_glyport` | Run Glyphs scripts and plugins inside FontLab |
-| [Fontport](fontport.md) | `fontlab_fontport` | Use FontParts, fontTools pens and ufoLib2 with FontLab fonts |
-| [Pens](pens.md) | `fontlab_pens` | Draw, measure, transform and reverse outlines with the fontTools pen protocol and no dependencies |
-| [TypeRig](typerig.md) | `typerig` | Use the TypeRig glyph and outline library |
-| [Aidus Agentus](aidus-agentus.md) | `fontlab_aidus_agentus` | Chat with an AI agent that inspects and edits fonts in FontLab |
-| [Scriptmix](scriptmix.md) | scripts | Copy practical menu tools into FontLab's Scripts folder |
-| [Examples](examples.md) | scripts | Separate site with PythonQt example scripts |
-| [Instamix](instamix.md) | `fontlab_instamix` | Install extensions, scripts and Python packages into FontLab |
-| [Plugmix](plugmix.md) | `fontlab_plugmix` | Add reporters, filters, palettes, tools and General plugins |
+| Package                           | Import                     | Use it to                                                                                         |
+| --------------------------------- | -------------------------- | ------------------------------------------------------------------------------------------------- |
+| [Instamix](instamix.md)           | `fontlab_instamix`         | Bootstrap and install distributions, scripts and extensions                                       |
+| [Echopy](echopy.md)               | `echopy`, `fontlab_echopy` | Read FontLab's native API as typed, documented Python                                             |
+| [Fly](fly.md)                     | `fly`                      | Import FontLab-related modules under short aliases                                                |
+| [Fontlabapp](fontlabapp.md)       | `fontlabapp`               | Drive menus, panels, preferences, windows and drawing overlays                                    |
+| [Remopy](remopy.md)               | `fontlab_remopy`           | Control a running FontLab from another Python process                                             |
+| [Grablab](grablab.md)             | `grablab`                  | Capture panels, windows, menus and canvases as PNG, SVG or PDF                                    |
+| [Pythonqtside](pythonqtside.md)   | `pythonqtside`             | Run PySide2-style Qt code on FontLab's PythonQt                                                   |
+| [Glyport](glyport.md)             | `fontlab_glyport`          | Run Glyphs scripts and plugins inside FontLab                                                     |
+| [Fontport](fontport.md)           | `fontlab_fontport`         | Use FontParts, fontTools pens and ufoLib2 with FontLab fonts                                      |
+| [Pens](pens.md)                   | `fontlab_pens`             | Draw, measure, transform and reverse outlines with the fontTools pen protocol and no dependencies |
+| [TypeRig](typerig.md)             | `typerig`                  | Use the TypeRig glyph and outline library                                                         |
+| [Aidus Agentus](aidus-agentus.md) | `fontlab_aidus_agentus`    | Chat with an AI agent that inspects and edits fonts in FontLab                                    |
+| [Scriptmix](scriptmix.md)         | scripts                    | Copy practical menu tools into FontLab's Scripts folder                                           |
+| [Examples](examples.md)           | scripts                    | Separate site with PythonQt example scripts                                                       |
+| [Instamix](instamix.md)           | `fontlab_instamix`         | Install extensions, scripts and Python packages into FontLab                                      |
+| [Plugmix](plugmix.md)             | `fontlab_plugmix`          | Add reporters, filters, palettes, tools and General plugins                                       |
 
 ## Install into FontLab
 

@@ -66,7 +66,9 @@ def _serve(root, overrides):
 
     @contextmanager
     def serve():
-        server = ThreadingHTTPServer(("127.0.0.1", 0), partial(Handler, directory=str(root)))
+        server = ThreadingHTTPServer(
+            ("127.0.0.1", 0), partial(Handler, directory=str(root))
+        )
         thread = threading.Thread(target=server.serve_forever, daemon=True)
         thread.start()
         try:
@@ -88,7 +90,9 @@ def test_check_when_worker_asset_differs_then_fails(tmp_path):
         (root / "assets/javascripts/workers/complete-search.js").write_text(body)
     with serve_site(deployed) as url:
         report = check(url + "fontlab-python-docs/", local)
-    assert {f["path"] for f in report["failures"]} == {"assets/javascripts/workers/complete-search.js"}
+    assert {f["path"] for f in report["failures"]} == {
+        "assets/javascripts/workers/complete-search.js"
+    }
 
 
 def test_check_when_headers_are_wrong_then_fails(tmp_path):
@@ -96,7 +100,10 @@ def test_check_when_headers_are_wrong_then_fails(tmp_path):
     site = _site(tmp_path)
     (site / "assets").mkdir()
     (site / "assets/app.js").write_text("x")
-    overrides = {".json.gz": {"Content-Encoding": "gzip"}, "app.js": {"type": "text/plain"}}
+    overrides = {
+        ".json.gz": {"Content-Encoding": "gzip"},
+        "app.js": {"type": "text/plain"},
+    }
     with _serve(tmp_path, overrides) as url:
         report = check(url + "fontlab-python-docs/", site)
     problems = {(f["path"], f["reason"]) for f in report["failures"]}

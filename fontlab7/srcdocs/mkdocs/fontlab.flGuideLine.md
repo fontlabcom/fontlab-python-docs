@@ -1,12 +1,8 @@
-
-
 <a name="fontlab.flGuideLine"></a>
 
 # `flGuideLine`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.flGuideLine</span> = <a name="fontlab.flGuideLine" href="#fontlab.flGuideLine">class flGuideLine</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">flGuideLine representation
 
@@ -17,7 +13,6 @@ Constructors:
   flGuideLine(double angle, QPointF canvas_point, uint=flSnaps::Vector, SnapObjectsStyle=gsPageGuideline)
   flGuideLine(QLineF line, uint=flSnaps::Vector, SnapObjectsStyle=gsPageGuideline)
   flGuideLine(QPointF center, QPointF vector_point, uint =flSnaps::Vector, SnapObjectsStyle=gsPageGuideline)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="flGuideLine-__delattr__" href="#flGuideLine-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -270,7 +265,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flGuideLine-cloneObject" href="#flGuideLine-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="flGuideLine-cloneObject" href="#flGuideLine-cloneObject"><span class="function-name">cloneObject</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">flObject <a href="#fontlab.flGuideLine-cloneObject">cloneObject</a>(const flObject&);</pre>
 
@@ -326,7 +321,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>angle</dt>
 <dd>
 
 <pre class="doc" markdown="0">double</pre>
@@ -621,7 +616,7 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.flGuideLine-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
@@ -629,11 +624,9 @@ Constructors:
 <dl><dt><span class="other-name">flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}</dt></dl>
 </dd>
 
-
 <a name="fontlab.flGuideLine.angle"></a>
 
 ## `angle`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.angle</dt>
 <dd>
@@ -643,12 +636,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.angleMode"></a>
 
 ## `angleMode`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.angleMode</dt>
 <dd>
@@ -658,12 +648,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.applyTransform"></a>
 
 ## `applyTransform`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.applyTransform" href="#-fontlab.flGuideLine.applyTransform"><span class="function-name">fontlab.flGuideLine.applyTransform</span></a> = applyTransform<span class="argspec">(...)</span></dt><dd>
 
@@ -671,12 +658,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.center"></a>
 
 ## `center`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.center</dt>
 <dd>
@@ -686,12 +670,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.centerPoint"></a>
 
 ## `centerPoint`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.centerPoint</dt>
 <dd>
@@ -701,12 +682,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.changed"></a>
 
 ## `changed`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.changed" href="#-fontlab.flGuideLine.changed"><span class="function-name">fontlab.flGuideLine.changed</span></a> = changed<span class="argspec">(...)</span></dt><dd>
 
@@ -714,12 +692,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.checkInitHistoryState"></a>
 
 ## `checkInitHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.checkInitHistoryState" href="#-fontlab.flGuideLine.checkInitHistoryState"><span class="function-name">fontlab.flGuideLine.checkInitHistoryState</span></a> = checkInitHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -727,12 +702,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.clearAboveHistory"></a>
 
 ## `clearAboveHistory`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.clearAboveHistory" href="#-fontlab.flGuideLine.clearAboveHistory"><span class="function-name">fontlab.flGuideLine.clearAboveHistory</span></a> = clearAboveHistory<span class="argspec">(...)</span></dt><dd>
 
@@ -740,12 +712,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.clearFlag"></a>
 
 ## `clearFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.clearFlag" href="#-fontlab.flGuideLine.clearFlag"><span class="function-name">fontlab.flGuideLine.clearFlag</span></a> = clearFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -753,12 +722,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.clearFlags"></a>
 
 ## `clearFlags`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.clearFlags" href="#-fontlab.flGuideLine.clearFlags"><span class="function-name">fontlab.flGuideLine.clearFlags</span></a> = clearFlags<span class="argspec">(...)</span></dt><dd>
 
@@ -766,12 +732,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.clone"></a>
 
 ## `clone`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.clone" href="#-fontlab.flGuideLine.clone"><span class="function-name">fontlab.flGuideLine.clone</span></a> = clone<span class="argspec">(...)</span></dt><dd>
 
@@ -779,12 +742,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.cloneObject"></a>
 
 ## `cloneObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.cloneObject" href="#-fontlab.flGuideLine.cloneObject"><span class="function-name">fontlab.flGuideLine.cloneObject</span></a> = cloneObject<span class="argspec">(...)</span></dt><dd>
 
@@ -792,12 +752,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.color"></a>
 
 ## `color`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.color</dt>
 <dd>
@@ -807,12 +764,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.constraints"></a>
 
 ## `constraints`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.constraints</dt>
 <dd>
@@ -822,12 +776,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.counterPaper"></a>
 
 ## `counterPaper`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.counterPaper" href="#-fontlab.flGuideLine.counterPaper"><span class="function-name">fontlab.flGuideLine.counterPaper</span></a> = counterPaper<span class="argspec">(...)</span></dt><dd>
 
@@ -835,12 +786,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.createHistoryState"></a>
 
 ## `createHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.createHistoryState" href="#-fontlab.flGuideLine.createHistoryState"><span class="function-name">fontlab.flGuideLine.createHistoryState</span></a> = createHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -848,12 +796,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.createInstance"></a>
 
 ## `createInstance`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.createInstance" href="#-fontlab.flGuideLine.createInstance"><span class="function-name">fontlab.flGuideLine.createInstance</span></a> = createInstance<span class="argspec">(...)</span></dt><dd>
 
@@ -861,12 +806,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.createObject"></a>
 
 ## `createObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.createObject" href="#-fontlab.flGuideLine.createObject"><span class="function-name">fontlab.flGuideLine.createObject</span></a> = createObject<span class="argspec">(...)</span></dt><dd>
 
@@ -874,12 +816,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.createPowerGuides"></a>
 
 ## `createPowerGuides`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.createPowerGuides" href="#-fontlab.flGuideLine.createPowerGuides"><span class="function-name">fontlab.flGuideLine.createPowerGuides</span></a> = createPowerGuides<span class="argspec">(...)</span></dt><dd>
 
@@ -887,12 +826,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.currentHistoryState"></a>
 
 ## `currentHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.currentHistoryState" href="#-fontlab.flGuideLine.currentHistoryState"><span class="function-name">fontlab.flGuideLine.currentHistoryState</span></a> = currentHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -900,12 +836,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.disconnectFromContour"></a>
 
 ## `disconnectFromContour`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.disconnectFromContour" href="#-fontlab.flGuideLine.disconnectFromContour"><span class="function-name">fontlab.flGuideLine.disconnectFromContour</span></a> = disconnectFromContour<span class="argspec">(...)</span></dt><dd>
 
@@ -913,12 +846,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.distanceTo"></a>
 
 ## `distanceTo`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.distanceTo" href="#-fontlab.flGuideLine.distanceTo"><span class="function-name">fontlab.flGuideLine.distanceTo</span></a> = distanceTo<span class="argspec">(...)</span></dt><dd>
 
@@ -926,12 +856,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.expression"></a>
 
 ## `expression`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.expression</dt>
 <dd>
@@ -941,12 +868,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.extLinef"></a>
 
 ## `extLinef`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.extLinef</dt>
 <dd>
@@ -956,12 +880,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.extPosition"></a>
 
 ## `extPosition`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.extPosition</dt>
 <dd>
@@ -971,12 +892,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.flag"></a>
 
 ## `flag`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.flag" href="#-fontlab.flGuideLine.flag"><span class="function-name">fontlab.flGuideLine.flag</span></a> = flag<span class="argspec">(...)</span></dt><dd>
 
@@ -984,20 +902,15 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.flObjectFlags"></a>
 
 ## `flObjectFlags`
 
-
 <span class="other-name">fontlab.flGuideLine.flObjectFlags</span> = {'ofAnchored': 64, 'ofChanged': 2, 'ofHistory': 128, 'ofIgnore': 8, 'ofIgnoreChanges': 4, 'ofPassive': 16, 'ofReleased': 1, 'ofSlowUpdate': 32}
-
 
 <a name="fontlab.flGuideLine.getHashCode"></a>
 
 ## `getHashCode`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.getHashCode" href="#-fontlab.flGuideLine.getHashCode"><span class="function-name">fontlab.flGuideLine.getHashCode</span></a> = getHashCode<span class="argspec">(...)</span></dt><dd>
 
@@ -1005,12 +918,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.getProperties"></a>
 
 ## `getProperties`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.getProperties" href="#-fontlab.flGuideLine.getProperties"><span class="function-name">fontlab.flGuideLine.getProperties</span></a> = getProperties<span class="argspec">(...)</span></dt><dd>
 
@@ -1018,12 +928,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.getProperty"></a>
 
 ## `getProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.getProperty" href="#-fontlab.flGuideLine.getProperty"><span class="function-name">fontlab.flGuideLine.getProperty</span></a> = getProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -1031,12 +938,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.getPropertyFloat"></a>
 
 ## `getPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.getPropertyFloat" href="#-fontlab.flGuideLine.getPropertyFloat"><span class="function-name">fontlab.flGuideLine.getPropertyFloat</span></a> = getPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -1044,12 +948,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.getPropertyInt"></a>
 
 ## `getPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.getPropertyInt" href="#-fontlab.flGuideLine.getPropertyInt"><span class="function-name">fontlab.flGuideLine.getPropertyInt</span></a> = getPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -1057,12 +958,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.hasChanges"></a>
 
 ## `hasChanges`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.hasChanges</dt>
 <dd>
@@ -1072,12 +970,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.hasColor"></a>
 
 ## `hasColor`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.hasColor</dt>
 <dd>
@@ -1087,12 +982,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.hasExpression"></a>
 
 ## `hasExpression`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.hasExpression</dt>
 <dd>
@@ -1102,12 +994,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.hasHistoryState"></a>
 
 ## `hasHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.hasHistoryState" href="#-fontlab.flGuideLine.hasHistoryState"><span class="function-name">fontlab.flGuideLine.hasHistoryState</span></a> = hasHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1115,12 +1004,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.hasHistoryStates"></a>
 
 ## `hasHistoryStates`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.hasHistoryStates</dt>
 <dd>
@@ -1130,12 +1016,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.hasTags"></a>
 
 ## `hasTags`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.hasTags</dt>
 <dd>
@@ -1145,12 +1028,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.haveExtLine"></a>
 
 ## `haveExtLine`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.haveExtLine</dt>
 <dd>
@@ -1160,12 +1040,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.haveObject"></a>
 
 ## `haveObject`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.haveObject" href="#-fontlab.flGuideLine.haveObject"><span class="function-name">fontlab.flGuideLine.haveObject</span></a> = haveObject<span class="argspec">(...)</span></dt><dd>
 
@@ -1173,12 +1050,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.historyStates"></a>
 
 ## `historyStates`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.historyStates" href="#-fontlab.flGuideLine.historyStates"><span class="function-name">fontlab.flGuideLine.historyStates</span></a> = historyStates<span class="argspec">(...)</span></dt><dd>
 
@@ -1186,12 +1060,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.id"></a>
 
 ## `id`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.id</dt>
 <dd>
@@ -1201,12 +1072,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.independedAll"></a>
 
 ## `independedAll`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.independedAll" href="#-fontlab.flGuideLine.independedAll"><span class="function-name">fontlab.flGuideLine.independedAll</span></a> = independedAll<span class="argspec">(...)</span></dt><dd>
 
@@ -1214,12 +1082,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.initialHistoryState"></a>
 
 ## `initialHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.initialHistoryState" href="#-fontlab.flGuideLine.initialHistoryState"><span class="function-name">fontlab.flGuideLine.initialHistoryState</span></a> = initialHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1227,12 +1092,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.instanceType"></a>
 
 ## `instanceType`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.instanceType" href="#-fontlab.flGuideLine.instanceType"><span class="function-name">fontlab.flGuideLine.instanceType</span></a> = instanceType<span class="argspec">(...)</span></dt><dd>
 
@@ -1240,12 +1102,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.isAbsoluteMarkerPos"></a>
 
 ## `isAbsoluteMarkerPos`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.isAbsoluteMarkerPos</dt>
 <dd>
@@ -1255,12 +1114,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.isChanged"></a>
 
 ## `isChanged`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.isChanged</dt>
 <dd>
@@ -1270,12 +1126,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.isEqual"></a>
 
 ## `isEqual`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.isEqual" href="#-fontlab.flGuideLine.isEqual"><span class="function-name">fontlab.flGuideLine.isEqual</span></a> = isEqual<span class="argspec">(...)</span></dt><dd>
 
@@ -1283,12 +1136,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.isExluded"></a>
 
 ## `isExluded`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.isExluded</dt>
 <dd>
@@ -1298,12 +1148,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.isGuideLine"></a>
 
 ## `isGuideLine`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.isGuideLine" href="#-fontlab.flGuideLine.isGuideLine"><span class="function-name">fontlab.flGuideLine.isGuideLine</span></a> = isGuideLine<span class="argspec">(...)</span></dt><dd>
 
@@ -1311,12 +1158,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.isHint"></a>
 
 ## `isHint`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.isHint</dt>
 <dd>
@@ -1326,12 +1170,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.isHorizontal"></a>
 
 ## `isHorizontal`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.isHorizontal" href="#-fontlab.flGuideLine.isHorizontal"><span class="function-name">fontlab.flGuideLine.isHorizontal</span></a> = isHorizontal<span class="argspec">(...)</span></dt><dd>
 
@@ -1339,12 +1180,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.isInUse"></a>
 
 ## `isInUse`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.isInUse</dt>
 <dd>
@@ -1354,12 +1192,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.isMeasurementLine"></a>
 
 ## `isMeasurementLine`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.isMeasurementLine</dt>
 <dd>
@@ -1369,12 +1204,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.isNull"></a>
 
 ## `isNull`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.isNull</dt>
 <dd>
@@ -1384,12 +1216,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.isPassive"></a>
 
 ## `isPassive`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.isPassive</dt>
 <dd>
@@ -1399,12 +1228,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.isPresent"></a>
 
 ## `isPresent`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.isPresent</dt>
 <dd>
@@ -1414,12 +1240,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.isReleased"></a>
 
 ## `isReleased`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.isReleased</dt>
 <dd>
@@ -1429,12 +1252,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.isShortGuideline"></a>
 
 ## `isShortGuideline`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.isShortGuideline</dt>
 <dd>
@@ -1444,12 +1264,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.isSnapLine"></a>
 
 ## `isSnapLine`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.isSnapLine" href="#-fontlab.flGuideLine.isSnapLine"><span class="function-name">fontlab.flGuideLine.isSnapLine</span></a> = isSnapLine<span class="argspec">(...)</span></dt><dd>
 
@@ -1457,12 +1274,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.isValid"></a>
 
 ## `isValid`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.isValid</dt>
 <dd>
@@ -1472,12 +1286,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.isVertical"></a>
 
 ## `isVertical`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.isVertical" href="#-fontlab.flGuideLine.isVertical"><span class="function-name">fontlab.flGuideLine.isVertical</span></a> = isVertical<span class="argspec">(...)</span></dt><dd>
 
@@ -1485,12 +1296,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.isVerticalQuarter"></a>
 
 ## `isVerticalQuarter`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.isVerticalQuarter</dt>
 <dd>
@@ -1500,12 +1308,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.isZone"></a>
 
 ## `isZone`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.isZone</dt>
 <dd>
@@ -1515,12 +1320,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.length"></a>
 
 ## `length`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.length</dt>
 <dd>
@@ -1530,12 +1332,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.linef"></a>
 
 ## `linef`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.linef</dt>
 <dd>
@@ -1545,12 +1344,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.markers"></a>
 
 ## `markers`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.markers</dt>
 <dd>
@@ -1560,12 +1356,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.markersStructVersion"></a>
 
 ## `markersStructVersion`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.markersStructVersion</dt>
 <dd>
@@ -1575,12 +1368,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.name</dt>
 <dd>
@@ -1590,12 +1380,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.offsetTo"></a>
 
 ## `offsetTo`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.offsetTo" href="#-fontlab.flGuideLine.offsetTo"><span class="function-name">fontlab.flGuideLine.offsetTo</span></a> = offsetTo<span class="argspec">(...)</span></dt><dd>
 
@@ -1603,12 +1390,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.refCnt"></a>
 
 ## `refCnt`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.refCnt</dt>
 <dd>
@@ -1618,12 +1402,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.release"></a>
 
 ## `release`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.release" href="#-fontlab.flGuideLine.release"><span class="function-name">fontlab.flGuideLine.release</span></a> = release<span class="argspec">(...)</span></dt><dd>
 
@@ -1631,12 +1412,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.remove" href="#-fontlab.flGuideLine.remove"><span class="function-name">fontlab.flGuideLine.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -1644,12 +1422,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.removeChild"></a>
 
 ## `removeChild`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.removeChild" href="#-fontlab.flGuideLine.removeChild"><span class="function-name">fontlab.flGuideLine.removeChild</span></a> = removeChild<span class="argspec">(...)</span></dt><dd>
 
@@ -1657,12 +1432,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.removeProperty"></a>
 
 ## `removeProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.removeProperty" href="#-fontlab.flGuideLine.removeProperty"><span class="function-name">fontlab.flGuideLine.removeProperty</span></a> = removeProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -1670,12 +1442,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.reset"></a>
 
 ## `reset`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.reset" href="#-fontlab.flGuideLine.reset"><span class="function-name">fontlab.flGuideLine.reset</span></a> = reset<span class="argspec">(...)</span></dt><dd>
 
@@ -1683,12 +1452,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.restoreHistoryState"></a>
 
 ## `restoreHistoryState`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.restoreHistoryState" href="#-fontlab.flGuideLine.restoreHistoryState"><span class="function-name">fontlab.flGuideLine.restoreHistoryState</span></a> = restoreHistoryState<span class="argspec">(...)</span></dt><dd>
 
@@ -1696,12 +1462,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.setFlag"></a>
 
 ## `setFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.setFlag" href="#-fontlab.flGuideLine.setFlag"><span class="function-name">fontlab.flGuideLine.setFlag</span></a> = setFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -1709,12 +1472,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.setProperty"></a>
 
 ## `setProperty`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.setProperty" href="#-fontlab.flGuideLine.setProperty"><span class="function-name">fontlab.flGuideLine.setProperty</span></a> = setProperty<span class="argspec">(...)</span></dt><dd>
 
@@ -1722,12 +1482,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.setPropertyFloat"></a>
 
 ## `setPropertyFloat`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.setPropertyFloat" href="#-fontlab.flGuideLine.setPropertyFloat"><span class="function-name">fontlab.flGuideLine.setPropertyFloat</span></a> = setPropertyFloat<span class="argspec">(...)</span></dt><dd>
 
@@ -1735,12 +1492,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.setPropertyInt"></a>
 
 ## `setPropertyInt`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.setPropertyInt" href="#-fontlab.flGuideLine.setPropertyInt"><span class="function-name">fontlab.flGuideLine.setPropertyInt</span></a> = setPropertyInt<span class="argspec">(...)</span></dt><dd>
 
@@ -1748,12 +1502,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.setSnapFlag"></a>
 
 ## `setSnapFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.setSnapFlag" href="#-fontlab.flGuideLine.setSnapFlag"><span class="function-name">fontlab.flGuideLine.setSnapFlag</span></a> = setSnapFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -1761,12 +1512,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.setSnapFlagValue"></a>
 
 ## `setSnapFlagValue`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.setSnapFlagValue" href="#-fontlab.flGuideLine.setSnapFlagValue"><span class="function-name">fontlab.flGuideLine.setSnapFlagValue</span></a> = setSnapFlagValue<span class="argspec">(...)</span></dt><dd>
 
@@ -1774,12 +1522,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.snapFlag"></a>
 
 ## `snapFlag`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.snapFlag" href="#-fontlab.flGuideLine.snapFlag"><span class="function-name">fontlab.flGuideLine.snapFlag</span></a> = snapFlag<span class="argspec">(...)</span></dt><dd>
 
@@ -1787,12 +1532,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.snapFlags"></a>
 
 ## `snapFlags`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.snapFlags</dt>
 <dd>
@@ -1802,12 +1544,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.sortGuideLines"></a>
 
 ## `sortGuideLines`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.sortGuideLines" href="#-fontlab.flGuideLine.sortGuideLines"><span class="function-name">fontlab.flGuideLine.sortGuideLines</span></a> = sortGuideLines<span class="argspec">(...)</span></dt><dd>
 
@@ -1815,12 +1554,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.style"></a>
 
 ## `style`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.style</dt>
 <dd>
@@ -1830,12 +1566,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.tag"></a>
 
 ## `tag`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.tag" href="#-fontlab.flGuideLine.tag"><span class="function-name">fontlab.flGuideLine.tag</span></a> = tag<span class="argspec">(...)</span></dt><dd>
 
@@ -1843,12 +1576,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.tags"></a>
 
 ## `tags`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.tags</dt>
 <dd>
@@ -1858,12 +1588,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.type"></a>
 
 ## `type`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.type</dt>
 <dd>
@@ -1873,12 +1600,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.update"></a>
 
 ## `update`
-
 
 <dl class="function"><dt><a name="-fontlab.flGuideLine.update" href="#-fontlab.flGuideLine.update"><span class="function-name">fontlab.flGuideLine.update</span></a> = update<span class="argspec">(...)</span></dt><dd>
 
@@ -1886,12 +1610,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontlab.flGuideLine.vector"></a>
 
 ## `vector`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.vector</dt>
 <dd>
@@ -1901,12 +1622,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontlab.flGuideLine.vectorPoint"></a>
 
 ## `vectorPoint`
-
 
 <dl class="descriptor"><dt>fontlab.flGuideLine.vectorPoint</dt>
 <dd>
@@ -1915,4 +1633,3 @@ Constructors:
 
 </dd>
 </dl>
-

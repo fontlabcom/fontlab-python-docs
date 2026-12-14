@@ -19,8 +19,16 @@ MANIFEST = {
             "names": ["Box::Inner", "Node", "get_value"],
             "errors": [],
             "classes": {
-                "Box::Inner": {"members": ["size"], "constructors": ["__init__"], "errors": []},
-                "Node": {"members": ["_p", "raise"], "constructors": ["__init__"], "errors": []},
+                "Box::Inner": {
+                    "members": ["size"],
+                    "constructors": ["__init__"],
+                    "errors": [],
+                },
+                "Node": {
+                    "members": ["_p", "raise"],
+                    "constructors": ["__init__"],
+                    "errors": [],
+                },
             },
         },
         "absentmod": {
@@ -88,7 +96,10 @@ def _symbols(redefined=False):
     if redefined:
         rows["typerig"].update(
             occurrences=2,
-            declarations=[{"kind": "function", "line": 1}, {"kind": "function", "line": 9}],
+            declarations=[
+                {"kind": "function", "line": 1},
+                {"kind": "function", "line": 9},
+            ],
         )
     return rows
 
@@ -106,7 +117,9 @@ def _unexplained(manifest=MANIFEST, symbols=None, aliases=None):
 def test_reconcile_when_everything_is_documented_or_explained_then_no_gap(monkeypatch):
     import scripts.reconcile_coverage as module
 
-    monkeypatch.setattr(module, "REVIEWED_REDEFINITIONS", {"typerig": ((1, 9), "upstream")})
+    monkeypatch.setattr(
+        module, "REVIEWED_REDEFINITIONS", {"typerig": ((1, 9), "upstream")}
+    )
     report, unexplained = _unexplained(symbols=_symbols(redefined=True))
     assert unexplained == set(), unexplained
     assert report["counts"]["captured_identities"] == 11
@@ -138,8 +151,12 @@ def test_reconcile_when_identity_lacks_documentation_then_reported():
 
 def test_reconcile_when_capture_or_merge_errors_then_reported():
     manifest = copy.deepcopy(MANIFEST)
-    manifest["scopes"]["fontlab"]["errors"] = [{"name": "get_value", "error": "RuntimeError"}]
-    manifest["scopes"]["fontlab"]["classes"]["Node"]["errors"] = [{"name": "raise", "error": "TypeError"}]
+    manifest["scopes"]["fontlab"]["errors"] = [
+        {"name": "get_value", "error": "RuntimeError"}
+    ]
+    manifest["scopes"]["fontlab"]["classes"]["Node"]["errors"] = [
+        {"name": "raise", "error": "TypeError"}
+    ]
     manifest["merge_unmatched"] = ["fontlab.Gone"]
     _, unexplained = _unexplained(manifest)
     assert unexplained == {
@@ -151,7 +168,11 @@ def test_reconcile_when_capture_or_merge_errors_then_reported():
 
 def test_reconcile_when_native_symbol_was_never_captured_then_reported():
     symbols = _symbols()
-    symbols["fontlab.Node.invented"] = {"id": "fontlab.Node.invented", "kind": "function", "occurrences": 1}
+    symbols["fontlab.Node.invented"] = {
+        "id": "fontlab.Node.invented",
+        "kind": "function",
+        "occurrences": 1,
+    }
     _, unexplained = _unexplained(symbols=symbols)
     assert unexplained == {("not-captured", "fontlab.Node.invented")}
 
@@ -182,7 +203,9 @@ def test_inventory_when_native_member_is_private_then_it_is_kept(tmp_path):
     ecosystem = tmp_path / "pkg"
     ecosystem.mkdir()
     (ecosystem / "api.py").write_text("class Tool:\n    def _helper(self): ...\n")
-    symbols = inventory_sources([(tmp_path, "fontlab_echopy"), (tmp_path, "pkg")])["symbols"]
+    symbols = inventory_sources([(tmp_path, "fontlab_echopy"), (tmp_path, "pkg")])[
+        "symbols"
+    ]
     assert {"fontlab.Node._p", "fontlab.Node._q"} <= set(symbols), (
         "captured native members were dropped"
     )
@@ -192,7 +215,10 @@ def test_inventory_when_native_member_is_private_then_it_is_kept(tmp_path):
 def test_reconcile_when_shim_export_resolves_nowhere_then_reported():
     report = reconcile(
         MANIFEST,
-        {**_symbols(), "GlyphsApp": {"id": "GlyphsApp", "kind": "module", "occurrences": 1}},
+        {
+            **_symbols(),
+            "GlyphsApp": {"id": "GlyphsApp", "kind": "module", "occurrences": 1},
+        },
         {"GlyphsApp.GSFont": "fontlab.Node"},
         provenance_capture_sha256="a" * 64,
         shim_exports={"GlyphsApp": ["GSFont", "GSAxis"]},
@@ -203,21 +229,45 @@ def test_reconcile_when_shim_export_resolves_nowhere_then_reported():
 
 
 def _declared(*items):
-    return [{"kind": kind, "accessor": accessor, "line": line} for kind, accessor, line in items]
+    return [
+        {"kind": kind, "accessor": accessor, "line": line}
+        for kind, accessor, line in items
+    ]
 
 
 @pytest.mark.parametrize(
     "row",
     [
-        {"labels": ["property"], "occurrences": 2,
-         "declarations": _declared(("function", "getter", 1), ("function", None, 5))},
-        {"labels": ["property"], "occurrences": 2,
-         "declarations": _declared(("function", "getter", 1), ("function", "getter", 5))},
-        {"facets": [{"kind": "module"}], "occurrences": 3,
-         "declarations": _declared(("module", None, 1), ("class", None, 2), ("class", None, 9))},
-        {"occurrences": 2, "declarations": _declared(("function", None, 1), ("function", None, 2))},
+        {
+            "labels": ["property"],
+            "occurrences": 2,
+            "declarations": _declared(("function", "getter", 1), ("function", None, 5)),
+        },
+        {
+            "labels": ["property"],
+            "occurrences": 2,
+            "declarations": _declared(
+                ("function", "getter", 1), ("function", "getter", 5)
+            ),
+        },
+        {
+            "facets": [{"kind": "module"}],
+            "occurrences": 3,
+            "declarations": _declared(
+                ("module", None, 1), ("class", None, 2), ("class", None, 9)
+            ),
+        },
+        {
+            "occurrences": 2,
+            "declarations": _declared(("function", None, 1), ("function", None, 2)),
+        },
     ],
-    ids=["getter-plus-plain", "two-getters", "facet-extra-class", "unreviewed-redefinition"],
+    ids=[
+        "getter-plus-plain",
+        "two-getters",
+        "facet-extra-class",
+        "unreviewed-redefinition",
+    ],
 )
 def test_reconcile_when_declarations_do_not_match_reason_then_reported(row):
     """R-L5-docs P2: reasons are validated by structure, not by labels."""
@@ -227,18 +277,27 @@ def test_reconcile_when_declarations_do_not_match_reason_then_reported(row):
     assert ("multiple-declarations", "typerig") in unexplained
 
 
-def test_reconcile_when_redefinition_is_reviewed_at_its_lines_then_explained(monkeypatch):
+def test_reconcile_when_redefinition_is_reviewed_at_its_lines_then_explained(
+    monkeypatch,
+):
     import scripts.reconcile_coverage as module
 
-    monkeypatch.setattr(module, "REVIEWED_REDEFINITIONS", {"typerig": ((1, 9), "upstream")})
+    monkeypatch.setattr(
+        module, "REVIEWED_REDEFINITIONS", {"typerig": ((1, 9), "upstream")}
+    )
     report, unexplained = _unexplained(symbols=_symbols(redefined=True))
     assert unexplained == set()
-    assert report["explained"]["multiple_declarations"]["typerig"] == "reviewed-redefinition: upstream"
+    assert (
+        report["explained"]["multiple_declarations"]["typerig"]
+        == "reviewed-redefinition: upstream"
+    )
     symbols = _symbols(redefined=True)
     symbols["typerig"]["declarations"].append({"line": 12})
     symbols["typerig"]["occurrences"] = 3
     _, unexplained = _unexplained(symbols=symbols)
-    assert ("multiple-declarations", "typerig") in unexplained, "a new redefinition slipped through"
+    assert ("multiple-declarations", "typerig") in unexplained, (
+        "a new redefinition slipped through"
+    )
 
 
 def test_reconcile_when_raw_alias_was_discarded_by_resolution_then_reported():
@@ -248,17 +307,30 @@ def test_reconcile_when_raw_alias_was_discarded_by_resolution_then_reported():
         _symbols(),
         {"fly.qt": "PythonQt"},
         provenance_capture_sha256="a" * 64,
-        raw_aliases={"fly.qt": "PythonQt", "GlyphsApp.GSAxis": "fontlab_glyport.model.GSAxis"},
+        raw_aliases={
+            "fly.qt": "PythonQt",
+            "GlyphsApp.GSAxis": "fontlab_glyport.model.GSAxis",
+        },
     )
     assert ("alias-unresolved", "GlyphsApp.GSAxis") in {
         (r["problem"], r["id"]) for r in report["unexplained"]
     }
 
 
-@pytest.mark.parametrize(("alias", "target"), [("fly.fp", "fontlab_fontport"), ("fly.zz", "fontlab_glyport")])
-def test_reconcile_when_alias_targets_an_undocumented_package_then_reported(alias, target):
+@pytest.mark.parametrize(
+    ("alias", "target"), [("fly.fp", "fontlab_fontport"), ("fly.zz", "fontlab_glyport")]
+)
+def test_reconcile_when_alias_targets_an_undocumented_package_then_reported(
+    alias, target
+):
     """D14 documents Fontport; no alias may point at an undocumented package (issue 106)."""
     report = reconcile(
-        MANIFEST, _symbols(), {}, provenance_capture_sha256="a" * 64, raw_aliases={alias: target}
+        MANIFEST,
+        _symbols(),
+        {},
+        provenance_capture_sha256="a" * 64,
+        raw_aliases={alias: target},
     )
-    assert ("alias-unresolved", alias) in {(r["problem"], r["id"]) for r in report["unexplained"]}
+    assert ("alias-unresolved", alias) in {
+        (r["problem"], r["id"]) for r in report["unexplained"]
+    }

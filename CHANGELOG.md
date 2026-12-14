@@ -23,8 +23,6 @@ HTTP 200, 7143 bytes, SHA256
 5e7b64584ddfef9e276add3d465343c641b91c29840db34967735d4d00ab643e.
 This is HTTP-byte acceptance, not installer execution or API-site publication.
 
-
-
 ## 2026-11-17 — Instamix installation guide source update
 
 Added an Instamix package guide and navigation entry; updated installation,
@@ -275,9 +273,9 @@ These are dated results at the stated source/version and acceptance surface. The
 
 Authored source-guide, example/static and local2026-10-18 layout receipts are past work. Keep each exact stage denominator and held native bodies distinct. Future current source/ordinary/native/rendered/site acceptance remains open; Node tests/compiler are separate lanes. Old exact source stages and historical source-lock commands are not instructions to reset current inputs. Historical passing results retain their dated source and acceptance scope in the entries above and original history below. This documentation change creates no new runtime acceptance.
 
----
-this_file: CHANGELOG.md
----
+______________________________________________________________________
+
+## this_file: CHANGELOG.md
 
 ## 2026-11-04 — Source lock and generated reference refreshed for the 1.2.x cohort (Issue 204 Task 6, interim)
 
@@ -294,6 +292,7 @@ this_file: CHANGELOG.md
 - This lock is interim. Issue 204 items 1 (main promotion), 3 (Aidus retirement) and 12 (FL provenance) will change inputs and need a refresh. Not published: `docs/` on main is the Pages source.
 
 <!-- workspace-handoff:2026-11-03 -->
+
 ## 2026-11-03 — Issue 205 canonical module paths
 
 - Migrate authored App examples and source-reference helpers to canonical
@@ -323,7 +322,9 @@ no runtime source, installation, native session, branch/ref, release or site was
 changed by this documentation maintenance. Source/archive/ordinary/native and
 promotion acceptance remain separate claims. Detailed workspace evidence is
 recorded in the root CHANGELOG and retained verification reports.
+
 <!-- /workspace-handoff -->
+
 ## Owned-window recovery authored guide — 2026-11-03
 
 Add practical FontLab usage and six executable standalone experiments covering
@@ -403,7 +404,6 @@ inventory skip, zero changed production/no coverage claim. All7472protected
 tracked payloads and210inherited Python fences/154setup-example tags stay exact.
 The new guide has175lines. Prior full consumer/142guide qualification remains
 separately pinned to V; it is not rerun or relabeled as a new full consumer tuple.
-
 
 ## Manager state authored source companion — 2026-11-02
 
@@ -537,7 +537,6 @@ No test or budget assertion was weakened. No dependencies/runtime code changed.
 Matching provider artifacts, ordinary consumers, native/original workflows,
 generated references/site, accessibility and publication remain separate gates.
 
-
 ## Compound Glyph Info guide and source verification — 2026-11-02
 
 Added a practical compound guide with nine owned examples through the actual
@@ -558,7 +557,6 @@ Fresh docs source tests: 369 passed / one existing full-built-inventory skip,
 123.10 s. No runtime code, dependency, generated reference/site or native result
 changed. Fresh matching committed artifacts and ordinary consumers, rendering,
 accessibility and publication remain separate acceptance gates.
-
 
 ## Reviewed production checkpoint source gate — 2026-11-02
 
@@ -698,9 +696,7 @@ canonical edit, commit, push or publication occurred.
 Exact argv/cwd/nonsecret environment and outputs are retained in the controller
 evidence under cohort-presentation-20261101/docs-evidence/commands.json,
 authored-check.json and docs-receipt.json. Commands use rtk proxy, including:
-`rtk proxy env -u PYTHONPATH -u SCRIPTMIX_APP_SOURCE -u SCRIPTMIX_FONTPORT_SOURCE
--u EXAMPLES_APP_SOURCE PYTHONDONTWRITEBYTECODE=1 "$COHORT_PYTHON" -I -B
-"$DOCS_EVIDENCE/check_authored.py"` (exit0). Existing docs tests use the already
+`rtk proxy env -u PYTHONPATH -u SCRIPTMIX_APP_SOURCE -u SCRIPTMIX_FONTPORT_SOURCE -u EXAMPLES_APP_SOURCE PYTHONDONTWRITEBYTECODE=1 "$COHORT_PYTHON" -I -B "$DOCS_EVIDENCE/check_authored.py"` (exit0). Existing docs tests use the already
 provisioned docs interpreter, not a new build environment.
 
 ## Additional-Unicode guide verified — 2026-11-01
@@ -829,7 +825,7 @@ remain open; D16/D27/D29/D30/D31 are unchanged.
 
 ## Echopy helper-name guidance verified — 2026-11-01
 
-Expanded the authored preflight example to reject _bind and _echopy_unavailable
+Expanded the authored preflight example to reject \_bind and \_echopy_unavailable
 while preserving previous output bytes. Documented all8explicit names, normalized
 spellings, class-member allowance and remaining low-level/built-in limits. New
 artifact hashes identify this example. Both fresh installs pass10offline examples;
@@ -1038,6 +1034,7 @@ No generated page, source lock, theme, canonical checkout or publication change.
 D29 still blocks the complete site build/render/publication acceptance.
 
 Commands through rtk proxy, final exit0 (initial failures retained):
+
 - env QT_QPA_PLATFORM=offscreen PYTHONDONTWRITEBYTECODE=1 /Volumes/Falstaff4T/fontlab-scripting-data/issue123/standard-message-priority-20261101/ordinary-artifacts/wheel-env/bin/python -B /Volumes/Falstaff4T/fontlab-scripting-data/issue123/chooser-settings-audit-20261101/verify_guide.py /Volumes/Falstaff4T/fontlab-scripting-data/issue123/docs-guide-20261101/src_docs/md/guide/ui.md
 - env QT_QPA_PLATFORM=offscreen PYTHONDONTWRITEBYTECODE=1 FONTLABAPP_TEST_QT5=1 PYTHONPATH=/Volumes/Falstaff4T/fontlab-scripting-data/issue123/standard-message-priority-20261101/fontlab-fontlabapp/src:/Users/adam/Developer/vcs3/github.fontlabcom/fontlab-scripting/fontlab-fly/src /Volumes/Falstaff4T/fontlab-scripting-data/verification/issue-120/typed-date-z11/qt5-env/bin/python -B /Volumes/Falstaff4T/fontlab-scripting-data/issue123/chooser-settings-audit-20261101/verify_guide.py /Volumes/Falstaff4T/fontlab-scripting-data/issue123/docs-guide-20261101/src_docs/md/guide/ui.md
 - Docs candidate: git diff --check:exit0.
@@ -1293,24 +1290,31 @@ verification/issue-123/chooser-settings-boundary-20261101.md.
 ## 2026-09-23
 
 - Publish the API documentation with ProperDocs/MaterialX and shared fltheme26 assets.
+
 - Keep generated API HTML, routes, anchors and styling; use core search for the large PythonQt pages.
+
 - Add a reproducible root-then-child build with source-owned CSS.
 
 - Preserve API 404 asset/home routes under the GitHub Pages project prefix.
-- Bridge the core search index to the existing MaterialX search UI and verify index preservation.
 
+- Bridge the core search index to the existing MaterialX search UI and verify index preservation.
 
 ## Source-reference final review fixes
 
 - Index every shared occurrence and alias at its canonical body; enforce complete
   search identity coverage and a non-skipping 15-query shipped-consumer gate.
+
 - Generate into fresh owned input trees and seal accepted input/rendered manifests;
   deterministic checks reject missing baselines and stale content without rewriting
   accepted artifacts.
+
 - Preserve legacy root fragments under static-host prefixes and expose the archive.
+
 - Render source-proven bases and inherited canonical member indexes with Griffe C3
   ordering, authoritative overrides and nested-class navigation.
+
 - Correct the PySide runner guide to describe its implemented scoped contract.
+
 - Record the provisional 7 MiB complete-search allowance; initial 5 MiB payload
   sharding, clean CI and broader publication acceptance remain unfinished.
 
@@ -1370,7 +1374,6 @@ notice-page navigation reach failures; retained as a separate N90 publication
 gate. No checker budget was waived. This source checkpoint is App.80/105menus;
 it does not include the private .84/106candidate, native acceptance or publication.
 
-
 ## 2026-10-21 — Primary site navigation audit correction
 
 - Prefer actual primary tabs/sidebar navigation over article tag metadata; keep
@@ -1378,11 +1381,9 @@ it does not include the private .84/106candidate, native acceptance or publicati
 - Add six focused browser regressions; preserve N83's743-input .80/105 source
   checkpoint and all existing menu/theme/notice bytes. Publication remains gated.
 
-
 ## 2026-10-21 — N118 reviewed .98 documentation checkpoint
 
 Pin the reviewed App .98/Examples37/Scriptmix107 source checkpoint and unchanged other producers; retain .80 history and exclude moving .100. Add source checkpoint and current App/SimonCozens licence notices. Preserve inherited owner prose and publication/native gates.
-
 
 ## 2026-11-01 — Authored Echopy guide
 
@@ -1491,7 +1492,6 @@ Authored guides are merged; the restored published build is retained.
 This test run does not qualify a new rendered site or native guide examples.
 No native FontLab operation was run.
 
-
 ## 2026-11-02 — Complete-generation authored companion
 
 Document actual ten-job Chinese and full queued Hangul algorithms using four
@@ -1509,7 +1509,6 @@ external info-generation-companions-20261102/docs-evidence/. Root owns the norma
 docs gate and matching ordinary tuples/consumers. No dependency/generated/native/
 canonical/publication change; D16/D29/D30/D31 and native/default-resource gates
 remain. This authored source result does not complete Issue123.
-
 
 ## 2026-11-06 — GlyphsApp documentation entry point
 
@@ -1563,7 +1562,6 @@ workflow acceptance and publication remain separate.
   PythonQt configurations use the content-addressed derivative, including404.
 - Source/local candidate only; hosted delivery and publication require review.
 
-
 ## Task43 PythonQt archive rendering candidate
 
 - Escape literal help representations only in the archived PythonQt search
@@ -1573,7 +1571,6 @@ workflow acceptance and publication remain separate.
 - Add full-message DOM/branch/build failure tests and run the UI suite in both
   common hosted build lanes. Independent review and actual delivery remain gates.
 
-
 ### Task43 scoped archived-404 asset correction
 
 - Rewrite only four inherited absolute asset hrefs on archived PythonQt404 to
@@ -1581,7 +1578,6 @@ workflow acceptance and publication remain separate.
   and no partial worker/UI output on missing, corrupt or ambiguous input.
 - Retain all other page bytes, existing assets, worker messages and8001 published paths;
   qualify the corrected source/output cohort separately from its predecessor.
-
 
 ### Task46 archived content initialization and404 search base
 
@@ -1594,7 +1590,6 @@ workflow acceptance and publication remain separate.
 - Record both preferred-source overrides and regenerate the content-addressed UI
   assets. Whole module source/local tests do not establish browser or delivery acceptance.
 
-
 ### Task49 source-only visibility dispatch candidate
 
 - Route observer entries through per-target RxJS Subjects, preserving existing
@@ -1604,7 +1599,6 @@ workflow acceptance and publication remain separate.
   and actual source-bound checks of all four caller pipelines and boundary export.
 - Record the third preferred-source override and rebuild the exact UI artifacts;
   all56 Node tests pass. Current full builds, browser and delivery remain unqualified.
-
 
 ### Task61 source-only generation provenance portability candidate
 
@@ -1620,26 +1614,28 @@ workflow acceptance and publication remain separate.
   notices. Reused predecessor consumer prerequisites are not a new successor
   site or independent pair/browser/delivery qualification.
 
-
 ### Task64 separator-root provenance correction candidate
 
 - Correct the reviewed separator-ending root branch: exact-root scalars consume
   the separator; descendants retain the canonical slash and relative tail after
   the logical token. Preserve the ordinary-root pattern and runtime YAML.
+
 - Add six whole-function exact-root/descendant quote regressions, retaining the
   rejected implementation's three descendant failures and passing root controls.
+
 - Fresh70 focused tests pass; complete provenance coverage is92.5%. The other12
   unchanged-source coverage gates and601/56 suites remain dated Task61 evidence.
   New full checks await storage/release; independent review and all later site,
   commit, browser and delivery gates remain open.
 
-
 - Complete current source validation:607 Python tests,56 Node tests and all13
   whole-module gates pass; minimum combined coverage81.8182%, provenance92.5%.
   Preserve one inherited SyntaxWarning and ten inherited Lunr notices.
+
 - Correct the validation harness PATH to expose the existing properdocs
   entrypoint; retain the first failed attempt and clock-measurement erratum.
   Product tests and oracles are unchanged.
+
 - Keep this source-only qualification separate from a new site/build pair,
   native behavior, main integration and publication, which remain unqualified.
 

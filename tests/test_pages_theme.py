@@ -12,13 +12,15 @@ ROOT = Path(__file__).resolve().parents[1]
 
 @pytest.mark.browser
 @pytest.mark.parametrize("blocked", [False, True])
-def test_search_dialog_when_reparented_then_results_retry_and_outside_close_work(blocked):
+def test_search_dialog_when_reparented_then_results_retry_and_outside_close_work(
+    blocked,
+):
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         try:
             page = browser.new_page(viewport={"width": 1280, "height": 800})
             page.set_default_timeout(500)
-            page.set_content('''<!doctype html><title>Reparented search</title>
+            page.set_content("""<!doctype html><title>Reparented search</title>
 <style>.fl-local-search{position:fixed;inset:0;z-index:1001}
 .md-search__overlay{position:absolute;inset:0;z-index:1}
 .md-search__inner{position:relative;margin:100px auto;width:600px;background:white}
@@ -36,7 +38,7 @@ document.querySelector('.md-search__overlay').onclick=close;
 document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 document.querySelector('#result').onclick=()=>{window.resultClicked=true};
 document.querySelector('#retry').onclick=()=>{window.retryClicked=true};
-</script>''')
+</script>""")
             page.add_style_tag(path=str(ROOT / "src_docs/md/assets/reference.css"))
             page.locator("#open").click()
             if blocked:

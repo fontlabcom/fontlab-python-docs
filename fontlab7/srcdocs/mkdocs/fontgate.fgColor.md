@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgColor"></a>
 
 # `fgColor`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgColor</span> = <a name="fontgate.fgColor" href="#fontgate.fgColor">class fgColor</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Color representation
 
@@ -14,7 +10,6 @@ Constructors:  fgColor() - default
   fgColor(fgColor) - copy
   fgColor(float hueValue) - by hue value  fgColor(r, g, b) - by r, g, b, float values from 0 to 1.0
   fgColor(r, g, b, a) - by r, g, b, a float values from 0 to 1.0</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgColor-A" href="#fgColor-A"><span class="function-name">A</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -218,7 +213,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="fgColor-black" href="#fgColor-black"><span class="function-name">black</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="fgColor-black" href="#fgColor-black"><span class="function-name">black</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">fgColor <a href="#fontgate.fgColor-black">black</a>() - get black color</pre>
 
@@ -239,7 +234,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>a</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>a</dt>
 <dd>
 
 <pre class="doc" markdown="0">(float 0..1.0) - alpha channel</pre>
@@ -268,18 +263,16 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgColor-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgColor.A"></a>
 
 ## `A`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.A" href="#-fontgate.fgColor.A"><span class="function-name">fontgate.fgColor.A</span></a> = A<span class="argspec">(...)</span></dt><dd>
 
@@ -287,12 +280,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgColor.a"></a>
 
 ## `a`
-
 
 <dl class="descriptor"><dt>fontgate.fgColor.a</dt>
 <dd>
@@ -302,12 +292,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgColor.asDict"></a>
 
 ## `asDict`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.asDict" href="#-fontgate.fgColor.asDict"><span class="function-name">fontgate.fgColor.asDict</span></a> = asDict<span class="argspec">(...)</span></dt><dd>
 
@@ -315,12 +302,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgColor.asTuple"></a>
 
 ## `asTuple`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.asTuple" href="#-fontgate.fgColor.asTuple"><span class="function-name">fontgate.fgColor.asTuple</span></a> = asTuple<span class="argspec">(...)</span></dt><dd>
 
@@ -328,12 +312,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgColor.B"></a>
 
 ## `B`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.B" href="#-fontgate.fgColor.B"><span class="function-name">fontgate.fgColor.B</span></a> = B<span class="argspec">(...)</span></dt><dd>
 
@@ -341,12 +322,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgColor.b"></a>
 
 ## `b`
-
 
 <dl class="descriptor"><dt>fontgate.fgColor.b</dt>
 <dd>
@@ -356,12 +334,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgColor.black"></a>
 
 ## `black`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.black" href="#-fontgate.fgColor.black"><span class="function-name">fontgate.fgColor.black</span></a> = black<span class="argspec">(...)</span></dt><dd>
 
@@ -369,12 +344,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgColor.fromInt"></a>
 
 ## `fromInt`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.fromInt" href="#-fontgate.fgColor.fromInt"><span class="function-name">fontgate.fgColor.fromInt</span></a> = fromInt<span class="argspec">(...)</span></dt><dd>
 
@@ -382,12 +354,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgColor.fromLab"></a>
 
 ## `fromLab`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.fromLab" href="#-fontgate.fgColor.fromLab"><span class="function-name">fontgate.fgColor.fromLab</span></a> = fromLab<span class="argspec">(...)</span></dt><dd>
 
@@ -395,12 +364,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgColor.G"></a>
 
 ## `G`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.G" href="#-fontgate.fgColor.G"><span class="function-name">fontgate.fgColor.G</span></a> = G<span class="argspec">(...)</span></dt><dd>
 
@@ -408,12 +374,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgColor.g"></a>
 
 ## `g`
-
 
 <dl class="descriptor"><dt>fontgate.fgColor.g</dt>
 <dd>
@@ -423,12 +386,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgColor.getCMYK"></a>
 
 ## `getCMYK`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.getCMYK" href="#-fontgate.fgColor.getCMYK"><span class="function-name">fontgate.fgColor.getCMYK</span></a> = getCMYK<span class="argspec">(...)</span></dt><dd>
 
@@ -436,12 +396,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgColor.gray"></a>
 
 ## `gray`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.gray" href="#-fontgate.fgColor.gray"><span class="function-name">fontgate.fgColor.gray</span></a> = gray<span class="argspec">(...)</span></dt><dd>
 
@@ -449,12 +406,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgColor.hue"></a>
 
 ## `hue`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.hue" href="#-fontgate.fgColor.hue"><span class="function-name">fontgate.fgColor.hue</span></a> = hue<span class="argspec">(...)</span></dt><dd>
 
@@ -462,12 +416,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgColor.lab"></a>
 
 ## `lab`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.lab" href="#-fontgate.fgColor.lab"><span class="function-name">fontgate.fgColor.lab</span></a> = lab<span class="argspec">(...)</span></dt><dd>
 
@@ -475,12 +426,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgColor.lightness"></a>
 
 ## `lightness`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.lightness" href="#-fontgate.fgColor.lightness"><span class="function-name">fontgate.fgColor.lightness</span></a> = lightness<span class="argspec">(...)</span></dt><dd>
 
@@ -488,12 +436,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgColor.R"></a>
 
 ## `R`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.R" href="#-fontgate.fgColor.R"><span class="function-name">fontgate.fgColor.R</span></a> = R<span class="argspec">(...)</span></dt><dd>
 
@@ -501,12 +446,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgColor.r"></a>
 
 ## `r`
-
 
 <dl class="descriptor"><dt>fontgate.fgColor.r</dt>
 <dd>
@@ -516,12 +458,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgColor.saturation"></a>
 
 ## `saturation`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.saturation" href="#-fontgate.fgColor.saturation"><span class="function-name">fontgate.fgColor.saturation</span></a> = saturation<span class="argspec">(...)</span></dt><dd>
 
@@ -529,12 +468,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgColor.set"></a>
 
 ## `set`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.set" href="#-fontgate.fgColor.set"><span class="function-name">fontgate.fgColor.set</span></a> = set<span class="argspec">(...)</span></dt><dd>
 
@@ -542,12 +478,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgColor.setCMYK"></a>
 
 ## `setCMYK`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.setCMYK" href="#-fontgate.fgColor.setCMYK"><span class="function-name">fontgate.fgColor.setCMYK</span></a> = setCMYK<span class="argspec">(...)</span></dt><dd>
 
@@ -555,12 +488,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgColor.setGray"></a>
 
 ## `setGray`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.setGray" href="#-fontgate.fgColor.setGray"><span class="function-name">fontgate.fgColor.setGray</span></a> = setGray<span class="argspec">(...)</span></dt><dd>
 
@@ -568,12 +498,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgColor.setHue"></a>
 
 ## `setHue`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.setHue" href="#-fontgate.fgColor.setHue"><span class="function-name">fontgate.fgColor.setHue</span></a> = setHue<span class="argspec">(...)</span></dt><dd>
 
@@ -581,12 +508,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgColor.transparent"></a>
 
 ## `transparent`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.transparent" href="#-fontgate.fgColor.transparent"><span class="function-name">fontgate.fgColor.transparent</span></a> = transparent<span class="argspec">(...)</span></dt><dd>
 
@@ -594,16 +518,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgColor.xyz"></a>
 
 ## `xyz`
-
 
 <dl class="function"><dt><a name="-fontgate.fgColor.xyz" href="#-fontgate.fgColor.xyz"><span class="function-name">fontgate.fgColor.xyz</span></a> = xyz<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">(x, y, z) xyz() - get color as xyz float values</pre>
 
 </dd></dl>
-

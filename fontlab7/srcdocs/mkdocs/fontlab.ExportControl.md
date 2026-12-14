@@ -1,17 +1,12 @@
-
-
 <a name="fontlab.ExportControl"></a>
 
 # `ExportControl`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.ExportControl</span> = <a name="fontlab.ExportControl" href="#fontlab.ExportControl">class ExportControl</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">ExportControl representation
 
 Constructors:</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="ExportControl-__delattr__" href="#ExportControl-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -54,7 +49,7 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>conflictMode</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>conflictMode</dt>
 <dd>
 
 <pre class="doc" markdown="0">int</pre>
@@ -118,18 +113,16 @@ Constructors:</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.ExportControl-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.ExportControl.conflictMode"></a>
 
 ## `conflictMode`
-
 
 <dl class="descriptor"><dt>fontlab.ExportControl.conflictMode</dt>
 <dd>
@@ -139,12 +132,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.ExportControl.contentMode"></a>
 
 ## `contentMode`
-
 
 <dl class="descriptor"><dt>fontlab.ExportControl.contentMode</dt>
 <dd>
@@ -154,12 +144,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.ExportControl.contentName"></a>
 
 ## `contentName`
-
 
 <dl class="descriptor"><dt>fontlab.ExportControl.contentName</dt>
 <dd>
@@ -169,12 +156,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.ExportControl.destinationFolder"></a>
 
 ## `destinationFolder`
-
 
 <dl class="descriptor"><dt>fontlab.ExportControl.destinationFolder</dt>
 <dd>
@@ -184,12 +168,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.ExportControl.destinationMode"></a>
 
 ## `destinationMode`
-
 
 <dl class="descriptor"><dt>fontlab.ExportControl.destinationMode</dt>
 <dd>
@@ -199,12 +180,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.ExportControl.groupFamily"></a>
 
 ## `groupFamily`
-
 
 <dl class="descriptor"><dt>fontlab.ExportControl.groupFamily</dt>
 <dd>
@@ -214,12 +192,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.ExportControl.groupProfiles"></a>
 
 ## `groupProfiles`
-
 
 <dl class="descriptor"><dt>fontlab.ExportControl.groupProfiles</dt>
 <dd>
@@ -229,12 +204,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.ExportControl.init"></a>
 
 ## `init`
-
 
 <dl class="function"><dt><a name="-fontlab.ExportControl.init" href="#-fontlab.ExportControl.init"><span class="function-name">fontlab.ExportControl.init</span></a> = init<span class="argspec">(...)</span></dt><dd>
 
@@ -242,12 +214,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.ExportControl.load"></a>
 
 ## `load`
-
 
 <dl class="function"><dt><a name="-fontlab.ExportControl.load" href="#-fontlab.ExportControl.load"><span class="function-name">fontlab.ExportControl.load</span></a> = load<span class="argspec">(...)</span></dt><dd>
 
@@ -255,12 +224,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.ExportControl.profileId"></a>
 
 ## `profileId`
-
 
 <dl class="descriptor"><dt>fontlab.ExportControl.profileId</dt>
 <dd>
@@ -270,12 +236,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.ExportControl.profileName"></a>
 
 ## `profileName`
-
 
 <dl class="descriptor"><dt>fontlab.ExportControl.profileName</dt>
 <dd>
@@ -285,16 +248,12 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.ExportControl.store"></a>
 
 ## `store`
-
 
 <dl class="function"><dt><a name="-fontlab.ExportControl.store" href="#-fontlab.ExportControl.store"><span class="function-name">fontlab.ExportControl.store</span></a> = store<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">store()</pre>
 
 </dd></dl>
-

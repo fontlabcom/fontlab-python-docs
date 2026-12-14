@@ -1,15 +1,10 @@
-
-
 <a name="fontgate.fgGaspRecords"></a>
 
 # `fgGaspRecords`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgGaspRecords</span> = <a name="fontgate.fgGaspRecords" href="#fontgate.fgGaspRecords">class fgGaspRecords</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">list of fgGaspRecord objects</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGaspRecords-__add__" href="#fgGaspRecords-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -123,18 +118,16 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgGaspRecords-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgGaspRecords.append"></a>
 
 ## `append`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGaspRecords.append" href="#-fontgate.fgGaspRecords.append"><span class="function-name">fontgate.fgGaspRecords.append</span></a> = append<span class="argspec">(...)</span></dt><dd>
 
@@ -142,12 +135,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGaspRecords.asList"></a>
 
 ## `asList`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGaspRecords.asList" href="#-fontgate.fgGaspRecords.asList"><span class="function-name">fontgate.fgGaspRecords.asList</span></a> = asList<span class="argspec">(...)</span></dt><dd>
 
@@ -155,12 +145,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGaspRecords.clean"></a>
 
 ## `clean`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGaspRecords.clean" href="#-fontgate.fgGaspRecords.clean"><span class="function-name">fontgate.fgGaspRecords.clean</span></a> = clean<span class="argspec">(...)</span></dt><dd>
 
@@ -168,12 +155,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGaspRecords.del"></a>
 
 ## `del`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGaspRecords.del" href="#-fontgate.fgGaspRecords.del"><span class="function-name">fontgate.fgGaspRecords.del</span></a> = del<span class="argspec">(...)</span></dt><dd>
 
@@ -181,16 +165,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGaspRecords.insert"></a>
 
 ## `insert`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGaspRecords.insert" href="#-fontgate.fgGaspRecords.insert"><span class="function-name">fontgate.fgGaspRecords.insert</span></a> = insert<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">insert(position, item) - insert item into list at specified position</pre>
 
 </dd></dl>
-

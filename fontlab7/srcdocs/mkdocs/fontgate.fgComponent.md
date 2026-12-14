@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgComponent"></a>
 
 # `fgComponent`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgComponent</span> = <a name="fontgate.fgComponent" href="#fontgate.fgComponent">class fgComponent</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Component representation
 
@@ -14,7 +10,6 @@ Constructors:
   fgComponent() - default
   fgComponent(fgComponent) - copy
   fgComponent('name', fgMatrix) - by 'name' and transformation matrix fgMatrix</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgComponent-__cmp__" href="#fgComponent-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -67,7 +62,7 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>baseGlyph</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>baseGlyph</dt>
 <dd>
 
 <pre class="doc" markdown="0">(string) name of base glyph</pre>
@@ -117,18 +112,16 @@ Constructors:
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgComponent-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgComponent.baseGlyph"></a>
 
 ## `baseGlyph`
-
 
 <dl class="descriptor"><dt>fontgate.fgComponent.baseGlyph</dt>
 <dd>
@@ -138,12 +131,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgComponent.box"></a>
 
 ## `box`
-
 
 <dl class="descriptor"><dt>fontgate.fgComponent.box</dt>
 <dd>
@@ -153,12 +143,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgComponent.draw"></a>
 
 ## `draw`
-
 
 <dl class="function"><dt><a name="-fontgate.fgComponent.draw" href="#-fontgate.fgComponent.draw"><span class="function-name">fontgate.fgComponent.draw</span></a> = draw<span class="argspec">(...)</span></dt><dd>
 
@@ -166,12 +153,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgComponent.drawPoints"></a>
 
 ## `drawPoints`
-
 
 <dl class="function"><dt><a name="-fontgate.fgComponent.drawPoints" href="#-fontgate.fgComponent.drawPoints"><span class="function-name">fontgate.fgComponent.drawPoints</span></a> = drawPoints<span class="argspec">(...)</span></dt><dd>
 
@@ -179,12 +163,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgComponent.index"></a>
 
 ## `index`
-
 
 <dl class="descriptor"><dt>fontgate.fgComponent.index</dt>
 <dd>
@@ -194,12 +175,9 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgComponent.matrix"></a>
 
 ## `matrix`
-
 
 <dl class="descriptor"><dt>fontgate.fgComponent.matrix</dt>
 <dd>
@@ -209,16 +187,12 @@ Constructors:
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgComponent.move"></a>
 
 ## `move`
-
 
 <dl class="function"><dt><a name="-fontgate.fgComponent.move" href="#-fontgate.fgComponent.move"><span class="function-name">fontgate.fgComponent.move</span></a> = move<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">move(dx, dy) - move by float dx, dy value</pre>
 
 </dd></dl>
-

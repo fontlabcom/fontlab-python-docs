@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgGlyphsR"></a>
 
 # `fgGlyphsR`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgGlyphsR</span> = <a name="fontgate.fgGlyphsR" href="#fontgate.fgGlyphsR">class fgGlyphsR</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">fgGlyphsR representation
 
@@ -14,7 +10,6 @@ Constructors:
   fgGlyphsR() - default
   fgGlyphsR(fgGlyphsR) - copy
   fgGlyphsR(fgGlyphs) - create from list(fgGlyph)</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGlyphsR-__cmp__" href="#fgGlyphsR-__cmp__"><span class="function-name">__cmp__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -87,18 +82,16 @@ Constructors:
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgGlyphsR-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgGlyphsR.find"></a>
 
 ## `find`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphsR.find" href="#-fontgate.fgGlyphsR.find"><span class="function-name">fontgate.fgGlyphsR.find</span></a> = find<span class="argspec">(...)</span></dt><dd>
 
@@ -106,12 +99,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphsR.getStats"></a>
 
 ## `getStats`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphsR.getStats" href="#-fontgate.fgGlyphsR.getStats"><span class="function-name">fontgate.fgGlyphsR.getStats</span></a> = getStats<span class="argspec">(...)</span></dt><dd>
 
@@ -119,12 +109,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphsR.glyph"></a>
 
 ## `glyph`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphsR.glyph" href="#-fontgate.fgGlyphsR.glyph"><span class="function-name">fontgate.fgGlyphsR.glyph</span></a> = glyph<span class="argspec">(...)</span></dt><dd>
 
@@ -132,12 +119,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphsR.glyphByID"></a>
 
 ## `glyphByID`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphsR.glyphByID" href="#-fontgate.fgGlyphsR.glyphByID"><span class="function-name">fontgate.fgGlyphsR.glyphByID</span></a> = glyphByID<span class="argspec">(...)</span></dt><dd>
 
@@ -145,12 +129,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphsR.index"></a>
 
 ## `index`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphsR.index" href="#-fontgate.fgGlyphsR.index"><span class="function-name">fontgate.fgGlyphsR.index</span></a> = index<span class="argspec">(...)</span></dt><dd>
 
@@ -158,12 +139,9 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphsR.indexByID"></a>
 
 ## `indexByID`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphsR.indexByID" href="#-fontgate.fgGlyphsR.indexByID"><span class="function-name">fontgate.fgGlyphsR.indexByID</span></a> = indexByID<span class="argspec">(...)</span></dt><dd>
 
@@ -171,16 +149,12 @@ Constructors:
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyphsR.rebuildUnicodeMap"></a>
 
 ## `rebuildUnicodeMap`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyphsR.rebuildUnicodeMap" href="#-fontgate.fgGlyphsR.rebuildUnicodeMap"><span class="function-name">fontgate.fgGlyphsR.rebuildUnicodeMap</span></a> = rebuildUnicodeMap<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">rebuildUnicodeMap()</pre>
 
 </dd></dl>
-

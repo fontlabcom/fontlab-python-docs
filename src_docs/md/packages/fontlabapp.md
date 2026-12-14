@@ -1,6 +1,7 @@
 ---
 this_file: src_docs/md/packages/fontlabapp.md
 ---
+
 # Fontlabapp
 
 Fontlabapp is the Python layer for FontLab's application surface: menus and
@@ -8,9 +9,9 @@ actions, panels, preferences, versions and paths, Glyph and Preview windows,
 drawing overlays, and docks, dialogs and widgets you create yourself.
 
 !!! note "Fontport's Qt editors live here"
-    Fontport's Qt editors moved into Fontlabapp as `fontlabapp.fontui`.
-    Fontlabapp is where FontLab user interface code belongs; Fontport keeps
-    font-data interoperability only.
+Fontport's Qt editors moved into Fontlabapp as `fontlabapp.fontui`.
+Fontlabapp is where FontLab user interface code belongs; Fontport keeps
+font-data interoperability only.
 
 ## Install
 
@@ -101,9 +102,9 @@ Fontlabapp owns the Python names for FontLab's menus, actions and panels
 model (ufoLib2, defcon, or live FontParts objects from [Fontport](fontport.md)).
 Install the extra that matches the tools you need:
 
-| Extra | Adds |
-| --- | --- |
-| `fontlab-fontlabapp[fontui]` | `font_browser`, `glyph_browser`, `glyph_preview`, `features_editor`, `designspace_panel` |
+| Extra                                                                                               | Adds                                                                                                                                                                                  |
+| --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `fontlab-fontlabapp[fontui]`                                                                        | `font_browser`, `glyph_browser`, `glyph_preview`, `features_editor`, `designspace_panel`                                                                                              |
 | `fontlab-fontlabapp[fontport]` (once Fontport is published; until then install both from checkouts) | The FontParts-bound editors, which call [Fontport](fontport.md) lazily: `font_info_editor`, `groups_editor`, `kerning_editor`, `transform_editor`, `batch_panel` and `glyph_sequence` |
 
 The FontParts-bound editors moved here from Fontport. Importing them from

@@ -33,9 +33,9 @@
  * actual text content we need to extract for indexing.
  */
 export const enum Extract {
-  TAG_OPEN  = 0,                       /* HTML opening tag */
-  TEXT      = 1,                       /* Text content */
-  TAG_CLOSE = 2                        /* HTML closing tag */
+	TAG_OPEN = 0 /* HTML opening tag */,
+	TEXT = 1 /* Text content */,
+	TAG_CLOSE = 2 /* HTML closing tag */,
 }
 
 /* ----------------------------------------------------------------------------
@@ -51,8 +51,11 @@ export const enum Extract {
  * @param end - End offset
  */
 type VisitorFn = (
-  block: number, type: Extract, start: number, end: number
-) => void
+	block: number,
+	type: Extract,
+	start: number,
+	end: number,
+) => void;
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -69,39 +72,32 @@ type VisitorFn = (
  * @param input - Input value
  * @param fn - Visitor function
  */
-export function extract(
-  input: string, fn: VisitorFn
-): void {
+export function extract(input: string, fn: VisitorFn): void {
+	let block = 0; /* Current block */
+	let start = 0; /* Current start offset */
+	let end = 0; /* Current end offset */
 
-  let block = 0                        /* Current block */
-  let start = 0                        /* Current start offset */
-  let end = 0                          /* Current end offset */
+	/* Split string into sections */
+	for (let stack = 0; end < input.length; end++) {
+		/* Opening tag after non-empty section */
+		if (input.charAt(end) === "<" && end > start) {
+			fn(block, Extract.TEXT, start, (start = end));
 
-  /* Split string into sections */
-  for (let stack = 0; end < input.length; end++) {
+			/* Closing tag */
+		} else if (input.charAt(end) === ">") {
+			if (input.charAt(start + 1) === "/") {
+				if (--stack === 0) fn(block++, Extract.TAG_CLOSE, start, end + 1);
 
-    /* Opening tag after non-empty section */
-    if (input.charAt(end) === "<" && end > start) {
-      fn(block, Extract.TEXT, start, start = end)
+				/* Tag is not self-closing */
+			} else if (input.charAt(end - 1) !== "/") {
+				if (stack++ === 0) fn(block, Extract.TAG_OPEN, start, end + 1);
+			}
 
-    /* Closing tag */
-    } else if (input.charAt(end) === ">") {
-      if (input.charAt(start + 1) === "/") {
-        if (--stack === 0)
-          fn(block++, Extract.TAG_CLOSE, start, end + 1)
+			/* New section */
+			start = end + 1;
+		}
+	}
 
-      /* Tag is not self-closing */
-      } else if (input.charAt(end - 1) !== "/") {
-        if (stack++ === 0)
-          fn(block, Extract.TAG_OPEN, start, end + 1)
-      }
-
-      /* New section */
-      start = end + 1
-    }
-  }
-
-  /* Add trailing section */
-  if (end > start)
-    fn(block, Extract.TEXT, start, end)
+	/* Add trailing section */
+	if (end > start) fn(block, Extract.TEXT, start, end);
 }

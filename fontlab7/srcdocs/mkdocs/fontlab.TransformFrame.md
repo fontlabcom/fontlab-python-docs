@@ -1,17 +1,12 @@
-
-
 <a name="fontlab.TransformFrame"></a>
 
 # `TransformFrame`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.TransformFrame</span> = <a name="fontlab.TransformFrame" href="#fontlab.TransformFrame">class TransformFrame</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">TransformFrame representation
 
 Constructors:</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="TransformFrame-__delattr__" href="#TransformFrame-__delattr__"><span class="function-name">__delattr__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -184,13 +179,13 @@ Constructors:</pre>
 
 </dd></dl>
 
-  <h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="TransformFrame-expandPolygon" href="#TransformFrame-expandPolygon"><span class="function-name">expandPolygon</span></a><span class="argspec">(...)</span></dt><dd>
+<h4 class="head-static-methods">Static methods </h4><dl class="function"><dt><a name="TransformFrame-expandPolygon" href="#TransformFrame-expandPolygon"><span class="function-name">expandPolygon</span></a><span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">QPolygonF <a href="#fontlab.TransformFrame-expandPolygon">expandPolygon</a>(QPolygonF polygon)</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bl</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>bl</dt>
 <dd>
 
 <pre class="doc" markdown="0">QPointF</pre>
@@ -226,18 +221,16 @@ Constructors:</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.TransformFrame-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.TransformFrame.bl"></a>
 
 ## `bl`
-
 
 <dl class="descriptor"><dt>fontlab.TransformFrame.bl</dt>
 <dd>
@@ -247,12 +240,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.TransformFrame.boundingRect"></a>
 
 ## `boundingRect`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.boundingRect" href="#-fontlab.TransformFrame.boundingRect"><span class="function-name">fontlab.TransformFrame.boundingRect</span></a> = boundingRect<span class="argspec">(...)</span></dt><dd>
 
@@ -260,12 +250,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.br"></a>
 
 ## `br`
-
 
 <dl class="descriptor"><dt>fontlab.TransformFrame.br</dt>
 <dd>
@@ -275,12 +262,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.TransformFrame.bw"></a>
 
 ## `bw`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.bw" href="#-fontlab.TransformFrame.bw"><span class="function-name">fontlab.TransformFrame.bw</span></a> = bw<span class="argspec">(...)</span></dt><dd>
 
@@ -288,12 +272,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.cr"></a>
 
 ## `cr`
-
 
 <dl class="descriptor"><dt>fontlab.TransformFrame.cr</dt>
 <dd>
@@ -303,12 +284,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.TransformFrame.doTransformation"></a>
 
 ## `doTransformation`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.doTransformation" href="#-fontlab.TransformFrame.doTransformation"><span class="function-name">fontlab.TransformFrame.doTransformation</span></a> = doTransformation<span class="argspec">(...)</span></dt><dd>
 
@@ -316,12 +294,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.expandPolygon"></a>
 
 ## `expandPolygon`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.expandPolygon" href="#-fontlab.TransformFrame.expandPolygon"><span class="function-name">fontlab.TransformFrame.expandPolygon</span></a> = expandPolygon<span class="argspec">(...)</span></dt><dd>
 
@@ -329,12 +304,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.flipHorizontal"></a>
 
 ## `flipHorizontal`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.flipHorizontal" href="#-fontlab.TransformFrame.flipHorizontal"><span class="function-name">fontlab.TransformFrame.flipHorizontal</span></a> = flipHorizontal<span class="argspec">(...)</span></dt><dd>
 
@@ -342,12 +314,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.flipVertical"></a>
 
 ## `flipVertical`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.flipVertical" href="#-fontlab.TransformFrame.flipVertical"><span class="function-name">fontlab.TransformFrame.flipVertical</span></a> = flipVertical<span class="argspec">(...)</span></dt><dd>
 
@@ -355,12 +324,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.getControlPos"></a>
 
 ## `getControlPos`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.getControlPos" href="#-fontlab.TransformFrame.getControlPos"><span class="function-name">fontlab.TransformFrame.getControlPos</span></a> = getControlPos<span class="argspec">(...)</span></dt><dd>
 
@@ -368,12 +334,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.getMapped"></a>
 
 ## `getMapped`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.getMapped" href="#-fontlab.TransformFrame.getMapped"><span class="function-name">fontlab.TransformFrame.getMapped</span></a> = getMapped<span class="argspec">(...)</span></dt><dd>
 
@@ -381,12 +344,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.getTransform"></a>
 
 ## `getTransform`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.getTransform" href="#-fontlab.TransformFrame.getTransform"><span class="function-name">fontlab.TransformFrame.getTransform</span></a> = getTransform<span class="argspec">(...)</span></dt><dd>
 
@@ -394,12 +354,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.horizontalReflection"></a>
 
 ## `horizontalReflection`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.horizontalReflection" href="#-fontlab.TransformFrame.horizontalReflection"><span class="function-name">fontlab.TransformFrame.horizontalReflection</span></a> = horizontalReflection<span class="argspec">(...)</span></dt><dd>
 
@@ -407,12 +364,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.initCenter"></a>
 
 ## `initCenter`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.initCenter" href="#-fontlab.TransformFrame.initCenter"><span class="function-name">fontlab.TransformFrame.initCenter</span></a> = initCenter<span class="argspec">(...)</span></dt><dd>
 
@@ -420,12 +374,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.lh"></a>
 
 ## `lh`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.lh" href="#-fontlab.TransformFrame.lh"><span class="function-name">fontlab.TransformFrame.lh</span></a> = lh<span class="argspec">(...)</span></dt><dd>
 
@@ -433,12 +384,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.mb"></a>
 
 ## `mb`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.mb" href="#-fontlab.TransformFrame.mb"><span class="function-name">fontlab.TransformFrame.mb</span></a> = mb<span class="argspec">(...)</span></dt><dd>
 
@@ -446,12 +394,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.mh"></a>
 
 ## `mh`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.mh" href="#-fontlab.TransformFrame.mh"><span class="function-name">fontlab.TransformFrame.mh</span></a> = mh<span class="argspec">(...)</span></dt><dd>
 
@@ -459,12 +404,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.ml"></a>
 
 ## `ml`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.ml" href="#-fontlab.TransformFrame.ml"><span class="function-name">fontlab.TransformFrame.ml</span></a> = ml<span class="argspec">(...)</span></dt><dd>
 
@@ -472,12 +414,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.mr"></a>
 
 ## `mr`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.mr" href="#-fontlab.TransformFrame.mr"><span class="function-name">fontlab.TransformFrame.mr</span></a> = mr<span class="argspec">(...)</span></dt><dd>
 
@@ -485,12 +424,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.mt"></a>
 
 ## `mt`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.mt" href="#-fontlab.TransformFrame.mt"><span class="function-name">fontlab.TransformFrame.mt</span></a> = mt<span class="argspec">(...)</span></dt><dd>
 
@@ -498,12 +434,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.mw"></a>
 
 ## `mw`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.mw" href="#-fontlab.TransformFrame.mw"><span class="function-name">fontlab.TransformFrame.mw</span></a> = mw<span class="argspec">(...)</span></dt><dd>
 
@@ -511,12 +444,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.polygon"></a>
 
 ## `polygon`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.polygon" href="#-fontlab.TransformFrame.polygon"><span class="function-name">fontlab.TransformFrame.polygon</span></a> = polygon<span class="argspec">(...)</span></dt><dd>
 
@@ -524,12 +454,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.prepareTransformations"></a>
 
 ## `prepareTransformations`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.prepareTransformations" href="#-fontlab.TransformFrame.prepareTransformations"><span class="function-name">fontlab.TransformFrame.prepareTransformations</span></a> = prepareTransformations<span class="argspec">(...)</span></dt><dd>
 
@@ -537,12 +464,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.rh"></a>
 
 ## `rh`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.rh" href="#-fontlab.TransformFrame.rh"><span class="function-name">fontlab.TransformFrame.rh</span></a> = rh<span class="argspec">(...)</span></dt><dd>
 
@@ -550,12 +474,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.rotate"></a>
 
 ## `rotate`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.rotate" href="#-fontlab.TransformFrame.rotate"><span class="function-name">fontlab.TransformFrame.rotate</span></a> = rotate<span class="argspec">(...)</span></dt><dd>
 
@@ -563,12 +484,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.rotate180"></a>
 
 ## `rotate180`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.rotate180" href="#-fontlab.TransformFrame.rotate180"><span class="function-name">fontlab.TransformFrame.rotate180</span></a> = rotate180<span class="argspec">(...)</span></dt><dd>
 
@@ -576,12 +494,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.scale"></a>
 
 ## `scale`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.scale" href="#-fontlab.TransformFrame.scale"><span class="function-name">fontlab.TransformFrame.scale</span></a> = scale<span class="argspec">(...)</span></dt><dd>
 
@@ -589,12 +504,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.setControlPos"></a>
 
 ## `setControlPos`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.setControlPos" href="#-fontlab.TransformFrame.setControlPos"><span class="function-name">fontlab.TransformFrame.setControlPos</span></a> = setControlPos<span class="argspec">(...)</span></dt><dd>
 
@@ -602,12 +514,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.setProjectionPos"></a>
 
 ## `setProjectionPos`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.setProjectionPos" href="#-fontlab.TransformFrame.setProjectionPos"><span class="function-name">fontlab.TransformFrame.setProjectionPos</span></a> = setProjectionPos<span class="argspec">(...)</span></dt><dd>
 
@@ -615,12 +524,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.slant"></a>
 
 ## `slant`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.slant" href="#-fontlab.TransformFrame.slant"><span class="function-name">fontlab.TransformFrame.slant</span></a> = slant<span class="argspec">(...)</span></dt><dd>
 
@@ -628,12 +534,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.tl"></a>
 
 ## `tl`
-
 
 <dl class="descriptor"><dt>fontlab.TransformFrame.tl</dt>
 <dd>
@@ -643,12 +546,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.TransformFrame.tr"></a>
 
 ## `tr`
-
 
 <dl class="descriptor"><dt>fontlab.TransformFrame.tr</dt>
 <dd>
@@ -658,12 +558,9 @@ Constructors:</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontlab.TransformFrame.translate"></a>
 
 ## `translate`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.translate" href="#-fontlab.TransformFrame.translate"><span class="function-name">fontlab.TransformFrame.translate</span></a> = translate<span class="argspec">(...)</span></dt><dd>
 
@@ -671,12 +568,9 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.tw"></a>
 
 ## `tw`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.tw" href="#-fontlab.TransformFrame.tw"><span class="function-name">fontlab.TransformFrame.tw</span></a> = tw<span class="argspec">(...)</span></dt><dd>
 
@@ -684,16 +578,12 @@ Constructors:</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.TransformFrame.verticalReflection"></a>
 
 ## `verticalReflection`
-
 
 <dl class="function"><dt><a name="-fontlab.TransformFrame.verticalReflection" href="#-fontlab.TransformFrame.verticalReflection"><span class="function-name">fontlab.TransformFrame.verticalReflection</span></a> = verticalReflection<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">void verticalReflection()</pre>
 
 </dd></dl>
-

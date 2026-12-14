@@ -1,22 +1,23 @@
 ---
 this_file: src_docs/md/packages/fly.md
 ---
+
 # Fly
 
 Fly gives the FontLab Python ecosystem nine short, lazy import aliases. Each
 alias is the exact original module object, not a copy or wrapper.
 
-| Alias | Module |
-| --- | --- |
-| `fl` | `echopy.fontlab` |
-| `fg` | `echopy.fontgate` |
-| `pr` | `echopy.fontpr` |
-| `qt` | `PythonQt` |
-| `tr` | `typerig` |
-| `ap` | `fontlabapp` |
-| `qs` | `pythonqtside` |
-| `gp` | `fontlab_glyport` |
-| `fp` | `fontlab_fontport` |
+| Alias | Module             |
+| ----- | ------------------ |
+| `fl`  | `echopy.fontlab`   |
+| `fg`  | `echopy.fontgate`  |
+| `pr`  | `echopy.fontpr`    |
+| `qt`  | `PythonQt`         |
+| `tr`  | `typerig`          |
+| `ap`  | `fontlabapp`       |
+| `qs`  | `pythonqtside`     |
+| `gp`  | `fontlab_glyport`  |
+| `fp`  | `fontlab_fontport` |
 
 ## Install
 

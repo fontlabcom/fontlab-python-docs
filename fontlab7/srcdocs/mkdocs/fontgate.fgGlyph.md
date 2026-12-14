@@ -1,12 +1,8 @@
-
-
 <a name="fontgate.fgGlyph"></a>
 
 # `fgGlyph`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgGlyph</span> = <a name="fontgate.fgGlyph" href="#fontgate.fgGlyph">class fgGlyph</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">Glyph representation
 
@@ -14,7 +10,6 @@ Constructors:
   fgGlyph() - default
   fgGlyph(fgGlyph) - copy
   fgGlyph('name') - create by name</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgGlyph-__add__" href="#fgGlyph-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -263,7 +258,7 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>activeLayer</dt>
+<h4 class="head-desc">Descriptors </h4><dl class="descriptor"><dt>activeLayer</dt>
 <dd>
 
 <pre class="doc" markdown="0">(fgLayer) active layer or Nothing if not found</pre>
@@ -502,18 +497,16 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgGlyph-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgGlyph.activeLayer"></a>
 
 ## `activeLayer`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.activeLayer</dt>
 <dd>
@@ -523,12 +516,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.addUnicode"></a>
 
 ## `addUnicode`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.addUnicode" href="#-fontgate.fgGlyph.addUnicode"><span class="function-name">fontgate.fgGlyph.addUnicode</span></a> = addUnicode<span class="argspec">(...)</span></dt><dd>
 
@@ -536,12 +526,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.anchors"></a>
 
 ## `anchors`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.anchors</dt>
 <dd>
@@ -551,12 +538,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.append"></a>
 
 ## `append`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.append" href="#-fontgate.fgGlyph.append"><span class="function-name">fontgate.fgGlyph.append</span></a> = append<span class="argspec">(...)</span></dt><dd>
 
@@ -564,12 +548,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.bodyLayer"></a>
 
 ## `bodyLayer`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.bodyLayer</dt>
 <dd>
@@ -579,12 +560,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.bodyLayerStrict"></a>
 
 ## `bodyLayerStrict`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.bodyLayerStrict</dt>
 <dd>
@@ -594,12 +572,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.box"></a>
 
 ## `box`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.box</dt>
 <dd>
@@ -609,12 +584,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.carets"></a>
 
 ## `carets`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.carets</dt>
 <dd>
@@ -624,12 +596,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.clear"></a>
 
 ## `clear`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.clear" href="#-fontgate.fgGlyph.clear"><span class="function-name">fontgate.fgGlyph.clear</span></a> = clear<span class="argspec">(...)</span></dt><dd>
 
@@ -637,12 +606,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.components"></a>
 
 ## `components`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.components</dt>
 <dd>
@@ -652,12 +618,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.countPictures"></a>
 
 ## `countPictures`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.countPictures" href="#-fontgate.fgGlyph.countPictures"><span class="function-name">fontgate.fgGlyph.countPictures</span></a> = countPictures<span class="argspec">(...)</span></dt><dd>
 
@@ -665,12 +628,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.createContour"></a>
 
 ## `createContour`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.createContour" href="#-fontgate.fgGlyph.createContour"><span class="function-name">fontgate.fgGlyph.createContour</span></a> = createContour<span class="argspec">(...)</span></dt><dd>
 
@@ -678,12 +638,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.createData"></a>
 
 ## `createData`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.createData" href="#-fontgate.fgGlyph.createData"><span class="function-name">fontgate.fgGlyph.createData</span></a> = createData<span class="argspec">(...)</span></dt><dd>
 
@@ -691,12 +648,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.decompose"></a>
 
 ## `decompose`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.decompose" href="#-fontgate.fgGlyph.decompose"><span class="function-name">fontgate.fgGlyph.decompose</span></a> = decompose<span class="argspec">(...)</span></dt><dd>
 
@@ -704,12 +658,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.deleteContour"></a>
 
 ## `deleteContour`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.deleteContour" href="#-fontgate.fgGlyph.deleteContour"><span class="function-name">fontgate.fgGlyph.deleteContour</span></a> = deleteContour<span class="argspec">(...)</span></dt><dd>
 
@@ -717,12 +668,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.dict"></a>
 
 ## `dict`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.dict</dt>
 <dd>
@@ -732,12 +680,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.draw"></a>
 
 ## `draw`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.draw" href="#-fontgate.fgGlyph.draw"><span class="function-name">fontgate.fgGlyph.draw</span></a> = draw<span class="argspec">(...)</span></dt><dd>
 
@@ -745,12 +690,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.fbox"></a>
 
 ## `fbox`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.fbox</dt>
 <dd>
@@ -760,12 +702,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.fgData"></a>
 
 ## `fgData`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.fgData" href="#-fontgate.fgGlyph.fgData"><span class="function-name">fontgate.fgGlyph.fgData</span></a> = fgData<span class="argspec">(...)</span></dt><dd>
 
@@ -773,12 +712,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.fgDataCreate"></a>
 
 ## `fgDataCreate`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.fgDataCreate" href="#-fontgate.fgGlyph.fgDataCreate"><span class="function-name">fontgate.fgGlyph.fgDataCreate</span></a> = fgDataCreate<span class="argspec">(...)</span></dt><dd>
 
@@ -786,12 +722,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.fixComposites"></a>
 
 ## `fixComposites`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.fixComposites" href="#-fontgate.fgGlyph.fixComposites"><span class="function-name">fontgate.fgGlyph.fixComposites</span></a> = fixComposites<span class="argspec">(...)</span></dt><dd>
 
@@ -799,12 +732,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.getData"></a>
 
 ## `getData`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.getData" href="#-fontgate.fgGlyph.getData"><span class="function-name">fontgate.fgGlyph.getData</span></a> = getData<span class="argspec">(...)</span></dt><dd>
 
@@ -812,12 +742,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.getPen"></a>
 
 ## `getPen`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.getPen" href="#-fontgate.fgGlyph.getPen"><span class="function-name">fontgate.fgGlyph.getPen</span></a> = getPen<span class="argspec">(...)</span></dt><dd>
 
@@ -825,12 +752,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.guides"></a>
 
 ## `guides`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.guides</dt>
 <dd>
@@ -840,12 +764,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.hasBody"></a>
 
 ## `hasBody`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.hasBody" href="#-fontgate.fgGlyph.hasBody"><span class="function-name">fontgate.fgGlyph.hasBody</span></a> = hasBody<span class="argspec">(...)</span></dt><dd>
 
@@ -853,12 +774,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.hasColors"></a>
 
 ## `hasColors`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.hasColors" href="#-fontgate.fgGlyph.hasColors"><span class="function-name">fontgate.fgGlyph.hasColors</span></a> = hasColors<span class="argspec">(...)</span></dt><dd>
 
@@ -866,12 +784,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.hasData"></a>
 
 ## `hasData`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.hasData" href="#-fontgate.fgGlyph.hasData"><span class="function-name">fontgate.fgGlyph.hasData</span></a> = hasData<span class="argspec">(...)</span></dt><dd>
 
@@ -879,12 +794,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.hasHints"></a>
 
 ## `hasHints`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.hasHints" href="#-fontgate.fgGlyph.hasHints"><span class="function-name">fontgate.fgGlyph.hasHints</span></a> = hasHints<span class="argspec">(...)</span></dt><dd>
 
@@ -892,12 +804,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.hasPictures"></a>
 
 ## `hasPictures`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.hasPictures" href="#-fontgate.fgGlyph.hasPictures"><span class="function-name">fontgate.fgGlyph.hasPictures</span></a> = hasPictures<span class="argspec">(...)</span></dt><dd>
 
@@ -905,12 +814,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.hasUnicode"></a>
 
 ## `hasUnicode`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.hasUnicode" href="#-fontgate.fgGlyph.hasUnicode"><span class="function-name">fontgate.fgGlyph.hasUnicode</span></a> = hasUnicode<span class="argspec">(...)</span></dt><dd>
 
@@ -918,12 +824,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.height"></a>
 
 ## `height`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.height</dt>
 <dd>
@@ -933,12 +836,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.hints"></a>
 
 ## `hints`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.hints</dt>
 <dd>
@@ -948,12 +848,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.id"></a>
 
 ## `id`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.id</dt>
 <dd>
@@ -963,12 +860,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.image"></a>
 
 ## `image`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.image</dt>
 <dd>
@@ -978,12 +872,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.index"></a>
 
 ## `index`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.index</dt>
 <dd>
@@ -993,12 +884,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.keepData"></a>
 
 ## `keepData`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.keepData" href="#-fontgate.fgGlyph.keepData"><span class="function-name">fontgate.fgGlyph.keepData</span></a> = keepData<span class="argspec">(...)</span></dt><dd>
 
@@ -1006,12 +894,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.kerningLeft"></a>
 
 ## `kerningLeft`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.kerningLeft</dt>
 <dd>
@@ -1021,12 +906,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.kerningRight"></a>
 
 ## `kerningRight`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.kerningRight</dt>
 <dd>
@@ -1036,12 +918,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.killData"></a>
 
 ## `killData`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.killData" href="#-fontgate.fgGlyph.killData"><span class="function-name">fontgate.fgGlyph.killData</span></a> = killData<span class="argspec">(...)</span></dt><dd>
 
@@ -1049,12 +928,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.killUnicode"></a>
 
 ## `killUnicode`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.killUnicode" href="#-fontgate.fgGlyph.killUnicode"><span class="function-name">fontgate.fgGlyph.killUnicode</span></a> = killUnicode<span class="argspec">(...)</span></dt><dd>
 
@@ -1062,12 +938,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.layer"></a>
 
 ## `layer`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.layer</dt>
 <dd>
@@ -1077,12 +950,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.layerName"></a>
 
 ## `layerName`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.layerName</dt>
 <dd>
@@ -1092,12 +962,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.layers"></a>
 
 ## `layers`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.layers</dt>
 <dd>
@@ -1107,12 +974,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.lib"></a>
 
 ## `lib`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.lib</dt>
 <dd>
@@ -1122,12 +986,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.mark"></a>
 
 ## `mark`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.mark</dt>
 <dd>
@@ -1137,12 +998,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.mask"></a>
 
 ## `mask`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.mask</dt>
 <dd>
@@ -1152,12 +1010,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.metrics"></a>
 
 ## `metrics`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.metrics</dt>
 <dd>
@@ -1167,12 +1022,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.modified"></a>
 
 ## `modified`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.modified" href="#-fontgate.fgGlyph.modified"><span class="function-name">fontgate.fgGlyph.modified</span></a> = modified<span class="argspec">(...)</span></dt><dd>
 
@@ -1180,12 +1032,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.move"></a>
 
 ## `move`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.move" href="#-fontgate.fgGlyph.move"><span class="function-name">fontgate.fgGlyph.move</span></a> = move<span class="argspec">(...)</span></dt><dd>
 
@@ -1193,12 +1042,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.name"></a>
 
 ## `name`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.name</dt>
 <dd>
@@ -1208,12 +1054,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.note"></a>
 
 ## `note`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.note</dt>
 <dd>
@@ -1223,12 +1066,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.otInfo"></a>
 
 ## `otInfo`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.otInfo</dt>
 <dd>
@@ -1238,12 +1078,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.parent"></a>
 
 ## `parent`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.parent</dt>
 <dd>
@@ -1253,12 +1090,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.removeOverlap"></a>
 
 ## `removeOverlap`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.removeOverlap" href="#-fontgate.fgGlyph.removeOverlap"><span class="function-name">fontgate.fgGlyph.removeOverlap</span></a> = removeOverlap<span class="argspec">(...)</span></dt><dd>
 
@@ -1266,12 +1100,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.setData"></a>
 
 ## `setData`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.setData" href="#-fontgate.fgGlyph.setData"><span class="function-name">fontgate.fgGlyph.setData</span></a> = setData<span class="argspec">(...)</span></dt><dd>
 
@@ -1279,12 +1110,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.setUnicode"></a>
 
 ## `setUnicode`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.setUnicode" href="#-fontgate.fgGlyph.setUnicode"><span class="function-name">fontgate.fgGlyph.setUnicode</span></a> = setUnicode<span class="argspec">(...)</span></dt><dd>
 
@@ -1292,12 +1120,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.transform"></a>
 
 ## `transform`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.transform" href="#-fontgate.fgGlyph.transform"><span class="function-name">fontgate.fgGlyph.transform</span></a> = transform<span class="argspec">(...)</span></dt><dd>
 
@@ -1305,12 +1130,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.ttData"></a>
 
 ## `ttData`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.ttData" href="#-fontgate.fgGlyph.ttData"><span class="function-name">fontgate.fgGlyph.ttData</span></a> = ttData<span class="argspec">(...)</span></dt><dd>
 
@@ -1318,12 +1140,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.ttDataCreate"></a>
 
 ## `ttDataCreate`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.ttDataCreate" href="#-fontgate.fgGlyph.ttDataCreate"><span class="function-name">fontgate.fgGlyph.ttDataCreate</span></a> = ttDataCreate<span class="argspec">(...)</span></dt><dd>
 
@@ -1331,12 +1150,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.unicode"></a>
 
 ## `unicode`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.unicode</dt>
 <dd>
@@ -1346,12 +1162,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.unicodes"></a>
 
 ## `unicodes`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.unicodes</dt>
 <dd>
@@ -1361,12 +1174,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.update"></a>
 
 ## `update`
-
 
 <dl class="function"><dt><a name="-fontgate.fgGlyph.update" href="#-fontgate.fgGlyph.update"><span class="function-name">fontgate.fgGlyph.update</span></a> = update<span class="argspec">(...)</span></dt><dd>
 
@@ -1374,12 +1184,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgGlyph.vsb"></a>
 
 ## `vsb`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.vsb</dt>
 <dd>
@@ -1389,12 +1196,9 @@ Use  of negative indices is not supported.</pre>
 </dd>
 </dl>
 
-
-
 <a name="fontgate.fgGlyph.width"></a>
 
 ## `width`
-
 
 <dl class="descriptor"><dt>fontgate.fgGlyph.width</dt>
 <dd>
@@ -1403,4 +1207,3 @@ Use  of negative indices is not supported.</pre>
 
 </dd>
 </dl>
-

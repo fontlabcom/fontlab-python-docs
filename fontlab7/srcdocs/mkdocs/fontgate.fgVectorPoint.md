@@ -1,15 +1,10 @@
-
-
 <a name="fontgate.fgVectorPoint"></a>
 
 # `fgVectorPoint`
 
-
 <dt class="class"><h2><span class="class-name">fontgate.fgVectorPoint</span> = <a name="fontgate.fgVectorPoint" href="#fontgate.fgVectorPoint">class fgVectorPoint</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
 
-
 <pre class="doc" markdown="0">[fgPoint] vector</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgVectorPoint-__add__" href="#fgVectorPoint-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -123,18 +118,16 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontgate.fgVectorPoint-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontgate.fgVectorPoint.append"></a>
 
 ## `append`
-
 
 <dl class="function"><dt><a name="-fontgate.fgVectorPoint.append" href="#-fontgate.fgVectorPoint.append"><span class="function-name">fontgate.fgVectorPoint.append</span></a> = append<span class="argspec">(...)</span></dt><dd>
 
@@ -142,12 +135,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgVectorPoint.asList"></a>
 
 ## `asList`
-
 
 <dl class="function"><dt><a name="-fontgate.fgVectorPoint.asList" href="#-fontgate.fgVectorPoint.asList"><span class="function-name">fontgate.fgVectorPoint.asList</span></a> = asList<span class="argspec">(...)</span></dt><dd>
 
@@ -155,12 +145,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgVectorPoint.clean"></a>
 
 ## `clean`
-
 
 <dl class="function"><dt><a name="-fontgate.fgVectorPoint.clean" href="#-fontgate.fgVectorPoint.clean"><span class="function-name">fontgate.fgVectorPoint.clean</span></a> = clean<span class="argspec">(...)</span></dt><dd>
 
@@ -168,12 +155,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgVectorPoint.del"></a>
 
 ## `del`
-
 
 <dl class="function"><dt><a name="-fontgate.fgVectorPoint.del" href="#-fontgate.fgVectorPoint.del"><span class="function-name">fontgate.fgVectorPoint.del</span></a> = del<span class="argspec">(...)</span></dt><dd>
 
@@ -181,16 +165,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontgate.fgVectorPoint.insert"></a>
 
 ## `insert`
-
 
 <dl class="function"><dt><a name="-fontgate.fgVectorPoint.insert" href="#-fontgate.fgVectorPoint.insert"><span class="function-name">fontgate.fgVectorPoint.insert</span></a> = insert<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">insert(position, item) - insert item into list at specified position</pre>
 
 </dd></dl>
-

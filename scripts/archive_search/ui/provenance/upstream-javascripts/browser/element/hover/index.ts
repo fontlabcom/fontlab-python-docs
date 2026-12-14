@@ -21,16 +21,16 @@
  */
 
 import {
-  Observable,
-  debounce,
-  defer,
-  fromEvent,
-  identity,
-  map,
-  merge,
-  startWith,
-  timer
-} from "rxjs"
+	Observable,
+	debounce,
+	defer,
+	fromEvent,
+	identity,
+	map,
+	merge,
+	startWith,
+	timer,
+} from "rxjs";
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -50,15 +50,16 @@ import {
  * @returns Element hover observable
  */
 export function watchElementHover(
-  el: HTMLElement, timeout?: number
+	el: HTMLElement,
+	timeout?: number,
 ): Observable<boolean> {
-  return defer(() => merge(
-    fromEvent(el, "mouseenter").pipe(map(() => true)),
-    fromEvent(el, "mouseleave").pipe(map(() => false))
-  )
-    .pipe(
-      timeout ? debounce(active => timer(+!active * timeout)) : identity,
-      startWith(el.matches(":hover"))
-    )
-  )
+	return defer(() =>
+		merge(
+			fromEvent(el, "mouseenter").pipe(map(() => true)),
+			fromEvent(el, "mouseleave").pipe(map(() => false)),
+		).pipe(
+			timeout ? debounce((active) => timer(+!active * timeout)) : identity,
+			startWith(el.matches(":hover")),
+		),
+	);
 }

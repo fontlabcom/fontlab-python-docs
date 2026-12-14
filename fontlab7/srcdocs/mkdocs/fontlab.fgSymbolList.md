@@ -1,12 +1,8 @@
-
-
 <a name="fontlab.fgSymbolList"></a>
 
 # `fgSymbolList`
 
-
 <dt class="class"><h2><span class="class-name">fontlab.fgSymbolList</span> = <a name="fontlab.fgSymbolList" href="#fontlab.fgSymbolList">class fgSymbolList</a>(<a href="./__builtin__.html#object">object</a>)</h2></dt><dd class="class"><dd>
-
 
 <pre class="doc" markdown="0">fgSymbolList representation
 
@@ -18,7 +14,6 @@ Constructors:
   fgSymbolList(fgSymbolList, int len)
   fgSymbolList(fgFont, fgGlyphIDsSet)
   fgSymbolList(fgFont, list(glyph_id))</pre>
-
 
 </dd><h4 class="head-methods">Methods </h4><dl class="function"><dt><a name="fgSymbolList-__add__" href="#fgSymbolList-__add__"><span class="function-name">__add__</span></a><span class="argspec">(...)</span></dt><dd>
 
@@ -262,18 +257,16 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-  <h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
+<h4 class="head-attrs">Attributes </h4><dl><dt><span class="other-name">__new__</span> = &lt;built-in method __new__ of type object&gt;<dd>
 
 <pre class="doc" markdown="0">T.<a href="#fontlab.fgSymbolList-__new__">__new__</a>(S, ...) -> a new object with type S, a subtype of T</pre>
 
 </dd></dl>
 </dd>
 
-
 <a name="fontlab.fgSymbolList.append"></a>
 
 ## `append`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.append" href="#-fontlab.fgSymbolList.append"><span class="function-name">fontlab.fgSymbolList.append</span></a> = append<span class="argspec">(...)</span></dt><dd>
 
@@ -281,12 +274,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.assign"></a>
 
 ## `assign`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.assign" href="#-fontlab.fgSymbolList.assign"><span class="function-name">fontlab.fgSymbolList.assign</span></a> = assign<span class="argspec">(...)</span></dt><dd>
 
@@ -294,12 +284,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.at"></a>
 
 ## `at`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.at" href="#-fontlab.fgSymbolList.at"><span class="function-name">fontlab.fgSymbolList.at</span></a> = at<span class="argspec">(...)</span></dt><dd>
 
@@ -307,12 +294,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.clear"></a>
 
 ## `clear`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.clear" href="#-fontlab.fgSymbolList.clear"><span class="function-name">fontlab.fgSymbolList.clear</span></a> = clear<span class="argspec">(...)</span></dt><dd>
 
@@ -320,12 +304,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.clearData"></a>
 
 ## `clearData`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.clearData" href="#-fontlab.fgSymbolList.clearData"><span class="function-name">fontlab.fgSymbolList.clearData</span></a> = clearData<span class="argspec">(...)</span></dt><dd>
 
@@ -333,12 +314,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.clearString"></a>
 
 ## `clearString`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.clearString" href="#-fontlab.fgSymbolList.clearString"><span class="function-name">fontlab.fgSymbolList.clearString</span></a> = clearString<span class="argspec">(...)</span></dt><dd>
 
@@ -346,12 +324,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.compare"></a>
 
 ## `compare`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.compare" href="#-fontlab.fgSymbolList.compare"><span class="function-name">fontlab.fgSymbolList.compare</span></a> = compare<span class="argspec">(...)</span></dt><dd>
 
@@ -359,12 +334,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.computeString"></a>
 
 ## `computeString`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.computeString" href="#-fontlab.fgSymbolList.computeString"><span class="function-name">fontlab.fgSymbolList.computeString</span></a> = computeString<span class="argspec">(...)</span></dt><dd>
 
@@ -372,12 +344,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.data"></a>
 
 ## `data`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.data" href="#-fontlab.fgSymbolList.data"><span class="function-name">fontlab.fgSymbolList.data</span></a> = data<span class="argspec">(...)</span></dt><dd>
 
@@ -385,12 +354,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.empty"></a>
 
 ## `empty`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.empty" href="#-fontlab.fgSymbolList.empty"><span class="function-name">fontlab.fgSymbolList.empty</span></a> = empty<span class="argspec">(...)</span></dt><dd>
 
@@ -398,12 +364,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.equals"></a>
 
 ## `equals`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.equals" href="#-fontlab.fgSymbolList.equals"><span class="function-name">fontlab.fgSymbolList.equals</span></a> = equals<span class="argspec">(...)</span></dt><dd>
 
@@ -411,12 +374,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.insert"></a>
 
 ## `insert`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.insert" href="#-fontlab.fgSymbolList.insert"><span class="function-name">fontlab.fgSymbolList.insert</span></a> = insert<span class="argspec">(...)</span></dt><dd>
 
@@ -424,12 +384,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.last"></a>
 
 ## `last`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.last" href="#-fontlab.fgSymbolList.last"><span class="function-name">fontlab.fgSymbolList.last</span></a> = last<span class="argspec">(...)</span></dt><dd>
 
@@ -437,12 +394,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.limitLineLength"></a>
 
 ## `limitLineLength`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.limitLineLength" href="#-fontlab.fgSymbolList.limitLineLength"><span class="function-name">fontlab.fgSymbolList.limitLineLength</span></a> = limitLineLength<span class="argspec">(...)</span></dt><dd>
 
@@ -450,12 +404,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.mid"></a>
 
 ## `mid`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.mid" href="#-fontlab.fgSymbolList.mid"><span class="function-name">fontlab.fgSymbolList.mid</span></a> = mid<span class="argspec">(...)</span></dt><dd>
 
@@ -463,12 +414,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.remove"></a>
 
 ## `remove`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.remove" href="#-fontlab.fgSymbolList.remove"><span class="function-name">fontlab.fgSymbolList.remove</span></a> = remove<span class="argspec">(...)</span></dt><dd>
 
@@ -476,12 +424,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.replace"></a>
 
 ## `replace`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.replace" href="#-fontlab.fgSymbolList.replace"><span class="function-name">fontlab.fgSymbolList.replace</span></a> = replace<span class="argspec">(...)</span></dt><dd>
 
@@ -489,12 +434,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.reserve"></a>
 
 ## `reserve`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.reserve" href="#-fontlab.fgSymbolList.reserve"><span class="function-name">fontlab.fgSymbolList.reserve</span></a> = reserve<span class="argspec">(...)</span></dt><dd>
 
@@ -502,12 +444,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.restore"></a>
 
 ## `restore`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.restore" href="#-fontlab.fgSymbolList.restore"><span class="function-name">fontlab.fgSymbolList.restore</span></a> = restore<span class="argspec">(...)</span></dt><dd>
 
@@ -515,12 +454,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.set"></a>
 
 ## `set`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.set" href="#-fontlab.fgSymbolList.set"><span class="function-name">fontlab.fgSymbolList.set</span></a> = set<span class="argspec">(...)</span></dt><dd>
 
@@ -528,12 +464,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.setData"></a>
 
 ## `setData`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.setData" href="#-fontlab.fgSymbolList.setData"><span class="function-name">fontlab.fgSymbolList.setData</span></a> = setData<span class="argspec">(...)</span></dt><dd>
 
@@ -541,12 +474,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.setGlyphsList"></a>
 
 ## `setGlyphsList`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.setGlyphsList" href="#-fontlab.fgSymbolList.setGlyphsList"><span class="function-name">fontlab.fgSymbolList.setGlyphsList</span></a> = setGlyphsList<span class="argspec">(...)</span></dt><dd>
 
@@ -554,12 +484,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.setIdList"></a>
 
 ## `setIdList`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.setIdList" href="#-fontlab.fgSymbolList.setIdList"><span class="function-name">fontlab.fgSymbolList.setIdList</span></a> = setIdList<span class="argspec">(...)</span></dt><dd>
 
@@ -567,12 +494,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.setList"></a>
 
 ## `setList`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.setList" href="#-fontlab.fgSymbolList.setList"><span class="function-name">fontlab.fgSymbolList.setList</span></a> = setList<span class="argspec">(...)</span></dt><dd>
 
@@ -580,12 +504,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.setNamesList"></a>
 
 ## `setNamesList`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.setNamesList" href="#-fontlab.fgSymbolList.setNamesList"><span class="function-name">fontlab.fgSymbolList.setNamesList</span></a> = setNamesList<span class="argspec">(...)</span></dt><dd>
 
@@ -593,12 +514,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.setSterile"></a>
 
 ## `setSterile`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.setSterile" href="#-fontlab.fgSymbolList.setSterile"><span class="function-name">fontlab.fgSymbolList.setSterile</span></a> = setSterile<span class="argspec">(...)</span></dt><dd>
 
@@ -606,12 +524,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.setString"></a>
 
 ## `setString`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.setString" href="#-fontlab.fgSymbolList.setString"><span class="function-name">fontlab.fgSymbolList.setString</span></a> = setString<span class="argspec">(...)</span></dt><dd>
 
@@ -619,12 +534,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.setUnicodeList"></a>
 
 ## `setUnicodeList`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.setUnicodeList" href="#-fontlab.fgSymbolList.setUnicodeList"><span class="function-name">fontlab.fgSymbolList.setUnicodeList</span></a> = setUnicodeList<span class="argspec">(...)</span></dt><dd>
 
@@ -632,12 +544,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.size"></a>
 
 ## `size`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.size" href="#-fontlab.fgSymbolList.size"><span class="function-name">fontlab.fgSymbolList.size</span></a> = size<span class="argspec">(...)</span></dt><dd>
 
@@ -645,12 +554,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.store"></a>
 
 ## `store`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.store" href="#-fontlab.fgSymbolList.store"><span class="function-name">fontlab.fgSymbolList.store</span></a> = store<span class="argspec">(...)</span></dt><dd>
 
@@ -658,12 +564,9 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.string"></a>
 
 ## `string`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.string" href="#-fontlab.fgSymbolList.string"><span class="function-name">fontlab.fgSymbolList.string</span></a> = string<span class="argspec">(...)</span></dt><dd>
 
@@ -671,16 +574,12 @@ Use  of negative indices is not supported.</pre>
 
 </dd></dl>
 
-
-
 <a name="fontlab.fgSymbolList.symbols"></a>
 
 ## `symbols`
-
 
 <dl class="function"><dt><a name="-fontlab.fgSymbolList.symbols" href="#-fontlab.fgSymbolList.symbols"><span class="function-name">fontlab.fgSymbolList.symbols</span></a> = symbols<span class="argspec">(...)</span></dt><dd>
 
 <pre class="doc" markdown="0">list(fgSymbol) symbols()</pre>
 
 </dd></dl>
-

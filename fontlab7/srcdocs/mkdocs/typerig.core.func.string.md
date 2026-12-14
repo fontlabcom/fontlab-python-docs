@@ -1,9 +1,6 @@
-
-
 <a name="typerig.core.func.string"></a>
 
 # `typerig.core.func.string`
-
 
 <h2><a href="./typerig.html">typerig</a>.<a href="./typerig.core.html">core</a>.<a href="./typerig.core.func.html">func</a>.string (<span class="info">version 0.26.2)</h2> <div class="module">  <div class="docstring">
 
@@ -109,11 +106,9 @@ Returns:
 </dd></dl>
 </dl></div></div>
 
-
 <a name="typerig.core.func.string.getLowercaseInt"></a>
 
 ## `getLowercaseInt`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.string.getLowercaseInt" href="#-typerig.core.func.string.getLowercaseInt"><span class="function-name">typerig.core.func.string.getLowercaseInt</span></a> = getLowercaseInt<span class="argspec">(uniocdeInt)</span></dt><dd>
 
@@ -121,12 +116,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.string.getUppercaseInt"></a>
 
 ## `getUppercaseInt`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.string.getUppercaseInt" href="#-typerig.core.func.string.getUppercaseInt"><span class="function-name">typerig.core.func.string.getUppercaseInt</span></a> = getUppercaseInt<span class="argspec">(uniocdeInt)</span></dt><dd>
 
@@ -134,12 +126,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.string.getLowercaseCodepoint"></a>
 
 ## `getLowercaseCodepoint`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.string.getLowercaseCodepoint" href="#-typerig.core.func.string.getLowercaseCodepoint"><span class="function-name">typerig.core.func.string.getLowercaseCodepoint</span></a> = getLowercaseCodepoint<span class="argspec">(unicodeName)</span></dt><dd>
 
@@ -147,12 +136,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.string.getUppercaseCodepoint"></a>
 
 ## `getUppercaseCodepoint`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.string.getUppercaseCodepoint" href="#-typerig.core.func.string.getUppercaseCodepoint"><span class="function-name">typerig.core.func.string.getUppercaseCodepoint</span></a> = getUppercaseCodepoint<span class="argspec">(unicodeName)</span></dt><dd>
 
@@ -160,12 +146,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.string.kpxGen"></a>
 
 ## `kpxGen`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.string.kpxGen" href="#-typerig.core.func.string.kpxGen"><span class="function-name">typerig.core.func.string.kpxGen</span></a> = kpxGen<span class="argspec">(inputA, inputB, suffix<span class="parameter-default">=('', '')</span>)</span></dt><dd>
 
@@ -173,12 +156,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.string.stringGen"></a>
 
 ## `stringGen`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.string.stringGen" href="#-typerig.core.func.string.stringGen"><span class="function-name">typerig.core.func.string.stringGen</span></a> = stringGen<span class="argspec">(inputA, inputB, filler<span class="parameter-default">=('HH', 'HH')</span>, genPattern<span class="parameter-default">='FL A B A FR'</span>, suffix<span class="parameter-default">=('', '')</span>, sep<span class="parameter-default">='/'</span>)</span></dt><dd>
 
@@ -195,12 +175,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.string.stringGenPairs"></a>
 
 ## `stringGenPairs`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.string.stringGenPairs" href="#-typerig.core.func.string.stringGenPairs"><span class="function-name">typerig.core.func.string.stringGenPairs</span></a> = stringGenPairs<span class="argspec">(pairs_input, filler<span class="parameter-default">=('HH', 'HH')</span>, genPattern<span class="parameter-default">='FL A B A FR'</span>, suffix<span class="parameter-default">=('', '')</span>, sep<span class="parameter-default">='/'</span>)</span></dt><dd>
 
@@ -217,12 +194,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.string.strNormSpace"></a>
 
 ## `strNormSpace`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.string.strNormSpace" href="#-typerig.core.func.string.strNormSpace"><span class="function-name">typerig.core.func.string.strNormSpace</span></a> = strNormSpace<span class="argspec">(string)</span></dt><dd>
 
@@ -230,12 +204,9 @@ Returns:
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.string.lst2str"></a>
 
 ## `lst2str`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.string.lst2str" href="#-typerig.core.func.string.lst2str"><span class="function-name">typerig.core.func.string.lst2str</span></a> = lst2str<span class="argspec">(listItems, separator)</span></dt><dd>
 
@@ -244,12 +215,9 @@ Example: lst2str([List], ',')</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.string.str2lst"></a>
 
 ## `str2lst`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.string.str2lst" href="#-typerig.core.func.string.str2lst"><span class="function-name">typerig.core.func.string.str2lst</span></a> = str2lst<span class="argspec">(stringItems, separator)</span></dt><dd>
 
@@ -258,12 +226,9 @@ Example: str2lst(String, ',')</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.string.lstcln"></a>
 
 ## `lstcln`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.string.lstcln" href="#-typerig.core.func.string.lstcln"><span class="function-name">typerig.core.func.string.lstcln</span></a> = lstcln<span class="argspec">(listItems, discard)</span></dt><dd>
 
@@ -272,12 +237,9 @@ Example: lstcln([List], '/space')</pre>
 
 </dd></dl>
 
-
-
 <a name="typerig.core.func.string.strRepDict"></a>
 
 ## `strRepDict`
-
 
 <dl class="function"><dt><a name="-typerig.core.func.string.strRepDict" href="#-typerig.core.func.string.strRepDict"><span class="function-name">typerig.core.func.string.strRepDict</span></a> = strRepDict<span class="argspec">(stringItems, replacementDicionary, method<span class="parameter-default">='replace'</span>)</span></dt><dd>
 
@@ -285,4 +247,3 @@ Example: lstcln([List], '/space')</pre>
 Example: strRepDict('12', {'1':'/one', '2':'/two'}, 'r')</pre>
 
 </dd></dl>
-

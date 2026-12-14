@@ -21,15 +21,15 @@
  */
 
 import {
-  EMPTY,
-  Observable,
-  fromEvent,
-  fromEventPattern,
-  map,
-  merge,
-  startWith,
-  switchMap
-} from "rxjs"
+	EMPTY,
+	Observable,
+	fromEvent,
+	fromEventPattern,
+	map,
+	merge,
+	startWith,
+	switchMap,
+} from "rxjs";
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -48,13 +48,10 @@ import {
  * @returns Media observable
  */
 export function watchMedia(query: string): Observable<boolean> {
-  const media = matchMedia(query)
-  return fromEventPattern<boolean>(next => (
-    media.addListener(() => next(media.matches))
-  ))
-    .pipe(
-      startWith(media.matches)
-    )
+	const media = matchMedia(query);
+	return fromEventPattern<boolean>((next) =>
+		media.addListener(() => next(media.matches)),
+	).pipe(startWith(media.matches));
 }
 
 /**
@@ -63,14 +60,11 @@ export function watchMedia(query: string): Observable<boolean> {
  * @returns Print observable
  */
 export function watchPrint(): Observable<boolean> {
-  const media = matchMedia("print")
-  return merge(
-    fromEvent(window, "beforeprint").pipe(map(() => true)),
-    fromEvent(window, "afterprint").pipe(map(() => false))
-  )
-    .pipe(
-      startWith(media.matches)
-    )
+	const media = matchMedia("print");
+	return merge(
+		fromEvent(window, "beforeprint").pipe(map(() => true)),
+		fromEvent(window, "afterprint").pipe(map(() => false)),
+	).pipe(startWith(media.matches));
 }
 
 /* ------------------------------------------------------------------------- */
@@ -86,10 +80,8 @@ export function watchPrint(): Observable<boolean> {
  * @returns Toggled observable
  */
 export function at<T>(
-  query$: Observable<boolean>, factory: () => Observable<T>
+	query$: Observable<boolean>,
+	factory: () => Observable<T>,
 ): Observable<T> {
-  return query$
-    .pipe(
-      switchMap(active => active ? factory() : EMPTY)
-    )
+	return query$.pipe(switchMap((active) => (active ? factory() : EMPTY)));
 }
