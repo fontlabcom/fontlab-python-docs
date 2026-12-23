@@ -2290,6 +2290,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.components.writer.MoveEditor.planned" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        planned
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.components.writer.MoveEditor.prepare" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2352,6 +2363,42 @@
     <div class="doc doc-contents first">
 
         <p>Return "layer/base" of each component whose offset FontLab did not keep.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.components.writer.MoveEditor.planned" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">planned</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-staticmethod"><code>staticmethod</code></small>
+  </span>
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">planned</span><span class="p">(</span><span class="n">package</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">glyph</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">layer</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">changes</span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="Change
+
+
+  
+      dataclass
+   (fontlabapp.masters.layers.writer.Change)" href="../../../masters/layers/writer/Change.html#fontlabapp.masters.layers.writer.Change">Change</a></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="Change
+
+
+  
+      dataclass
+   (fontlabapp.masters.layers.writer.Change)" href="../../../masters/layers/writer/Change.html#fontlabapp.masters.layers.writer.Change">Change</a></span><span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Keep attached and locked offsets out of both the preview and live write lists.</p>
+<p>Marks and changed bases do not count here: placing a mark is what Align
+By Anchor is for, and an offset is copied, not derived from the base.</p>
 
 
     </div>

@@ -3163,7 +3163,7 @@ shape clone. <code>update()</code> returning False raises <code>RuntimeError</co
 
   
       dataclass
-   (fontlabapp.core.history.glyphs.AutoFacts)" href="../../../core/history/glyphs/AutoFacts.html#fontlabapp.core.history.glyphs.AutoFacts">AutoFacts</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="Entry
+   (fontlabapp.core.history.glyphs.AutoFacts)" href="../../../core/history/glyphs/AutoFacts.html#fontlabapp.core.history.glyphs.AutoFacts">AutoFacts</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">notes</span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><span title="str">str</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="Entry
 
 
   
@@ -3178,9 +3178,12 @@ shape clone. <code>update()</code> returning False raises <code>RuntimeError</co
 (<code>AUTO_LAYER_NOTE</code>); any other layer of a glyph that owns an auto layer
 (<code>AUTO_GLYPH_NOTE</code>; the geometry policy refuses such glyphs); a layer
 with a metrics link (<code>LINK_NOTE</code>); a layer the planner skips (its text).
-A manual composite is also skipped when its base moves in this plan.
+A composite whose outline would move is skipped when a component is locked
+or its data cannot be read, and any composite when its base moves in this plan.
 Pass the existing whole-font component <code>facts</code> to follow unselected
-intermediate glyphs. Without facts, only selected layers supply edges.</p>
+intermediate glyphs. Without facts, only selected layers supply edges.
+<code>notes</code> keeps the answers about locked components, by font, glyph and
+master, for the next call with the same dict.</p>
 
 
     </div>

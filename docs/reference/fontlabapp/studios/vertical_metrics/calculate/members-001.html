@@ -2290,6 +2290,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.studios.vertical_metrics.calculate.GROUP_HELP" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GROUP_HELP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.studios.vertical_metrics.calculate.LABELS" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2312,21 +2323,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#fontlabapp.studios.vertical_metrics.calculate.REPORTER_NOTE" class="md-nav__link">
+  <a href="#fontlabapp.studios.vertical_metrics.calculate.check_deadline" class="md-nav__link">
     <span class="md-ellipsis">
       
-        REPORTER_NOTE
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#fontlabapp.studios.vertical_metrics.calculate.STATUS" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        STATUS
+        check_deadline
       
     </span>
   </a>
@@ -2338,6 +2338,17 @@
     <span class="md-ellipsis">
       
         enclosing_metrics
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlabapp.studios.vertical_metrics.calculate.glyph_records" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        glyph_records
       
     </span>
   </a>
@@ -2430,6 +2441,28 @@
 
 
 
+<h2 id="fontlabapp.studios.vertical_metrics.calculate.GROUP_HELP" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">GROUP_HELP</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-module-attribute"><code>module-attribute</code></small>
+  </span>
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">GROUP_HELP</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-attribute">
+
+
+
 <h2 id="fontlabapp.studios.vertical_metrics.calculate.LABELS" class="doc doc-heading">
             <span class="doc doc-object-name doc-attribute-name">LABELS</span>
 
@@ -2470,45 +2503,19 @@
 
 </div>
 
-<div class="doc doc-object doc-attribute">
+<div class="doc doc-object doc-function">
 
 
+<h2 id="fontlabapp.studios.vertical_metrics.calculate.check_deadline" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">check_deadline</span>
 
-<h2 id="fontlabapp.studios.vertical_metrics.calculate.REPORTER_NOTE" class="doc doc-heading">
-            <span class="doc doc-object-name doc-attribute-name">REPORTER_NOTE</span>
-
-
-  <span class="doc doc-labels">
-      <small class="doc doc-label doc-label-module-attribute"><code>module-attribute</code></small>
-  </span>
 
 </h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="n">REPORTER_NOTE</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">check_deadline</span><span class="p">(</span><span class="n">deadline</span><span class="p">:</span> <span class="n"><span title="float">float</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
 
-    </div>
-
-</div>
-
-<div class="doc doc-object doc-attribute">
-
-
-
-<h2 id="fontlabapp.studios.vertical_metrics.calculate.STATUS" class="doc doc-heading">
-            <span class="doc doc-object-name doc-attribute-name">STATUS</span>
-
-
-  <span class="doc doc-labels">
-      <small class="doc doc-label doc-label-module-attribute"><code>module-attribute</code></small>
-  </span>
-
-</h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="n">STATUS</span>
-</code></pre></div>
-
-    <div class="doc doc-contents first">
 
     </div>
 
@@ -2528,6 +2535,26 @@
     <div class="doc doc-contents first">
 
         <p>Round bounds outward and validate OpenType metric limits.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.studios.vertical_metrics.calculate.glyph_records" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">glyph_records</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">glyph_records</span><span class="p">(</span><span class="n">package</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">deadline</span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">=</span> <span class="n"><span title="math.inf">inf</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="int">int</span></span><span class="p">]]]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Keep the original encoding API for callers that need secondary codes.</p>
 
 
     </div>

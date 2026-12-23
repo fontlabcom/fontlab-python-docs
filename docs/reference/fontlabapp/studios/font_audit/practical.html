@@ -2338,7 +2338,7 @@
 
     <div class="doc doc-contents first">
 
-        <p>WP08 source-named report routes over the existing Font Audit owners.</p>
+        <p>Font Audit with the Script menu’s category and case reports.</p>
 <p>Category classification remains caller supplied: App never imports Glyport.
 The XML is a selectable fragment, not a font edit or a file export.</p>
 
@@ -2390,7 +2390,13 @@ The XML is a selectable fragment, not a font edit or a file export.</p>
 <td><span id="fontlabapp.studios.font_audit.practical.captured_package"></span><a href="practical/members-001.html#fontlabapp.studios.font_audit.practical.captured_package"><code>captured_package</code></a></td>
 <td>function</td>
 <td><code>(getter: Any) -&gt; Any</code></td>
-<td>Keep the original package; refuse refresh after the active document changes.</td>
+<td>Guard the selected package between explicit Refresh requests.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.font_audit.practical.glyph_reports"></span><a href="practical/members-001.html#fontlabapp.studios.font_audit.practical.glyph_reports"><code>glyph_reports</code></a></td>
+<td>function</td>
+<td><code>(shell: Any, classify: Any) -&gt; Any</code></td>
+<td>Switch between CSV and XML, keeping each report's own refresh and scope.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.font_audit.practical.guarded"></span><a href="practical/members-001.html#fontlabapp.studios.font_audit.practical.guarded"><code>guarded</code></a></td>
@@ -2402,13 +2408,13 @@ The XML is a selectable fragment, not a font edit or a file export.</p>
 <td><span id="fontlabapp.studios.font_audit.practical.report_tab"></span><a href="practical/members-001.html#fontlabapp.studios.font_audit.practical.report_tab"><code>report_tab</code></a></td>
 <td>function</td>
 <td><code>(shell: Any, route: str) -&gt; Any</code></td>
-<td>Keep each existing report implementation and its selectable source route.</td>
+<td>Guard both case reports against a change of active document.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.font_audit.practical.show"></span><a href="practical/members-001.html#fontlabapp.studios.font_audit.practical.show"><code>show</code></a></td>
 <td>function</td>
 <td><code>(&#42;, classify: Any=None, &#42;&#42;kwargs: Any) -&gt; Any</code></td>
-<td>Open the eight mapped reports; preserve original compound report controls.</td>
+<td>Open all nine reports for the font active at launch.</td>
 </tr>
 </tbody>
 </table>

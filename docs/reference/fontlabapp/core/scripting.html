@@ -2290,6 +2290,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#classes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Classes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#complete-member-index" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2368,7 +2379,11 @@ Selection changes only the Font window selection, never glyph geometry.</p>
 
     </div>
 
-</div><h2 id="complete-member-index">Complete member index</h2>
+</div><h2 id="classes">Classes</h2>
+<ul>
+<li><a href="scripting/LayerEditRefused.html#fontlabapp.core.scripting.LayerEditRefused"><code>LayerEditRefused</code></a></li>
+</ul>
+<h2 id="complete-member-index">Complete member index</h2>
 <p>Every captured member retains its own identity. Identical captured declaration text is linked once; this does not establish native inheritance or interchangeable objects.</p>
 <table>
 <thead>
@@ -2380,6 +2395,48 @@ Selection changes only the Font window selection, never glyph geometry.</p>
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><span id="fontlabapp.core.scripting.ALL_ATTACHED"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.ALL_ATTACHED"><code>ALL_ATTACHED</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.core.scripting.ALL_KEPT"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.ALL_KEPT"><code>ALL_KEPT</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.core.scripting.ALL_LOCKED"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.ALL_LOCKED"><code>ALL_LOCKED</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.core.scripting.ATTACHED_HELP"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.ATTACHED_HELP"><code>ATTACHED_HELP</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.core.scripting.ATTACHED_NOTE"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.ATTACHED_NOTE"><code>ATTACHED_NOTE</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.core.scripting.LOCKED_NOTE"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.LOCKED_NOTE"><code>LOCKED_NOTE</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.core.scripting.UNKNOWN_NOTE"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.UNKNOWN_NOTE"><code>UNKNOWN_NOTE</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
 <tr>
 <td><span id="fontlabapp.core.scripting.advance_widths_backends"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.advance_widths_backends"><code>advance_widths_backends</code></a></td>
 <td>function</td>
@@ -2403,6 +2460,12 @@ Selection changes only the Font window selection, never glyph geometry.</p>
 <td>function</td>
 <td><code>(method: Any) -&gt; Any</code></td>
 <td>Bind old source before intentional control changes in the copy panel.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.core.scripting.anchor_duplicates_api"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.anchor_duplicates_api"><code>anchor_duplicates_api</code></a></td>
+<td>function</td>
+<td><code>() -&gt; Any</code></td>
+<td>Load the checked duplicate finder only when the studio opens it.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.core.scripting.anchor_transfer_backends"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.anchor_transfer_backends"><code>anchor_transfer_backends</code></a></td>
@@ -2457,6 +2520,12 @@ Selection changes only the Font window selection, never glyph geometry.</p>
 <td>function</td>
 <td><code>() -&gt; type&#91;Any&#93;</code></td>
 <td>Load the bound Angularizzle preview session only when its menu runs.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.core.scripting.attached_component_ids"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.attached_component_ids"><code>attached_component_ids</code></a></td>
+<td>function</td>
+<td><code>(package: Any, glyph: Any, layer: Any) -&gt; set&#91;int&#93; &#124; None</code></td>
+<td>Components attached by anchors; None when the component data is unknown.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.core.scripting.canvas_anchor_rings_api"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.canvas_anchor_rings_api"><code>canvas_anchor_rings_api</code></a></td>
@@ -2561,61 +2630,67 @@ Selection changes only the Font window selection, never glyph geometry.</p>
 <td>Load the glyph-creation backends the Derived Glyphs app reuses, as one namespace.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.features_dialog_type"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.features_dialog_type"><code>features_dialog_type</code></a></td>
+<td><span id="fontlabapp.core.scripting.editable_layer"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.editable_layer"><code>editable_layer</code></a></td>
+<td>function</td>
+<td><code>(info: Any, &#42;, legacy&#95;master: str &#124; None=None) -&gt; Any</code></td>
+<td>Refuse a read-only occurrence before an editing command can target it.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.core.scripting.features_dialog_type"></span><a href="scripting/members-002.html#fontlabapp.core.scripting.features_dialog_type"><code>features_dialog_type</code></a></td>
 <td>function</td>
 <td><code>() -&gt; type&#91;Any&#93;</code></td>
 <td>Load the shared feature panel only when a native script needs it.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.font_audit_backends"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.font_audit_backends"><code>font_audit_backends</code></a></td>
+<td><span id="fontlabapp.core.scripting.font_audit_backends"></span><a href="scripting/members-002.html#fontlabapp.core.scripting.font_audit_backends"><code>font_audit_backends</code></a></td>
 <td>function</td>
 <td><code>() -&gt; Any</code></td>
 <td>Load the report backends Font Audit reuses, as one namespace of modules.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.font_id"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.font_id"><code>font_id</code></a></td>
+<td><span id="fontlabapp.core.scripting.font_id"></span><a href="scripting/members-002.html#fontlabapp.core.scripting.font_id"><code>font_id</code></a></td>
 <td>function</td>
 <td><code>(package: Any) -&gt; int</code></td>
 <td>Return the <code>&lt;code&gt;font&amp;#95;id&lt;/code&gt;&lt;code&gt; that FontLab&amp;#x27;s fontpr tools need for &lt;/code&gt;&lt;code&gt;package&lt;/code&gt;</code>.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.font_info_dialog_type"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.font_info_dialog_type"><code>font_info_dialog_type</code></a></td>
+<td><span id="fontlabapp.core.scripting.font_info_dialog_type"></span><a href="scripting/members-002.html#fontlabapp.core.scripting.font_info_dialog_type"><code>font_info_dialog_type</code></a></td>
 <td>function</td>
 <td><code>() -&gt; type&#91;Any&#93;</code></td>
 <td>Load the shared six-tool Font Info panel only when a script needs its UI.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.guide_editor_dialog_type"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.guide_editor_dialog_type"><code>guide_editor_dialog_type</code></a></td>
+<td><span id="fontlabapp.core.scripting.guide_editor_dialog_type"></span><a href="scripting/members-002.html#fontlabapp.core.scripting.guide_editor_dialog_type"><code>guide_editor_dialog_type</code></a></td>
 <td>function</td>
 <td><code>() -&gt; type&#91;Any&#93;</code></td>
 <td>Load the complete editable guide-row shell only inside FontLab.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.guide_rewrite_api"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.guide_rewrite_api"><code>guide_rewrite_api</code></a></td>
+<td><span id="fontlabapp.core.scripting.guide_rewrite_api"></span><a href="scripting/members-002.html#fontlabapp.core.scripting.guide_rewrite_api"><code>guide_rewrite_api</code></a></td>
 <td>function</td>
 <td><code>() -&gt; Any</code></td>
 <td>Load finite record parsing and complete native guide rewrite helpers lazily.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.guide_rewrite_dialog_type"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.guide_rewrite_dialog_type"><code>guide_rewrite_dialog_type</code></a></td>
+<td><span id="fontlabapp.core.scripting.guide_rewrite_dialog_type"></span><a href="scripting/members-002.html#fontlabapp.core.scripting.guide_rewrite_dialog_type"><code>guide_rewrite_dialog_type</code></a></td>
 <td>function</td>
 <td><code>() -&gt; type&#91;Any&#93;</code></td>
 <td>Load the existing owned guide shell with late master target controls.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.guides_api"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.guides_api"><code>guides_api</code></a></td>
+<td><span id="fontlabapp.core.scripting.guides_api"></span><a href="scripting/members-002.html#fontlabapp.core.scripting.guides_api"><code>guides_api</code></a></td>
 <td>function</td>
 <td><code>() -&gt; Any</code></td>
 <td>Load guide calculations and guarded writer without eager native imports.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.guides_dialog_type"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.guides_dialog_type"><code>guides_dialog_type</code></a></td>
+<td><span id="fontlabapp.core.scripting.guides_dialog_type"></span><a href="scripting/members-002.html#fontlabapp.core.scripting.guides_dialog_type"><code>guides_dialog_type</code></a></td>
 <td>function</td>
 <td><code>() -&gt; type&#91;Any&#93;</code></td>
 <td>Reuse the owned Masters shell for complete guide tools and source guards.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.guides_preview_type"></span><a href="scripting/members-001.html#fontlabapp.core.scripting.guides_preview_type"><code>guides_preview_type</code></a></td>
+<td><span id="fontlabapp.core.scripting.guides_preview_type"></span><a href="scripting/members-002.html#fontlabapp.core.scripting.guides_preview_type"><code>guides_preview_type</code></a></td>
 <td>function</td>
 <td><code>() -&gt; type&#91;Any&#93;</code></td>
 <td>Load the complete grid painter with shared paint containment.</td>
@@ -2801,75 +2876,81 @@ Selection changes only the Font window selection, never glyph geometry.</p>
 <td>Load the original slanted-stem gauge and native spin readability helpers.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.master_switcher_api"></span><a href="scripting/members-002.html#fontlabapp.core.scripting.master_switcher_api"><code>master_switcher_api</code></a></td>
+<td><span id="fontlabapp.core.scripting.master_structure_audit_api"></span><a href="scripting/members-003.html#fontlabapp.core.scripting.master_structure_audit_api"><code>master_structure_audit_api</code></a></td>
+<td>function</td>
+<td><code>() -&gt; Any</code></td>
+<td>Load the snapshot readers and credits shared by Interpolation Doctor.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.core.scripting.master_switcher_api"></span><a href="scripting/members-003.html#fontlabapp.core.scripting.master_switcher_api"><code>master_switcher_api</code></a></td>
 <td>function</td>
 <td><code>() -&gt; Any</code></td>
 <td>Load compact master-button calculations without eager host imports.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.master_switcher_dialog_type"></span><a href="scripting/members-002.html#fontlabapp.core.scripting.master_switcher_dialog_type"><code>master_switcher_dialog_type</code></a></td>
+<td><span id="fontlabapp.core.scripting.master_switcher_dialog_type"></span><a href="scripting/members-003.html#fontlabapp.core.scripting.master_switcher_dialog_type"><code>master_switcher_dialog_type</code></a></td>
 <td>function</td>
 <td><code>() -&gt; type&#91;Any&#93;</code></td>
 <td>Reuse the owned Masters shell with exact master-button source guards.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.masters_api"></span><a href="scripting/members-002.html#fontlabapp.core.scripting.masters_api"><code>masters_api</code></a></td>
+<td><span id="fontlabapp.core.scripting.masters_api"></span><a href="scripting/members-003.html#fontlabapp.core.scripting.masters_api"><code>masters_api</code></a></td>
 <td>function</td>
 <td><code>() -&gt; Any</code></td>
 <td>Load shared read-only master calculations without importing native UI.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.masters_dialog_type"></span><a href="scripting/members-002.html#fontlabapp.core.scripting.masters_dialog_type"><code>masters_dialog_type</code></a></td>
+<td><span id="fontlabapp.core.scripting.masters_dialog_type"></span><a href="scripting/members-003.html#fontlabapp.core.scripting.masters_dialog_type"><code>masters_dialog_type</code></a></td>
 <td>function</td>
 <td><code>() -&gt; type&#91;Any&#93;</code></td>
 <td>Reuse the owned Proof/Names panel for complete original Masters menus.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.masters_fill_table"></span><a href="scripting/members-002.html#fontlabapp.core.scripting.masters_fill_table"><code>masters_fill_table</code></a></td>
+<td><span id="fontlabapp.core.scripting.masters_fill_table"></span><a href="scripting/members-003.html#fontlabapp.core.scripting.masters_fill_table"><code>masters_fill_table</code></a></td>
 <td>function</td>
 <td><code>(table: Any, rows: list, highlight: Any=None) -&gt; None</code></td>
 <td>Render original master cells, notes and differing-value highlights.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.masters_make_table"></span><a href="scripting/members-002.html#fontlabapp.core.scripting.masters_make_table"><code>masters_make_table</code></a></td>
+<td><span id="fontlabapp.core.scripting.masters_make_table"></span><a href="scripting/members-003.html#fontlabapp.core.scripting.masters_make_table"><code>masters_make_table</code></a></td>
 <td>function</td>
 <td><code>(headers: list&#91;str&#93;, min&#95;height: int=280) -&gt; Any</code></td>
 <td>Create the original read-only table beside the master report or chart.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.masters_snapshot_refresh"></span><a href="scripting/members-002.html#fontlabapp.core.scripting.masters_snapshot_refresh"><code>masters_snapshot_refresh</code></a></td>
+<td><span id="fontlabapp.core.scripting.masters_snapshot_refresh"></span><a href="scripting/members-003.html#fontlabapp.core.scripting.masters_snapshot_refresh"><code>masters_snapshot_refresh</code></a></td>
 <td>function</td>
 <td><code>(method: Any) -&gt; Any</code></td>
 <td>Publish complete master report scans; refuse stale native actions.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.masters_view_types"></span><a href="scripting/members-002.html#fontlabapp.core.scripting.masters_view_types"><code>masters_view_types</code></a></td>
+<td><span id="fontlabapp.core.scripting.masters_view_types"></span><a href="scripting/members-003.html#fontlabapp.core.scripting.masters_view_types"><code>masters_view_types</code></a></td>
 <td>function</td>
 <td><code>() -&gt; Any</code></td>
 <td>Load the actual original line and bar charts only inside FontLab.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.names_dialog_type"></span><a href="scripting/members-002.html#fontlabapp.core.scripting.names_dialog_type"><code>names_dialog_type</code></a></td>
+<td><span id="fontlabapp.core.scripting.names_dialog_type"></span><a href="scripting/members-003.html#fontlabapp.core.scripting.names_dialog_type"><code>names_dialog_type</code></a></td>
 <td>function</td>
 <td><code>() -&gt; type&#91;Any&#93;</code></td>
 <td>Load the shared inspection/selection Names panel inside FontLab only.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.names_font_glyphs"></span><a href="scripting/members-002.html#fontlabapp.core.scripting.names_font_glyphs"><code>names_font_glyphs</code></a></td>
+<td><span id="fontlabapp.core.scripting.names_font_glyphs"></span><a href="scripting/members-003.html#fontlabapp.core.scripting.names_font_glyphs"><code>names_font_glyphs</code></a></td>
 <td>function</td>
-<td><code>() -&gt; list&#91;tuple&#91;str, list&#91;int&#93;&#93;&#93;</code></td>
+<td><code>(&#42;, check: Callable&#91;&#91;&#93;, None&#93; &#124; None=None) -&gt; list&#91;tuple&#91;str, list&#91;int&#93;&#93;&#93;</code></td>
 <td>Read names and encodings in current font order without changing masters.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.core.scripting.names_font_window_selection"></span><a href="scripting/members-003.html#fontlabapp.core.scripting.names_font_window_selection"><code>names_font_window_selection</code></a></td>
 <td>function</td>
-<td><code>(&#42;, expected&#95;fg&#95;id: int &#124; None=None, deadline: float &#124; None=None) -&gt; list&#91;str&#93;</code></td>
-<td>Read complete native font-order selection, with optional carrier fencing.</td>
+<td><code>(&#42;, expected&#95;fg&#95;id: int &#124; None=None, deadline: float &#124; None=None, limit: int &#124; None=None) -&gt; list&#91;str&#93;</code></td>
+<td>Read the native font-order selection, optionally stopping after limit names.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.core.scripting.names_legacy_font"></span><a href="scripting/members-003.html#fontlabapp.core.scripting.names_legacy_font"><code>names_legacy_font</code></a></td>
 <td>function</td>
-<td><code>() -&gt; list&#91;str&#93;</code></td>
+<td><code>(&#42;, check: Callable&#91;&#91;&#93;, None&#93; &#124; None=None) -&gt; list&#91;str&#93;</code></td>
 <td>Glyph names of the legacy <code>&lt;code&gt;FL.fl.font&lt;/code&gt;</code> in its index order; &#91;&#93; with no font.</td>
 </tr>
 <tr>
@@ -2881,8 +2962,8 @@ Selection changes only the Font window selection, never glyph geometry.</p>
 <tr>
 <td><span id="fontlabapp.core.scripting.names_selected_names"></span><a href="scripting/members-003.html#fontlabapp.core.scripting.names_selected_names"><code>names_selected_names</code></a></td>
 <td>function</td>
-<td><code>() -&gt; list&#91;str&#93;</code></td>
-<td>Read Font window selection, otherwise the non-None current glyph.</td>
+<td><code>(&#42;, limit: int &#124; None=None) -&gt; list&#91;str&#93;</code></td>
+<td>Read up to limit selected names, otherwise the non-None current glyph.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.core.scripting.names_snapshot_refresh"></span><a href="scripting/members-003.html#fontlabapp.core.scripting.names_snapshot_refresh"><code>names_snapshot_refresh</code></a></td>
@@ -2901,6 +2982,12 @@ Selection changes only the Font window selection, never glyph geometry.</p>
 <td>function</td>
 <td><code>() -&gt; type&#91;Any&#93;</code></td>
 <td>Load the owned Point Counter snapshot panel only when its menu runs.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.core.scripting.presented_layer"></span><a href="scripting/members-003.html#fontlabapp.core.scripting.presented_layer"><code>presented_layer</code></a></td>
+<td>function</td>
+<td><code>(info: Any, &#42;, legacy&#95;master: str &#124; None=None) -&gt; Any</code></td>
+<td>Return this text occurrence's layer, including an instance or a null result.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.core.scripting.proof_api"></span><a href="scripting/members-003.html#fontlabapp.core.scripting.proof_api"><code>proof_api</code></a></td>
@@ -2975,6 +3062,12 @@ Selection changes only the Font window selection, never glyph geometry.</p>
 <td>Select exactly the requested names in the matching current Font window.</td>
 </tr>
 <tr>
+<td><span id="fontlabapp.core.scripting.set_layer_override"></span><a href="scripting/members-003.html#fontlabapp.core.scripting.set_layer_override"><code>set_layer_override</code></a></td>
+<td>function</td>
+<td><code>(symbol: Any, name: str) -&gt; None</code></td>
+<td>Set a named layer and clear any location inherited from a copied symbol.</td>
+</tr>
+<tr>
 <td><span id="fontlabapp.core.scripting.show_script_dialog"></span><a href="scripting/members-003.html#fontlabapp.core.scripting.show_script_dialog"><code>show_script_dialog</code></a></td>
 <td>function</td>
 <td><code>(dialog&#95;type: Callable&#91;&#91;Any&#93;, Any&#93;, key: str) -&gt; Any</code></td>
@@ -3023,7 +3116,7 @@ Selection changes only the Font window selection, never glyph geometry.</p>
 <td>Write guarded VFJ feature source; see <code>&lt;code&gt;fontui.feature&amp;#95;blocks&lt;/code&gt;</code>.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.core.scripting.write_font_info"></span><a href="scripting/members-003.html#fontlabapp.core.scripting.write_font_info"><code>write_font_info</code></a></td>
+<td><span id="fontlabapp.core.scripting.write_font_info"></span><a href="scripting/members-004.html#fontlabapp.core.scripting.write_font_info"><code>write_font_info</code></a></td>
 <td>function</td>
 <td><code>(package: Any, changes: Iterable&#91;tuple&#91;str &#124; None, str, Any, Any&#93;&#93;, &#42;, undo&#95;name: str) -&gt; dict&#91;str, int&#93;</code></td>
 <td>Apply an explicit Font Info plan after checking every old value and master.</td>

@@ -2279,6 +2279,17 @@
     <ul class="md-nav__list" data-md-component="toc">
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.glyphs.names.model.Changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Changes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.glyphs.names.model.commit" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2323,6 +2334,28 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.glyphs.names.model.rename_changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        rename_changes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlabapp.glyphs.names.model.require_same_changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        require_same_changes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.glyphs.names.model.scan" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2359,6 +2392,28 @@
 <h1 id="fontlabappglyphsnamesmodel-declarations-001">fontlabapp.glyphs.names.model · declarations 001</h1>
 <p><a href="../model.html#fontlabapp.glyphs.names.model">Back to <code>fontlabapp.glyphs.names.model</code></a></p>
 
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h2 id="fontlabapp.glyphs.names.model.Changes" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">Changes</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-module-attribute"><code>module-attribute</code></small>
+  </span>
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">Changes</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+    </div>
+
+</div>
 
 <div class="doc doc-object doc-function">
 
@@ -2476,6 +2531,66 @@ queue immediately before writing and reports its ids and note.</p>
 <p>Texts, checked in this order: <code>"not in font"</code>, <code>"has no layers"</code>, then
 the <code>history.refusal</code> policy (<code>"has auto layers"</code>, <code>"base of auto
 X, Y…"</code>). An unknown operation raises <code>ValueError</code>.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.glyphs.names.model.rename_changes" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">rename_changes</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">rename_changes</span><span class="p">(</span><span class="n">facts</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="Facts
+
+
+  
+      dataclass
+   (fontlabapp.glyphs.names.model.Facts)" href="Facts.html#fontlabapp.glyphs.names.model.Facts">Facts</a></span><span class="p">,</span> <span class="n">plan</span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="n">losses</span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="int">int</span></span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="Changes
+
+
+  
+      module-attribute
+   (fontlabapp.glyphs.names.model.Changes)" href="#fontlabapp.glyphs.names.model.Changes">Changes</a></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Freeze each writable glyph ID, target name and any codes shown for removal.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.glyphs.names.model.require_same_changes" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">require_same_changes</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">require_same_changes</span><span class="p">(</span><span class="n">preview</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="Changes
+
+
+  
+      module-attribute
+   (fontlabapp.glyphs.names.model.Changes)" href="#fontlabapp.glyphs.names.model.Changes">Changes</a></span><span class="p">,</span> <span class="n">current</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="Changes
+
+
+  
+      module-attribute
+   (fontlabapp.glyphs.names.model.Changes)" href="#fontlabapp.glyphs.names.model.Changes">Changes</a></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Refuse the entire write if even one glyph would change differently.</p>
 
 
     </div>

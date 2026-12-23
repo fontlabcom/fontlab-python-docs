@@ -2323,10 +2323,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#fontlabapp.studios.font_audit.tabs.GlyphTableTab.fill" class="md-nav__link">
+  <a href="#fontlabapp.studios.font_audit.tabs.GlyphTableTab.names" class="md-nav__link">
     <span class="md-ellipsis">
       
-        fill
+        names
       
     </span>
   </a>
@@ -2334,10 +2334,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#fontlabapp.studios.font_audit.tabs.GlyphTableTab.names" class="md-nav__link">
+  <a href="#fontlabapp.studios.font_audit.tabs.GlyphTableTab.output_rows" class="md-nav__link">
     <span class="md-ellipsis">
       
-        names
+        output_rows
       
     </span>
   </a>
@@ -2356,10 +2356,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#fontlabapp.studios.font_audit.tabs.GlyphTableTab.row_chosen" class="md-nav__link">
+  <a href="#fontlabapp.studios.font_audit.tabs.GlyphTableTab.rescan" class="md-nav__link">
     <span class="md-ellipsis">
       
-        row_chosen
+        rescan
       
     </span>
   </a>
@@ -2455,7 +2455,7 @@
 
     <div class="doc doc-contents first">
 
-        <p>Copy the complete computed CSV snapshot to the clipboard.</p>
+        <p>Copy the visible CSV snapshot to the clipboard.</p>
 
 
     </div>
@@ -2475,25 +2475,7 @@
 
     <div class="doc doc-contents first">
 
-        <p>Write the computed snapshot to the chosen UTF-8 (BOM) CSV file.</p>
-
-
-    </div>
-
-</div>
-
-<div class="doc doc-object doc-function">
-
-
-<h2 id="fontlabapp.studios.font_audit.tabs.GlyphTableTab.fill" class="doc doc-heading">
-            <span class="doc doc-object-name doc-function-name">fill</span>
-
-
-</h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">fill</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
-</code></pre></div>
-
-    <div class="doc doc-contents first">
+        <p>Write the visible snapshot to the chosen UTF-8 (BOM) CSV file.</p>
 
 
     </div>
@@ -2521,17 +2503,17 @@
 <div class="doc doc-object doc-function">
 
 
-<h2 id="fontlabapp.studios.font_audit.tabs.GlyphTableTab.refresh" class="doc doc-heading">
-            <span class="doc doc-object-name doc-function-name">refresh</span>
+<h2 id="fontlabapp.studios.font_audit.tabs.GlyphTableTab.output_rows" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">output_rows</span>
 
 
 </h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">refresh</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">output_rows</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
 
-        <p>Re-read the selection and choose the original default scope (Selected when more than one).</p>
+        <p>Refuse an obsolete font or selection, even if the table still has rows.</p>
 
 
     </div>
@@ -2541,12 +2523,30 @@
 <div class="doc doc-object doc-function">
 
 
-<h2 id="fontlabapp.studios.font_audit.tabs.GlyphTableTab.row_chosen" class="doc doc-heading">
-            <span class="doc doc-object-name doc-function-name">row_chosen</span>
+<h2 id="fontlabapp.studios.font_audit.tabs.GlyphTableTab.refresh" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">refresh</span>
 
 
 </h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">row_chosen</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="o">*</span><span class="n">args</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">refresh</span><span class="p">(</span><span class="n">scope</span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.studios.font_audit.tabs.GlyphTableTab.rescan" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">rescan</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">rescan</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
 </code></pre></div>
 
     <div class="doc doc-contents first">

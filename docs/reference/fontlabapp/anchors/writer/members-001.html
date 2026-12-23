@@ -2542,6 +2542,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#fontlabapp.anchors.writer.write_checks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        write_checks
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2750,7 +2761,7 @@ function does not.</p>
         <p>Write all edits as ONE native Undo step named <code>title</code>.</p>
 <p><code>work</code> holds no auto layer (<code>collect</code>); <code>facts</code> is a fresh
 <code>history.scan_auto_facts</code>. Call <code>require_safe</code> first. The commit uses
-<code>history.commit(..., operation="geometry", read_back=...)</code>. No rollback
+<code>history.commit(..., operation="marks", read_back=...)</code>. No rollback
 is tried: a failure after history started raises
 <code>history.PartialWriteError</code> with "use Edit &gt; Undo". A value that FontLab
 did not keep raises <code>history.unstored_error</code> ("FontLab did not store
@@ -3128,7 +3139,7 @@ and expressions.</p>
 
   
       module-attribute
-   (fontlabapp.anchors.writer.Work)" href="#fontlabapp.anchors.writer.Work">Work</a></span><span class="p">,</span> <span class="n">before</span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="float">float</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]]])</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
+   (fontlabapp.anchors.writer.Work)" href="#fontlabapp.anchors.writer.Work">Work</a></span><span class="p">,</span> <span class="n">before</span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="float">float</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]]],</span> <span class="o">*</span><span class="p">,</span> <span class="n">dx</span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">=</span> <span class="mf">0.0</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
@@ -3161,6 +3172,31 @@ name must be gone and the new name present.</p>
         <p>Run the prepared steps on the layer. Touch only the planned pins.</p>
 <p>"add" adds the new pin; "move" sets the point of the existing pin;
 "remove" removes the pin; "rename" sets its name.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.anchors.writer.write_checks" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">write_checks</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">write_checks</span><span class="p">(</span><span class="n">work</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="Work
+
+
+  
+      module-attribute
+   (fontlabapp.anchors.writer.Work)" href="#fontlabapp.anchors.writer.Work">Work</a></span><span class="p">,</span> <span class="n">prepared</span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">read_pins</span><span class="p">:</span> <span class="n"><span title="collections.abc.Callable">Callable</span></span> <span class="o">=</span> <span class="n"><a class="autorefs autorefs-internal" title="anchor_points (fontlabapp.anchors.writer.anchor_points)" href="#fontlabapp.anchors.writer.anchor_points">anchor_points</a></span><span class="p">,</span> <span class="n">check</span><span class="p">:</span> <span class="n"><span title="collections.abc.Callable">Callable</span></span> <span class="o">=</span> <span class="n"><a class="autorefs autorefs-internal" title="unstored (fontlabapp.anchors.writer.unstored)" href="#fontlabapp.anchors.writer.unstored">unstored</a></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="collections.abc.Callable">Callable</span></span><span class="p">,</span> <span class="n"><span title="collections.abc.Callable">Callable</span></span><span class="p">,</span> <span class="n"><span title="dict">dict</span></span><span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Compare pins in their pre-notification frame, including on linked layers.</p>
 
 
     </div>

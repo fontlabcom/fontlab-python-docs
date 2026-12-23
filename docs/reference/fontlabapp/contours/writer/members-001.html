@@ -2543,7 +2543,7 @@
 
   
       dataclass
-   (fontlabapp.core.history.glyphs.AutoFacts)" href="../../core/history/glyphs/AutoFacts.html#fontlabapp.core.history.glyphs.AutoFacts">AutoFacts</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">compatible</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="n">all_masters</span><span class="p">:</span> <span class="n"><span title="collections.abc.Iterable">Iterable</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span> <span class="o">=</span> <span class="p">(),</span> <span class="n">allow_bases</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="Plan
+   (fontlabapp.core.history.glyphs.AutoFacts)" href="../../core/history/glyphs/AutoFacts.html#fontlabapp.core.history.glyphs.AutoFacts">AutoFacts</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">compatible</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="n">all_masters</span><span class="p">:</span> <span class="n"><span title="collections.abc.Iterable">Iterable</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span> <span class="o">=</span> <span class="p">(),</span> <span class="n">allow_bases</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="n">planner_handles_locks</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="n">backgrounds</span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">selected_layers</span><span class="p">:</span> <span class="n"><span title="set">set</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">bases</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="Plan
 
 
   
@@ -2558,7 +2558,11 @@
 it owns an automatic layer, or it is a base of an automatic composite
 (unless <code>allow_bases</code>). FontLab rebuilds those composites and Undo does
 not restore them. With <code>compatible</code>, the planner also runs on the other
-masters, and a glyph whose structure edits would differ is held back.</p>
+masters, and a glyph whose structure edits would differ is held back.
+Filter selected glyph/layer pairs before reporting skips. Selection planners
+check locks on the actual targets after excluding attached components.
+<code>bases</code> (<code>scripting._LayerPlans</code>) lets a planner ask whether a base glyph
+really changes in this plan; each layer is still planned once.</p>
 
 
     </div>
@@ -2680,7 +2684,8 @@ every master with a key edit is in scope.</p>
 <p>Kept: components (edit their base glyph instead); shared outline data
 (an edit would change every glyph that uses it, and those glyphs are not
 in the Undo step; components of this glyph do not count, see
-<code>element_shared</code>); shapes with scale, slant or rotation
+<code>element_shared</code>); groups, smart corners and strokes (FontLab makes their
+contours again from the elements inside); shapes with scale, slant or rotation
 (lengths, areas and directions in stored coordinates differ from what
 you see).
 A plain move is allowed: the measures here do not change under a move.</p>

@@ -2406,6 +2406,7 @@
 <li><a href="../../_kerning_ui/Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.run"><code>run</code></a> — defined by <code>fontlabapp.studios._kerning_ui.Panel.run</code></li>
 <li><a href="../../_kerning_ui/Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.scope_box"><code>scope_box</code></a> — defined by <code>fontlabapp.studios._kerning_ui.Panel.scope_box</code></li>
 <li><a href="../../_kerning_ui/Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.table"><code>table</code></a> — defined by <code>fontlabapp.studios._kerning_ui.Panel.table</code></li>
+<li><a href="../../_kerning_ui/Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.update_footer"><code>update_footer</code></a> — defined by <code>fontlabapp.studios._kerning_ui.Panel.update_footer</code></li>
 </ul>
 <h2 id="complete-member-index">Complete member index</h2>
 <p>Every captured member retains its own identity. Identical captured declaration text is linked once; this does not establish native inheritance or interchangeable objects.</p>
@@ -2426,6 +2427,12 @@
 <td></td>
 </tr>
 <tr>
+<td><span id="fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.check_source"></span><a href="MarkPreviewPanel/members-001.html#fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.check_source"><code>check_source</code></a></td>
+<td>function</td>
+<td><code>(self, &#42;, painting: bool=False) -&gt; None</code></td>
+<td>Refuse a selector action or repaint when the previous drawing became stale.</td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.choices"></span><a href="MarkPreviewPanel/members-001.html#fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.choices"><code>choices</code></a></td>
 <td>function</td>
 <td><code>(box: Any, items: list&#91;str&#93;, chosen: str=&#x27;&#x27;) -&gt; None</code></td>
@@ -2444,6 +2451,18 @@
 <td>The original <code>&lt;code&gt;refresh&lt;/code&gt;</code>: one panel per master with a base layer; read only.</td>
 </tr>
 <tr>
+<td><span id="fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.draw_guard"></span><a href="MarkPreviewPanel/members-001.html#fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.draw_guard"><code>draw_guard</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; None</code></td>
+<td>Check the displayed pair before painting, including silent selector changes.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.invalidate"></span><a href="MarkPreviewPanel/members-001.html#fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.invalidate"><code>invalidate</code></a></td>
+<td>function</td>
+<td><code>(self, error: Exception) -&gt; None</code></td>
+<td>Discard the old drawing if either the displayed or incoming pair fails.</td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.keep"></span><a href="MarkPreviewPanel/members-001.html#fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.keep"><code>keep</code></a></td>
 <td>function</td>
 <td><code>(self, slot: Any) -&gt; Any</code></td>
@@ -2460,6 +2479,18 @@
 <td>function</td>
 <td><code>(self) -&gt; None</code></td>
 <td>Re-read bases and marks on the current master; keep the chosen pair when it still exists.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.selected_pair"></span><a href="MarkPreviewPanel/members-001.html#fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.selected_pair"><code>selected_pair</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; tuple&#91;str, str, str&#93;</code></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.source_values"></span><a href="MarkPreviewPanel/members-001.html#fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.source_values"><code>source_values</code></a></td>
+<td>function</td>
+<td><code>(self, package: Any, choices: tuple&#91;str, str, str&#93;) -&gt; tuple</code></td>
+<td>Check the drawn pair and raw attachment points.</td>
 </tr>
 </tbody>
 </table>

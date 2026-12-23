@@ -2344,8 +2344,7 @@ carried identical copies of <code>group_plan</code>, <code>validate_pairs</code>
 and <code>component_rows</code>, and the same writer body (<code>write_components</code> in
 Set Default Figures, <code>apply_pairs</code> in Make Lower Unicase, which differs
 only in its <code>replace_contours=True</code> default). This module holds them once,
-verbatim from Set Default Figures (the tests compare every function with
-both originals by AST).</p>
+including linked-metrics verification in the shared writer.</p>
 <p>The writer validates every pair before any change (plain base layer per
 master, unlocked target layers, no auto target or base of an auto glyph,
 no circular component), creates missing targets with FontLab's Add Glyph
@@ -2435,6 +2434,12 @@ figures-default repair, Scriptmix TODO:16).</p>
 <td>function</td>
 <td><code>(package: Any, pairs: list&#91;Pair&#93;) -&gt; dict&#91;str, dict&#91;str, Any&#93;&#93;</code></td>
 <td>Give targets the same per-side class memberships as their bases.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.derived_glyphs._component_sets.linked_preview"></span><a href="_component_sets/members-001.html#fontlabapp.studios.derived_glyphs._component_sets.linked_preview"><code>linked_preview</code></a></td>
+<td>function</td>
+<td><code>(package: Any, rows: list&#91;Any&#93;) -&gt; str</code></td>
+<td>Only existing target layers can have metrics expressions.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.derived_glyphs._component_sets.prepare"></span><a href="_component_sets/members-001.html#fontlabapp.studios.derived_glyphs._component_sets.prepare"><code>prepare</code></a></td>

@@ -2354,7 +2354,7 @@
 <code>plan</code> reads each named glyph's explicit layer on the chosen masters
 (<code>flGlyph.findLayer</code>; never <code>fgGlyph</code>), snapshots it with
 <code>native.snapshot</code> and runs <code>planner(name, master, snapshot)</code>. Missing,
-auto, planner-noted and hinted layers are skipped with a note; hinted layers
+auto, locked, planner-noted and hinted layers are skipped with a note; hinted layers
 are written only when the user ticks "Edit hinted layers anyway" or runs
 "Remove PostScript hints" (<code>fontui.remove_hints</code>). <code>ghost</code> simulates the
 plan for the preview glyph and draws it with <code>preview.set_overlay</code>.
@@ -2456,6 +2456,12 @@ reuses this class with its own name and labels.</p>
 <td>attribute</td>
 <td></td>
 <td>(shared captured text)</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.transform_studio.session.no_change"></span><a href="session/members-001.html#fontlabapp.studios.transform_studio.session.no_change"><code>no_change</code></a></td>
+<td>function</td>
+<td><code>(rows: Sequence&#91;Row&#93;) -&gt; str</code></td>
+<td>Keep distinct planner explanations when there is nothing to write.</td>
 </tr>
 </tbody>
 </table>

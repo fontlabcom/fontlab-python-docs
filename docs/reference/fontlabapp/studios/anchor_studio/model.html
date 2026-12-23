@@ -2356,9 +2356,9 @@ planner turns those pins (plus the layer's ink box and advance) into
 <code>problem</code> is shown and refused. Edits are <code>("set", name, (x, y))</code> (add the
 anchor or move the only anchor of that name), <code>("remove", index)</code> and
 <code>("rename", index, new)</code> where <code>index</code> is the pin's place in the snapshot.
-<code>verify</code> compares the stored anchors with the planned result within
-<code>TOLERANCE</code> and names every sub-unit move that FontLab rounded to no change
-(Scriptmix TODO:78), so the studio reports it instead of claiming success.
+<code>verify</code> compares every changed coordinate with the stored anchors and
+names sub-unit moves that FontLab rounded to no change, so the studio reports
+them instead of claiming success.
 Why: The planners reproduce the Scriptmix <code>Scripts/Anchors</code> tools; keeping
 them free of Qt and FontLab makes every rule unit-testable.
 Used by <code>fontlabapp.studios.anchor_studio.session</code> and <code>.tabs</code>.</p>
@@ -2507,12 +2507,6 @@ Used by <code>fontlabapp.studios.anchor_studio.session</code> and <code>.tabs</c
 <td></td>
 </tr>
 <tr>
-<td><span id="fontlabapp.studios.anchor_studio.model.TOLERANCE"></span><a href="model/members-001.html#fontlabapp.studios.anchor_studio.model.TOLERANCE"><code>TOLERANCE</code></a></td>
-<td>attribute</td>
-<td></td>
-<td></td>
-</tr>
-<tr>
 <td><span id="fontlabapp.studios.anchor_studio.model.bounds_changes"></span><a href="model/members-001.html#fontlabapp.studios.anchor_studio.model.bounds_changes"><code>bounds_changes</code></a></td>
 <td>function</td>
 <td><code>(facts: Facts, wanted: Sequence&#91;tuple&#91;str, str, float&#93;&#93;) -&gt; list&#91;Change&#93; &#124; str</code></td>
@@ -2630,7 +2624,7 @@ Used by <code>fontlabapp.studios.anchor_studio.session</code> and <code>.tabs</c
 <td><span id="fontlabapp.studios.anchor_studio.model.parse_names"></span><a href="model/members-001.html#fontlabapp.studios.anchor_studio.model.parse_names"><code>parse_names</code></a></td>
 <td>function</td>
 <td><code>(text: str) -&gt; list&#91;str&#93;</code></td>
-<td>Anchor names typed with commas, semicolons or spaces, in order, once each.</td>
+<td>Anchor names typed with commas or semicolons, in order, once each.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.anchor_studio.model.point_text"></span><a href="model/members-001.html#fontlabapp.studios.anchor_studio.model.point_text"><code>point_text</code></a></td>
@@ -2663,7 +2657,7 @@ Used by <code>fontlabapp.studios.anchor_studio.session</code> and <code>.tabs</c
 <td>An octagon of <code>&lt;code&gt;radius&lt;/code&gt;</code> around (x, y) for stacked anchors.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.studios.anchor_studio.model.rings_overlay"></span><a href="model/members-002.html#fontlabapp.studios.anchor_studio.model.rings_overlay"><code>rings_overlay</code></a></td>
+<td><span id="fontlabapp.studios.anchor_studio.model.rings_overlay"></span><a href="model/members-001.html#fontlabapp.studios.anchor_studio.model.rings_overlay"><code>rings_overlay</code></a></td>
 <td>function</td>
 <td><code>(pins: Sequence&#91;Pin&#93;, size: int) -&gt; Overlay</code></td>
 <td>One ring per stacked anchor, each a little larger, so three coincident anchors show three rings.</td>
@@ -2720,7 +2714,7 @@ Used by <code>fontlabapp.studios.anchor_studio.session</code> and <code>.tabs</c
 <td><span id="fontlabapp.studios.anchor_studio.model.verify"></span><a href="model/members-002.html#fontlabapp.studios.anchor_studio.model.verify"><code>verify</code></a></td>
 <td>function</td>
 <td><code>(where: str, before: Sequence&#91;Pin&#93;, edits: Sequence&#91;Edit&#93;, stored: Sequence&#91;Pin&#93;) -&gt; list&#91;str&#93;</code></td>
-<td>Problems after a write: missing/extra names, moves beyond <code>&lt;code&gt;TOLERANCE&lt;/code&gt;</code> and swallowed moves.</td>
+<td>Problems after a write: missing/extra names and any unstored changed coordinate.</td>
 </tr>
 </tbody>
 </table>

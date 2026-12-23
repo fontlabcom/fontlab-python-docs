@@ -2535,7 +2535,7 @@ Used by the tabs of <code>fontlabapp.studios.advance_widths</code>.</p>
 <td><span id="fontlabapp.studios.advance_widths.widths.live_fingerprint"></span><a href="widths/members-001.html#fontlabapp.studios.advance_widths.widths.live_fingerprint"><code>live_fingerprint</code></a></td>
 <td>function</td>
 <td><code>(package: Any, entries: list&#91;Any&#93;) -&gt; tuple &#124; None</code></td>
-<td>The same snapshot re-read from <code>&lt;code&gt;package&lt;/code&gt;</code> by name; None when a glyph or layer is gone.</td>
+<td>Read the live metrics, refusing missing, replaced or newly linked layers.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.advance_widths.widths.master_order"></span><a href="widths/members-001.html#fontlabapp.studios.advance_widths.widths.master_order"><code>master_order</code></a></td>
@@ -2612,7 +2612,7 @@ Used by the tabs of <code>fontlabapp.studios.advance_widths</code>.</p>
 <tr>
 <td><span id="fontlabapp.studios.advance_widths.widths.survey"></span><a href="widths/members-001.html#fontlabapp.studios.advance_widths.widths.survey"><code>survey</code></a></td>
 <td>function</td>
-<td><code>(glyphs: list&#91;Any&#93;, masters: list&#91;str&#93;, planner: Any, facts: Any) -&gt; list&#91;Any&#93;</code></td>
+<td><code>(glyphs: list&#91;Any&#93;, masters: list&#91;str&#93;, planner: Any, facts: Any, notes: dict &#124; None=None) -&gt; list&#91;Any&#93;</code></td>
 <td><code>&lt;code&gt;metrics.panel.model.survey&lt;/code&gt;&lt;code&gt;: one &lt;/code&gt;&lt;code&gt;Entry&lt;/code&gt;</code> per glyph and master, with skip notes.</td>
 </tr>
 <tr>

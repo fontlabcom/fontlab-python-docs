@@ -2400,6 +2400,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.core.history.glyphs.refresh_records" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        refresh_records
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.core.history.glyphs.refusal" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2707,7 +2718,9 @@ auto record is an auto owner; every component base gets the glyph as user.</p>
 changes (all layers of a glyph for renames and Unicode). <code>glyphs</code>: their
 owner glyphs. <code>mutate()</code>: the edit; return new native objects to notify,
 or <code>None</code>. <code>operation</code> and <code>facts</code>: the refusal policy (<code>facts</code>
-from a fresh <code>scan_auto_facts</code>). <code>allow_bases</code>: let bases of auto
+from a fresh <code>scan_auto_facts</code>). <code>"geometry"</code> also records the other
+glyphs that FontLab shifts for a linked sidebearing; use <code>"marks"</code> for
+anchors and hints: they cannot move the left side of a layer without components. <code>allow_bases</code>: let bases of auto
 composites through after the user agreed. <code>read_back()</code>: return one text
 per mismatch between font and plan. <code>settled</code>: refuse queued native
 updates (explicit opt-in; default False discloses pre-write ids in
@@ -2763,6 +2776,29 @@ a fault, not an empty result. The builder is returned as FontLab gives it.</p>
 <div class="doc doc-object doc-function">
 
 
+<h2 id="fontlabapp.core.history.glyphs.refresh_records" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">refresh_records</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">refresh_records</span><span class="p">(</span><span class="n">title</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n">layers</span><span class="p">:</span> <span class="n"><span title="collections.abc.Sequence">Sequence</span></span><span class="p">[</span><span class="n"><span title="typing.Any">Any</span></span><span class="p">],</span> <span class="n">glyphs</span><span class="p">:</span> <span class="n"><span title="collections.abc.Sequence">Sequence</span></span><span class="p">[</span><span class="n"><span title="typing.Any">Any</span></span><span class="p">],</span> <span class="n">native</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">shifted</span><span class="p">:</span> <span class="n"><span title="collections.abc.Sequence">Sequence</span></span><span class="p">[</span><span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span> <span class="o">=</span> <span class="p">())</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>After history init, capture transforms omitted by a font-level step.</p>
+<p>Master edits can supply several layers per glyph. Use the layer's owner
+to select the same wrapper that was initialised for this command.
+<code>shifted</code>: layers whose record is out of date although the numbers agree.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
 <h2 id="fontlabapp.core.history.glyphs.refusal" class="doc doc-heading">
             <span class="doc doc-object-name doc-function-name">refusal</span>
 
@@ -2781,7 +2817,7 @@ a fault, not an empty result. The builder is returned as FontLab gives it.</p>
         <p>Return why <code>operation</code> must not edit glyph <code>name</code>, or <code>""</code>.</p>
 <p>Texts: <code>"has auto layers"</code> for an auto owner (every operation);
 <code>"base of auto X, Y…"</code> for a base of auto composites (<code>"rename"</code>,
-<code>"unicode"</code>, <code>"geometry"</code>, unless <code>allow_bases</code>). An unknown
+<code>"unicode"</code>, <code>"geometry"</code>, <code>"marks"</code>, unless <code>allow_bases</code>). An unknown
 operation raises <code>ValueError</code>.</p>
 
 

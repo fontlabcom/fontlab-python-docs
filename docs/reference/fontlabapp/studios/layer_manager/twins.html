@@ -2352,8 +2352,8 @@
         <p>Twins tab: the Scriptmix "Master Twins" (Scripts/Masters/).</p>
 <p>Copy the chosen content kinds (contours, components, anchors, metrics)
 of the selected glyphs, or all glyphs, from one master layer to another.
-The planning, component-graph check and <code>CopyContent</code> editor are the
-original's, verbatim: refused pairs are listed as "kept: <reason>" and
+The planner keeps locked destination outlines when copying contours.
+Refused pairs are listed as "kept: <reason>" and
 removed components keep their history alive (<code>retain</code>). Copy plans
 again, refuses a plan that differs from the list, and writes every target
 layer as ONE <code>Layer Manager: copy twins &lt;subject&gt;</code> Undo step through
@@ -2434,12 +2434,6 @@ read back after), as <code>contours.writer.apply_work</code> did.</p>
 <td>(shared captured text)</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.studios.layer_manager.twins.catalog"></span><a href="twins/members-001.html#fontlabapp.studios.layer_manager.twins.catalog"><code>catalog</code></a></td>
-<td>attribute</td>
-<td></td>
-<td></td>
-</tr>
-<tr>
 <td><span id="fontlabapp.studios.layer_manager.twins.check_component_graph"></span><a href="twins/members-001.html#fontlabapp.studios.layer_manager.twins.check_component_graph"><code>check_component_graph</code></a></td>
 <td>function</td>
 <td><code>(package: Any, work: list&#91;Any&#93;, master: str, roots: list&#91;str&#93;) -&gt; None</code></td>
@@ -2471,12 +2465,6 @@ read back after), as <code>contours.writer.apply_work</code> did.</p>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.layer_manager.twins.outlines"></span><a href="deliver/members-001.html#fontlabapp.studios.layer_manager.deliver.outlines"><code>outlines</code></a></td>
-<td>attribute</td>
-<td></td>
-<td>(shared captured text)</td>
-</tr>
-<tr>
-<td><span id="fontlabapp.studios.layer_manager.twins.selection"></span><a href="deliver/members-001.html#fontlabapp.studios.layer_manager.deliver.selection"><code>selection</code></a></td>
 <td>attribute</td>
 <td></td>
 <td>(shared captured text)</td>

@@ -2411,10 +2411,32 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlab_fontport.host.NativeFontBackend.get_master_groups" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_master_groups
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlab_fontport.host.NativeFontBackend.get_master_kerning" class="md-nav__link">
     <span class="md-ellipsis">
       
         get_master_kerning
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlab_fontport.host.NativeFontBackend.get_unresolved_kerning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_unresolved_kerning
       
     </span>
   </a>
@@ -2944,6 +2966,26 @@
 <div class="doc doc-object doc-function">
 
 
+<h2 id="fontlab_fontport.host.NativeFontBackend.get_master_groups" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">get_master_groups</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">get_master_groups</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Return the groups used by this master's pairs, or None for other layers.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
 <h2 id="fontlab_fontport.host.NativeFontBackend.get_master_kerning" class="doc doc-heading">
             <span class="doc doc-object-name doc-function-name">get_master_kerning</span>
 
@@ -2955,6 +2997,26 @@
     <div class="doc doc-contents first">
 
         <p>Kerning of master <code>name</code> via flPackage.kerning(name); None if not a master.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlab_fontport.host.NativeFontBackend.get_unresolved_kerning" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">get_unresolved_kerning</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">get_unresolved_kerning</span><span class="p">(</span><span class="n">master</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="UnresolvedKerningPair (fontlab_fontport.kerning.UnresolvedKerningPair)" href="../../kerning/UnresolvedKerningPair.html#fontlab_fontport.kerning.UnresolvedKerningPair">UnresolvedKerningPair</a></span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Use the same default master as get_kerning unless one is specified.</p>
 
 
     </div>

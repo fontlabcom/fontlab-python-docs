@@ -2728,6 +2728,11 @@ that an external MCP client uses, without a network connection or a token.</p>
 <td>Return the kerning value for a left/right pair on a font master.</td>
 </tr>
 <tr>
+<td><span id="fontpr.get_layer_geometry"></span><a href="fontpr/members-001.html#fontpr.get_layer_geometry"><code>get_layer_geometry</code></a></td>
+<td><code>(&#42;, glyph&#95;name: str, layer&#95;name: str &#124; None=None, font&#95;id: int &#124; None=None, font&#95;name: str &#124; None=None) -&gt; di…</code></td>
+<td>Read an outline layer’s mask and bones as writable VFJ, including bones metadata.</td>
+</tr>
+<tr>
 <td><span id="fontpr.get_layer_hints"></span><a href="fontpr/members-001.html#fontpr.get_layer_hints"><code>get_layer_hints</code></a></td>
 <td><code>(&#42;, glyph&#95;name: str, font&#95;id: int &#124; None=None, font&#95;name: str &#124; None=None, layer&#95;name: str &#124; None=None, offse…</code></td>
 <td>Read stored PostScript stem/ghost hints on one glyph layer without outlines or whole-glyph JSON.</td>
@@ -2798,7 +2803,7 @@ that an external MCP client uses, without a network connection or a token.</p>
 <td>Create a new FontLab font containing .notdef only.</td>
 </tr>
 <tr>
-<td><span id="fontpr.open_font"></span><a href="fontpr/members-001.html#fontpr.open_font"><code>open_font</code></a></td>
+<td><span id="fontpr.open_font"></span><a href="fontpr/members-002.html#fontpr.open_font"><code>open_font</code></a></td>
 <td><code>(&#42;, path: str) -&gt; Any</code></td>
 <td>Open a font file in FontLab 9.</td>
 </tr>
@@ -2871,6 +2876,11 @@ that an external MCP client uses, without a network connection or a token.</p>
 <td><span id="fontpr.set_kerning_pair"></span><a href="fontpr/members-002.html#fontpr.set_kerning_pair"><code>set_kerning_pair</code></a></td>
 <td><code>(&#42;, left: str, right: str, value: float, font&#95;id: int &#124; None=None, font&#95;name: str &#124; None=None, master&#95;name: s…</code></td>
 <td>Set the kerning value for a left/right pair on a font master.</td>
+</tr>
+<tr>
+<td><span id="fontpr.set_layer_geometry"></span><a href="fontpr/members-002.html#fontpr.set_layer_geometry"><code>set_layer_geometry</code></a></td>
+<td><code>(&#42;, glyph&#95;name: str, layer&#95;name: str &#124; None=None, font&#95;id: int &#124; None=None, font&#95;name: str &#124; None=None, mask:…</code></td>
+<td>Supply at least one of <code>mask</code> or <code>bones</code> as VFJ to replace the supplied collections in one Undo step.</td>
 </tr>
 <tr>
 <td><span id="fontpr.set_lookups"></span><a href="fontpr/members-002.html#fontpr.set_lookups"><code>set_lookups</code></a></td>

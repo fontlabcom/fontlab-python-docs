@@ -2404,10 +2404,16 @@ payload are rebuilt. Native mapping/history preservation needs separate proof.</
 <td>Fence transitive automatic dependencies without an unbounded graph walk.</td>
 </tr>
 <tr>
+<td><span id="fontlabapp.masters.background.clear.model.eligible"></span><a href="model/members-001.html#fontlabapp.masters.background.clear.model.eligible"><code>eligible</code></a></td>
+<td>function</td>
+<td><code>(source: Snapshot, masters: bool, deadline: float) -&gt; tuple&#91;tuple&#91;Removal, ...&#93;, tuple&#91;str, ...&#93;&#93;</code></td>
+<td>Use one plan for preview and writing, grouping both masks of each owner.</td>
+</tr>
+<tr>
 <td><span id="fontlabapp.masters.background.clear.model.plan"></span><a href="model/members-001.html#fontlabapp.masters.background.clear.model.plan"><code>plan</code></a></td>
 <td>function</td>
 <td><code>(source: Snapshot, masters: bool, deadline: float &#124; None=None) -&gt; tuple&#91;Removal, ...&#93;</code></td>
-<td>Preserve font/layer order; reject unrepresentable relationships prewrite.</td>
+<td>Return the same safe removals as the preview, without its skip report.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.masters.background.clear.model.show_all"></span><a href="model/members-001.html#fontlabapp.masters.background.clear.model.show_all"><code>show_all</code></a></td>

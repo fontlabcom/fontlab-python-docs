@@ -2290,17 +2290,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#fontlabapp.studios.mark_attachment._shared.STALE" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        STALE
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#fontlabapp.studios.mark_attachment._shared.apply" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2393,28 +2382,6 @@
 
 </div>
 
-<div class="doc doc-object doc-attribute">
-
-
-
-<h2 id="fontlabapp.studios.mark_attachment._shared.STALE" class="doc doc-heading">
-            <span class="doc doc-object-name doc-attribute-name">STALE</span>
-
-
-  <span class="doc doc-labels">
-      <small class="doc doc-label doc-label-module-attribute"><code>module-attribute</code></small>
-  </span>
-
-</h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="n">STALE</span>
-</code></pre></div>
-
-    <div class="doc doc-contents first">
-
-    </div>
-
-</div>
-
 <div class="doc doc-object doc-function">
 
 
@@ -2439,8 +2406,7 @@
     <div class="doc doc-contents first">
 
         <p>Write exactly the edits of <code>dry</code> as one named Undo step through <code>tool.shell.history</code>.</p>
-<p><code>edit</code> has <code>prepare(layer, edits)</code>, <code>write(layer, steps)</code> and
-<code>check(prepared, before)</code> (the original writer's read-back). A live plan
+<p><code>edit</code> supplies the original writer's write and read-back steps. A live plan
 that differs from <code>dry</code> raises <code>ValueError(STALE)</code> before any write.
 Return True when FontLab committed; a refusal stays in the status line.</p>
 

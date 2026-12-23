@@ -2350,8 +2350,9 @@
     <div class="doc doc-contents first">
 
         <p>Backups tab, Back up mode: the Scriptmix "Duplicate Current Layer" (Scripts/Masters/).</p>
-<p>Clone master layers of the selected glyphs into "<master> backup <suffix>"
-layers. The backup naming is the App's shared rule
+<p>Clone displayed layers or master layers of the selected glyphs into "<master> backup <suffix>"
+layers. Unassociated layers use "(<layer>)" in place of the master.
+The backup naming is the App's shared rule
 (<code>masters.inspect.model.backup_master</code>/<code>backup_layer_name</code>, custom
 suffixes, legacy <code>@</code> and overlapping names, exact-case prefixes,
 casefolded master names refused), reused, not copied. The table lists
@@ -2459,6 +2460,12 @@ not automatic layers (<code>isMasterLayer</code>/<code>autoLayer</code> stay Fal
 <td>Clone each layer, name the clone, add it to its glyph.</td>
 </tr>
 <tr>
+<td><span id="fontlabapp.studios.layer_manager._duplicate.mask_api"></span><a href="_duplicate/members-001.html#fontlabapp.studios.layer_manager._duplicate.mask_api"><code>mask_api</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios.layer_manager._duplicate.masters_api"></span><a href="_duplicate/members-001.html#fontlabapp.studios.layer_manager._duplicate.masters_api"><code>masters_api</code></a></td>
 <td>attribute</td>
 <td></td>
@@ -2467,8 +2474,14 @@ not automatic layers (<code>isMasterLayer</code>/<code>autoLayer</code> stay Fal
 <tr>
 <td><span id="fontlabapp.studios.layer_manager._duplicate.plan_rows"></span><a href="_duplicate/members-001.html#fontlabapp.studios.layer_manager._duplicate.plan_rows"><code>plan_rows</code></a></td>
 <td>function</td>
-<td><code>(package: Any, names: Sequence&#91;str&#93;, masters: Sequence&#91;str&#93;, suffix: str, facts: Any) -&gt; list&#91;Any&#93;</code></td>
-<td>The original <code>&lt;code&gt;BackupPanel.plan&amp;#95;rows&lt;/code&gt;</code>: (glyph, layer or None, name, note) per row.</td>
+<td><code>(package: Any, names: Sequence&#91;str&#93;, masters: Sequence&#91;str&#93;, suffix: str, facts: Any, displayed: Any=None) -&gt;…</code></td>
+<td>Plan one backup per distinct displayed layer or requested master.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.layer_manager._duplicate.selection_api"></span><a href="_duplicate/members-001.html#fontlabapp.studios.layer_manager._duplicate.selection_api"><code>selection_api</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
 </tr>
 </tbody>
 </table>

@@ -2359,9 +2359,9 @@ helpers for the clipboard JSON calls.</p>
 FontLab 9.1.9812 (2026-11-16): every <code>NEW_IN_9_1</code> member exists by
 <code>hasattr</code> (<code>flPackage.info</code> members checked on a real font's <code>info</code>) and
 <code>fgBrush.size</code> is absent; <code>QtCore.QByteArray(raw)</code> round-trips through
-<code>getObjectsFromJsonData</code>. Passing a Python <code>bytes</code> object to
-<code>getObjectsFromJsonData</code> crashes FontLab (SIGBUS in the native QByteArray
-converter). Behavior (<code>penParameters</code> writes, <code>expandStroke</code>, <code>makeStroke</code>,
+<code>getObjectsFromJsonData</code>. Passing <code>bytes</code> caused SIGBUS on that build.
+Since 9.1.9813 the converter also accepts <code>bytes</code>, <code>bytearray</code> and <code>str</code>.
+Behavior (<code>penParameters</code> writes, <code>expandStroke</code>, <code>makeStroke</code>,
 presentation overrides, refresh calls) is read from the source and not
 live-verified.</p>
 

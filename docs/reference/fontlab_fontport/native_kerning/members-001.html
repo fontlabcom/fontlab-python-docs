@@ -2290,6 +2290,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlab_fontport.native_kerning.read_unresolved_kerning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        read_unresolved_kerning
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlab_fontport.native_kerning.target_master" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2346,18 +2357,33 @@
 
 
 </h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">read_kerning</span><span class="p">(</span><span class="n">package</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">master</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="Pair
-
-
-  
-      module-attribute
-   (fontlab_fontport.kerning.Pair)" href="../kerning/members-001.html#fontlab_fontport.kerning.Pair">Pair</a></span><span class="p">,</span> <span class="n"><span title="int">int</span></span> <span class="o">|</span> <span class="n"><span title="float">float</span></span><span class="p">]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">read_kerning</span><span class="p">(</span><span class="n">package</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">master</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="KerningSnapshot (fontlab_fontport.kerning.KerningSnapshot)" href="../kerning/KerningSnapshot.html#fontlab_fontport.kerning.KerningSnapshot">KerningSnapshot</a></span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
 
-        <p>Read explicit presence from items(), preserving zero and fractions.</p>
+        <p>Read resolved explicit pairs from items(), preserving zero and fractions.</p>
 <p><code>master</code> selects <code>flPackage.kerning(master)</code>; None is the current master.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlab_fontport.native_kerning.read_unresolved_kerning" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">read_unresolved_kerning</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">read_unresolved_kerning</span><span class="p">(</span><span class="n">package</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">master</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="UnresolvedKerningPair (fontlab_fontport.kerning.UnresolvedKerningPair)" href="../kerning/UnresolvedKerningPair.html#fontlab_fontport.kerning.UnresolvedKerningPair">UnresolvedKerningPair</a></span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Return pairs omitted from read_kerning, with both raw native IDs.</p>
 
 
     </div>
@@ -2397,7 +2423,7 @@
 
     <div class="doc doc-contents first">
 
-        <p>Replace explicit pairs after complete preflight, with first Undo/Redo.</p>
+        <p>Replace resolved explicit pairs after preflight, with first Undo/Redo.</p>
 <p>Native setters and history round fractions, so edits requiring fractional
 history are refused before mutation. Zero entries are seeded nonzero then
 scaled to zero; all nonzero pairs are restored inside the same checkpoint.

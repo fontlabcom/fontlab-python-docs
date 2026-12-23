@@ -2385,8 +2385,14 @@
 <tr>
 <td><span id="fontlabapp.studios.font_audit.session.Studio.__init__"></span><a href="Studio/members-001.html#fontlabapp.studios.font_audit.session.Studio.__init__"><code>__init__</code></a></td>
 <td>function</td>
-<td><code>(self, shell: Any, &#42;, font: Callable&#91;&#91;&#93;, Any&#93; &#124; None=None, package: Callable&#91;&#91;&#93;, Any&#93; &#124; None=None, read: Call…</code></td>
+<td><code>(self, shell: Any, &#42;, font: Callable&#91;&#91;&#93;, Any&#93; &#124; None=None, package: Callable&#91;&#91;&#93;, Any&#93; &#124; None=None, bind&#95;packa…</code></td>
 <td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.font_audit.session.Studio.capture"></span><a href="Studio/members-001.html#fontlabapp.studios.font_audit.session.Studio.capture"><code>capture</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; None</code></td>
+<td>Read one fresh report snapshot, discarding the previous one on error.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.font_audit.session.Studio.check"></span><a href="Studio/members-001.html#fontlabapp.studios.font_audit.session.Studio.check"><code>check</code></a></td>
@@ -2401,10 +2407,16 @@
 <td>(shared captured text)</td>
 </tr>
 <tr>
+<td><span id="fontlabapp.studios.font_audit.session.Studio.refresh"></span><a href="Studio/members-001.html#fontlabapp.studios.font_audit.session.Studio.refresh"><code>refresh</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; None</code></td>
+<td>Restore the current selection after the background reports finish.</td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios.font_audit.session.Studio.reload"></span><a href="Studio/members-001.html#fontlabapp.studios.font_audit.session.Studio.reload"><code>reload</code></a></td>
 <td>function</td>
 <td><code>(self) -&gt; &#95;records.Catalogue &#124; None</code></td>
-<td>Read the current package once and refresh every tab; None with no font or on failure.</td>
+<td>Read the current package once and refresh every tab.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.font_audit.session.Studio.say"></span><a href="Studio/members-001.html#fontlabapp.studios.font_audit.session.Studio.say"><code>say</code></a></td>
@@ -2415,8 +2427,8 @@
 <tr>
 <td><span id="fontlabapp.studios.font_audit.session.Studio.select"></span><a href="Studio/members-001.html#fontlabapp.studios.font_audit.session.Studio.select"><code>select</code></a></td>
 <td>function</td>
-<td><code>(self, names: Any, package&#95;id: Any) -&gt; list&#91;str&#93;</code></td>
-<td>Select exactly <code>&lt;code&gt;names&lt;/code&gt;</code> in the Font window of the scanned font (replace, not add).</td>
+<td><code>(self, names: Any, package&#95;id: Any, &#42;, add: bool=False) -&gt; list&#91;str&#93;</code></td>
+<td>Use the shared writer's non-clearing Add path for label groups.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.font_audit.session.Studio.show_glyphs"></span><a href="Studio/members-001.html#fontlabapp.studios.font_audit.session.Studio.show_glyphs"><code>show_glyphs</code></a></td>

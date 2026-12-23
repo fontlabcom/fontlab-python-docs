@@ -2340,7 +2340,8 @@
 
         <p>Whole-font physical layer/mask mapping, without creating any background.</p>
 <p>Native getMaskLayer(False) reverses direction on mask objects. Only foreground
-entries call it. Declared master names, not interpolatable auxiliary-name flags,
+entries call it. An embedded mask is a flag of its layer, not a background id:
+its view carries the layer's own id. Declared master names, not interpolatable auxiliary-name flags,
 identify the original master-only scope. Captured facts fence mapping and dates;
 they do not claim arbitrary getter/cache or unenumerable metadata preservation.</p>
 

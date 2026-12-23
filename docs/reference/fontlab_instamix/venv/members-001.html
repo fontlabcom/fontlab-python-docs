@@ -2279,6 +2279,17 @@
     <ul class="md-nav__list" data-md-component="toc">
       
         <li class="md-nav__item">
+  <a href="#fontlab_instamix.venv.MINOR_LINK" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MINOR_LINK
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlab_instamix.venv.PROBE" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2316,6 +2327,17 @@
     <span class="md-ellipsis">
       
         create
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlab_instamix.venv.on_minor_link" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        on_minor_link
       
     </span>
   </a>
@@ -2392,6 +2414,28 @@
 <h1 id="fontlab_instamixvenv-declarations-001">fontlab_instamix.venv · declarations 001</h1>
 <p><a href="../venv.html#fontlab_instamix.venv">Back to <code>fontlab_instamix.venv</code></a></p>
 
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h2 id="fontlab_instamix.venv.MINOR_LINK" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">MINOR_LINK</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-module-attribute"><code>module-attribute</code></small>
+  </span>
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">MINOR_LINK</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+    </div>
+
+</div>
 
 <div class="doc doc-object doc-attribute">
 
@@ -2487,6 +2531,29 @@
 <div class="doc doc-object doc-function">
 
 
+<h2 id="fontlab_instamix.venv.on_minor_link" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">on_minor_link</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">on_minor_link</span><span class="p">(</span><span class="n">folder</span><span class="p">:</span> <span class="n"><span title="pathlib.Path">Path</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="bool">bool</span></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Whether the environment's <code>pyvenv.cfg</code> home is a uv minor-version link.</p>
+<p>uv names that link <code>cpython-3.11-windows-...</code>; the real install beside it
+is <code>cpython-3.11.9-windows-...</code>. Environments made by instamix before
+1.0.12 point at the link, which FontLab's child processes cannot open.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
 <h2 id="fontlab_instamix.venv.path" class="doc doc-heading">
             <span class="doc doc-object-name doc-function-name">path</span>
 
@@ -2558,10 +2625,17 @@
 
   
       dataclass
-   (fontlab_instamix.env.Target)" href="../env/Target.html#fontlab_instamix.env.Target">Target</a></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="str">str</span></span>
+   (fontlab_instamix.env.Target)" href="../env/Target.html#fontlab_instamix.env.Target">Target</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">host</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="str">str</span></span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
+
+        <p>uv interpreter request for <code>target</code>.</p>
+<p>For Windows inside FontLab the exact host version (<code>3.11.9</code>) is
+requested. uv then uses that patch install directly instead of its
+<code>cpython-3.11-...</code> minor-version link, a directory junction that
+processes started by FontLab cannot traverse (os error 448). Other
+platforms keep the minor-version request.</p>
 
 
     </div>

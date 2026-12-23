@@ -2338,11 +2338,13 @@
 
     <div class="doc doc-contents first">
 
-        <p>Whether an edit to a shape's contours would change another glyph's outline.</p>
-<p>What: <code>element_shared(shape, layer)</code> is True only when the shape's
-<code>shapeData.referenceCount</code> exceeds 1 plus the component shapes that use
-this glyph's same-name layer; <code>sharing_operation()</code> memoises the user counts
-for one scan, plan or apply pass.
+        <p>Whether an edit to a shape's contours would change another glyph's outline or be lost.</p>
+<p>What: <code>element_shared(shape, layer)</code> is True in two cases only. The shape is
+made from other elements (<code>includesList</code>: a group, smart corner or stroke), so
+FontLab makes its contours again and drops the edit. Or the shape's
+<code>shapeData.referenceCount</code> exceeds 1 plus the component shapes that use this
+glyph's same-name layer. <code>sharing_operation()</code> memoises the user counts for
+one scan, plan or apply pass.
 Why: FontLab counts every component shape that points at a glyph's layer in
 the element's reference count (a plain <code>a</code> used by 33 composites reads 34;
 on Lato Hairline a composite holding two <code>acute</code> components adds two).
@@ -2407,13 +2409,13 @@ active, and it is module-global, so use it from the FontLab main thread only.</p
 <td><span id="fontlabapp.core.sharing.element_shared"></span><a href="sharing/members-001.html#fontlabapp.core.sharing.element_shared"><code>element_shared</code></a></td>
 <td>function</td>
 <td><code>(shape: Any, layer: Any=None, package: Any=None) -&gt; bool</code></td>
-<td>Return True when editing <code>&lt;code&gt;shape&lt;/code&gt;</code>'s contours would change another glyph.</td>
+<td>Return True when editing <code>&lt;code&gt;shape&lt;/code&gt;</code>'s contours would change another glyph or be lost.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.core.sharing.sharing_operation"></span><a href="sharing/members-001.html#fontlabapp.core.sharing.sharing_operation"><code>sharing_operation</code></a></td>
 <td>function</td>
 <td><code>() -&gt; Iterator&#91;None&#93;</code></td>
-<td>Memoise component-user counts for one scan, planning or apply pass.</td>
+<td>Memoise user counts and stored component facts for one scan, planning or apply pass.</td>
 </tr>
 </tbody>
 </table>

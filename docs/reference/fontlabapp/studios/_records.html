@@ -2440,8 +2440,14 @@ FontGate attribute is probed. Read-only and Qt-free. Used by
 <tr>
 <td><span id="fontlabapp.studios._records.glyph_records"></span><a href="_records/members-001.html#fontlabapp.studios._records.glyph_records"><code>glyph_records</code></a></td>
 <td>function</td>
-<td><code>(package: Any) -&gt; list&#91;tuple&#91;str, list&#91;int&#93;&#93;&#93;</code></td>
+<td><code>(package: Any, &#42;, check: Callable&#91;&#91;&#93;, None&#93; &#124; None=None) -&gt; list&#91;tuple&#91;str, list&#91;int&#93;&#93;&#93;</code></td>
 <td><code>&lt;code&gt;&amp;#91;(name, &amp;#91;code, ...&amp;#93;)&amp;#93;&lt;/code&gt;</code> in legacy font order; the Font Info copies' contract.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._records.layer_content"></span><a href="_records/members-001.html#fontlabapp.studios._records.layer_content"><code>layer_content</code></a></td>
+<td>function</td>
+<td><code>(layer: Any, &#42;, contours: bool=True, components: bool=True, anchors: bool=True, metrics: bool=True) -&gt; tuple</code></td>
+<td>Freeze just the content to copy or replace, ignoring node selection.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios._records.skipped"></span><a href="_records/members-001.html#fontlabapp.studios._records.skipped"><code>skipped</code></a></td>

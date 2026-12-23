@@ -2323,6 +2323,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.studios.layer_manager._use_master.master_of" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        master_of
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.studios.layer_manager._use_master.plan_layers" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2411,9 +2422,9 @@
 
     <div class="doc doc-contents first">
 
-        <p>Rename all planned layers in ONE Undo step; restore the names on failure (the original's).</p>
-<p>The step goes through <code>tool.shell.history</code> titled <code>title</code> with
-every renamed layer as a target (None when refused).</p>
+        <p>Swap all planned layers in ONE Undo step; None when refused.</p>
+<p>Old "@" backups first lose the "@" in a step named <code>Before &lt;title&gt;</code>, so
+that no name is left that Undo of the swap can cut.</p>
 
 
     </div>
@@ -2465,19 +2476,41 @@ Every other layer uses "mask.<layer name>".</p>
 <div class="doc doc-object doc-function">
 
 
+<h2 id="fontlabapp.studios.layer_manager._use_master.master_of" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">master_of</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">master_of</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n">masters</span><span class="p">:</span> <span class="n"><span title="collections.abc.Sequence">Sequence</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>The master of an alternate layer, or of a plain or old "@" backup.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
 <h2 id="fontlabapp.studios.layer_manager._use_master.plan_layers" class="doc doc-heading">
             <span class="doc doc-object-name doc-function-name">plan_layers</span>
 
 
 </h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">plan_layers</span><span class="p">(</span><span class="n">package</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">names</span><span class="p">:</span> <span class="n"><span title="collections.abc.Sequence">Sequence</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n">layer_name</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n">stamp</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">plan_layers</span><span class="p">(</span><span class="n">package</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">names</span><span class="p">:</span> <span class="n"><span title="collections.abc.Sequence">Sequence</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n">layer_name</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n">stamp</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n">skipped</span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]]</span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
 
         <p>The original <code>plan()</code> for layer <code>layer_name</code> of each glyph in <code>names</code> that has it.</p>
 <p>The per-layer checks and refusals are the original's, verbatim (the
-selection capture is replaced by the chosen layer name).</p>
+selection capture is replaced by the chosen layer name). A glyph with a
+locked "@" layer that Undo would cut to an existing name goes to <code>skipped</code>
+as (glyph name, layer name); ValueError when no other glyph is left.</p>
 
 
     </div>

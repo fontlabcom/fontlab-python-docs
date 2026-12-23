@@ -2408,10 +2408,10 @@ Used by the tabs of <code>fontlabapp.studios.anchor_transfer</code>.</p>
 </thead>
 <tbody>
 <tr>
-<td><span id="fontlabapp.studios.anchor_transfer.transfer.ALLOW_AUTO_LABEL"></span><a href="../../metrics/panel/model/members-001.html#fontlabapp.metrics.panel.model.ALLOW_AUTO_LABEL"><code>ALLOW_AUTO_LABEL</code></a></td>
+<td><span id="fontlabapp.studios.anchor_transfer.transfer.ALLOW_AUTO_LABEL"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.ALLOW_AUTO_LABEL"><code>ALLOW_AUTO_LABEL</code></a></td>
 <td>attribute</td>
 <td></td>
-<td>(shared captured text)</td>
+<td></td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.anchor_transfer.transfer.ALL_MASTERS"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.ALL_MASTERS"><code>ALL_MASTERS</code></a></td>
@@ -2444,7 +2444,19 @@ Used by the tabs of <code>fontlabapp.studios.anchor_transfer</code>.</p>
 <td></td>
 </tr>
 <tr>
+<td><span id="fontlabapp.studios.anchor_transfer.transfer.DOUBLE"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.DOUBLE"><code>DOUBLE</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios.anchor_transfer.transfer.MODES"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.MODES"><code>MODES</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.anchor_transfer.transfer.MYANMAR"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.MYANMAR"><code>MYANMAR</code></a></td>
 <td>attribute</td>
 <td></td>
 <td></td>
@@ -2480,13 +2492,13 @@ Used by the tabs of <code>fontlabapp.studios.anchor_transfer</code>.</p>
 <td>(shared captured text)</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.studios.anchor_transfer.transfer.SAME_FONT"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.SAME_FONT"><code>SAME_FONT</code></a></td>
+<td><span id="fontlabapp.studios.anchor_transfer.transfer.SCALE_LABEL"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.SCALE_LABEL"><code>SCALE_LABEL</code></a></td>
 <td>attribute</td>
 <td></td>
 <td></td>
 </tr>
 <tr>
-<td><span id="fontlabapp.studios.anchor_transfer.transfer.SCALE_LABEL"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.SCALE_LABEL"><code>SCALE_LABEL</code></a></td>
+<td><span id="fontlabapp.studios.anchor_transfer.transfer.SINGLE"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.SINGLE"><code>SINGLE</code></a></td>
 <td>attribute</td>
 <td></td>
 <td></td>
@@ -2496,6 +2508,12 @@ Used by the tabs of <code>fontlabapp.studios.anchor_transfer</code>.</p>
 <td>attribute</td>
 <td></td>
 <td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.anchor_transfer.transfer.anchor_snapshot"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.anchor_snapshot"><code>anchor_snapshot</code></a></td>
+<td>function</td>
+<td><code>(layer: Any) -&gt; tuple</code></td>
+<td>Raw coordinates and writable pin metadata used by a preview.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.anchor_transfer.transfer.anchor_writer"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.anchor_writer"><code>anchor_writer</code></a></td>
@@ -2528,6 +2546,18 @@ Used by the tabs of <code>fontlabapp.studios.anchor_transfer</code>.</p>
 <td>Every glyph of the current font, as Derive Anchors From Components read it.</td>
 </tr>
 <tr>
+<td><span id="fontlabapp.studios.anchor_transfer.transfer.catalog_rows"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.catalog_rows"><code>catalog_rows</code></a></td>
+<td>function</td>
+<td><code>() -&gt; list&#91;tuple&#91;str, str, str&#93;&#93;</code></td>
+<td>The glyph catalogue rows used for Unicode routing.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.anchor_transfer.transfer.check_source"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.check_source"><code>check_source</code></a></td>
+<td>function</td>
+<td><code>(tool: Any) -&gt; None</code></td>
+<td>Keep delayed previews and writes on the captured font and master.</td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios.anchor_transfer.transfer.coefficients"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.coefficients"><code>coefficients</code></a></td>
 <td>function</td>
 <td><code>(shape: Any) -&gt; Matrix</code></td>
@@ -2544,6 +2574,12 @@ Used by the tabs of <code>fontlabapp.studios.anchor_transfer</code>.</p>
 <td>function</td>
 <td><code>(source: Any, scale: bool, replace: bool) -&gt; Callable&#91;..., list&#91;Any&#93;&#93;</code></td>
 <td>Planner for <code>&lt;code&gt;collect&lt;/code&gt;</code>: the source glyph is skipped, missing source layers too.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.anchor_transfer.transfer.copy_unstored"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.copy_unstored"><code>copy_unstored</code></a></td>
+<td>function</td>
+<td><code>(work: list, before: list&#91;tuple&#93;, &#42;, dx: float=0.0) -&gt; list&#91;str&#93;</code></td>
+<td>Read back Copy From Glyph's last-pin moves and single removals.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.anchor_transfer.transfer.crossfont"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.crossfont"><code>crossfont</code></a></td>
@@ -2626,50 +2662,62 @@ Used by the tabs of <code>fontlabapp.studios.anchor_transfer</code>.</p>
 <tr>
 <td><span id="fontlabapp.studios.anchor_transfer.transfer.fonts_preview"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.fonts_preview"><code>fonts_preview</code></a></td>
 <td>function</td>
-<td><code>(source: int, destination: int, source&#95;layer: str, destination&#95;layer: str, only&#95;selected: bool, options: Any)…</code></td>
-<td>Capture both fonts and list every edit <code>&lt;code&gt;copy&amp;#95;layer&lt;/code&gt;</code> plans (no native name normalisation).</td>
+<td><code>(source: int, destination: int, source&#95;layer: str, destination&#95;layer: str, only&#95;selected: bool, options: Any,…</code></td>
+<td>List the exact destination names after native collision handling.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.studios.anchor_transfer.transfer.history"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.history"><code>history</code></a></td>
+<td><span id="fontlabapp.studios.anchor_transfer.transfer.glyph_snapshot"></span><a href="transfer/members-002.html#fontlabapp.studios.anchor_transfer.transfer.glyph_snapshot"><code>glyph_snapshot</code></a></td>
+<td>function</td>
+<td><code>(glyph: Any, masters: Iterable&#91;str&#93;) -&gt; tuple</code></td>
+<td>Freeze every requested source layer, including pin metadata.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.anchor_transfer.transfer.history"></span><a href="transfer/members-002.html#fontlabapp.studios.anchor_transfer.transfer.history"><code>history</code></a></td>
 <td>attribute</td>
 <td></td>
 <td></td>
 </tr>
 <tr>
-<td><span id="fontlabapp.studios.anchor_transfer.transfer.import_changes"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.import_changes"><code>import_changes</code></a></td>
+<td><span id="fontlabapp.studios.anchor_transfer.transfer.import_changes"></span><a href="transfer/members-002.html#fontlabapp.studios.anchor_transfer.transfer.import_changes"><code>import_changes</code></a></td>
 <td>function</td>
 <td><code>(layer: Any, values: dict&#91;str, tuple&#91;float, float&#93;&#93;) -&gt; list&#91;anchor&#95;writer.Change&#93;</code></td>
 <td>Keep equal points untouched; refuse repeated target names through the writer.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.studios.anchor_transfer.transfer.layer_evidence"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.layer_evidence"><code>layer_evidence</code></a></td>
+<td><span id="fontlabapp.studios.anchor_transfer.transfer.layer_evidence"></span><a href="transfer/members-002.html#fontlabapp.studios.anchor_transfer.transfer.layer_evidence"><code>layer_evidence</code></a></td>
 <td>function</td>
 <td><code>(package: Any, composite: Any, master: str, masters: list&#91;str&#93;, deadline: float) -&gt; tuple&#91;tuple&#91;str, str&#93; &#124; N…</code></td>
 <td>Resolve one composite completely; the first mark per label supplies evidence.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.studios.anchor_transfer.transfer.load_table"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.load_table"><code>load_table</code></a></td>
+<td><span id="fontlabapp.studios.anchor_transfer.transfer.load_table"></span><a href="transfer/members-002.html#fontlabapp.studios.anchor_transfer.transfer.load_table"><code>load_table</code></a></td>
 <td>function</td>
 <td><code>(path: str) -&gt; tuple&#91;dict, str&#93;</code></td>
 <td>Decode UTF-8 once, normalize newlines, and report only actual conversions.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.studios.anchor_transfer.transfer.mirror_changes"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.mirror_changes"><code>mirror_changes</code></a></td>
+<td><span id="fontlabapp.studios.anchor_transfer.transfer.mirror_changes"></span><a href="transfer/members-002.html#fontlabapp.studios.anchor_transfer.transfer.mirror_changes"><code>mirror_changes</code></a></td>
 <td>function</td>
 <td><code>(source: Any, target: Any, scale: bool, only&#95;missing: bool) -&gt; list&#91;anchor&#95;writer.Change&#93;</code></td>
 <td>Rows to bring <code>target</code> in line with <code>source</code>.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.studios.anchor_transfer.transfer.mirror_planner"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.mirror_planner"><code>mirror_planner</code></a></td>
+<td><span id="fontlabapp.studios.anchor_transfer.transfer.mirror_planner"></span><a href="transfer/members-002.html#fontlabapp.studios.anchor_transfer.transfer.mirror_planner"><code>mirror_planner</code></a></td>
 <td>function</td>
 <td><code>(source&#95;master: str, scale: bool, only&#95;missing: bool) -&gt; Callable&#91;..., list&#91;Any&#93;&#93;</code></td>
 <td>Mirror Across Masters planner: copy <code>&lt;code&gt;source&amp;#95;master&lt;/code&gt;</code> into each target master.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.studios.anchor_transfer.transfer.mirror_targets"></span><a href="transfer/members-001.html#fontlabapp.studios.anchor_transfer.transfer.mirror_targets"><code>mirror_targets</code></a></td>
+<td><span id="fontlabapp.studios.anchor_transfer.transfer.mirror_targets"></span><a href="transfer/members-002.html#fontlabapp.studios.anchor_transfer.transfer.mirror_targets"><code>mirror_targets</code></a></td>
 <td>function</td>
 <td><code>(masters: list&#91;str&#93;, ticked: Iterable&#91;str&#93;, source&#95;master: str) -&gt; list&#91;str&#93;</code></td>
 <td>The ticked target masters without the source; refuse as the original did.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.anchor_transfer.transfer.myanmar_planner"></span><a href="transfer/members-002.html#fontlabapp.studios.anchor_transfer.transfer.myanmar_planner"><code>myanmar_planner</code></a></td>
+<td>function</td>
+<td><code>(package: Any, routes: dict&#91;str, str&#93;) -&gt; Callable&#91;..., list&#91;Any&#93;&#93;</code></td>
+<td>Copy both Myanmar bowl families with stored fractional coordinates.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.anchor_transfer.transfer.parse_table"></span><a href="transfer/members-002.html#fontlabapp.studios.anchor_transfer.transfer.parse_table"><code>parse_table</code></a></td>
@@ -2684,10 +2732,22 @@ Used by the tabs of <code>fontlabapp.studios.anchor_transfer</code>.</p>
 <td><code>&lt;code&gt;&amp;quot;x, y&amp;quot;&lt;/code&gt;</code> of a point, or "–" for none.</td>
 </tr>
 <tr>
+<td><span id="fontlabapp.studios.anchor_transfer.transfer.prepare_changes"></span><a href="transfer/members-002.html#fontlabapp.studios.anchor_transfer.transfer.prepare_changes"><code>prepare_changes</code></a></td>
+<td>function</td>
+<td><code>(layer: Any, edits: list) -&gt; list</code></td>
+<td>Prepare Copy From Glyph's last-pin edits, or the shared writer edits.</td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios.anchor_transfer.transfer.rebuild_note"></span><a href="transfer/members-002.html#fontlabapp.studios.anchor_transfer.transfer.rebuild_note"><code>rebuild_note</code></a></td>
 <td>function</td>
 <td><code>(facts: Any, names: Iterable&#91;str&#93;) -&gt; str</code></td>
 <td>The metrics panel's rebuild warning for the auto glyphs built on <code>&lt;code&gt;names&lt;/code&gt;</code>.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.anchor_transfer.transfer.route_names"></span><a href="transfer/members-002.html#fontlabapp.studios.anchor_transfer.transfer.route_names"><code>route_names</code></a></td>
+<td>function</td>
+<td><code>(rows: list&#91;tuple&#91;str, str, str&#93;&#93;) -&gt; dict&#91;str, str&#93;</code></td>
+<td>Resolve the two Myanmar bowl families from catalogue Unicode values.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.anchor_transfer.transfer.subject"></span><a href="../advance_widths/widths/members-001.html#fontlabapp.studios.advance_widths.widths.subject"><code>subject</code></a></td>

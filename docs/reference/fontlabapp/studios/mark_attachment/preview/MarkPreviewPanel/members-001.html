@@ -2290,6 +2290,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.check_source" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        check_source
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.choices" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2323,6 +2334,28 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.draw_guard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        draw_guard
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.invalidate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        invalidate
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.keep" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2349,6 +2382,28 @@
     <span class="md-ellipsis">
       
         refresh
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.selected_pair" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        selected_pair
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.source_values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        source_values
       
     </span>
   </a>
@@ -2394,6 +2449,26 @@
 </code></pre></div>
 
     <div class="doc doc-contents first">
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.check_source" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">check_source</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">check_source</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">painting</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Refuse a selector action or repaint when the previous drawing became stale.</p>
 
 
     </div>
@@ -2463,6 +2538,46 @@
 <div class="doc doc-object doc-function">
 
 
+<h2 id="fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.draw_guard" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">draw_guard</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">draw_guard</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Check the displayed pair before painting, including silent selector changes.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.invalidate" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">invalidate</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">invalidate</span><span class="p">(</span><span class="n">error</span><span class="p">:</span> <span class="n"><span title="Exception">Exception</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Discard the old drawing if either the displayed or incoming pair fails.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
 <h2 id="fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.keep" class="doc doc-heading">
             <span class="doc doc-object-name doc-function-name">keep</span>
 
@@ -2512,6 +2627,44 @@
     <div class="doc doc-contents first">
 
         <p>Re-read bases and marks on the current master; keep the chosen pair when it still exists.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.selected_pair" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">selected_pair</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">selected_pair</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.studios.mark_attachment.preview.MarkPreviewPanel.source_values" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">source_values</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">source_values</span><span class="p">(</span><span class="n">package</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">choices</span><span class="p">:</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Check the drawn pair and raw attachment points. Refresh owns the catalogue.</p>
 
 
     </div>

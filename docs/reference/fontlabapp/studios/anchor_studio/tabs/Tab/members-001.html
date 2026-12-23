@@ -2279,6 +2279,17 @@
     <ul class="md-nav__list" data-md-component="toc">
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.studios.anchor_studio.tabs.Tab.CLEANUP" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CLEANUP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.studios.anchor_studio.tabs.Tab.COLUMNS" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2400,6 +2411,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.studios.anchor_studio.tabs.Tab.read_current" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        read_current
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.studios.anchor_studio.tabs.Tab.refresh" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2437,6 +2459,28 @@
     <span class="md-ellipsis">
       
         run
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlabapp.studios.anchor_studio.tabs.Tab.settle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        settle
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlabapp.studios.anchor_studio.tabs.Tab.show_current" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        show_current
       
     </span>
   </a>
@@ -2491,6 +2535,29 @@
 <h1 id="fontlabappstudiosanchor_studiotabstab-declarations-001">fontlabapp.studios.anchor_studio.tabs.Tab · declarations 001</h1>
 <p><a href="../Tab.html#fontlabapp.studios.anchor_studio.tabs.Tab">Back to <code>fontlabapp.studios.anchor_studio.tabs.Tab</code></a></p>
 
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h2 id="fontlabapp.studios.anchor_studio.tabs.Tab.CLEANUP" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">CLEANUP</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-class-attribute"><code>class-attribute</code></small>
+      <small class="doc doc-label doc-label-instance-attribute"><code>instance-attribute</code></small>
+  </span>
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">CLEANUP</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+    </div>
+
+</div>
 
 <div class="doc doc-object doc-attribute">
 
@@ -2681,12 +2748,12 @@
 
   
       module-attribute
-   (fontlabapp.studios.anchor_studio.model.Planner)" href="../../model/members-001.html#fontlabapp.studios.anchor_studio.model.Planner">Planner</a></span><span class="p">],</span> <span class="n">action</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">masters</span><span class="p">:</span> <span class="n"><span title="collections.abc.Callable">Callable</span></span><span class="p">[[],</span> <span class="n"><span title="collections.abc.Sequence">Sequence</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">=</span> <span class="k">lambda</span><span class="p">:</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+   (fontlabapp.studios.anchor_studio.model.Planner)" href="../../model/members-001.html#fontlabapp.studios.anchor_studio.model.Planner">Planner</a></span><span class="p">],</span> <span class="n">action</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n">preview_help</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n">apply_help</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">caption</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s1">&#39;&#39;</span><span class="p">,</span> <span class="n">masters</span><span class="p">:</span> <span class="n"><span title="collections.abc.Callable">Callable</span></span><span class="p">[[],</span> <span class="n"><span title="collections.abc.Sequence">Sequence</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span> <span class="o">=</span> <span class="k">lambda</span><span class="p">:</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
 
-        <p>A "Preview …" and an apply button for one planner.</p>
+        <p>Keep the original Undo label even when the button uses a shorter name.</p>
 
 
     </div>
@@ -2706,12 +2773,32 @@
 
   
       module-attribute
-   (fontlabapp.studios.anchor_studio.model.Planner)" href="../../model/members-001.html#fontlabapp.studios.anchor_studio.model.Planner">Planner</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">masters</span><span class="p">:</span> <span class="n"><span title="collections.abc.Sequence">Sequence</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="Row (fontlabapp.studios.anchor_studio.session.Row)" href="../../session/Row.html#fontlabapp.studios.anchor_studio.session.Row">Row</a></span><span class="p">]</span>
+   (fontlabapp.studios.anchor_studio.model.Planner)" href="../../model/members-001.html#fontlabapp.studios.anchor_studio.model.Planner">Planner</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">masters</span><span class="p">:</span> <span class="n"><span title="collections.abc.Sequence">Sequence</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">action</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="Row (fontlabapp.studios.anchor_studio.session.Row)" href="../../session/Row.html#fontlabapp.studios.anchor_studio.session.Row">Row</a></span><span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
 
         <p>Plan <code>planner</code> without writing; the table shows every change and skip.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.studios.anchor_studio.tabs.Tab.read_current" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">read_current</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">read_current</span><span class="p">(</span><span class="n">names</span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>A missing glyph on another tab must not overwrite the result of an edit.</p>
 
 
     </div>
@@ -2793,6 +2880,46 @@
     <div class="doc doc-contents first">
 
         <p>Write <code>planner</code> to the chosen glyphs as one labelled step; show the plan.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.studios.anchor_studio.tabs.Tab.settle" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">settle</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">settle</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Finish work that waits for a pause in typing (the Rename tab has some).</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.studios.anchor_studio.tabs.Tab.show_current" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">show_current</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">show_current</span><span class="p">(</span><span class="n">anchors</span><span class="p">:</span> <span class="n"><span title="collections.abc.Sequence">Sequence</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Show the current positions only until a preview replaces them.</p>
 
 
     </div>

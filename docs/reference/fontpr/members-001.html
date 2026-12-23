@@ -2554,6 +2554,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontpr.get_layer_geometry" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        get_layer_geometry
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontpr.get_layer_hints" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2701,17 +2712,6 @@
     <span class="md-ellipsis">
       
         new_font
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#fontpr.open_font" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        open_font
       
     </span>
   </a>
@@ -3683,6 +3683,27 @@
 <div class="doc doc-object doc-function">
 
 
+<h2 id="fontpr.get_layer_geometry" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">get_layer_geometry</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">get_layer_geometry</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">glyph_name</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n">layer_name</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">font_id</span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">font_name</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Read an outline layer’s mask and bones as writable VFJ, including bones metadata. The result identifies the mask storage and names the legacy mask layer when present.</p>
+<p>Source: FontLab 9.2 MCP tools</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
 <h2 id="fontpr.get_layer_hints" class="doc doc-heading">
             <span class="doc doc-object-name doc-function-name">get_layer_hints</span>
 
@@ -4191,41 +4212,6 @@
 </ul>
 <div class="highlight"><pre><span></span><code><span class="c1"># Example</span>
 <span class="n">result</span> <span class="o">=</span> <span class="n">fontpr</span><span class="o">.</span><span class="n">new_font</span><span class="p">(</span><span class="n">family_name</span><span class="o">=</span><span class="s1">&#39;MCP Demo&#39;</span><span class="p">,</span> <span class="n">style_name</span><span class="o">=</span><span class="s1">&#39;Regular&#39;</span><span class="p">)</span>
-</code></pre></div>
-<p>Source: FontLab MCP specification</p>
-
-
-    </div>
-
-</div>
-
-<div class="doc doc-object doc-function">
-
-
-<h2 id="fontpr.open_font" class="doc doc-heading">
-            <span class="doc doc-object-name doc-function-name">open_font</span>
-
-
-</h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">open_font</span><span class="p">(</span><span class="o">*</span><span class="p">,</span> <span class="n">path</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
-</code></pre></div>
-
-    <div class="doc doc-contents first">
-
-        <p>Open a font file in FontLab 9.</p>
-<p>Parameters:</p>
-<ul>
-<li><code>path</code> (str, required): Absolute path to a font file.</li>
-</ul>
-<p>Effect: open font / change UI state.</p>
-<p>Returns: <code>{status:"ok"|"error",path,errors:[{path,id}]}</code></p>
-<p>Notes:</p>
-<ul>
-<li>No font ID is returned. Compare list_fonts before/after opening; collections may open more than one font. Reopening an already open file may not create a new ID.</li>
-<li>Import support follows the FontLab build. Error IDs are native load error enums; do not infer success from an empty errors array. Unlike save/close, this tool is not a general guarantee of dialog-free import for every format.</li>
-</ul>
-<div class="highlight"><pre><span></span><code><span class="c1"># Example</span>
-<span class="n">result</span> <span class="o">=</span> <span class="n">fontpr</span><span class="o">.</span><span class="n">open_font</span><span class="p">(</span><span class="n">path</span><span class="o">=</span><span class="s1">&#39;/absolute/input.vfb&#39;</span><span class="p">)</span>
 </code></pre></div>
 <p>Source: FontLab MCP specification</p>
 

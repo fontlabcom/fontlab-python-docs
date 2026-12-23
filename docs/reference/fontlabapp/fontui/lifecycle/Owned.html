@@ -2341,6 +2341,12 @@
 
 
 
+        <p>Owned widget; its root layout is compact (6 px / 4 px) unless <code>compact=False</code>.</p>
+<p>An Owned embedded in another Owned's root or a compacted host gets margin 0 (the host supplies the
+inset, so there is no double margin); one that is a tab page, built into a tab container or added
+later through <code>as_tab_page</code> (<code>AppShell.add_tab</code>), gets 6 px / 4 px; <code>compact=False</code> leaves the
+layout at Qt defaults in every case.</p>
+
 
 
 
@@ -2383,8 +2389,14 @@
 <tr>
 <td><span id="fontlabapp.fontui.lifecycle.Owned.__init__"></span><a href="Owned/members-001.html#fontlabapp.fontui.lifecycle.Owned.__init__"><code>__init__</code></a></td>
 <td>function</td>
-<td><code>(self, parent)</code></td>
+<td><code>(self, parent, &#42;, compact=True)</code></td>
 <td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.fontui.lifecycle.Owned.as_tab_page"></span><a href="Owned/members-001.html#fontlabapp.fontui.lifecycle.Owned.as_tab_page"><code>as_tab_page</code></a></td>
+<td>function</td>
+<td><code>(self)</code></td>
+<td>Give the root the tab-page inset (6 px / 4 px) unless built with <code>&lt;code&gt;compact=False&lt;/code&gt;</code>.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.fontui.lifecycle.Owned.close"></span><a href="Owned/members-001.html#fontlabapp.fontui.lifecycle.Owned.close"><code>close</code></a></td>

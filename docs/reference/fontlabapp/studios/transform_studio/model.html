@@ -2414,10 +2414,10 @@ Why: the planning is testable without FontLab; <code>session</code> reads and wr
 <td>(shared captured text)</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.studios.transform_studio.model.PIVOTS"></span><a href="../../fontui/outline_routes/slant/members-001.html#fontlabapp.fontui.outline_routes.slant.PIVOTS"><code>PIVOTS</code></a></td>
+<td><span id="fontlabapp.studios.transform_studio.model.PIVOTS"></span><a href="model/members-001.html#fontlabapp.studios.transform_studio.model.PIVOTS"><code>PIVOTS</code></a></td>
 <td>attribute</td>
 <td></td>
-<td>(shared captured text)</td>
+<td></td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.transform_studio.model.PRESETS"></span><a href="model/members-001.html#fontlabapp.studios.transform_studio.model.PRESETS"><code>PRESETS</code></a></td>
@@ -2486,6 +2486,12 @@ Why: the planning is testable without FontLab; <code>session</code> reads and wr
 <td></td>
 </tr>
 <tr>
+<td><span id="fontlabapp.studios.transform_studio.model.extent_changed"></span><a href="model/members-001.html#fontlabapp.studios.transform_studio.model.extent_changed"><code>extent_changed</code></a></td>
+<td>function</td>
+<td><code>(before: Layer, after: Layer) -&gt; bool</code></td>
+<td>Compare horizontal ink bounds, including components, in glyph space.</td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios.transform_studio.model.layer_box"></span><a href="model/members-001.html#fontlabapp.studios.transform_studio.model.layer_box"><code>layer_box</code></a></td>
 <td>function</td>
 <td><code>(layer: Layer) -&gt; tuple&#91;float, float, float, float&#93; &#124; None</code></td>
@@ -2519,13 +2525,19 @@ Why: the planning is testable without FontLab; <code>session</code> reads and wr
 <td><span id="fontlabapp.studios.transform_studio.model.selection_changes"></span><a href="model/members-001.html#fontlabapp.studios.transform_studio.model.selection_changes"><code>selection_changes</code></a></td>
 <td>function</td>
 <td><code>(layer: Layer, lin: Affine) -&gt; list&#91;Change&#93;</code></td>
-<td>Rotate or reflect the selected nodes and components about the selection centre.</td>
+<td>Return only edits for callers expecting a list.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.transform_studio.model.selection_matrix"></span><a href="model/members-001.html#fontlabapp.studios.transform_studio.model.selection_matrix"><code>selection_matrix</code></a></td>
 <td>function</td>
 <td><code>(lin: Affine, origin: tuple&#91;float, float&#93;) -&gt; Affine</code></td>
 <td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.transform_studio.model.selection_plan"></span><a href="model/members-001.html#fontlabapp.studios.transform_studio.model.selection_plan"><code>selection_plan</code></a></td>
+<td>function</td>
+<td><code>(layer: Layer, lin: Affine) -&gt; list&#91;Change&#93; &#124; str</code></td>
+<td>Rotate or reflect the selected nodes and components about the selection centre.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.transform_studio.model.slant_changes"></span><a href="model/members-001.html#fontlabapp.studios.transform_studio.model.slant_changes"><code>slant_changes</code></a></td>

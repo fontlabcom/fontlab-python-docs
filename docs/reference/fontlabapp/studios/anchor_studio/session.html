@@ -2357,9 +2357,8 @@
 layers are skipped with a note. <code>apply</code> builds every native pin first, then
 writes all pending layers through <code>AppShell.history</code> as one
 <code>"Anchor Studio: &lt;action&gt; &lt;subject&gt;"</code> Undo step on those explicit layers,
-reads every layer back and checks it with <code>model.verify</code>: a move beyond
-<code>model.TOLERANCE</code> or a sub-unit move that FontLab rounded to no change is
-reported as "Partly applied", never as success (Scriptmix TODO:78).
+reads every layer back and checks it with <code>model.verify</code>: any changed
+coordinate that FontLab did not store is reported as "Partly applied".
 Why: Contract §1.3/§1.4. Hinted layers stay refused until the user runs
 "Remove PostScript hints", the shared Issue 241 remover (<code>fontui.remove_hints</code>).
 Read-only paths (<code>plan</code>, <code>census</code>, <code>cloud</code>, <code>rings</code>, <code>optical</code>)
@@ -2421,6 +2420,12 @@ never open history. Used by <code>fontlabapp.studios.anchor_studio.tabs</code>.<
 <td></td>
 </tr>
 <tr>
+<td><span id="fontlabapp.studios.anchor_studio.session.LOCKED_NOTE"></span><a href="session/members-001.html#fontlabapp.studios.anchor_studio.session.LOCKED_NOTE"><code>LOCKED_NOTE</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios.anchor_studio.session.MISSING_NOTE"></span><a href="../../metrics/panel/model/members-001.html#fontlabapp.metrics.panel.model.MISSING_NOTE"><code>MISSING_NOTE</code></a></td>
 <td>attribute</td>
 <td></td>
@@ -2453,7 +2458,7 @@ never open history. Used by <code>fontlabapp.studios.anchor_studio.tabs</code>.<
 <tr>
 <td><span id="fontlabapp.studios.anchor_studio.session.layer_rings"></span><a href="session/members-001.html#fontlabapp.studios.anchor_studio.session.layer_rings"><code>layer_rings</code></a></td>
 <td>function</td>
-<td><code>(layer: Any) -&gt; list&#91;list&#91;tuple&#91;float, float&#93;&#93;&#93;</code></td>
+<td><code>(layer: Any, deadline: float=float(&#x27;inf&#x27;)) -&gt; list&#91;list&#91;tuple&#91;float, float&#93;&#93;&#93;</code></td>
 <td>Closed polygons of the outline with component transforms (PythonQt <code>&lt;code&gt;QPolygonF&lt;/code&gt;</code> is read by index).</td>
 </tr>
 <tr>

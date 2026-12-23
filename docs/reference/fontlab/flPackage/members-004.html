@@ -2279,6 +2279,28 @@
     <ul class="md-nav__list" data-md-component="toc">
       
         <li class="md-nav__item">
+  <a href="#fontlab.flPackage.path" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        path
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlab.flPackage.prepareAxes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        prepareAxes
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlab.flPackage.prepareFontGateData" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2696,28 +2718,6 @@
   
 </li>
       
-        <li class="md-nav__item">
-  <a href="#fontlab.flPackage.styleCode" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        styleCode
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#fontlab.flPackage.tfn" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        tfn
-      
-    </span>
-  </a>
-  
-</li>
-      
     </ul>
   
 </nav>
@@ -2744,6 +2744,54 @@
 <h1 id="fontlabflpackage-declarations-004">fontlab.flPackage · declarations 004</h1>
 <p><a href="../flPackage.html#fontlab.flPackage">Back to <code>fontlab.flPackage</code></a></p>
 
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h2 id="fontlab.flPackage.path" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">path</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-instance-attribute"><code>instance-attribute</code></small>
+  </span>
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">path</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>The path to the source font file</p>
+<p>The full file path to the source font file on disk.</p>
+<p>Source: FontLab Proteus API documentation</p>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlab.flPackage.prepareAxes" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">prepareAxes</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">prepareAxes</span><span class="p">(</span><span class="n">packages</span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="flPackage (fontlab_echopy.fontlab.flPackage)" href="../flPackage.html#fontlab.flPackage">flPackage</a></span><span class="p">],</span> <span class="n">glyphs</span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="flGlyph (fontlab_echopy.fontlab.flGlyph)" href="../flGlyph.html#fontlab.flGlyph">flGlyph</a></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>QList<flAxis>/Nothing prepareAxes(QList<flPackage> packages, QList<flGlyph> glyphs)</p>
+<p>Prepare axis definitions by examining a set of packages and glyphs. Used when merging multiple fonts into a variable font project.</p>
+<p>Source: FontLab Proteus API documentation</p>
+
+
+    </div>
+
+</div>
 
 <div class="doc doc-object doc-function">
 
@@ -3629,54 +3677,6 @@
 <p>Write the font's hinting data (stems, zones, glyph hints) into a low-level fontgate package. Called internally before export.</p>
 <p>Source: FontLab Proteus API documentation</p>
 
-
-    </div>
-
-</div>
-
-<div class="doc doc-object doc-function">
-
-
-<h2 id="fontlab.flPackage.styleCode" class="doc doc-heading">
-            <span class="doc doc-object-name doc-function-name">styleCode</span>
-
-
-</h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">styleCode</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
-</code></pre></div>
-
-    <div class="doc doc-contents first">
-
-        <p>unsigned char styleCode()</p>
-<p>Return the OS/2 fsSelection style code byte.</p>
-<p>Source: FontLab Proteus API documentation</p>
-
-
-    </div>
-
-</div>
-
-<div class="doc doc-object doc-attribute">
-
-
-
-<h2 id="fontlab.flPackage.tfn" class="doc doc-heading">
-            <span class="doc doc-object-name doc-attribute-name">tfn</span>
-
-
-  <span class="doc doc-labels">
-      <small class="doc doc-label doc-label-instance-attribute"><code>instance-attribute</code></small>
-  </span>
-
-</h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="n">tfn</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span>
-</code></pre></div>
-
-    <div class="doc doc-contents first">
-
-        <p>string</p>
-<p>Typographic family name — the top-level family name shared by all styles, e.g. <code>"Gill Sans"</code>.</p>
-<p>Source: FontLab Proteus API documentation</p>
 
     </div>
 

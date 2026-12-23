@@ -2347,8 +2347,8 @@ exact-source writer. A JSON comment in that lookup stores the choices, so
 reopening the tool restores them. Each save is recorded as one Undo step.
 Existing rlig statements and all other feature blocks stay in place. Earlier
 unmanaged reverse rules are listed as a warning because they can run first.
-Saved pairs with missing glyphs appear as named kept rows and produce no rules;
-their records stay in the font until Drop stale pairs on Save is ticked.
+Saved pairs with missing glyphs produce no rules. Saving an edited pair
+replaces its saved choice. Remove unusable pairs on save clears them in bulk.
 Why: FontLab's Features panel edits source text. This panel adds Qalmi pair
 selection, aligned outlines and grouped reverse contextual substitutions.
 Use: Open a Qalmi-named font. Choose a pair and alternate, inspect the preview,

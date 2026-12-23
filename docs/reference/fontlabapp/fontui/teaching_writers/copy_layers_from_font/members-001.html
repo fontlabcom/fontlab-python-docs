@@ -2389,6 +2389,28 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.fontui.teaching_writers.copy_layers_from_font.mask_target" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        mask_target
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlabapp.fontui.teaching_writers.copy_layers_from_font.matches" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        matches
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.fontui.teaching_writers.copy_layers_from_font.panel_type" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2662,6 +2684,48 @@
     <div class="doc doc-contents first">
 
         <p>Run one destination dependency scan per explicit Preview.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.fontui.teaching_writers.copy_layers_from_font.mask_target" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">mask_target</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">mask_target</span><span class="p">(</span><span class="n">glyph</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">body</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">name</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Return the mask to write: shown, else named <code>name</code>, else a new embedded one.</p>
+<p>Only FontLab 9.2 or later gives the last; asking for it changes nothing
+until a shape is added. None means that a separate mask must be created.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.fontui.teaching_writers.copy_layers_from_font.matches" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">matches</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">matches</span><span class="p">(</span><span class="n">layer</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">data</span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><span title="bool">bool</span></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Compare a layer with a snapshot; an embedded mask holds only shapes.</p>
 
 
     </div>

@@ -2890,7 +2890,7 @@
 
     <div class="doc doc-contents first">
 
-        <p>flObject cloneObject(const flObject&amp;); </p>
+        <p>flObject cloneObject(const flObject&amp;);</p>
 <p>Creates a deep copy of the given object and returns it. The clone is fully independent — modifying it will not affect the original. This is the class-level version of the instance method <code>clone()</code>.</p>
 <p>Source: FontLab Proteus API documentation</p>
 
@@ -2912,7 +2912,7 @@
 
     <div class="doc doc-contents first">
 
-        <p>flObject/Nothing createObject(int);    </p>
+        <p>flObject/Nothing createObject(int);</p>
 <p>Allocates a new object of the given type ID and returns it as a generic <code>flObject</code>. The integer argument is the type constant (same system as <code>.type</code>). Returns <code>None</code> if the type is not recognized. You rarely need this — use the concrete subclass constructors instead.</p>
 <p>Source: FontLab Proteus API documentation</p>
 
@@ -3000,7 +3000,7 @@
 
     <div class="doc doc-contents first">
 
-        <p>getProperty('key') - get object property by 'key' or number </p>
+        <p>getProperty('key') - get object property by 'key' or number</p>
 <p>Returns the stored QVariant converted to Python, or <code>None</code> when absent. Strings and numbers retain their types.</p>
 <p>Source: FontLab Proteus API documentation</p>
 
@@ -3140,7 +3140,7 @@
 
     <div class="doc doc-contents first">
 
-        <p>bool haveObject(uint);                 </p>
+        <p>bool haveObject(uint);</p>
 <p>Given an object ID (an integer), returns <code>True</code> if an object with that ID currently exists in the font model. Useful for validating stored IDs before trying to use them — for example, after undo operations that might have removed an object.</p>
 <p>Source: FontLab Proteus API documentation</p>
 
@@ -3254,7 +3254,7 @@
 
     <div class="doc doc-contents first">
 
-        <p>int instanceType();                    </p>
+        <p>int instanceType();</p>
 <p>Returns the integer type identifier for this class. Every subclass of <code>flObject</code> has a unique type constant — this lets you check "what kind of object is this?" at the class level, before you even have an instance.</p>
 <p>Source: FontLab Proteus API documentation</p>
 
@@ -3612,7 +3612,7 @@
 
     <div class="doc doc-contents first">
 
-        <p>setProperty('key', value) - set object property by 'key' or number </p>
+        <p>setProperty('key', value) - set object property by 'key' or number</p>
 <p>Stores a value under the given key. The value can be a string, int, or float — it is stored as a QVariant. If a property with the same key already exists, its value is replaced.</p>
 <p>Source: FontLab Proteus API documentation</p>
 

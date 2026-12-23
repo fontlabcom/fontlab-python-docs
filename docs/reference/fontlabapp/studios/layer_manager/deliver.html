@@ -2357,8 +2357,8 @@ Preview, check the rows, then Deliver. Missing glyphs are added with
 FontLab's Add Glyph (<code>glyphs.creation</code>: one Undo step per new glyph,
 the original's route), then every eligible master layer is filled as ONE
 <code>Layer Manager: deliver glyphs &lt;subject&gt;</code> Undo step through
-<code>AppShell.history</code>. Only the destination font is written. The planning,
-master pairing and the <code>Delivery</code> editor are the original's, verbatim;
+<code>AppShell.history</code>. Only the destination font is written. Deliver keeps
+existing glyphs with locked outlines in any destination master.
 Deliver refuses a destination or plan that differs from the Preview
 ("The delivery changed; click Preview again."). Native cross-font Undo
 and Redo are not qualified here (Scriptmix TODO, T29).</p>
@@ -2456,12 +2456,6 @@ and Redo are not qualified here (Scriptmix TODO, T29).</p>
 <td>List each selected glyph as deliverable or kept; make no font changes.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.studios.layer_manager.deliver.fl"></span><a href="_from_font/members-001.html#fontlabapp.studios.layer_manager._from_font.fl"><code>fl</code></a></td>
-<td>attribute</td>
-<td></td>
-<td>(shared captured text)</td>
-</tr>
-<tr>
 <td><span id="fontlabapp.studios.layer_manager.deliver.glyph_codes"></span><a href="deliver/members-001.html#fontlabapp.studios.layer_manager.deliver.glyph_codes"><code>glyph_codes</code></a></td>
 <td>function</td>
 <td><code>(package: Any) -&gt; dict&#91;str, list&#91;int&#93;&#93;</code></td>
@@ -2516,15 +2510,9 @@ and Redo are not qualified here (Scriptmix TODO, T29).</p>
 <td>(shared captured text)</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.studios.layer_manager.deliver.selection"></span><a href="deliver/members-001.html#fontlabapp.studios.layer_manager.deliver.selection"><code>selection</code></a></td>
-<td>attribute</td>
-<td></td>
-<td></td>
-</tr>
-<tr>
 <td><span id="fontlabapp.studios.layer_manager.deliver.usable_layer"></span><a href="deliver/members-001.html#fontlabapp.studios.layer_manager.deliver.usable_layer"><code>usable_layer</code></a></td>
 <td>function</td>
-<td><code>(layer: Any) -&gt; None</code></td>
+<td><code>(layer: Any, &#42;, destination: bool=False) -&gt; None</code></td>
 <td>Refuse content that this cross-font writer cannot retain faithfully.</td>
 </tr>
 </tbody>

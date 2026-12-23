@@ -2350,9 +2350,9 @@
     <div class="doc doc-contents first">
 
         <p>Locks tab (Unlock Lock): show which components are locked; lock or unlock them.</p>
-<p>The original's rules are kept unchanged (<code>data_tool</code>, <code>element_name</code>,
-<code>explicit_locks</code>, <code>lock_states</code>, <code>word</code>, <code>lock_changes</code>,
-<code>LockEditor</code>): FontLab's Python property reports every component as
+<p>The original's rules are kept unchanged (<code>data_tool</code>, <code>lock_states</code>,
+<code>word</code>, <code>lock_changes</code>, <code>LockEditor</code>). <code>explicit_locks</code> also reads
+components that FontLab stores inside <code>elementData</code>. FontLab's Python property reports every component as
 locked, so each element's own lock flag is read from FontLab's glyph data
 (<code>get_glyph</code>, the data a .vfj file stores) and trusted only when its
 elements match the layer's shapes one to one with the same component
@@ -2423,16 +2423,16 @@ in-process data tools through <code>core.scripting.component_studio_backends</co
 <td>(shared captured text)</td>
 </tr>
 <tr>
+<td><span id="fontlabapp.studios.component_studio.locks.creation"></span><a href="locks/members-001.html#fontlabapp.studios.component_studio.locks.creation"><code>creation</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios.component_studio.locks.data_tool"></span><a href="locks/members-001.html#fontlabapp.studios.component_studio.locks.data_tool"><code>data_tool</code></a></td>
 <td>function</td>
 <td><code>(tool: str, &#42;&#42;arguments: Any) -&gt; Any</code></td>
 <td>Call one of FontLab's own data tools in-process (fly.pr is native fontpr).</td>
-</tr>
-<tr>
-<td><span id="fontlabapp.studios.component_studio.locks.element_name"></span><a href="locks/members-001.html#fontlabapp.studios.component_studio.locks.element_name"><code>element_name</code></a></td>
-<td>function</td>
-<td><code>(element: Any) -&gt; str</code></td>
-<td>Base glyph name of a component element, '' for any other element.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.component_studio.locks.explicit_locks"></span><a href="locks/members-001.html#fontlabapp.studios.component_studio.locks.explicit_locks"><code>explicit_locks</code></a></td>

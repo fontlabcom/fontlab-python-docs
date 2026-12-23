@@ -2426,6 +2426,12 @@ not prove native Undo/Redo/reopen behaviour.</p>
 </thead>
 <tbody>
 <tr>
+<td><span id="fontlabapp.glyphs.names.model.Changes"></span><a href="model/members-001.html#fontlabapp.glyphs.names.model.Changes"><code>Changes</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td><span id="fontlabapp.glyphs.names.model.commit"></span><a href="model/members-001.html#fontlabapp.glyphs.names.model.commit"><code>commit</code></a></td>
 <td>function</td>
 <td><code>(title: str, entries: list&#91;Entry&#93;, mutate: Callable&#91;&#91;&#93;, Iterable&#91;Any&#93; &#124; None&#93;, &#42;, operation: Operation, facts…</code></td>
@@ -2448,6 +2454,18 @@ not prove native Undo/Redo/reopen behaviour.</p>
 <td>function</td>
 <td><code>(facts: Facts, name: str, operation: str) -&gt; str</code></td>
 <td>Return why <code>&lt;code&gt;operation&lt;/code&gt;&lt;code&gt; must not edit glyph &lt;/code&gt;&lt;code&gt;name&lt;/code&gt;&lt;code&gt;, or &lt;/code&gt;&lt;code&gt;&amp;quot;&amp;quot;&lt;/code&gt;</code>.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.glyphs.names.model.rename_changes"></span><a href="model/members-001.html#fontlabapp.glyphs.names.model.rename_changes"><code>rename_changes</code></a></td>
+<td>function</td>
+<td><code>(facts: Facts, plan: list&#91;tuple&#91;str, str, str&#93;&#93;, losses: dict&#91;str, list&#91;int&#93;&#93; &#124; None=None) -&gt; Changes</code></td>
+<td>Freeze each writable glyph ID, target name and any codes shown for removal.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.glyphs.names.model.require_same_changes"></span><a href="model/members-001.html#fontlabapp.glyphs.names.model.require_same_changes"><code>require_same_changes</code></a></td>
+<td>function</td>
+<td><code>(preview: Changes, current: Changes) -&gt; None</code></td>
+<td>Refuse the entire write if even one glyph would change differently.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.glyphs.names.model.scan"></span><a href="model/members-001.html#fontlabapp.glyphs.names.model.scan"><code>scan</code></a></td>

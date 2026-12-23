@@ -2470,7 +2470,7 @@ Vertically.py, Apache-2.0. The sources credit Rainer Erich Scheichelbauer
 <tr>
 <td><span id="fontlabapp.fontui.outline_routes.align_and_distribute.component_groups"></span><a href="align_and_distribute/members-001.html#fontlabapp.fontui.outline_routes.align_and_distribute.component_groups"><code>component_groups</code></a></td>
 <td>function</td>
-<td><code>(layer: Any) -&gt; tuple&#91;list&#91;Group&#93;, list&#91;outline&#95;writer.Change&#93;&#93;</code></td>
+<td><code>(layer: Any, attached: set&#91;int&#93; &#124; frozenset&#91;int&#93;=frozenset()) -&gt; tuple&#91;list&#91;Group&#93;, list&#91;outline&#95;writer.Chang…</code></td>
 <td>Read selected component rectangles; never edit their base outlines.</td>
 </tr>
 <tr>
@@ -2506,7 +2506,7 @@ Vertically.py, Apache-2.0. The sources credit Rainer Erich Scheichelbauer
 <tr>
 <td><span id="fontlabapp.fontui.outline_routes.align_and_distribute.plan_layer"></span><a href="align_and_distribute/members-001.html#fontlabapp.fontui.outline_routes.align_and_distribute.plan_layer"><code>plan_layer</code></a></td>
 <td>function</td>
-<td><code>(layer: Any, mode: str, all&#95;nodes: bool=False, coordinate: float &#124; None=None) -&gt; list&#91;outline&#95;writer.Change&#93;</code></td>
+<td><code>(layer: Any, mode: str, all&#95;nodes: bool=False, coordinate: float &#124; None=None, &#42;, attached: set&#91;int&#93; &#124; frozens…</code></td>
 <td>Plan each layer independently; stable distribution never changes endpoints.</td>
 </tr>
 <tr>

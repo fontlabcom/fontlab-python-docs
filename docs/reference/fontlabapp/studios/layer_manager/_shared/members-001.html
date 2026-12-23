@@ -2334,6 +2334,28 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.studios.layer_manager._shared.displayed_selection" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        displayed_selection
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlabapp.studios.layer_manager._shared.font_selection" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        font_selection
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.studios.layer_manager._shared.hline" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2378,6 +2400,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.studios.layer_manager._shared.require_visible" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        require_visible
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.studios.layer_manager._shared.result_dict" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2393,6 +2426,17 @@
     <span class="md-ellipsis">
       
         subject
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlabapp.studios.layer_manager._shared.user_text" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        user_text
       
     </span>
   </a>
@@ -2476,7 +2520,7 @@
 
 
 </h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">apply_editor</span><span class="p">(</span><span class="n">tool</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="fontlabapp.studios.shape_generators.app.Tool (fontlabapp.studios._kerning.Tool)" href="../../_kerning/Tool.html#fontlabapp.studios._kerning.Tool">Tool</a></span><span class="p">,</span> <span class="n">title</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n">work</span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="typing.Any">Any</span></span><span class="p">],</span> <span class="n">editor</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">allow_bases</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">apply_editor</span><span class="p">(</span><span class="n">tool</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="fontlabapp.studios.shape_generators.app.Tool (fontlabapp.studios._kerning.Tool)" href="../../_kerning/Tool.html#fontlabapp.studios._kerning.Tool">Tool</a></span><span class="p">,</span> <span class="n">title</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n">work</span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="typing.Any">Any</span></span><span class="p">],</span> <span class="n">editor</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">allow_bases</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="n">verify</span><span class="p">:</span> <span class="n"><span title="collections.abc.Callable">Callable</span></span><span class="p">[[],</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
@@ -2528,6 +2572,46 @@ gap raises the shared <code>history.unstored_error</code> as the original did.</
 <p><code>layers=[]</code> is the originals' layer-creating write (new layers are
 returned by <code>mutate</code>). <code>window</code> is passed only when given (the
 Copy Layers From Font selection-window and no-editors guards).</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.studios.layer_manager._shared.displayed_selection" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">displayed_selection</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">displayed_selection</span><span class="p">(</span><span class="n">package</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><span title="str">str</span></span><span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Only displayed occurrences are sources, even if a skipped slot has a name.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.studios.layer_manager._shared.font_selection" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">font_selection</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">font_selection</span><span class="p">(</span><span class="n">package</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">deadline</span><span class="p">:</span> <span class="n"><span title="float">float</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Use the FontGate carrier guard only when the host exposes that ID.</p>
 
 
     </div>
@@ -2617,6 +2701,24 @@ back a new wrapper for the same layer or glyph on each read.</p>
 <div class="doc doc-object doc-function">
 
 
+<h2 id="fontlabapp.studios.layer_manager._shared.require_visible" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">require_visible</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">require_visible</span><span class="p">(</span><span class="n">grid</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
 <h2 id="fontlabapp.studios.layer_manager._shared.result_dict" class="doc doc-heading">
             <span class="doc doc-object-name doc-function-name">result_dict</span>
 
@@ -2648,6 +2750,26 @@ back a new wrapper for the same layer or glyph on each read.</p>
     <div class="doc doc-contents first">
 
         <p>Undo-label subject: the glyph name, or <code>"N glyphs"</code> for several.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.studios.layer_manager._shared.user_text" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">user_text</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">user_text</span><span class="p">(</span><span class="n">error</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="str">str</span></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Replace implementation terms before an error reaches the window.</p>
 
 
     </div>

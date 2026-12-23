@@ -2350,21 +2350,19 @@
     <div class="doc doc-contents first">
 
         <p>Calculate tab: Calculate Vertical Metrics (Font Info) and Vertical Metrics Reporter (Reports).</p>
-<p>Calculate: Refresh measures the bounds of every nonempty glyph in every
-master (<code>scan_bounds</code>, the original 2.5 s interactive deadline) and the
+<p>Opening Calculate or pressing Refresh measures the bounds of every nonempty
+glyph in every master (<code>scan_bounds</code>, the original 2.5 s interactive deadline) and the
 dry run lists, per master in scope, the font-info fields that would enclose
 every glyph, rounded outward (<code>enclosing_metrics</code>): padding 0–2000 and line
 gap 0–32767 (both default 0); the hhea and Win groups are ticked, the OS/2
 Typo group (= FontLab's own ascender, descender and line gap) is optional
-and off, as in the original. "Set metrics" writes exactly the listed plan
+and off, as in the original. "Apply Changes" writes exactly the listed plan
 through the original writer <code>core.scripting.write_font_info</code> (it refuses a
 value that changed since the preview) as one
 <code>Vertical Metrics: calculate metrics of &lt;masters&gt;</code> Undo step. Bounds are
-captured on Refresh; press Refresh after outline edits.</p>
-<p>The glyph list keeps the original <code>glyph_records</code> read (legacy
-<code>FL.fl.font</code> order and <code>fgGlyph.unicodes</code>); moving it to the shared
-<code>studios._records</code> catalogue waits for the native check (Scriptmix
-TODO:48, T10 ruling, T29) and is disclosed in the task report.</p>
+captured on Refresh and checked again before Apply.</p>
+<p>Only names are needed for bounds. Reading flGlyph.fgGlyph can erase the
+glyph note, so the scan reads names directly in legacy font order.</p>
 <p>Reporter: "Compare open fonts" reads eight stored metrics of every master in
 every open font (<code>metrics.vertical.native.capture</code>) and shows the original
 text report (<code>metrics.vertical.model.render</code>). It only reads.</p>
@@ -2418,6 +2416,12 @@ text report (<code>metrics.vertical.model.render</code>). It only reads.</p>
 <td></td>
 </tr>
 <tr>
+<td><span id="fontlabapp.studios.vertical_metrics.calculate.GROUP_HELP"></span><a href="calculate/members-001.html#fontlabapp.studios.vertical_metrics.calculate.GROUP_HELP"><code>GROUP_HELP</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios.vertical_metrics.calculate.LABELS"></span><a href="calculate/members-001.html#fontlabapp.studios.vertical_metrics.calculate.LABELS"><code>LABELS</code></a></td>
 <td>attribute</td>
 <td></td>
@@ -2430,15 +2434,9 @@ text report (<code>metrics.vertical.model.render</code>). It only reads.</p>
 <td></td>
 </tr>
 <tr>
-<td><span id="fontlabapp.studios.vertical_metrics.calculate.REPORTER_NOTE"></span><a href="calculate/members-001.html#fontlabapp.studios.vertical_metrics.calculate.REPORTER_NOTE"><code>REPORTER_NOTE</code></a></td>
-<td>attribute</td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td><span id="fontlabapp.studios.vertical_metrics.calculate.STATUS"></span><a href="calculate/members-001.html#fontlabapp.studios.vertical_metrics.calculate.STATUS"><code>STATUS</code></a></td>
-<td>attribute</td>
-<td></td>
+<td><span id="fontlabapp.studios.vertical_metrics.calculate.check_deadline"></span><a href="calculate/members-001.html#fontlabapp.studios.vertical_metrics.calculate.check_deadline"><code>check_deadline</code></a></td>
+<td>function</td>
+<td><code>(deadline: float) -&gt; None</code></td>
 <td></td>
 </tr>
 <tr>
@@ -2448,10 +2446,10 @@ text report (<code>metrics.vertical.model.render</code>). It only reads.</p>
 <td>Round bounds outward and validate OpenType metric limits.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.studios.vertical_metrics.calculate.glyph_records"></span><a href="../../fonts/identity_tools/encoding_order/order/members-001.html#fontlabapp.fonts.identity_tools.encoding_order.order.glyph_records"><code>glyph_records</code></a></td>
+<td><span id="fontlabapp.studios.vertical_metrics.calculate.glyph_records"></span><a href="calculate/members-001.html#fontlabapp.studios.vertical_metrics.calculate.glyph_records"><code>glyph_records</code></a></td>
 <td>function</td>
-<td><code>(package: Any) -&gt; Any</code></td>
-<td>Read all Unicode assignments, including secondary encodings, in font order. (shared captured text)</td>
+<td><code>(package: Any, deadline: float=math.inf) -&gt; list&#91;tuple&#91;str, list&#91;int&#93;&#93;&#93;</code></td>
+<td>Keep the original encoding API for callers that need secondary codes.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.vertical_metrics.calculate.metric_plan"></span><a href="calculate/members-001.html#fontlabapp.studios.vertical_metrics.calculate.metric_plan"><code>metric_plan</code></a></td>

@@ -2355,11 +2355,13 @@ backups, alternates, others) of the selected glyphs; nothing is ticked at
 first; the "Tick" buttons tick every free row of a kind, or none; "Tick
 row" toggles the chosen row (the shared GlyphTable has no tick boxes, so
 the "Ticked" column shows the ticks; disclosed). Shown, locked and
-refused layers are listed as kept and cannot be ticked. "Delete Ticked"
+refused layers are listed as kept and cannot be ticked. "Delete ticked"
 plans again and refuses ticks that no longer match ("The layers changed.
 Check the table and tick again."). Mode "Empty layers" (Empty Layers):
 list the extra layers that hold no data, then delete them. The planning
-is the originals', verbatim. Each delete is ONE <code>Layer Manager: ...</code>
+is the originals', verbatim, except that a mask embedded in its layer
+(FontLab 9.2) is listed too, as "mask.<layer>", and is cleared inside the
+layer. Each delete is ONE <code>Layer Manager: ...</code>
 Undo step through <code>AppShell.history</code> on the originals' carrier layers;
 the components of deleted layers are retained (fl#7641); layers go by the
 originals' <code>glyph.removeLayer</code> route.</p>
@@ -2461,6 +2463,12 @@ originals' <code>glyph.removeLayer</code> route.</p>
 <td>function</td>
 <td><code>(layer: Any, masters: Sequence&#91;str&#93;) -&gt; str &#124; None</code></td>
 <td>Return the kind of an extra layer, or None for a layer that is never listed.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.layer_manager.cleanup.mask_api"></span><a href="_duplicate/members-001.html#fontlabapp.studios.layer_manager._duplicate.mask_api"><code>mask_api</code></a></td>
+<td>attribute</td>
+<td></td>
+<td>(shared captured text)</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.layer_manager.cleanup.masters_api"></span><a href="_duplicate/members-001.html#fontlabapp.studios.layer_manager._duplicate.masters_api"><code>masters_api</code></a></td>

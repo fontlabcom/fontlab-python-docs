@@ -2433,6 +2433,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlab.flLayer.bones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        bones
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlab.flLayer.boundingBox" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2499,10 +2510,32 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlab.flLayer.clearBones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        clearBones
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlab.flLayer.clearComponents" class="md-nav__link">
     <span class="md-ellipsis">
       
         clearComponents
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlab.flLayer.clearMask" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        clearMask
       
     </span>
   </a>
@@ -2620,6 +2653,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlab.flLayer.createBones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        createBones
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlab.flLayer.createInstance" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2668,50 +2712,6 @@
     <span class="md-ellipsis">
       
         findAnchor
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#fontlab.flLayer.findNearestNode" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        findNearestNode
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#fontlab.flLayer.findNode" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        findNode
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#fontlab.flLayer.getActiveComposite" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        getActiveComposite
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#fontlab.flLayer.getActiveShape" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        getActiveShape
       
     </span>
   </a>
@@ -3073,6 +3073,31 @@
 
 
 
+<h2 id="fontlab.flLayer.bones" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">bones</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-instance-attribute"><code>instance-attribute</code></small>
+  </span>
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">bones</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="flLayerBones (fontlab_echopy.fontlab.flLayerBones)" href="../flLayerBones.html#fontlab.flLayerBones">flLayerBones</a></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Read a copy of the skeleton and assign a new flLayerBones value to save changes because edits to layer.bones.metadata[k] are lost. Mask layers, geometry views and instance layers silently ignore nonempty replacements.</p>
+<p>Source: FontLab 9.2 flLayer binding</p>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-attribute">
+
+
+
 <h2 id="fontlab.flLayer.boundingBox" class="doc doc-heading">
             <span class="doc doc-object-name doc-attribute-name">boundingBox</span>
 
@@ -3208,6 +3233,27 @@
 <div class="doc doc-object doc-function">
 
 
+<h2 id="fontlab.flLayer.clearBones" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">clearBones</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">clearBones</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Remove all skeleton shapes and metadata.</p>
+<p>Source: FontLab 9.2 flLayer binding</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
 <h2 id="fontlab.flLayer.clearComponents" class="doc doc-heading">
             <span class="doc doc-object-name doc-function-name">clearComponents</span>
 
@@ -3221,6 +3267,27 @@
         <p>clearComponents()</p>
 <p>Removes all component (composite) shapes from this layer, leaving only drawn shapes.</p>
 <p>Source: FontLab Proteus API documentation</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlab.flLayer.clearMask" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">clearMask</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">clearMask</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Remove the embedded mask or, if absent, the legacy mask layer.</p>
+<p>Source: FontLab 9.2 flLayer binding</p>
 
 
     </div>
@@ -3466,6 +3533,27 @@
 <div class="doc doc-object doc-function">
 
 
+<h2 id="fontlab.flLayer.createBones" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">createBones</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">createBones</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="bool">bool</span></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Recover a skeleton from the outline. Return False and preserve existing bones if recovery fails.</p>
+<p>Source: FontLab 9.2 flLayer binding</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
 <h2 id="fontlab.flLayer.createInstance" class="doc doc-heading">
             <span class="doc doc-object-name doc-function-name">createInstance</span>
 
@@ -3566,94 +3654,6 @@
 
         <p>flPinPoint findAnchor(QString name)</p>
 <p>Searches the layer's anchors for one with the given name and returns it. Returns <code>None</code> if no anchor with that name exists. Use this to look up specific anchors by name rather than iterating the full list.</p>
-<p>Source: FontLab Proteus API documentation</p>
-
-
-    </div>
-
-</div>
-
-<div class="doc doc-object doc-function">
-
-
-<h2 id="fontlab.flLayer.findNearestNode" class="doc doc-heading">
-            <span class="doc doc-object-name doc-function-name">findNearestNode</span>
-
-
-</h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">findNearestNode</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
-</code></pre></div>
-
-    <div class="doc doc-contents first">
-
-        <p>(flShape, flNode best_node, double maxd) findNearestNode(QPointF, flNode::NodeType node_type, double maxd)</p>
-<p>Finds the node closest to the given canvas point, among nodes of the given type and within <code>maxd</code> units. Returns the owning shape, the node, and the actual distance. Useful for snapping and proximity tests.</p>
-<p>Source: FontLab Proteus API documentation</p>
-
-
-    </div>
-
-</div>
-
-<div class="doc doc-object doc-function">
-
-
-<h2 id="fontlab.flLayer.findNode" class="doc doc-heading">
-            <span class="doc doc-object-name doc-function-name">findNode</span>
-
-
-</h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">findNode</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
-</code></pre></div>
-
-    <div class="doc doc-contents first">
-
-        <p>(flNode, QPointF)/Nothing findNode(string name)</p>
-<p>Searches all shapes for a node with the given name and returns a tuple of the node and its canvas position. Returns <code>None</code> if no matching node is found.</p>
-<p>Source: FontLab Proteus API documentation</p>
-
-
-    </div>
-
-</div>
-
-<div class="doc doc-object doc-function">
-
-
-<h2 id="fontlab.flLayer.getActiveComposite" class="doc doc-heading">
-            <span class="doc doc-object-name doc-function-name">getActiveComposite</span>
-
-
-</h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">getActiveComposite</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
-</code></pre></div>
-
-    <div class="doc doc-contents first">
-
-        <p>flShape/Nothing getActiveComposite()</p>
-<p>Returns the composite shape that is currently being edited in exploded mode, or <code>None</code> if no composite is active.</p>
-<p>Source: FontLab Proteus API documentation</p>
-
-
-    </div>
-
-</div>
-
-<div class="doc doc-object doc-function">
-
-
-<h2 id="fontlab.flLayer.getActiveShape" class="doc doc-heading">
-            <span class="doc doc-object-name doc-function-name">getActiveShape</span>
-
-
-</h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">getActiveShape</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
-</code></pre></div>
-
-    <div class="doc doc-contents first">
-
-        <p>(flShape, QTransform)/Nothing getActiveShape([bool = true])</p>
-<p>Returns a tuple of the currently active shape and its transform, or <code>None</code> if no shape is active. The transform accounts for any composite nesting.</p>
 <p>Source: FontLab Proteus API documentation</p>
 
 

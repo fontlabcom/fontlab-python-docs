@@ -2403,6 +2403,12 @@ a native commit failure can still leave partial geometry, as with FlPointPen.</p
 </thead>
 <tbody>
 <tr>
+<td><span id="fontlab_pens.stroke.add_smart_corners"></span><a href="stroke/members-001.html#fontlab_pens.stroke.add_smart_corners"><code>add_smart_corners</code></a></td>
+<td>function</td>
+<td><code>(shape: Any, radius: float=20.0, &#42;, smooth: bool=False, nodes: Iterable&#91;Any&#93; &#124; None=None) -&gt; int</code></td>
+<td>Add FontLab smart corners to an element and return how many were added.</td>
+</tr>
+<tr>
 <td><span id="fontlab_pens.stroke.apply_plan"></span><a href="stroke/members-001.html#fontlab_pens.stroke.apply_plan"><code>apply_plan</code></a></td>
 <td>function</td>
 <td><code>(glyph: Any, plan: StrokePlan, &#42;, source: str, notify: str &#124; None=&#x27;Apply stroke plan&#x27;, native: Any=None, expa…</code></td>
@@ -2425,6 +2431,24 @@ a native commit failure can still leave partial geometry, as with FlPointPen.</p
 <td>function</td>
 <td><code>(shape: Any) -&gt; None</code></td>
 <td>Expand an element only when the host exposes the native operation.</td>
+</tr>
+<tr>
+<td><span id="fontlab_pens.stroke.new_stroke"></span><a href="stroke/members-001.html#fontlab_pens.stroke.new_stroke"><code>new_stroke</code></a></td>
+<td>function</td>
+<td><code>(style: StrokeStyle, drawing: Any, &#42;, expand: bool=False, native: Any=None) -&gt; Any</code></td>
+<td>Create a detached stroked <code>&lt;code&gt;flShape&lt;/code&gt;</code> from nothing but points and a style.</td>
+</tr>
+<tr>
+<td><span id="fontlab_pens.stroke.set_smart_corner_parameters"></span><a href="stroke/members-001.html#fontlab_pens.stroke.set_smart_corner_parameters"><code>set_smart_corner_parameters</code></a></td>
+<td>function</td>
+<td><code>(font: Any, &#42;, curvature: float &#124; None=None, inktrap&#95;len: float &#124; None=None, native: Any=None) -&gt; dict&#91;str, f…</code></td>
+<td>Set the font's smart-corner defaults and return the values FontLab stored.</td>
+</tr>
+<tr>
+<td><span id="fontlab_pens.stroke.smart_corner_parameters"></span><a href="stroke/members-001.html#fontlab_pens.stroke.smart_corner_parameters"><code>smart_corner_parameters</code></a></td>
+<td>function</td>
+<td><code>(font: Any, &#42;, native: Any=None) -&gt; dict&#91;str, float&#93;</code></td>
+<td>Return the font's smart-corner defaults: <code>&lt;code&gt;curvature&lt;/code&gt;&lt;code&gt; and &lt;/code&gt;&lt;code&gt;inktrap&amp;#95;len&lt;/code&gt;</code>.</td>
 </tr>
 </tbody>
 </table>

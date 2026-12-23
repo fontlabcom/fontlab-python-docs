@@ -2353,10 +2353,11 @@
 <p>Launch inside FontLab with::</p>
 <div class="highlight"><pre><span></span><code>from fly.ap.studios.kerning_batch import show; show()
 </code></pre></div>
-<p>One <code>AppShell</code> window, read-only TMetrics on top, six tabs: Round (Round
+<p>One <code>AppShell</code> window, read-only TMetrics on top, six tasks: Round (Round
 Values), Scale (Scale Values), Remove small (Remove Small Pairs), Clamp
 (Kerning Cutoff), Copy masters (Copy Between Masters) and Punctuation
-(Unbundle Punctuation Kerning). Each tab lists exactly the pairs it will
+(Unbundle Punctuation Kerning). Round and Scale share a tab when Punctuation
+is present. Each task lists the pairs it will
 change with a count; Apply writes exactly that set from the same kerning
 snapshot (an outside edit in between is refused as stale) as one
 <code>Kerning Batch: &lt;action&gt; &lt;subject&gt;</code> Undo step through <code>fontui.write_kerning</code>.</p>

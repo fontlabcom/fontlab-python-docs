@@ -2419,6 +2419,12 @@
 <td></td>
 </tr>
 <tr>
+<td><span id="fontlabapp.fontui._font_reads.FontReads.current_master"></span><a href="FontReads/members-001.html#fontlabapp.fontui._font_reads.FontReads.current_master"><code>current_master</code></a></td>
+<td>attribute</td>
+<td><code>(self) -&gt; Any</code></td>
+<td>The layer of FontLab's current master (<code>&lt;code&gt;flPackage.master&lt;/code&gt;&lt;code&gt;), else &lt;/code&gt;&lt;code&gt;defaultLayerName&lt;/code&gt;</code>.</td>
+</tr>
+<tr>
 <td><span id="fontlabapp.fontui._font_reads.FontReads.defaultLayerName"></span><a href="FontReads/members-001.html#fontlabapp.fontui._font_reads.FontReads.defaultLayerName"><code>defaultLayerName</code></a></td>
 <td>attribute</td>
 <td><code>(self) -&gt; Any</code></td>
@@ -2458,7 +2464,19 @@
 <td><span id="fontlabapp.fontui._font_reads.FontReads.kerning"></span><a href="FontReads/members-001.html#fontlabapp.fontui._font_reads.FontReads.kerning"><code>kerning</code></a></td>
 <td>attribute</td>
 <td><code>(self) -&gt; dict&#91;Any, Any&#93;</code></td>
-<td></td>
+<td>Kerning of <code>&lt;code&gt;kerning&amp;#95;master&lt;/code&gt;</code> (None or the default master: Fontport's), one snapshot per master.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.fontui._font_reads.FontReads.kerning_digest"></span><a href="FontReads/members-001.html#fontlabapp.fontui._font_reads.FontReads.kerning_digest"><code>kerning_digest</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; Any</code></td>
+<td>Cheap change token of the kerning snapshot: one hash per snapshot, not per tick.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.fontui._font_reads.FontReads.kerning_unread"></span><a href="FontReads/members-001.html#fontlabapp.fontui._font_reads.FontReads.kerning_unread"><code>kerning_unread</code></a></td>
+<td>attribute</td>
+<td><code>(self) -&gt; str &#124; None</code></td>
+<td>Master whose kerning read failed in this snapshot, else None.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.fontui._font_reads.FontReads.keys"></span><a href="FontReads/members-001.html#fontlabapp.fontui._font_reads.FontReads.keys"><code>keys</code></a></td>
@@ -2470,13 +2488,31 @@
 <td><span id="fontlabapp.fontui._font_reads.FontReads.master_changed"></span><a href="FontReads/members-001.html#fontlabapp.fontui._font_reads.FontReads.master_changed"><code>master_changed</code></a></td>
 <td>function</td>
 <td><code>(self) -&gt; bool</code></td>
-<td>True when the current master differs from the remembered one.</td>
+<td>True when FontLab's current or default master differs from the remembered one.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.fontui._font_reads.FontReads.other_master"></span><a href="FontReads/members-001.html#fontlabapp.fontui._font_reads.FontReads.other_master"><code>other_master</code></a></td>
+<td>attribute</td>
+<td><code>(self) -&gt; str &#124; None</code></td>
+<td>The active master's name when it is not the default master, else None.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.fontui._font_reads.FontReads.reset"></span><a href="FontReads/members-001.html#fontlabapp.fontui._font_reads.FontReads.reset"><code>reset</code></a></td>
 <td>function</td>
 <td><code>(self) -&gt; None</code></td>
 <td>Forget every remembered read; the next read asks the font again.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.fontui._font_reads.FontReads.unresolved_master"></span><a href="FontReads/members-001.html#fontlabapp.fontui._font_reads.FontReads.unresolved_master"><code>unresolved_master</code></a></td>
+<td>attribute</td>
+<td><code>(self) -&gt; str &#124; None</code></td>
+<td>FontLab's current master when no glyph layer carries its name, else None.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.fontui._font_reads.FontReads.unresolved_pairs"></span><a href="FontReads/members-001.html#fontlabapp.fontui._font_reads.FontReads.unresolved_pairs"><code>unresolved_pairs</code></a></td>
+<td>attribute</td>
+<td><code>(self) -&gt; tuple&#91;str, ...&#93;</code></td>
+<td>Names omitted by Fontport on the displayed master, once per refresh.</td>
 </tr>
 </tbody>
 </table>

@@ -2373,10 +2373,13 @@
 
     <div class="doc doc-contents first">
 
-        <p>Return True when editing <code>shape</code>'s contours would change another glyph.</p>
+        <p>Return True when editing <code>shape</code>'s contours would change another glyph or be lost.</p>
 <p>True only when <code>referenceCount</code> exceeds 1 plus the component shapes that
 use this glyph's same-name layer. When <code>layer</code>, its glyph or <code>package</code>
 cannot be resolved, fall back to the conservative <code>referenceCount &gt; 1</code>.</p>
+<p>Also True for a shape made from other elements (<code>includesList</code>), such as a
+group: FontLab copies its contours again from those elements, which other
+glyphs can share, so an edit of the copies does not last.</p>
 
 
     </div>
@@ -2396,7 +2399,7 @@ cannot be resolved, fall back to the conservative <code>referenceCount &gt; 1</c
 
     <div class="doc doc-contents first">
 
-        <p>Memoise component-user counts for one scan, planning or apply pass.</p>
+        <p>Memoise user counts and stored component facts for one scan, planning or apply pass.</p>
 
 
     </div>

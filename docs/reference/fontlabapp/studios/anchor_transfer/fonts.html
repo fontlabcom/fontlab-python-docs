@@ -2352,15 +2352,14 @@
         <p>Between fonts tab: Copy Anchors Between Fonts as a dry run, then one Undo step in the destination.</p>
 <p>Every original choice, with its default: source and destination font and
 layer (or "<em>All masters</em>", matched by name), "Copy from" all or selected
-glyphs, "Which anchors" all or a comma-separated list, "Location" absolute
-or relative (x scaled by the advance ratio), "Handle Collision" overwrite or
-rename (default), "Collision rename" incoming or destination (default),
-the "Addon suffix" (".bak") and "Use italic angle" with its angle (10°).
+glyphs, "Include" all or a comma-separated list, "Position" absolute
+or relative (x scaled by the advance ratio), "Same name" overwrite or
+rename (default), "Rename" incoming or destination (default),
+the "Suffix" (".bak") and "Use italic angle" with its angle (10°).
 Refresh captures both fonts and lists every edit
 <code>anchors.crossfont.model.copy_layer</code> plans; Copy writes them through the
 crossfont backend as one <code>Anchor Transfer: copy anchors from &lt;font&gt; to
-&lt;subject&gt;</code> Undo step in the destination font. The same font on both sides
-is refused. Two-font history and reopen are qualified natively in T29.</p>
+&lt;subject&gt;</code> Undo step in the destination font. Both sides can use the same font.</p>
 
 
 

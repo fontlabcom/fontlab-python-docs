@@ -2350,8 +2350,8 @@
     <div class="doc doc-contents first">
 
         <p>Remove original background objects after whole-font mapping preflight.</p>
-<p>No payload reconstruction or rollback is attempted. A native failure after an
-attempted write is finalized once and diagnosed for the user's native Undo.
+<p>Retain original layer order and embedded shapes for recovery. A failed
+write is finalized once, with any recovery failures reported alongside it.
 Native full-font history, metadata and reopen qualification remains separate.</p>
 
 

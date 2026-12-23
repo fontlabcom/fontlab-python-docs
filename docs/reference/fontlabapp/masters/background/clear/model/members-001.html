@@ -2290,6 +2290,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.masters.background.clear.model.eligible" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        eligible
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.masters.background.clear.model.plan" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2377,6 +2388,36 @@
 <div class="doc doc-object doc-function">
 
 
+<h2 id="fontlabapp.masters.background.clear.model.eligible" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">eligible</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">eligible</span><span class="p">(</span><span class="n">source</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="Snapshot
+
+
+  
+      dataclass
+   (fontlabapp.masters.background.clear.model.Snapshot)" href="Snapshot.html#fontlabapp.masters.background.clear.model.Snapshot">Snapshot</a></span><span class="p">,</span> <span class="n">masters</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span><span class="p">,</span> <span class="n">deadline</span><span class="p">:</span> <span class="n"><span title="float">float</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="Removal
+
+
+  
+      dataclass
+   (fontlabapp.masters.background.clear.model.Removal)" href="Removal.html#fontlabapp.masters.background.clear.model.Removal">Removal</a></span><span class="p">,</span> <span class="o">...</span><span class="p">],</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="o">...</span><span class="p">]]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Use one plan for preview and writing, grouping both masks of each owner.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
 <h2 id="fontlabapp.masters.background.clear.model.plan" class="doc doc-heading">
             <span class="doc doc-object-name doc-function-name">plan</span>
 
@@ -2397,11 +2438,7 @@
 
     <div class="doc doc-contents first">
 
-        <p>Preserve font/layer order; reject unrepresentable relationships prewrite.</p>
-<p>A native fallback can share one mask between a master and an auxiliary.
-Removing that object in master-only mode would clear an excluded background.
-Unmapped native masks have no original per-layer counterpart; diagnose them
-rather than silently adopting or leaving them in an all-background action.</p>
+        <p>Return the same safe removals as the preview, without its skip report.</p>
 
 
     </div>

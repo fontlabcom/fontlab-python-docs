@@ -2426,6 +2426,18 @@ write. Apply stays off while any row is blocked.</p>
 <td>(shared captured text)</td>
 </tr>
 <tr>
+<td><span id="fontlabapp.contours.panel.ui.OutlinePanel.MAY_CHANGE_X"></span><a href="OutlinePanel/members-001.html#fontlabapp.contours.panel.ui.OutlinePanel.MAY_CHANGE_X"><code>MAY_CHANGE_X</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.contours.panel.ui.OutlinePanel.MOVES_COMPONENTS"></span><a href="OutlinePanel/members-001.html#fontlabapp.contours.panel.ui.OutlinePanel.MOVES_COMPONENTS"><code>MOVES_COMPONENTS</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td><span id="fontlabapp.contours.panel.ui.OutlinePanel.RELOAD"></span><a href="../../../components/panel/ui/ComponentPanel/members-001.html#fontlabapp.components.panel.ui.ComponentPanel.RELOAD"><code>RELOAD</code></a></td>
 <td>attribute</td>
 <td></td>
@@ -2480,10 +2492,22 @@ write. Apply stays off while any row is blocked.</p>
 <td>Subclass hook: update extra views after the table.</td>
 </tr>
 <tr>
+<td><span id="fontlabapp.contours.panel.ui.OutlinePanel.all_attached"></span><a href="OutlinePanel/members-001.html#fontlabapp.contours.panel.ui.OutlinePanel.all_attached"><code>all_attached</code></a></td>
+<td>function</td>
+<td><code>(self, plan: outline&#95;writer.Plan) -&gt; bool</code></td>
+<td>Only components that must stay are in the preview.</td>
+</tr>
+<tr>
 <td><span id="fontlabapp.contours.panel.ui.OutlinePanel.apply"></span><a href="OutlinePanel/members-001.html#fontlabapp.contours.panel.ui.OutlinePanel.apply"><code>apply</code></a></td>
 <td>function</td>
 <td><code>(self) -&gt; None</code></td>
 <td>Plan again from live data, re-check safety, write once.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.contours.panel.ui.OutlinePanel.attachment_keys"></span><a href="OutlinePanel/members-001.html#fontlabapp.contours.panel.ui.OutlinePanel.attachment_keys"><code>attachment_keys</code></a></td>
+<td>function</td>
+<td><code>(self, plan: outline&#95;writer.Plan) -&gt; tuple</code></td>
+<td>Bind the preview to the executable rows, their sources and exact moves.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.contours.panel.ui.OutlinePanel.build"></span><a href="OutlinePanel/members-001.html#fontlabapp.contours.panel.ui.OutlinePanel.build"><code>build</code></a></td>
@@ -2508,6 +2532,12 @@ write. Apply stays off while any row is blocked.</p>
 <td>function</td>
 <td><code>(self, label: str, change: outline&#95;writer.Change) -&gt; list&#91;str&#93;</code></td>
 <td>Row texts for 3 columns (glyph, item, result) or 4 (with current).</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.contours.panel.ui.OutlinePanel.changes_x"></span><a href="OutlinePanel/members-001.html#fontlabapp.contours.panel.ui.OutlinePanel.changes_x"><code>changes_x</code></a></td>
+<td>function</td>
+<td><code>(self, edits: list&#91;Any&#93;) -&gt; bool</code></td>
+<td>Whether the planned operation can change horizontal bounds.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.contours.panel.ui.OutlinePanel.chosen_masters"></span><a href="OutlinePanel/members-001.html#fontlabapp.contours.panel.ui.OutlinePanel.chosen_masters"><code>chosen_masters</code></a></td>
@@ -2582,16 +2612,22 @@ write. Apply stays off while any row is blocked.</p>
 <td>Keep the scope combo in step with the font.</td>
 </tr>
 <tr>
-<td><span id="fontlabapp.contours.panel.ui.OutlinePanel.reload"></span><a href="../../../components/panel/ui/ComponentPanel/members-001.html#fontlabapp.components.panel.ui.ComponentPanel.reload"><code>reload</code></a></td>
+<td><span id="fontlabapp.contours.panel.ui.OutlinePanel.reload"></span><a href="OutlinePanel/members-001.html#fontlabapp.contours.panel.ui.OutlinePanel.reload"><code>reload</code></a></td>
 <td>function</td>
 <td><code>(self) -&gt; None</code></td>
-<td>Scan again. (shared captured text)</td>
+<td>Scan again.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.contours.panel.ui.OutlinePanel.scan"></span><a href="OutlinePanel/members-001.html#fontlabapp.contours.panel.ui.OutlinePanel.scan"><code>scan</code></a></td>
 <td>function</td>
 <td><code>(self) -&gt; None</code></td>
 <td>Read font, selection and the auto-composite map again.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.contours.panel.ui.OutlinePanel.selection_plan"></span><a href="OutlinePanel/members-001.html#fontlabapp.contours.panel.ui.OutlinePanel.selection_plan"><code>selection_plan</code></a></td>
+<td>function</td>
+<td><code>(self, glyph: Any, layer: Any, operation: Callable&#91;..., list&#93;, &#42;args: Any) -&gt; list&#91;outline&#95;writer.Change&#93;</code></td>
+<td>Exclude the components that must stay before calculating the selection bounds.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.contours.panel.ui.OutlinePanel.spin"></span><a href="OutlinePanel/members-001.html#fontlabapp.contours.panel.ui.OutlinePanel.spin"><code>spin</code></a></td>

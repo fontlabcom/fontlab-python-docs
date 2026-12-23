@@ -2353,15 +2353,15 @@
 <p>Refresh captures every master's zones (<code>metrics.zones.native.capture</code>) into
 one <code>metrics.zones.model.Editor</code>. The zone table shows the staged zones of
 the chosen master (Kind, Position, Width, Name; double-click to edit); "Add
-top zone", "Add bottom zone", "Remove selected" and "Suggest from o / O"
+top", "Add bottom", "Remove selected" and "Replace from o and O"
 stage edits as in Alignment Zones, and edits of other masters are kept when
-you switch. "Suggest from overshoots" measures H, O, x and o (outline
+you switch. "Merge overshoots" measures H, O, x and o (outline
 geometry, never the cached box, fl#8575) in the current or every master and
 stages the original suggestions (<code>suggestions</code>/<code>merge</code>: replace the zone
 of the same kind at the same position, else the one of the same name, else
 add; a replaced zone keeps its name, tags and lock), listed with the zone
 each one replaces. The pending list names every master with a change.</p>
-<p>"Set zones" writes the staged plan of every changed master through the
+<p>"Apply Changes" writes the staged plan of every changed master through the
 original route-A writer (<code>metrics.zones.native</code>, <code>commit_masters</code>) as ONE
 <code>Vertical Metrics: set zones of &lt;masters&gt;</code> Undo step. It refuses first when
 H, O, x or o changed since the overshoot preview, then the writer refuses

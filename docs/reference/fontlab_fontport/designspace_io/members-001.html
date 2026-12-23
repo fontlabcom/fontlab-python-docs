@@ -2391,14 +2391,14 @@ is only read.</p>
 
 
 </h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">write_designspace</span><span class="p">(</span><span class="n">font</span><span class="p">:</span> <span class="n"><span title="ufoLib2.Font">Font</span></span><span class="p">,</span> <span class="n">document</span><span class="p">:</span> <span class="n"><span title="fontTools.designspaceLib.DesignSpaceDocument">DesignSpaceDocument</span></span><span class="p">,</span> <span class="n">destination</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="n"><span title="pathlib.Path">Path</span></span><span class="p">,</span> <span class="n">master_kerning</span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="pathlib.Path">Path</span></span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">write_designspace</span><span class="p">(</span><span class="n">font</span><span class="p">:</span> <span class="n"><span title="ufoLib2.Font">Font</span></span><span class="p">,</span> <span class="n">document</span><span class="p">:</span> <span class="n"><span title="fontTools.designspaceLib.DesignSpaceDocument">DesignSpaceDocument</span></span><span class="p">,</span> <span class="n">destination</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="n"><span title="pathlib.Path">Path</span></span><span class="p">,</span> <span class="n">master_kerning</span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">master_groups</span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="pathlib.Path">Path</span></span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
 
         <p>Write <code>destination</code> (.designspace) and <code>&lt;stem&gt;-&lt;master&gt;.ufo</code> beside it.</p>
-<p><code>master_kerning</code> maps source names to their own kerning; sources missing
-from it get <code>font.kerning</code>.
+<p><code>master_kerning</code> and <code>master_groups</code> map source names to their own data.
+Missing entries use the corresponding font-level data.
 Every source name must be a layer of <code>font</code>. Nothing is overwritten and
 <code>document</code> is not modified. Returns the designspace path.</p>
 

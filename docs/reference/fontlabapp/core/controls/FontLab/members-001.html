@@ -2795,12 +2795,13 @@
 
 
 </h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">create_dialog</span><span class="p">(</span><span class="n">title</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n">build</span><span class="p">:</span> <span class="n"><span title="collections.abc.Callable">Callable</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="OwnedWidget (fontlabapp.qt.widgets.OwnedWidget)" href="../../../qt/widgets/OwnedWidget.html#fontlabapp.qt.widgets.OwnedWidget">OwnedWidget</a></span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">create_dialog</span><span class="p">(</span><span class="n">title</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n">build</span><span class="p">:</span> <span class="n"><span title="collections.abc.Callable">Callable</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">compact</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="OwnedWidget (fontlabapp.qt.widgets.OwnedWidget)" href="../../../qt/widgets/OwnedWidget.html#fontlabapp.qt.widgets.OwnedWidget">OwnedWidget</a></span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
 
         <p>Show an owned modeless QDialog composed by build(content).</p>
+<p>Layouts are compact (6 px / 4 px) unless <code>compact=False</code>.</p>
 
 
     </div>
@@ -2815,12 +2816,13 @@
 
 
 </h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">create_panel</span><span class="p">(</span><span class="n">title</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n">build</span><span class="p">:</span> <span class="n"><span title="collections.abc.Callable">Callable</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">area</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s1">&#39;right&#39;</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="OwnedWidget (fontlabapp.qt.widgets.OwnedWidget)" href="../../../qt/widgets/OwnedWidget.html#fontlabapp.qt.widgets.OwnedWidget">OwnedWidget</a></span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">create_panel</span><span class="p">(</span><span class="n">title</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n">build</span><span class="p">:</span> <span class="n"><span title="collections.abc.Callable">Callable</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">area</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">=</span> <span class="s1">&#39;right&#39;</span><span class="p">,</span> <span class="n">compact</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="OwnedWidget (fontlabapp.qt.widgets.OwnedWidget)" href="../../../qt/widgets/OwnedWidget.html#fontlabapp.qt.widgets.OwnedWidget">OwnedWidget</a></span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
 
         <p>Create an owned registered dock; float it when MainWindow is hidden.</p>
+<p>Layouts are compact (6 px / 4 px) unless <code>compact=False</code>.</p>
 
 
     </div>
@@ -2835,12 +2837,13 @@
 
 
 </h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">create_widget</span><span class="p">(</span><span class="n">parent</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">build</span><span class="p">:</span> <span class="n"><span title="collections.abc.Callable">Callable</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">show</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="OwnedWidget (fontlabapp.qt.widgets.OwnedWidget)" href="../../../qt/widgets/OwnedWidget.html#fontlabapp.qt.widgets.OwnedWidget">OwnedWidget</a></span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">create_widget</span><span class="p">(</span><span class="n">parent</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">build</span><span class="p">:</span> <span class="n"><span title="collections.abc.Callable">Callable</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">show</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span> <span class="n">compact</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="OwnedWidget (fontlabapp.qt.widgets.OwnedWidget)" href="../../../qt/widgets/OwnedWidget.html#fontlabapp.qt.widgets.OwnedWidget">OwnedWidget</a></span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
 
         <p>Compose a visible owned tool QWidget, or a child of explicit parent.</p>
+<p>Layouts are compact (6 px / 4 px) unless <code>compact=False</code>.</p>
 
 
     </div>

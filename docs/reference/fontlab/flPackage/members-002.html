@@ -2334,6 +2334,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlab.flPackage.fileTags" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        fileTags
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlab.flPackage.findAxis" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2554,6 +2565,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlab.flPackage.glyphOrder" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        glyphOrder
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlab.flPackage.glyphsCount" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2690,28 +2712,6 @@
     <span class="md-ellipsis">
       
         hasZones
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#fontlab.flPackage.hinting" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        hinting
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#fontlab.flPackage.historyStack" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        historyStack
       
     </span>
   </a>
@@ -2866,6 +2866,32 @@
         <p>string</p>
 <p>Just the filename without its directory path.</p>
 <p>Source: FontLab Proteus API documentation</p>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h2 id="fontlab.flPackage.fileTags" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">fileTags</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-property"><code>property</code></small>
+      <small class="doc doc-label doc-label-writable"><code>writable</code></small>
+  </span>
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">fileTags</span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Read or replace ordered (name, color) string pairs. Names must be unique and nonempty and colors must be recognised tag colors.</p>
+<p>Source: FontLab 9.2 flPackage binding</p>
 
     </div>
 
@@ -3319,6 +3345,32 @@
 
 
 
+<h2 id="fontlab.flPackage.glyphOrder" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">glyphOrder</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-property"><code>property</code></small>
+      <small class="doc doc-label doc-label-writable"><code>writable</code></small>
+  </span>
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">glyphOrder</span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Read glyph names in order or assign a list or tuple of names, leaving unlisted glyphs last. Unknown or repeated names raise ValueError.</p>
+<p>Source: FontLab 9.2 flPackage binding</p>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-attribute">
+
+
+
 <h2 id="fontlab.flPackage.glyphsCount" class="doc doc-heading">
             <span class="doc doc-object-name doc-attribute-name">glyphsCount</span>
 
@@ -3612,54 +3664,6 @@
 
         <p>bool hasZones()</p>
 <p>Return <code>True</code> if there are any alignment zones defined.</p>
-<p>Source: FontLab Proteus API documentation</p>
-
-
-    </div>
-
-</div>
-
-<div class="doc doc-object doc-attribute">
-
-
-
-<h2 id="fontlab.flPackage.hinting" class="doc doc-heading">
-            <span class="doc doc-object-name doc-attribute-name">hinting</span>
-
-
-  <span class="doc doc-labels">
-      <small class="doc doc-label doc-label-instance-attribute"><code>instance-attribute</code></small>
-  </span>
-
-</h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="n">hinting</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span>
-</code></pre></div>
-
-    <div class="doc doc-contents first">
-
-        <p>flHintingParameters</p>
-<p>The font-wide hinting configuration.</p>
-<p>Source: FontLab Proteus API documentation</p>
-
-    </div>
-
-</div>
-
-<div class="doc doc-object doc-function">
-
-
-<h2 id="fontlab.flPackage.historyStack" class="doc doc-heading">
-            <span class="doc doc-object-name doc-function-name">historyStack</span>
-
-
-</h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">historyStack</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="flObject (fontlab_echopy.fontlab.flObject)" href="../flObject.html#fontlab.flObject">flObject</a></span>
-</code></pre></div>
-
-    <div class="doc doc-contents first">
-
-        <p>flObject historyStack()</p>
-<p>Return the undo/redo history stack.</p>
 <p>Source: FontLab Proteus API documentation</p>
 
 

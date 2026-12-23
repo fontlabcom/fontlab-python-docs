@@ -2345,6 +2345,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.fontui._font_reads.FontReads.current_master" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        current_master
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.fontui._font_reads.FontReads.defaultLayerName" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2422,6 +2433,28 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.fontui._font_reads.FontReads.kerning_digest" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        kerning_digest
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlabapp.fontui._font_reads.FontReads.kerning_unread" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        kerning_unread
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.fontui._font_reads.FontReads.keys" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2444,10 +2477,43 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.fontui._font_reads.FontReads.other_master" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        other_master
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.fontui._font_reads.FontReads.reset" class="md-nav__link">
     <span class="md-ellipsis">
       
         reset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlabapp.fontui._font_reads.FontReads.unresolved_master" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        unresolved_master
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlabapp.fontui._font_reads.FontReads.unresolved_pairs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        unresolved_pairs
       
     </span>
   </a>
@@ -2586,6 +2652,36 @@
 
     <div class="doc doc-contents first">
 
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h2 id="fontlabapp.fontui._font_reads.FontReads.current_master" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">current_master</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-property"><code>property</code></small>
+  </span>
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">current_master</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>The layer of FontLab's current master (<code>flPackage.master</code>), else <code>defaultLayerName</code>.</p>
+<p><code>setMaster()</code> moves <code>flPackage.master</code> and leaves <code>defaultMaster</code>
+(Fontport's <code>defaultLayerName</code>) where it was, so "Current master"
+must read the package; a detached or host-free font has no package.
+<code>renameMaster()</code> renames the master but not the glyph layers, so a
+master that names no layer reads as <code>defaultLayerName</code> and
+<code>unresolved_master</code> names it.</p>
 
     </div>
 
@@ -2739,6 +2835,55 @@
 
     <div class="doc doc-contents first">
 
+        <p>Kerning of <code>kerning_master</code> (None or the default master: Fontport's), one snapshot per master.</p>
+<p>Fontport reads only the default master's kerning; another master's comes from the native
+package's <code>kerning(master)</code> (FontLab keeps separate kerning per master). Any failure of
+that read gives no kerning (never the default master's) and <code>kerning_unread</code> names the master.</p>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.fontui._font_reads.FontReads.kerning_digest" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">kerning_digest</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">kerning_digest</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Cheap change token of the kerning snapshot: one hash per snapshot, not per tick.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h2 id="fontlabapp.fontui._font_reads.FontReads.kerning_unread" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">kerning_unread</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-property"><code>property</code></small>
+  </span>
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">kerning_unread</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Master whose kerning read failed in this snapshot, else None.</p>
+
     </div>
 
 </div>
@@ -2774,8 +2919,34 @@
 
     <div class="doc doc-contents first">
 
-        <p>True when the current master differs from the remembered one.</p>
+        <p>True when FontLab's current or default master differs from the remembered one.</p>
+<p>Called on every refresh: one <code>package_of()</code> lookup and one master read
+(about 0.006 ms together in FontLab 9.1.9813, measured while typing).</p>
 
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h2 id="fontlabapp.fontui._font_reads.FontReads.other_master" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">other_master</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-property"><code>property</code></small>
+  </span>
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">other_master</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>The active master's name when it is not the default master, else None.</p>
 
     </div>
 
@@ -2795,7 +2966,62 @@
     <div class="doc doc-contents first">
 
         <p>Forget every remembered read; the next read asks the font again.</p>
+<p>A live Fontport font also keeps each glyph handle's width and outline
+as read when the handle was made, and FontLab edits do not reach it,
+so <code>reset()</code> calls the font's <code>refresh()</code> too when it has one.
+Without that, TMetrics kept showing the old width after a width
+change made in FontLab (issue 258). Fontport refuses <code>refresh()</code>
+while a glyph has unfinished point edits; then the memo is still
+cleared and the cached handles are kept until the next reset.</p>
 
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h2 id="fontlabapp.fontui._font_reads.FontReads.unresolved_master" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">unresolved_master</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-property"><code>property</code></small>
+  </span>
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">unresolved_master</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>FontLab's current master when no glyph layer carries its name, else None.</p>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h2 id="fontlabapp.fontui._font_reads.FontReads.unresolved_pairs" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">unresolved_pairs</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-property"><code>property</code></small>
+  </span>
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">unresolved_pairs</span><span class="p">:</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Names omitted by Fontport on the displayed master, once per refresh.</p>
 
     </div>
 

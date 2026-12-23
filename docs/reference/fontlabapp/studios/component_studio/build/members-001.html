@@ -2323,6 +2323,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.studios.component_studio.build.STALE" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        STALE
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.studios.component_studio.build.UNSAFE_TEXT" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2404,6 +2415,17 @@
     <span class="md-ellipsis">
       
         pr
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlabapp.studios.component_studio.build.protect_locked" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        protect_locked
       
     </span>
   </a>
@@ -2528,6 +2550,28 @@
 
 </h2>
 <div class="doc-signature highlight"><pre><span></span><code><span class="n">LAYER_MISSING</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-attribute">
+
+
+
+<h2 id="fontlabapp.studios.component_studio.build.STALE" class="doc doc-heading">
+            <span class="doc doc-object-name doc-attribute-name">STALE</span>
+
+
+  <span class="doc doc-labels">
+      <small class="doc doc-label doc-label-module-attribute"><code>module-attribute</code></small>
+  </span>
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="n">STALE</span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
@@ -2670,12 +2714,12 @@ auto layer there rebuilds every default-recipe auto layer in the font.</p>
 
 
 </h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">dump_text</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">dump_text</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="int">int</span></span><span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
 
-        <p>(recipes, summary) of the selected layers; the Dump Component Recipes report. Reads only.</p>
+        <p>Recipes, summary and selected-layer count; reads only.</p>
 
 
     </div>
@@ -2724,6 +2768,36 @@ auto layer there rebuilds every default-recipe auto layer in the font.</p>
 </code></pre></div>
 
     <div class="doc doc-contents first">
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.studios.component_studio.build.protect_locked" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">protect_locked</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">protect_locked</span><span class="p">(</span><span class="n">package</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">results</span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="Result
+
+
+  
+      dataclass
+   (fontlabapp.studios.component_studio.build.Result)" href="Result.html#fontlabapp.studios.component_studio.build.Result">Result</a></span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">replacing</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="Result
+
+
+  
+      dataclass
+   (fontlabapp.studios.component_studio.build.Result)" href="Result.html#fontlabapp.studios.component_studio.build.Result">Result</a></span><span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Turn checked existing locked targets into blocking rows.</p>
+
 
     </div>
 

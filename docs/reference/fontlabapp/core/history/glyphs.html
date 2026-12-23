@@ -2349,9 +2349,9 @@
 
     <div class="doc doc-contents first">
 
-        <p>One native Undo step for a script edit, with auto-layer refusals.</p>
-<p>What: <code>commit</code> runs a script's font change as ONE FontLab Undo step, in the
-order that the reviewed App writers use:</p>
+        <p>Native Undo for a script edit, with auto-layer refusals.</p>
+<p><code>commit</code> records one edit step. After a font-level change it may first
+add one empty step to preserve existing element transforms for Undo.</p>
 <ol>
 <li>Refuse before any write (<code>ValueError</code>, nothing touched):
    queued native glyph updates only with <code>settled=True</code> (FontLab issue
@@ -2362,7 +2362,12 @@ order that the reviewed App writers use:</p>
    <code>edit_guards.require_history_scope</code>); an auto layer in the edit
    list or among the retained objects; a glyph that the operation policy
    refuses.</li>
-<li><code>checkInitHistoryState(0)</code> on every layer, then every glyph.</li>
+<li><code>checkInitHistoryState(0)</code> on every layer, then every glyph.
+   Geometry edits also include the glyphs that FontLab shifts because of
+   linked sidebearings (<code>_dependents</code>), so that the step covers them.</li>
+<li>If layer and owner history states differ, or FontLab shifted a layer of
+   such a step without a record, notify the unchanged stale layers and their
+   glyphs together as <code>Before &lt;title&gt;</code>.</li>
 <li><code>mutate()</code>. It may return the new native objects it made (for example new
    layers); they join the notification after the declared layers.</li>
 <li>One shared UTC <code>lastModified</code> stamp on every glyph.</li>
@@ -2379,7 +2384,7 @@ layers, and the third argument <code>True</code> asks for deep history. Glyport 
 the same (<code>fontlab_backend._retain_component_history</code> and <code>_notify</code>): its
 docstring says FontLab 9784 needs this to restore a removed component on Undo
 (fl#7641). Without <code>retain</code> the call is the two-argument call, unchanged.</p>
-<p>Steps 4 to 6 run also after a failed <code>mutate</code>, so a partial edit stays on the
+<p>Steps 5 to 7 run also after a failed <code>mutate</code>, so a partial edit stays on the
 Undo stack. Every failure is collected and raised as <code>PartialWriteError</code>
 (a <code>RuntimeError</code>) whose text says "Native changes may remain; use Edit &gt;
 Undo". No rollback is tried: Edit &gt; Undo is the recovery.</p>
@@ -2389,7 +2394,7 @@ glyph rebuilds its auto composites. Anchors and locks can change and Undo does
 not restore them (measured; see the workspace AGENTS.md). The policy depends on
 the operation:</p>
 <ul>
-<li><code>"rename"</code>, <code>"unicode"</code>, <code>"geometry"</code>: refuse glyphs that own an auto
+<li><code>"rename"</code>, <code>"unicode"</code>, <code>"geometry"</code>, <code>"marks"</code>: refuse glyphs that own an auto
   layer and glyphs that are a base of an auto composite (also through a chain
   of manual composites). <code>allow_bases=True</code> lets a base through after the
   user agreed to the rebuild; an auto owner is never let through.</li>
@@ -2519,6 +2524,12 @@ order only, not native Undo/Redo/reopen behaviour.</p>
 <td>function</td>
 <td><code>(shape: Any) -&gt; tuple&#91;Any, ...&#93;</code></td>
 <td>Return the native objects to retain when a script removes <code>&lt;code&gt;shape&lt;/code&gt;</code>.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.core.history.glyphs.refresh_records"></span><a href="glyphs/members-001.html#fontlabapp.core.history.glyphs.refresh_records"><code>refresh_records</code></a></td>
+<td>function</td>
+<td><code>(title: str, layers: Sequence&#91;Any&#93;, glyphs: Sequence&#91;Any&#93;, native: Any, &#42;, shifted: Sequence&#91;Any&#93;=()) -&gt; list…</code></td>
+<td>After history init, capture transforms omitted by a font-level step.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.core.history.glyphs.refusal"></span><a href="glyphs/members-001.html#fontlabapp.core.history.glyphs.refusal"><code>refusal</code></a></td>

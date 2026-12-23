@@ -2349,9 +2349,10 @@
 
     <div class="doc doc-contents first">
 
-        <p>Qt pieces shared by the Kerning Browser and Kerning Batch tabs.</p>
-<p>What: small widget helpers (button, check box, label, combo, spin box, form
-row), <code>Panel</code> (a tab bound to a <code>studios._kerning.Tool</code>: subtitle, sortable
+        <p>Qt pieces shared by the studio tabs: control factories and the kerning panels.</p>
+<p>What: small control factories (button, check box, label, combo, spin box, number
+field, form row) for every studio; <code>help=</code> gives a control and its label F1
+help. Then <code>Panel</code> (a tab bound to a <code>studios._kerning.Tool</code>: subtitle, sortable
 <code>GlyphTable</code> tables, status-line errors), <code>CheckTable</code> (a table whose
 first column is ticked, for Exceptions and Copy masters) and <code>PlanPanel</code>,
 the dry-run-then-Apply tab of Kerning Batch: Refresh takes one kerning
@@ -2389,6 +2390,7 @@ Used by the tab modules of <code>fontlabapp.studios.kerning_browser</code> and
 
 </div><h2 id="classes">Classes</h2>
 <ul>
+<li><a href="_kerning_ui/GlyphTargets.html#fontlabapp.studios._kerning_ui.GlyphTargets"><code>GlyphTargets</code></a></li>
 <li><a href="_kerning_ui/Panel.html#fontlabapp.studios._kerning_ui.Panel"><code>Panel</code></a></li>
 <li><a href="_kerning_ui/CheckTable.html#fontlabapp.studios._kerning_ui.CheckTable"><code>CheckTable</code></a></li>
 <li><a href="_kerning_ui/PlanPanel.html#fontlabapp.studios._kerning_ui.PlanPanel"><code>PlanPanel</code></a></li>
@@ -2406,21 +2408,57 @@ Used by the tab modules of <code>fontlabapp.studios.kerning_browser</code> and
 </thead>
 <tbody>
 <tr>
+<td><span id="fontlabapp.studios._kerning_ui.AUTO_BASES_HELP"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.AUTO_BASES_HELP"><code>AUTO_BASES_HELP</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.HINTED_HELP"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.HINTED_HELP"><code>HINTED_HELP</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.NUMBER_WIDTH"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.NUMBER_WIDTH"><code>NUMBER_WIDTH</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.SCOPE_HELP"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.SCOPE_HELP"><code>SCOPE_HELP</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.SPIN_WIDTH"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.SPIN_WIDTH"><code>SPIN_WIDTH</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios._kerning_ui.SortItem"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.SortItem"><code>SortItem</code></a></td>
 <td>function</td>
 <td><code>(text: str) -&gt; Any</code></td>
 <td>Keep displayed numeric text while sorting by value; load Qt only on construction.</td>
 </tr>
 <tr>
+<td><span id="fontlabapp.studios._kerning_ui.apply_help"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.apply_help"><code>apply_help</code></a></td>
+<td>function</td>
+<td><code>(shell: Any) -&gt; None</code></td>
+<td>Match the shared button's F1 title and scope to the active kerning task.</td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios._kerning_ui.button"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.button"><code>button</code></a></td>
 <td>function</td>
-<td><code>(owner: Any, layout: Any, text: str, slot: Callable&#91;&#91;&#93;, Any&#93;) -&gt; Any</code></td>
-<td></td>
+<td><code>(owner: Any, layout: Any, text: str, slot: Callable&#91;&#91;&#93;, Any&#93;, help: str=&#x27;&#x27;) -&gt; Any</code></td>
+<td>A push button of <code>&lt;code&gt;layout&lt;/code&gt;&lt;code&gt;; &lt;/code&gt;&lt;code&gt;help&lt;/code&gt;</code> is its F1 text (what pressing it does).</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios._kerning_ui.check"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.check"><code>check</code></a></td>
 <td>function</td>
-<td><code>(owner: Any, layout: Any, text: str, checked: bool, slot: Callable&#91;&#91;&#93;, Any&#93; &#124; None=None) -&gt; Any</code></td>
+<td><code>(owner: Any, layout: Any, text: str, checked: bool, slot: Callable&#91;&#91;&#93;, Any&#93; &#124; None=None, help: str=&#x27;&#x27;) -&gt; Any</code></td>
 <td></td>
 </tr>
 <tr>
@@ -2432,14 +2470,32 @@ Used by the tab modules of <code>fontlabapp.studios.kerning_browser</code> and
 <tr>
 <td><span id="fontlabapp.studios._kerning_ui.combo"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.combo"><code>combo</code></a></td>
 <td>function</td>
-<td><code>(owner: Any, items: list&#91;str&#93;, slot: Callable&#91;&#91;&#93;, Any&#93; &#124; None=None) -&gt; Any</code></td>
+<td><code>(owner: Any, items: Sequence&#91;str&#93;, slot: Callable&#91;&#91;&#93;, Any&#93; &#124; None=None, title: str=&#x27;&#x27;, help: str=&#x27;&#x27;) -&gt; Any</code></td>
 <td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.debounce_text"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.debounce_text"><code>debounce_text</code></a></td>
+<td>function</td>
+<td><code>(owner: Any, fields: Sequence&#91;Any&#93;, invalidate: Callable&#91;&#91;&#93;, None&#93;, refresh: Callable&#91;&#91;&#93;, None&#93;) -&gt; Any</code></td>
+<td>Disarm the old plan immediately.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.follow_apply_help"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.follow_apply_help"><code>follow_apply_help</code></a></td>
+<td>function</td>
+<td><code>(shell: Any) -&gt; None</code></td>
+<td>AppShell updates the button text when a tab changes.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios._kerning_ui.get"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.get"><code>get</code></a></td>
 <td>function</td>
 <td><code>(value: Any) -&gt; Any</code></td>
 <td>PythonQt exposes some getters as properties, PySide6 as methods.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.helped"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.helped"><code>helped</code></a></td>
+<td>function</td>
+<td><code>(widget: Any, title: str, text: str) -&gt; Any</code></td>
+<td><code>&lt;code&gt;set&amp;#95;help&lt;/code&gt;&lt;code&gt; when &lt;/code&gt;&lt;code&gt;text&lt;/code&gt;</code> is given; the title defaults to the accessible name.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios._kerning_ui.label"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.label"><code>label</code></a></td>
@@ -2450,20 +2506,38 @@ Used by the tab modules of <code>fontlabapp.studios.kerning_browser</code> and
 <tr>
 <td><span id="fontlabapp.studios._kerning_ui.line_edit"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.line_edit"><code>line_edit</code></a></td>
 <td>function</td>
-<td><code>(owner: Any, text: str=&#x27;&#x27;, placeholder: str=&#x27;&#x27;, slot: Callable&#91;&#91;&#93;, Any&#93; &#124; None=None) -&gt; Any</code></td>
+<td><code>(owner: Any, text: str=&#x27;&#x27;, placeholder: str=&#x27;&#x27;, slot: Callable&#91;&#91;&#93;, Any&#93; &#124; None=None, title: str=&#x27;&#x27;, help: str…</code></td>
 <td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.number_field"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.number_field"><code>number_field</code></a></td>
+<td>function</td>
+<td><code>(owner: Any, layout: Any, text: str, placeholder: str=&#x27;&#x27;, help: str=&#x27;&#x27;) -&gt; Any</code></td>
+<td>A labelled text field for one number, which may stay empty; <code>&lt;code&gt;NUMBER&amp;#95;WIDTH&lt;/code&gt;</code> wide.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.plural"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.plural"><code>plural</code></a></td>
+<td>function</td>
+<td><code>(count: int, word: str) -&gt; str</code></td>
+<td>Format a count with a regular plural, such as 1 glyph or 2 glyphs.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios._kerning_ui.row"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.row"><code>row</code></a></td>
 <td>function</td>
-<td><code>(owner: Any, layout: Any, text: str, widget: Any) -&gt; Any</code></td>
-<td><code>&lt;code&gt;text&lt;/code&gt;&lt;code&gt; then &lt;/code&gt;&lt;code&gt;widget&lt;/code&gt;</code> on one line (the originals' form rows).</td>
+<td><code>(owner: Any, layout: Any, text: str, widget: Any, help: str=&#x27;&#x27;, title: str=&#x27;&#x27;) -&gt; Any</code></td>
+<td><code>&lt;code&gt;text&lt;/code&gt;&lt;code&gt; then &lt;/code&gt;&lt;code&gt;widget&lt;/code&gt;&lt;code&gt; on one line; &lt;/code&gt;&lt;code&gt;help&lt;/code&gt;</code> is the F1 text of both.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios._kerning_ui.spin"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.spin"><code>spin</code></a></td>
 <td>function</td>
 <td><code>(owner: Any, low: float, high: float, value: float, &#42;, suffix: str=&#x27;&#x27;, prefix: str=&#x27;&#x27;, decimals: int=0, slot:…</code></td>
 <td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.task_page"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.task_page"><code>task_page</code></a></td>
+<td>function</td>
+<td><code>(shell: Any, label: str, pages: dict&#91;str, Any&#93;, help: str) -&gt; Any</code></td>
+<td>Group related panels in one tab, keeping the visible panel's footer actions.</td>
 </tr>
 </tbody>
 </table>

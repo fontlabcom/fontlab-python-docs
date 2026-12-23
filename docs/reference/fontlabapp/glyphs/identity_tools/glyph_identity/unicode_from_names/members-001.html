@@ -2400,6 +2400,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.glyphs.identity_tools.glyph_identity.unicode_from_names.assignments" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        assignments
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.glyphs.identity_tools.glyph_identity.unicode_from_names.code_for_name" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2687,7 +2698,12 @@
 
 
 </h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">apply_unicodes</span><span class="p">(</span><span class="n">native</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">qtcore</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">package_id</span><span class="p">:</span> <span class="n"><span title="int">int</span></span><span class="p">,</span> <span class="n">names</span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n">overwrite</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">disclosure</span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">apply_unicodes</span><span class="p">(</span><span class="n">native</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">qtcore</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">package_id</span><span class="p">:</span> <span class="n"><span title="int">int</span></span><span class="p">,</span> <span class="n">names</span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n">overwrite</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">preview</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="Changes
+
+
+  
+      module-attribute
+   (fontlabapp.glyphs.names.model.Changes)" href="../../../names/model/members-001.html#fontlabapp.glyphs.names.model.Changes">Changes</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">disclosure</span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
@@ -2695,6 +2711,36 @@
         <p>Assign the implied code points to NAMES. One Undo step. Return names changed.</p>
 <p>Rescan first, so a stale preview cannot write. Raise ValueError for an
 empty selection, a switched font (queued updates are disclosed).</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.glyphs.identity_tools.glyph_identity.unicode_from_names.assignments" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">assignments</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">assignments</span><span class="p">(</span><span class="n">facts</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="Facts
+
+
+  
+      dataclass
+   (fontlabapp.glyphs.names.model.Facts)" href="../../../names/model/Facts.html#fontlabapp.glyphs.names.model.Facts">Facts</a></span><span class="p">,</span> <span class="n">plan</span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="int">int</span></span><span class="p">],</span> <span class="n"><span title="int">int</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="Changes
+
+
+  
+      module-attribute
+   (fontlabapp.glyphs.names.model.Changes)" href="../../../names/model/members-001.html#fontlabapp.glyphs.names.model.Changes">Changes</a></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Freeze each glyph ID, assigned code and all codes it replaces.</p>
 
 
     </div>

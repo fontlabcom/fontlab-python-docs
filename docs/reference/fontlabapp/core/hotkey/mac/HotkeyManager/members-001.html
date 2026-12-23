@@ -2398,10 +2398,17 @@
 
 
 </h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">run</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">run</span><span class="p">(</span><span class="n">block</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
+
+        <p>Install the event tap on the current run loop.</p>
+<p>Inside FontLab the main run loop is already running, so the default
+returns at once and the tap stays active until stop(). A nested
+CFRunLoopRun() there returns immediately, which used to tear the tap
+down before any key arrived. Pass block=True only in a standalone
+process that has no running loop of its own.</p>
 
 
     </div>

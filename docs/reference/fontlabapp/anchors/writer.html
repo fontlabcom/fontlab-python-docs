@@ -2364,7 +2364,7 @@ row can hold one <code>Edit</code>:</p>
 <code>apply_work</code> writes all edits as ONE native Undo step and reads every
 value back.</p>
 <p>How: <code>apply_work</code> builds every native pin and point first (<code>prepare</code>),
-then calls <code>fontlabapp.core.history.glyphs.commit</code> with <code>operation="geometry"</code>. The
+then calls <code>fontlabapp.core.history.glyphs.commit</code> with <code>operation="marks"</code>. The
 commit discloses queued native updates and refuses auto layers in the edit list, glyphs
 that own an auto layer and bases of auto composites (also through other
 composites). Then it inits history, runs <code>write</code>, stamps the glyphs, sends
@@ -2572,7 +2572,7 @@ class Panel(anchor_panel.panel_type()):
 <tr>
 <td><span id="fontlabapp.anchors.writer.unstored"></span><a href="writer/members-001.html#fontlabapp.anchors.writer.unstored"><code>unstored</code></a></td>
 <td>function</td>
-<td><code>(work: Work, before: list&#91;dict&#91;str, tuple&#91;float, float&#93;&#93;&#93;) -&gt; list&#91;str&#93;</code></td>
+<td><code>(work: Work, before: list&#91;dict&#91;str, tuple&#91;float, float&#93;&#93;&#93;, &#42;, dx: float=0.0) -&gt; list&#91;str&#93;</code></td>
 <td>Return "glyph/anchor" of each edit that FontLab did not keep.</td>
 </tr>
 <tr>
@@ -2580,6 +2580,12 @@ class Panel(anchor_panel.panel_type()):
 <td>function</td>
 <td><code>(layer: Any, steps: list&#91;tuple&#91;str, Any, Any&#93;&#93;) -&gt; None</code></td>
 <td>Run the prepared steps on the layer.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.anchors.writer.write_checks"></span><a href="writer/members-001.html#fontlabapp.anchors.writer.write_checks"><code>write_checks</code></a></td>
+<td>function</td>
+<td><code>(work: Work, prepared: list, &#42;, read&#95;pins: Callable=anchor&#95;points, check: Callable=unstored) -&gt; tuple&#91;Callabl…</code></td>
+<td>Compare pins in their pre-notification frame, including on linked layers.</td>
 </tr>
 </tbody>
 </table>

@@ -2312,10 +2312,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#fontlabapp.studios.vertical_metrics.diagram.Diagram.draw_labels" class="md-nav__link">
+  <a href="#fontlabapp.studios.vertical_metrics.diagram.Diagram.fit_columns" class="md-nav__link">
     <span class="md-ellipsis">
       
-        draw_labels
+        fit_columns
       
     </span>
   </a>
@@ -2413,12 +2413,12 @@
 
   
       dataclass
-   (fontlabapp.studios.vertical_metrics.diagram.Frame)" href="../Frame.html#fontlabapp.studios.vertical_metrics.diagram.Frame">Frame</a></span><span class="p">,</span> <span class="n">index</span><span class="p">:</span> <span class="n"><span title="int">int</span></span><span class="p">,</span> <span class="n">master</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n">ink</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">guide</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+   (fontlabapp.studios.vertical_metrics.diagram.Frame)" href="../Frame.html#fontlabapp.studios.vertical_metrics.diagram.Frame">Frame</a></span><span class="p">,</span> <span class="n">column</span><span class="p">:</span> <span class="n"><span title="float">float</span></span><span class="p">,</span> <span class="n">master</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n">ink</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">guide</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
 
-        <p>Master name, metric lines, the sample outlines; line names in column 0.</p>
+        <p>Connect each label to its exact metric, even when two guides coincide.</p>
 
 
     </div>
@@ -2428,17 +2428,17 @@
 <div class="doc doc-object doc-function">
 
 
-<h2 id="fontlabapp.studios.vertical_metrics.diagram.Diagram.draw_labels" class="doc doc-heading">
-            <span class="doc doc-object-name doc-function-name">draw_labels</span>
+<h2 id="fontlabapp.studios.vertical_metrics.diagram.Diagram.fit_columns" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">fit_columns</span>
 
 
 </h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">draw_labels</span><span class="p">(</span><span class="n">painter</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">labels</span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="float">float</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">fit_columns</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="kc">None</span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
 
-        <p>Line names right-aligned in the margin, pushed apart when lines are close.</p>
+        <p>Reserve room for each full master name and a ruler beside its outlines.</p>
 
 
     </div>

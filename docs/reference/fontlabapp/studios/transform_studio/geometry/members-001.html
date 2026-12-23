@@ -2290,17 +2290,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#fontlabapp.studios.transform_studio.geometry.MATRIX_TOLERANCE" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        MATRIX_TOLERANCE
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#fontlabapp.studios.transform_studio.geometry.NODE_TOLERANCE" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2572,28 +2561,6 @@
 
 </h2>
 <div class="doc-signature highlight"><pre><span></span><code><span class="n">EPS</span>
-</code></pre></div>
-
-    <div class="doc doc-contents first">
-
-    </div>
-
-</div>
-
-<div class="doc doc-object doc-attribute">
-
-
-
-<h2 id="fontlabapp.studios.transform_studio.geometry.MATRIX_TOLERANCE" class="doc doc-heading">
-            <span class="doc doc-object-name doc-attribute-name">MATRIX_TOLERANCE</span>
-
-
-  <span class="doc doc-labels">
-      <small class="doc doc-label doc-label-module-attribute"><code>module-attribute</code></small>
-  </span>
-
-</h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="n">MATRIX_TOLERANCE</span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
@@ -3002,12 +2969,13 @@ transform, so the whole glyph moves together. With <code>bake_only</code>
 
 
 </h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">verify</span><span class="p">(</span><span class="n">label</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n">expected</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="Layer (fontlabapp.studios.transform_studio.geometry.Layer)" href="Layer.html#fontlabapp.studios.transform_studio.geometry.Layer">Layer</a></span><span class="p">,</span> <span class="n">actual</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="Layer (fontlabapp.studios.transform_studio.geometry.Layer)" href="Layer.html#fontlabapp.studios.transform_studio.geometry.Layer">Layer</a></span><span class="p">,</span> <span class="n">steps</span><span class="p">:</span> <span class="n"><span title="collections.abc.Sequence">Sequence</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">verify</span><span class="p">(</span><span class="n">label</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n">expected</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="Layer (fontlabapp.studios.transform_studio.geometry.Layer)" href="Layer.html#fontlabapp.studios.transform_studio.geometry.Layer">Layer</a></span><span class="p">,</span> <span class="n">actual</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="Layer (fontlabapp.studios.transform_studio.geometry.Layer)" href="Layer.html#fontlabapp.studios.transform_studio.geometry.Layer">Layer</a></span><span class="p">,</span> <span class="n">steps</span><span class="p">:</span> <span class="n"><span title="collections.abc.Sequence">Sequence</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">original</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="Layer (fontlabapp.studios.transform_studio.geometry.Layer)" href="Layer.html#fontlabapp.studios.transform_studio.geometry.Layer">Layer</a></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">bases</span><span class="p">:</span> <span class="n"><span title="tuple">tuple</span></span> <span class="o">=</span> <span class="p">())</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
 
         <p>Read-back problems: nodes and anchors beyond 0.5 unit, transforms beyond 1e-6, wrong counts.</p>
+<p><code>bases</code> are the <code>links.linked_bases</code> of the layer after the write.</p>
 
 
     </div>

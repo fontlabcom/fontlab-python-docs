@@ -2335,7 +2335,7 @@
 
 
 </h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">capture</span><span class="p">(</span><span class="n">deadline</span><span class="p">:</span> <span class="n"><span title="float">float</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="LayerSelection
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">capture</span><span class="p">(</span><span class="n">deadline</span><span class="p">:</span> <span class="n"><span title="float">float</span></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">editing</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">|</span> <span class="n"><span title="typing.Literal">Literal</span></span><span class="p">[</span><span class="s1">&#39;outline&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="n">names_only</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="LayerSelection
 
 
   
@@ -2346,9 +2346,13 @@
     <div class="doc doc-contents first">
 
         <p>Return complete twice-read slot facts, or a diagnosed whole-call refusal.</p>
-<p>Explicit per-slot symbol.layerName preserves mixed layers and repeated glyphs;
-an empty symbol layer uses that glyph's active layer. Font-window rows use
-actual native selection on the current master. Qt modeless focus is ignored.
+<p>Reports name and skip slots without a displayed layer. Name-only readers
+use glyph_names in slot order, even when no selected layer is displayed.
+Writers pass <code>editing=True</code> to reject read-only slots on both reads.
+<code>editing="outline"</code> allows protected master references for outline
+selection only. Writers must skip locked layers and automatic owners.
+Font-window rows use the native selection on the current master.
+Qt modeless focus is ignored.
 No CurrentGlyph, selection/master writer, fgGlyph or fgPackage getter is used.
 Native calls cannot be preempted; checkpoints diagnose expiry on return.</p>
 

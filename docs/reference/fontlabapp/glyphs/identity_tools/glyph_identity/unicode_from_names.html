@@ -2470,8 +2470,14 @@ FontLab samples. The edit is recorded as one Undo step.</p>
 <tr>
 <td><span id="fontlabapp.glyphs.identity_tools.glyph_identity.unicode_from_names.apply_unicodes"></span><a href="unicode_from_names/members-001.html#fontlabapp.glyphs.identity_tools.glyph_identity.unicode_from_names.apply_unicodes"><code>apply_unicodes</code></a></td>
 <td>function</td>
-<td><code>(native: Any, qtcore: Any, package&#95;id: int, names: list&#91;str&#93;, overwrite: bool, &#42;, disclosure: dict&#91;str, Any&#93; …</code></td>
+<td><code>(native: Any, qtcore: Any, package&#95;id: int, names: list&#91;str&#93;, overwrite: bool, &#42;, preview: names&#95;edit.Changes…</code></td>
 <td>Assign the implied code points to NAMES.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.glyphs.identity_tools.glyph_identity.unicode_from_names.assignments"></span><a href="unicode_from_names/members-001.html#fontlabapp.glyphs.identity_tools.glyph_identity.unicode_from_names.assignments"><code>assignments</code></a></td>
+<td>function</td>
+<td><code>(facts: names&#95;edit.Facts, plan: list&#91;tuple&#91;str, list&#91;int&#93;, int, str, str&#93;&#93;) -&gt; names&#95;edit.Changes</code></td>
+<td>Freeze each glyph ID, assigned code and all codes it replaces.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.glyphs.identity_tools.glyph_identity.unicode_from_names.code_for_name"></span><a href="unicode_from_names/members-001.html#fontlabapp.glyphs.identity_tools.glyph_identity.unicode_from_names.code_for_name"><code>code_for_name</code></a></td>

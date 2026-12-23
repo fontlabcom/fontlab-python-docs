@@ -2357,9 +2357,8 @@ their module names. <code>label</code> builds <code>"Layer Manager: &lt;action&g
 explicit live layers (None when refused; the shell status says why).
 <code>PlanTab</code> is the host-mode form of the originals' panels: the tab's
 controls, a sortable <code>GlyphTable</code> dry run (a row choice shows that glyph
-and layer in the TGlyph preview), a status line, "Use selection" (rebinds
-the tab to the current font and its Font-window selection, as the
-originals' button and their open did) and one explicit verb button. Apply
+and layer in the TGlyph preview), a status line, "Use selection" (reads
+the selection of the opening font) and one explicit verb button. Apply
 plans again from the bound font and refuses a plan that differs from the
 list on screen (<code>STALE</code>), then writes. Used by
 <code>fontlabapp.studios.layer_manager</code>.</p>
@@ -2395,6 +2394,7 @@ list on screen (<code>STALE</code>), then writes. Used by
 <li><a href="_shared/Modules.html#fontlabapp.studios.layer_manager._shared.Modules"><code>Modules</code></a></li>
 <li><a href="_shared/Qt.html#fontlabapp.studios.layer_manager._shared.Qt"><code>Qt</code></a></li>
 <li><a href="_shared/PlanTab.html#fontlabapp.studios.layer_manager._shared.PlanTab"><code>PlanTab</code></a></li>
+<li><a href="_shared/FactPlanTab.html#fontlabapp.studios.layer_manager._shared.FactPlanTab"><code>FactPlanTab</code></a></li>
 </ul>
 <h2 id="complete-member-index">Complete member index</h2>
 <p>Every captured member retains its own identity. Identical captured declaration text is linked once; this does not establish native inheritance or interchangeable objects.</p>
@@ -2429,7 +2429,7 @@ list on screen (<code>STALE</code>), then writes. Used by
 <tr>
 <td><span id="fontlabapp.studios.layer_manager._shared.apply_editor"></span><a href="_shared/members-001.html#fontlabapp.studios.layer_manager._shared.apply_editor"><code>apply_editor</code></a></td>
 <td>function</td>
-<td><code>(tool: Tool, title: str, work: list&#91;Any&#93;, editor: Any, &#42;, allow&#95;bases: bool=False) -&gt; Any</code></td>
+<td><code>(tool: Tool, title: str, work: list&#91;Any&#93;, editor: Any, &#42;, allow&#95;bases: bool=False, verify: Callable&#91;&#91;&#93;, list&#91;…</code></td>
 <td><code>&lt;code&gt;masters.layers.writer.apply&amp;#95;work&lt;/code&gt;&lt;code&gt; through &lt;/code&gt;&lt;code&gt;tool.shell.history&lt;/code&gt;</code>; None when refused.</td>
 </tr>
 <tr>
@@ -2443,6 +2443,18 @@ list on screen (<code>STALE</code>), then writes. Used by
 <td>function</td>
 <td><code>(tool: Tool, title: str, layers: Sequence&#91;Any&#93;, glyphs: Sequence&#91;Any&#93;, mutate: Callable&#91;&#91;&#93;, Any&#93;, &#42;, read&#95;bac…</code></td>
 <td>ONE named Undo step through <code>&lt;code&gt;tool.shell.history&lt;/code&gt;</code>; None when refused.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.layer_manager._shared.displayed_selection"></span><a href="_shared/members-001.html#fontlabapp.studios.layer_manager._shared.displayed_selection"><code>displayed_selection</code></a></td>
+<td>function</td>
+<td><code>(package: Any) -&gt; tuple&#91;list&#91;str&#93;, str&#93;</code></td>
+<td>Only displayed occurrences are sources, even if a skipped slot has a name.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.layer_manager._shared.font_selection"></span><a href="_shared/members-001.html#fontlabapp.studios.layer_manager._shared.font_selection"><code>font_selection</code></a></td>
+<td>function</td>
+<td><code>(package: Any, deadline: float) -&gt; list&#91;str&#93;</code></td>
+<td>Use the FontGate carrier guard only when the host exposes that ID.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.layer_manager._shared.hline"></span><a href="_shared/members-001.html#fontlabapp.studios.layer_manager._shared.hline"><code>hline</code></a></td>
@@ -2469,6 +2481,12 @@ list on screen (<code>STALE</code>), then writes. Used by
 <td>The shell status text after a refused write; PythonQt exposes <code>&lt;code&gt;text&lt;/code&gt;</code> as a property.</td>
 </tr>
 <tr>
+<td><span id="fontlabapp.studios.layer_manager._shared.require_visible"></span><a href="_shared/members-001.html#fontlabapp.studios.layer_manager._shared.require_visible"><code>require_visible</code></a></td>
+<td>function</td>
+<td><code>(grid: Any) -&gt; None</code></td>
+<td></td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios.layer_manager._shared.result_dict"></span><a href="_shared/members-001.html#fontlabapp.studios.layer_manager._shared.result_dict"><code>result_dict</code></a></td>
 <td>function</td>
 <td><code>(done: Any, &#42;&#42;values: Any) -&gt; dict&#91;str, Any&#93;</code></td>
@@ -2479,6 +2497,12 @@ list on screen (<code>STALE</code>), then writes. Used by
 <td>function</td>
 <td><code>(names: Iterable&#91;str&#93;) -&gt; str</code></td>
 <td>Undo-label subject: the glyph name, or <code>&lt;code&gt;&amp;quot;N glyphs&amp;quot;&lt;/code&gt;</code> for several.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.layer_manager._shared.user_text"></span><a href="_shared/members-001.html#fontlabapp.studios.layer_manager._shared.user_text"><code>user_text</code></a></td>
+<td>function</td>
+<td><code>(error: Any) -&gt; str</code></td>
+<td>Replace implementation terms before an error reaches the window.</td>
 </tr>
 </tbody>
 </table>

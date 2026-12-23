@@ -2753,6 +2753,12 @@ for contour in layer.getContours():
 <td>Rebuilds the internal dependency links between shapes and components.</td>
 </tr>
 <tr>
+<td><span id="fontlab.flLayer.bones"></span><a href="flLayer/members-001.html#fontlab.flLayer.bones"><code>bones</code></a></td>
+<td>attribute</td>
+<td><code>flLayerBones</code></td>
+<td>Read a copy of the skeleton and assign a new flLayerBones value to save changes because edits to layer.bones.metadata&#91;k&#93; are lost.</td>
+</tr>
+<tr>
 <td><span id="fontlab.flLayer.boundingBox"></span><a href="flLayer/members-001.html#fontlab.flLayer.boundingBox"><code>boundingBox</code></a></td>
 <td>attribute</td>
 <td><code>Any</code></td>
@@ -2807,6 +2813,12 @@ for contour in layer.getContours():
 <td>Clears all recorded audit issues from this layer without re-running the checks.</td>
 </tr>
 <tr>
+<td><span id="fontlab.flLayer.clearBones"></span><a href="flLayer/members-001.html#fontlab.flLayer.clearBones"><code>clearBones</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; None</code></td>
+<td>Remove all skeleton shapes and metadata.</td>
+</tr>
+<tr>
 <td><span id="fontlab.flLayer.clearComponents"></span><a href="flLayer/members-001.html#fontlab.flLayer.clearComponents"><code>clearComponents</code></a></td>
 <td>function</td>
 <td><code>(self) -&gt; Any</code></td>
@@ -2823,6 +2835,12 @@ for contour in layer.getContours():
 <td>function</td>
 <td><code>(self) -&gt; Any</code></td>
 <td>(shared captured text)</td>
+</tr>
+<tr>
+<td><span id="fontlab.flLayer.clearMask"></span><a href="flLayer/members-001.html#fontlab.flLayer.clearMask"><code>clearMask</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; None</code></td>
+<td>Remove the embedded mask or, if absent, the legacy mask layer.</td>
 </tr>
 <tr>
 <td><span id="fontlab.flLayer.clone"></span><a href="flAbstractEditor/members-001.html#fontlab.flAbstractEditor.clone"><code>clone</code></a></td>
@@ -2897,6 +2915,12 @@ for contour in layer.getContours():
 <td>Creates a new named anchor at the given point and adds it to this layer.</td>
 </tr>
 <tr>
+<td><span id="fontlab.flLayer.createBones"></span><a href="flLayer/members-001.html#fontlab.flLayer.createBones"><code>createBones</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; bool</code></td>
+<td>Recover a skeleton from the outline.</td>
+</tr>
+<tr>
 <td><span id="fontlab.flLayer.createInstance"></span><a href="flLayer/members-001.html#fontlab.flLayer.createInstance"><code>createInstance</code></a></td>
 <td>function</td>
 <td><code>(&#42;args: Any, &#42;&#42;kwargs: Any) -&gt; Any</code></td>
@@ -2939,13 +2963,13 @@ for contour in layer.getContours():
 <td>Searches the layer's anchors for one with the given name and returns it.</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.findNearestNode"></span><a href="flLayer/members-001.html#fontlab.flLayer.findNearestNode"><code>findNearestNode</code></a></td>
+<td><span id="fontlab.flLayer.findNearestNode"></span><a href="flLayer/members-002.html#fontlab.flLayer.findNearestNode"><code>findNearestNode</code></a></td>
 <td>function</td>
 <td><code>(self, &#42;args: Any, &#42;&#42;kwargs: Any) -&gt; Any</code></td>
 <td>Finds the node closest to the given canvas point, among nodes of the given type and within <code>maxd</code> units.</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.findNode"></span><a href="flLayer/members-001.html#fontlab.flLayer.findNode"><code>findNode</code></a></td>
+<td><span id="fontlab.flLayer.findNode"></span><a href="flLayer/members-002.html#fontlab.flLayer.findNode"><code>findNode</code></a></td>
 <td>function</td>
 <td><code>(self, &#42;args: Any, &#42;&#42;kwargs: Any) -&gt; Any</code></td>
 <td>(flNode, QPointF)/Nothing findNode(string name)</td>
@@ -2963,13 +2987,13 @@ for contour in layer.getContours():
 <td>(shared captured text)</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.getActiveComposite"></span><a href="flLayer/members-001.html#fontlab.flLayer.getActiveComposite"><code>getActiveComposite</code></a></td>
+<td><span id="fontlab.flLayer.getActiveComposite"></span><a href="flLayer/members-002.html#fontlab.flLayer.getActiveComposite"><code>getActiveComposite</code></a></td>
 <td>function</td>
 <td><code>(self) -&gt; Any</code></td>
 <td>FlShape/Nothing getActiveComposite()</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.getActiveShape"></span><a href="flLayer/members-001.html#fontlab.flLayer.getActiveShape"><code>getActiveShape</code></a></td>
+<td><span id="fontlab.flLayer.getActiveShape"></span><a href="flLayer/members-002.html#fontlab.flLayer.getActiveShape"><code>getActiveShape</code></a></td>
 <td>function</td>
 <td><code>(self, &#42;args: Any, &#42;&#42;kwargs: Any) -&gt; Any</code></td>
 <td>(flShape, QTransform)/Nothing getActiveShape(&#91;bool = true&#93;)</td>
@@ -2979,6 +3003,12 @@ for contour in layer.getContours():
 <td>function</td>
 <td><code>(self) -&gt; Any</code></td>
 <td>Returns a list of audit issue objects describing problems found on this layer — things like open contours, duplicate nodes, or incorrect path direction.</td>
+</tr>
+<tr>
+<td><span id="fontlab.flLayer.getBonesLayer"></span><a href="flLayer/members-002.html#fontlab.flLayer.getBonesLayer"><code>getBonesLayer</code></a></td>
+<td>function</td>
+<td><code>(self, create: bool) -&gt; flLayer &#124; None</code></td>
+<td>Return the skeleton view, allowing an empty view when create=True.</td>
 </tr>
 <tr>
 <td><span id="fontlab.flLayer.getContours"></span><a href="flLayer/members-002.html#fontlab.flLayer.getContours"><code>getContours</code></a></td>
@@ -3107,6 +3137,12 @@ for contour in layer.getContours():
 <td><code>True</code> if this layer contains at least one drawn (non-component) shape.</td>
 </tr>
 <tr>
+<td><span id="fontlab.flLayer.hasBones"></span><a href="flLayer/members-002.html#fontlab.flLayer.hasBones"><code>hasBones</code></a></td>
+<td>attribute</td>
+<td><code>(self) -&gt; bool</code></td>
+<td>Whether the outline layer contains skeleton shapes.</td>
+</tr>
+<tr>
 <td><span id="fontlab.flLayer.hasChanges"></span><a href="flAbstractEditor/members-001.html#fontlab.flAbstractEditor.hasChanges"><code>hasChanges</code></a></td>
 <td>attribute</td>
 <td><code>Any</code></td>
@@ -3123,6 +3159,12 @@ for contour in layer.getContours():
 <td>attribute</td>
 <td><code>Any</code></td>
 <td><code>True</code> if this layer contains composite shapes (nested components).</td>
+</tr>
+<tr>
+<td><span id="fontlab.flLayer.hasEmbeddedMask"></span><a href="flLayer/members-002.html#fontlab.flLayer.hasEmbeddedMask"><code>hasEmbeddedMask</code></a></td>
+<td>attribute</td>
+<td><code>(self) -&gt; bool</code></td>
+<td>Whether the layer stores mask shapes locally.</td>
 </tr>
 <tr>
 <td><span id="fontlab.flLayer.hasFontAudit"></span><a href="flLayer/members-002.html#fontlab.flLayer.hasFontAudit"><code>hasFontAudit</code></a></td>
@@ -3153,6 +3195,18 @@ for contour in layer.getContours():
 <td>attribute</td>
 <td><code>Any</code></td>
 <td>(shared captured text)</td>
+</tr>
+<tr>
+<td><span id="fontlab.flLayer.hasLegacyMask"></span><a href="flLayer/members-002.html#fontlab.flLayer.hasLegacyMask"><code>hasLegacyMask</code></a></td>
+<td>attribute</td>
+<td><code>(self) -&gt; bool</code></td>
+<td>Whether a separate legacy mask layer exists.</td>
+</tr>
+<tr>
+<td><span id="fontlab.flLayer.hasMask"></span><a href="flLayer/members-002.html#fontlab.flLayer.hasMask"><code>hasMask</code></a></td>
+<td>attribute</td>
+<td><code>(self) -&gt; bool</code></td>
+<td>Whether the layer has an embedded or legacy mask.</td>
 </tr>
 <tr>
 <td><span id="fontlab.flLayer.hasNote"></span><a href="flLayer/members-002.html#fontlab.flLayer.hasNote"><code>hasNote</code></a></td>
@@ -3233,13 +3287,13 @@ for contour in layer.getContours():
 <td>(shared captured text)</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.inkBox"></span><a href="flLayer/members-002.html#fontlab.flLayer.inkBox"><code>inkBox</code></a></td>
+<td><span id="fontlab.flLayer.inkBox"></span><a href="flLayer/members-003.html#fontlab.flLayer.inkBox"><code>inkBox</code></a></td>
 <td>function</td>
 <td><code>(self, tx: Any=...) -&gt; QRectF</code></td>
 <td>Returns the bounding rectangle of all visible ink on this layer — the tightest box that encloses all the filled outlines.</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.insertShape"></span><a href="flLayer/members-002.html#fontlab.flLayer.insertShape"><code>insertShape</code></a></td>
+<td><span id="fontlab.flLayer.insertShape"></span><a href="flLayer/members-003.html#fontlab.flLayer.insertShape"><code>insertShape</code></a></td>
 <td>function</td>
 <td><code>(self, index: int, shape: flShape) -&gt; flShape</code></td>
 <td>Inserts a shape at a specific z-order position rather than appending it to the top.</td>
@@ -3251,25 +3305,25 @@ for contour in layer.getContours():
 <td>(shared captured text)</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.isActive"></span><a href="flLayer/members-002.html#fontlab.flLayer.isActive"><code>isActive</code></a></td>
+<td><span id="fontlab.flLayer.isActive"></span><a href="flLayer/members-003.html#fontlab.flLayer.isActive"><code>isActive</code></a></td>
 <td>attribute</td>
 <td><code>Any</code></td>
 <td><code>True</code> when this is the glyph's currently active layer in the editor.</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.isAllSelected"></span><a href="flLayer/members-002.html#fontlab.flLayer.isAllSelected"><code>isAllSelected</code></a></td>
+<td><span id="fontlab.flLayer.isAllSelected"></span><a href="flLayer/members-003.html#fontlab.flLayer.isAllSelected"><code>isAllSelected</code></a></td>
 <td>attribute</td>
 <td><code>Any</code></td>
 <td><code>True</code> when all shapes and nodes in this layer are selected.</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.isBack"></span><a href="flLayer/members-002.html#fontlab.flLayer.isBack"><code>isBack</code></a></td>
+<td><span id="fontlab.flLayer.isBack"></span><a href="flLayer/members-003.html#fontlab.flLayer.isBack"><code>isBack</code></a></td>
 <td>function</td>
 <td><code>(self, arg0: flShape) -&gt; bool</code></td>
 <td>Returns <code>True</code> if the given shape is at the very bottom of the z-order (rendered first, behind all others).</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.isBodyLayer"></span><a href="flLayer/members-002.html#fontlab.flLayer.isBodyLayer"><code>isBodyLayer</code></a></td>
+<td><span id="fontlab.flLayer.isBodyLayer"></span><a href="flLayer/members-003.html#fontlab.flLayer.isBodyLayer"><code>isBodyLayer</code></a></td>
 <td>attribute</td>
 <td><code>Any</code></td>
 <td><code>True</code> for the main drawing layer of a glyph.</td>
@@ -3281,7 +3335,7 @@ for contour in layer.getContours():
 <td>(shared captured text)</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.isCompatible"></span><a href="flLayer/members-002.html#fontlab.flLayer.isCompatible"><code>isCompatible</code></a></td>
+<td><span id="fontlab.flLayer.isCompatible"></span><a href="flLayer/members-003.html#fontlab.flLayer.isCompatible"><code>isCompatible</code></a></td>
 <td>function</td>
 <td><code>(self, arg0: flLayer, strong: bool) -&gt; bool</code></td>
 <td>Checks whether this layer is interpolation-compatible with the given layer.</td>
@@ -3293,13 +3347,19 @@ for contour in layer.getContours():
 <td>(shared captured text)</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.isFront"></span><a href="flLayer/members-002.html#fontlab.flLayer.isFront"><code>isFront</code></a></td>
+<td><span id="fontlab.flLayer.isFront"></span><a href="flLayer/members-003.html#fontlab.flLayer.isFront"><code>isFront</code></a></td>
 <td>function</td>
 <td><code>(self, arg0: flShape) -&gt; bool</code></td>
 <td>Returns <code>True</code> if the given shape is at the very top of the z-order (rendered last, in front of all others).</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.isImg"></span><a href="flLayer/members-002.html#fontlab.flLayer.isImg"><code>isImg</code></a></td>
+<td><span id="fontlab.flLayer.isGeometryView"></span><a href="flLayer/members-003.html#fontlab.flLayer.isGeometryView"><code>isGeometryView</code></a></td>
+<td>attribute</td>
+<td><code>(self) -&gt; bool</code></td>
+<td>Whether this layer is a view of mask or skeleton geometry.</td>
+</tr>
+<tr>
+<td><span id="fontlab.flLayer.isImg"></span><a href="flLayer/members-003.html#fontlab.flLayer.isImg"><code>isImg</code></a></td>
 <td>attribute</td>
 <td><code>Any</code></td>
 <td><code>True</code> if this layer contains image data (a raster scan or reference image).</td>
@@ -3407,6 +3467,12 @@ for contour in layer.getContours():
 <td>A numeric color mark used to visually flag this layer in the font window.</td>
 </tr>
 <tr>
+<td><span id="fontlab.flLayer.mask"></span><a href="flLayer/members-003.html#fontlab.flLayer.mask"><code>mask</code></a></td>
+<td>attribute</td>
+<td><code>list&#91;flShape&#93;</code></td>
+<td>The mask list is a copy, with the legacy mask layer as fallback.</td>
+</tr>
+<tr>
 <td><span id="fontlab.flLayer.metricsLeft"></span><a href="flLayer/members-003.html#fontlab.flLayer.metricsLeft"><code>metricsLeft</code></a></td>
 <td>attribute</td>
 <td><code>Any</code></td>
@@ -3447,6 +3513,12 @@ for contour in layer.getContours():
 <td>attribute</td>
 <td><code>Any</code></td>
 <td>The display opacity of this layer in the editor, from <code>0.0</code> (invisible) to <code>1.0</code> (fully opaque).</td>
+</tr>
+<tr>
+<td><span id="fontlab.flLayer.ownerLayer"></span><a href="flLayer/members-003.html#fontlab.flLayer.ownerLayer"><code>ownerLayer</code></a></td>
+<td>attribute</td>
+<td><code>(self) -&gt; flLayer</code></td>
+<td>Return the outline layer that owns this geometry.</td>
 </tr>
 <tr>
 <td><span id="fontlab.flLayer.prepareTransformationData"></span><a href="flLayer/members-003.html#fontlab.flLayer.prepareTransformationData"><code>prepareTransformationData</code></a></td>
@@ -3527,37 +3599,37 @@ for contour in layer.getContours():
 <td>Reorders the layer's shapes by supplying a new sequence of shape IDs.</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.replaceShape"></span><a href="flLayer/members-003.html#fontlab.flLayer.replaceShape"><code>replaceShape</code></a></td>
+<td><span id="fontlab.flLayer.replaceShape"></span><a href="flLayer/members-004.html#fontlab.flLayer.replaceShape"><code>replaceShape</code></a></td>
 <td>function</td>
 <td><code>(self, old&#95;shape: flShape, new&#95;shape: flShape) -&gt; Any</code></td>
 <td>Swaps <code>old</code> for <code>new</code> in place, preserving its position in the z-order.</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.resetInkBox"></span><a href="flLayer/members-003.html#fontlab.flLayer.resetInkBox"><code>resetInkBox</code></a></td>
+<td><span id="fontlab.flLayer.resetInkBox"></span><a href="flLayer/members-004.html#fontlab.flLayer.resetInkBox"><code>resetInkBox</code></a></td>
 <td>function</td>
 <td><code>(self) -&gt; Any</code></td>
 <td>Clears the cached ink bounding box, forcing it to be recalculated on the next access.</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.resetMetricsLeft"></span><a href="flLayer/members-003.html#fontlab.flLayer.resetMetricsLeft"><code>resetMetricsLeft</code></a></td>
+<td><span id="fontlab.flLayer.resetMetricsLeft"></span><a href="flLayer/members-004.html#fontlab.flLayer.resetMetricsLeft"><code>resetMetricsLeft</code></a></td>
 <td>function</td>
 <td><code>(self) -&gt; Any</code></td>
 <td>Clears any left-sidebearing expression set on this layer, reverting to a plain numeric value.</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.resetMetricsRight"></span><a href="flLayer/members-003.html#fontlab.flLayer.resetMetricsRight"><code>resetMetricsRight</code></a></td>
+<td><span id="fontlab.flLayer.resetMetricsRight"></span><a href="flLayer/members-004.html#fontlab.flLayer.resetMetricsRight"><code>resetMetricsRight</code></a></td>
 <td>function</td>
 <td><code>(self) -&gt; Any</code></td>
 <td>Clears any right-sidebearing expression, reverting to a numeric RSB.</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.resetMetricsWidth"></span><a href="flLayer/members-003.html#fontlab.flLayer.resetMetricsWidth"><code>resetMetricsWidth</code></a></td>
+<td><span id="fontlab.flLayer.resetMetricsWidth"></span><a href="flLayer/members-004.html#fontlab.flLayer.resetMetricsWidth"><code>resetMetricsWidth</code></a></td>
 <td>function</td>
 <td><code>(self) -&gt; Any</code></td>
 <td>Clears any width expression, reverting to a numeric advance width.</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.resetTransformationData"></span><a href="flLayer/members-003.html#fontlab.flLayer.resetTransformationData"><code>resetTransformationData</code></a></td>
+<td><span id="fontlab.flLayer.resetTransformationData"></span><a href="flLayer/members-004.html#fontlab.flLayer.resetTransformationData"><code>resetTransformationData</code></a></td>
 <td>function</td>
 <td><code>(self) -&gt; Any</code></td>
 <td>Clears the cached transformation geometry.</td>
@@ -3569,37 +3641,37 @@ for contour in layer.getContours():
 <td>(shared captured text)</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.selectAll"></span><a href="flLayer/members-003.html#fontlab.flLayer.selectAll"><code>selectAll</code></a></td>
+<td><span id="fontlab.flLayer.selectAll"></span><a href="flLayer/members-004.html#fontlab.flLayer.selectAll"><code>selectAll</code></a></td>
 <td>function</td>
 <td><code>(self) -&gt; Any</code></td>
 <td>Selects all shapes and all nodes in this layer.</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.sendToBack"></span><a href="flLayer/members-003.html#fontlab.flLayer.sendToBack"><code>sendToBack</code></a></td>
+<td><span id="fontlab.flLayer.sendToBack"></span><a href="flLayer/members-004.html#fontlab.flLayer.sendToBack"><code>sendToBack</code></a></td>
 <td>function</td>
 <td><code>(self, arg0: flShape) -&gt; bool</code></td>
 <td>Moves the given shape to the bottom of the z-order.</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.sendToFront"></span><a href="flLayer/members-003.html#fontlab.flLayer.sendToFront"><code>sendToFront</code></a></td>
+<td><span id="fontlab.flLayer.sendToFront"></span><a href="flLayer/members-004.html#fontlab.flLayer.sendToFront"><code>sendToFront</code></a></td>
 <td>function</td>
 <td><code>(self, arg0: flShape) -&gt; bool</code></td>
 <td>Moves the given shape to the top of the z-order.</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.setActive"></span><a href="flLayer/members-003.html#fontlab.flLayer.setActive"><code>setActive</code></a></td>
+<td><span id="fontlab.flLayer.setActive"></span><a href="flLayer/members-004.html#fontlab.flLayer.setActive"><code>setActive</code></a></td>
 <td>function</td>
 <td><code>(self) -&gt; Any</code></td>
 <td>Makes this layer the active layer for its parent glyph in the editor.</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.setActiveShape"></span><a href="flLayer/members-003.html#fontlab.flLayer.setActiveShape"><code>setActiveShape</code></a></td>
+<td><span id="fontlab.flLayer.setActiveShape"></span><a href="flLayer/members-004.html#fontlab.flLayer.setActiveShape"><code>setActiveShape</code></a></td>
 <td>function</td>
 <td><code>(self, arg0: flShape) -&gt; Any</code></td>
 <td>Marks a specific shape as the currently active (selected/edited) shape in the UI.</td>
 </tr>
 <tr>
-<td><span id="fontlab.flLayer.setAllShapesSelected"></span><a href="flLayer/members-003.html#fontlab.flLayer.setAllShapesSelected"><code>setAllShapesSelected</code></a></td>
+<td><span id="fontlab.flLayer.setAllShapesSelected"></span><a href="flLayer/members-004.html#fontlab.flLayer.setAllShapesSelected"><code>setAllShapesSelected</code></a></td>
 <td>function</td>
 <td><code>(self, bool: Any) -&gt; Any</code></td>
 <td>Selects or deselects all shapes on this layer at once.</td>

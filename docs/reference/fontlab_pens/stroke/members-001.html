@@ -2279,6 +2279,17 @@
     <ul class="md-nav__list" data-md-component="toc">
       
         <li class="md-nav__item">
+  <a href="#fontlab_pens.stroke.add_smart_corners" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        add_smart_corners
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlab_pens.stroke.apply_plan" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2322,6 +2333,39 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#fontlab_pens.stroke.new_stroke" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        new_stroke
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlab_pens.stroke.set_smart_corner_parameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        set_smart_corner_parameters
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlab_pens.stroke.smart_corner_parameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        smart_corner_parameters
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2348,6 +2392,35 @@
 <h1 id="fontlab_pensstroke-declarations-001">fontlab_pens.stroke · declarations 001</h1>
 <p><a href="../stroke.html#fontlab_pens.stroke">Back to <code>fontlab_pens.stroke</code></a></p>
 
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlab_pens.stroke.add_smart_corners" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">add_smart_corners</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">add_smart_corners</span><span class="p">(</span><span class="n">shape</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">radius</span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">=</span> <span class="mf">20.0</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">smooth</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="n">nodes</span><span class="p">:</span> <span class="n"><span title="collections.abc.Iterable">Iterable</span></span><span class="p">[</span><span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="int">int</span></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Add FontLab smart corners to an element and return how many were added.</p>
+<p>With <code>nodes</code> (<code>flNode</code> objects of <code>shape</code>), only those corners get one;
+otherwise every eligible corner does. A negative radius makes an ink trap.
+The first corner on a plain outline makes FontLab move a copy of the
+contours into a Smart Corners source, so the given nodes go stale; each
+node is therefore found again by contour and node index in
+<code>shape.smartCornerSource()</code>. Node objects are invalid afterwards:
+reacquire them from the shape. Wrap a live element's edit in the layer's
+history step. Needs the native <code>flShape.addSmartCorners</code> binding
+(FontLab 9.1.9813 and later); older hosts raise <code>UnsupportedStroke</code>.</p>
+
+
+    </div>
+
+</div>
 
 <div class="doc doc-object doc-function">
 
@@ -2441,6 +2514,96 @@ raw value iterables. This performs no native mutations or native imports.</p>
     <div class="doc doc-contents first">
 
         <p>Expand an element only when the host exposes the native operation.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlab_pens.stroke.new_stroke" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">new_stroke</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">new_stroke</span><span class="p">(</span><span class="n">style</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="StrokeStyle
+
+
+  
+      dataclass
+   (fontlab_pens.stroke.StrokeStyle)" href="StrokeStyle.html#fontlab_pens.stroke.StrokeStyle">StrokeStyle</a></span><span class="p">,</span> <span class="n">drawing</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">expand</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="n">native</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Create a detached stroked <code>flShape</code> from nothing but points and a style.</p>
+<p><code>drawing</code> is a <code>RecordingPointPen</code> (or its <code>value</code>) to replay, or a
+callable that receives a point pen and draws the centerline. The element is
+not attached to any layer: add it with <code>layer.addShape(shape)</code> inside the
+layer's history step. Hosts without <code>flShape.penParameters</code> accept only
+thickness, join and miter limit (see fl#8626). <code>expand=True</code> outlines the
+stroke before returning it.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlab_pens.stroke.set_smart_corner_parameters" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">set_smart_corner_parameters</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">set_smart_corner_parameters</span><span class="p">(</span><span class="n">font</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">curvature</span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">inktrap_len</span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">native</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Set the font's smart-corner defaults and return the values FontLab stored.</p>
+<p><code>font</code> is an <code>flPackage</code> or an <code>fgFont</code>. Omitted fields keep their
+value; a call with neither field writes nothing. <code>curvature</code> must be within
+0..1 and <code>inktrap_len</code> must not be negative (FontLab itself stores any
+value). Bools and non-numbers raise <code>TypeError</code>, non-finite or out-of-range
+numbers <code>ValueError</code>, all before any write. If FontLab stores a different
+value, the setter attempts to restore both defaults and raises <code>PenError</code>.
+The error reports if restoration fails.</p>
+<p><code>native</code> is the <code>fontlab</code> module or a namespace with <code>flPackage</code>
+(imported from FontLab when omitted), as for the pens.</p>
+<p>FontLab stores the values on the key master and rebuilds smart corners on the
+key layer only; existing corners keep the values saved in their own builder.
+The change makes no Undo step. Verified in FontLab 9.1.9813, including VFJ
+save and reopen.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlab_pens.stroke.smart_corner_parameters" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">smart_corner_parameters</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">smart_corner_parameters</span><span class="p">(</span><span class="n">font</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">native</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Return the font's smart-corner defaults: <code>curvature</code> and <code>inktrap_len</code>.</p>
+<p><code>font</code> is an <code>flPackage</code> or an <code>fgFont</code> (<code>fl.CurrentFont()</code>). Reads
+<code>flPackage.smartCornerParameters</code>. Hosts whose structure lacks
+<code>inktrap_len</code> (before FontLab 9.1.9813) raise <code>UnsupportedStroke</code>.
+<code>native</code> is the <code>fontlab</code> module or a namespace with <code>flPackage</code>
+(imported from FontLab when omitted); outside FontLab only the class names
+are checked.</p>
 
 
     </div>

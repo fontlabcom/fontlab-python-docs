@@ -2460,10 +2460,22 @@ remove_glyph removes only a non-master layer without deleting other layers.</p>
 <td></td>
 </tr>
 <tr>
+<td><span id="fontlab_fontport.host.NativeFontBackend.get_master_groups"></span><a href="NativeFontBackend/members-001.html#fontlab_fontport.host.NativeFontBackend.get_master_groups"><code>get_master_groups</code></a></td>
+<td>function</td>
+<td><code>(self, name: str) -&gt; dict&#91;str, tuple&#91;str, ...&#93;&#93; &#124; None</code></td>
+<td>Return the groups used by this master's pairs, or None for other layers.</td>
+</tr>
+<tr>
 <td><span id="fontlab_fontport.host.NativeFontBackend.get_master_kerning"></span><a href="NativeFontBackend/members-001.html#fontlab_fontport.host.NativeFontBackend.get_master_kerning"><code>get_master_kerning</code></a></td>
 <td>function</td>
 <td><code>(self, name: str)</code></td>
 <td>Kerning of master <code>&lt;code&gt;name&lt;/code&gt;</code> via flPackage.kerning(name); None if not a master.</td>
+</tr>
+<tr>
+<td><span id="fontlab_fontport.host.NativeFontBackend.get_unresolved_kerning"></span><a href="NativeFontBackend/members-001.html#fontlab_fontport.host.NativeFontBackend.get_unresolved_kerning"><code>get_unresolved_kerning</code></a></td>
+<td>function</td>
+<td><code>(self, master: str &#124; None=None) -&gt; tuple&#91;UnresolvedKerningPair, ...&#93;</code></td>
+<td>Use the same default master as get_kerning unless one is specified.</td>
 </tr>
 <tr>
 <td><span id="fontlab_fontport.host.NativeFontBackend.glyph_global_fields"></span><a href="NativeFontBackend/members-001.html#fontlab_fontport.host.NativeFontBackend.glyph_global_fields"><code>glyph_global_fields</code></a></td>

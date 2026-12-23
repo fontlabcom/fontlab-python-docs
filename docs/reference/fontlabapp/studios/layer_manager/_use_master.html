@@ -2351,15 +2351,19 @@
 
         <p>Backups tab, Use as master mode: the Scriptmix "Use Layer As Master" (Scripts/Masters/).</p>
 <p>Swap the roles of a chosen layer and the master layer it belongs to by
-renaming only: the old master layer becomes "<Master>@ HH:MM:SS, DD/MM/YY",
+renaming only: the old master layer becomes "<Master> backup HH:MM:SS, DD/MM/YY",
 the chosen layer takes the master name, and their masks follow FontLab's
-mask-name rule. The naming and swap planning (<code>mask_name_for</code>,
-<code>plan_swap</code>, <code>_mask_of</code>) are the original's, verbatim, and every
-original refusal is kept. Host-mode deviation (disclosed): the original
+mask-name rule. <code>mask_name_for</code> is the original's, verbatim,
+and every original refusal is kept. The original wrote
+"<Master>@ <time>", but FontLab 9.2 cuts a layer name at "@" on Undo and
+Redo, which left two master layers. The backup name now follows the shared
+rule (<code>masters.inspect.model.backup_layer_name</code>). Old "@" backups in the
+glyphs are first renamed to plain backup names in an Undo step of their own,
+because Undo of the swap also rewrites the names of the other layers. Host-mode deviation (disclosed): the original
 promoted the layer selected in a Glyph window; here the tab lists the
 selected glyphs' layers that belong to a master but are not its master
 layer, and the "Layer" choice names the layer to promote. Use as master
-writes all renames as ONE <code>Layer Manager: use as master &lt;subject&gt;</code> Undo
+writes the swap as ONE <code>Layer Manager: use as master &lt;subject&gt;</code> Undo
 step through <code>AppShell.history</code> (names put back on failure, as the
 original did).</p>
 
@@ -2427,7 +2431,7 @@ original did).</p>
 <td><span id="fontlabapp.studios.layer_manager._use_master.apply_renames"></span><a href="_use_master/members-001.html#fontlabapp.studios.layer_manager._use_master.apply_renames"><code>apply_renames</code></a></td>
 <td>function</td>
 <td><code>(tool: Any, jobs: Sequence&#91;dict&#91;str, Any&#93;&#93;, title: str=TITLE) -&gt; dict&#91;str, Any&#93; &#124; None</code></td>
-<td>Rename all planned layers in ONE Undo step; restore the names on failure (the original's).</td>
+<td>Swap all planned layers in ONE Undo step; None when refused.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.layer_manager._use_master.candidates"></span><a href="_use_master/members-001.html#fontlabapp.studios.layer_manager._use_master.candidates"><code>candidates</code></a></td>
@@ -2436,10 +2440,22 @@ original did).</p>
 <td>Sorted names of the body layers that belong to a master but are not its master layer.</td>
 </tr>
 <tr>
+<td><span id="fontlabapp.studios.layer_manager._use_master.mask_api"></span><a href="_duplicate/members-001.html#fontlabapp.studios.layer_manager._duplicate.mask_api"><code>mask_api</code></a></td>
+<td>attribute</td>
+<td></td>
+<td>(shared captured text)</td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios.layer_manager._use_master.mask_name_for"></span><a href="_use_master/members-001.html#fontlabapp.studios.layer_manager._use_master.mask_name_for"><code>mask_name_for</code></a></td>
 <td>function</td>
 <td><code>(layer&#95;name: str, masters: Sequence&#91;str&#93;) -&gt; str</code></td>
 <td>Return the mask layer name FontLab expects for a body layer name.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.layer_manager._use_master.master_of"></span><a href="_use_master/members-001.html#fontlabapp.studios.layer_manager._use_master.master_of"><code>master_of</code></a></td>
+<td>function</td>
+<td><code>(name: str, masters: Sequence&#91;str&#93;) -&gt; str &#124; None</code></td>
+<td>The master of an alternate layer, or of a plain or old "@" backup.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.layer_manager._use_master.masters_api"></span><a href="_duplicate/members-001.html#fontlabapp.studios.layer_manager._duplicate.masters_api"><code>masters_api</code></a></td>
@@ -2450,7 +2466,7 @@ original did).</p>
 <tr>
 <td><span id="fontlabapp.studios.layer_manager._use_master.plan_layers"></span><a href="_use_master/members-001.html#fontlabapp.studios.layer_manager._use_master.plan_layers"><code>plan_layers</code></a></td>
 <td>function</td>
-<td><code>(package: Any, names: Sequence&#91;str&#93;, layer&#95;name: str, stamp: str) -&gt; list&#91;dict&#91;str, Any&#93;&#93;</code></td>
+<td><code>(package: Any, names: Sequence&#91;str&#93;, layer&#95;name: str, stamp: str, skipped: list&#91;tuple&#91;str, str&#93;&#93; &#124; None=None)…</code></td>
 <td>The original <code>&lt;code&gt;plan()&lt;/code&gt;&lt;code&gt; for layer &lt;/code&gt;&lt;code&gt;layer&amp;#95;name&lt;/code&gt;&lt;code&gt; of each glyph in &lt;/code&gt;&lt;code&gt;names&lt;/code&gt;</code> that has it.</td>
 </tr>
 <tr>

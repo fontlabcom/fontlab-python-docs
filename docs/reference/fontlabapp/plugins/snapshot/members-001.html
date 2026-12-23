@@ -2401,7 +2401,7 @@
 
 
 </h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">active_glyph</span><span class="p">(</span><span class="n">fontlab</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">items</span><span class="p">:</span> <span class="n"><span title="collections.abc.Callable">Callable</span></span><span class="p">[[</span><span class="n"><span title="collections.abc.Callable">Callable</span></span><span class="p">[[],</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]],</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="typing.Any">Any</span></span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="ActiveGlyph
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">active_glyph</span><span class="p">(</span><span class="n">fontlab</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">editing</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="n">items</span><span class="p">:</span> <span class="n"><span title="collections.abc.Callable">Callable</span></span><span class="p">[[</span><span class="n"><span title="collections.abc.Callable">Callable</span></span><span class="p">[[],</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]],</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="typing.Any">Any</span></span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><a class="autorefs autorefs-internal" title="ActiveGlyph
 
 
   
@@ -2447,8 +2447,8 @@ master that owns the shown layer (<code>decompose.owner_master</code>). Zones ar
 read only when that is the current master; another master's zones need a
 paint-unsafe master switch. A source with a glyph also yields its
 identity and the opted-in data. Identity, components and masters are
-cached per glyph revision (<code>_cached</code>; masters may lag until the glyph's
-<code>lastModified</code> moves); background and kerning groups, whose edits may
+cached per glyph revision, except for geometry on reused instance
+layers. Background and kerning groups, whose edits may
 not move it, are read on every paint. <code>requested(identity, groups)</code> names glyphs for <code>others</code>; it is asked
 only when identity was read and must not raise. <code>report</code> receives a
 failed read once and the field keeps its default; without <code>report</code> the
@@ -2542,11 +2542,7 @@ failure raises.</p>
 
     <div class="doc doc-contents first">
 
-        <p>Resolve the layer the text slot shows, as <code>active_glyph</code> does.</p>
-<p><code>info.symbol.layerName</code> (a-stub <code>fgSymbol.layerName</code>) names a slot's
-layer override; empty means the package's current master (b: active_glyph).
-A null or missing symbol also means the master, so one odd slot never
-aborts the overlay.</p>
+        <p>Read the displayed layer, including interpolated instances, for painting.</p>
 
 
     </div>
@@ -2586,7 +2582,7 @@ aborts the overlay.</p>
 
     <div class="doc doc-contents first">
 
-        <p>Read the active Font/Glyph window selection through App's checked adapter.</p>
+        <p>Require editable targets for filter operations.</p>
 
 
     </div>

@@ -2393,6 +2393,12 @@ pycurveex and pyflshape bindings. Keep raw local nodes beside layer-space inputs
 <td>Copy detached geometry; undo native clone's checkSmooth and old note loss.</td>
 </tr>
 <tr>
+<td><span id="fontlabapp.contours.angularizzle._native_records.fixed_fields"></span><a href="_native_records/members-001.html#fontlabapp.contours.angularizzle._native_records.fixed_fields"><code>fixed_fields</code></a></td>
+<td>function</td>
+<td><code>(record: tuple) -&gt; tuple</code></td>
+<td>Retain metadata and topology when linked_metrics checks positions in glyph space.</td>
+</tr>
+<tr>
 <td><span id="fontlabapp.contours.angularizzle._native_records.frozen"></span><a href="_native_records/members-001.html#fontlabapp.contours.angularizzle._native_records.frozen"><code>frozen</code></a></td>
 <td>function</td>
 <td><code>(value: Any, deadline: float) -&gt; Any</code></td>
@@ -2413,13 +2419,13 @@ pycurveex and pyflshape bindings. Keep raw local nodes beside layer-space inputs
 <tr>
 <td><span id="fontlabapp.contours.angularizzle._native_records.read_layer"></span><a href="_native_records/members-001.html#fontlabapp.contours.angularizzle._native_records.read_layer"><code>read_layer</code></a></td>
 <td>function</td>
-<td><code>(layer: Any, deadline: float) -&gt; tuple&#91;tuple&#91;Path, ...&#93;, tuple, tuple&#93;</code></td>
+<td><code>(layer: Any, deadline: float, &#42;, staged: list &#124; None=None) -&gt; tuple&#91;tuple&#91;Path, ...&#93;, tuple, tuple&#93;</code></td>
 <td>Read complete own-path order and fixed metadata; refuse unsupported writers.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.contours.angularizzle._native_records.shape_record"></span><a href="_native_records/members-001.html#fontlabapp.contours.angularizzle._native_records.shape_record"><code>shape_record</code></a></td>
 <td>function</td>
-<td><code>(shape: Any, deadline: float) -&gt; tuple</code></td>
+<td><code>(shape: Any, deadline: float, &#42;, include&#95;lock: bool=True) -&gt; tuple</code></td>
 <td></td>
 </tr>
 </tbody>

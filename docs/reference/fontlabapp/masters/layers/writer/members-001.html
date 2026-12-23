@@ -2366,6 +2366,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#fontlabapp.masters.layers.writer.write_checks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        write_checks
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2455,7 +2466,7 @@
 
   
       dataclass
-   (fontlabapp.core.history.glyphs.AutoFacts)" href="../../../core/history/glyphs/AutoFacts.html#fontlabapp.core.history.glyphs.AutoFacts">AutoFacts</a></span><span class="p">,</span> <span class="n">edit</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="Editor (fontlabapp.masters.layers.writer.Editor)" href="Editor.html#fontlabapp.masters.layers.writer.Editor">Editor</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">allow_bases</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">False</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span>
+   (fontlabapp.core.history.glyphs.AutoFacts)" href="../../../core/history/glyphs/AutoFacts.html#fontlabapp.core.history.glyphs.AutoFacts">AutoFacts</a></span><span class="p">,</span> <span class="n">edit</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="Editor (fontlabapp.masters.layers.writer.Editor)" href="Editor.html#fontlabapp.masters.layers.writer.Editor">Editor</a></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">allow_bases</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span> <span class="n">linked_geometry</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
@@ -2468,7 +2479,8 @@ removed component: the component, its data and its builder);
 history.commit puts them first in the notification with deep history
 (fl#7641). An editor that removes nothing returns no objects, and the
 notification is the two-argument one. <code>edit.check</code> reads the font back
-and returns one text per edit that FontLab did not keep.</p>
+and returns one text per edit that FontLab did not keep. Set
+<code>linked_geometry=False</code> when foreground metric links cannot move the edited geometry.</p>
 <p>Auto layers are never in <code>work</code>; <code>facts</code> is a fresh
 history.scan_auto_facts. <code>allow_bases</code> passes the user's consent to edit
 bases of automatic composites to history.commit. No rollback is
@@ -2577,6 +2589,26 @@ scripts). <code>places</code> 2 rounds first: 12.254 -&gt; 12.25 (the outline sc
     <div class="doc doc-contents first">
 
         <p>'a, b, c …' for long lists: the first SHOWN_NAMES names.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.masters.layers.writer.write_checks" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">write_checks</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">write_checks</span><span class="p">(</span><span class="n">edit</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="Editor (fontlabapp.masters.layers.writer.Editor)" href="Editor.html#fontlabapp.masters.layers.writer.Editor">Editor</a></span><span class="p">,</span> <span class="n">prepared</span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="typing.Any">Any</span></span><span class="p">]]],</span> <span class="o">*</span><span class="p">,</span> <span class="n">linked_geometry</span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="collections.abc.Callable">Callable</span></span><span class="p">[[],</span> <span class="kc">None</span><span class="p">],</span> <span class="n"><span title="collections.abc.Callable">Callable</span></span><span class="p">[[],</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]]]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Check linked edits against the plan before settle, then verify the entire layer after it.</p>
 
 
     </div>

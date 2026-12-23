@@ -2349,7 +2349,7 @@
 
     <div class="doc doc-contents first">
 
-        <p>Build tab (Build From Recipes, with Dump Component Recipes as "Dump from selection").</p>
+        <p>Build tab (Build From Recipes, with Dump Component Recipes as "Show selection").</p>
 <p>The original's rules are kept unchanged (<code>Line</code>, <code>Result</code>, <code>parse</code>,
 <code>data_tool</code>, <code>build</code>, <code>check_lines</code>): one recipe per line,
 <code>target = base + mark@anchor</code> (<code>@acute</code> without brackets names both
@@ -2367,9 +2367,9 @@ builds need are added first as ONE <code>Component Studio: add master layers
 by FontLab's <code>build_glyph</code> data tool with <code>auto_layer=False</code>, as in the
 original; that tool records its own history, so <code>AppShell.history</code> cannot
 wrap it and the builder's Undo is FontLab's (native history is qualified
-in T29). A new glyph is built on its first master; press Build again for
-the others.</p>
-<p>"Dump from selection" (Dump Component Recipes) only reads: it captures the
+in T29). A new glyph is built on its first master. Press Check, then Build
+for the others.</p>
+<p>"Show selection" (Dump Component Recipes) only reads: it captures the
 selected Font/Glyph-window layers and shows their <code>base+base=glyph</code>
 recipes verbatim in a read-only box (copy it from there); it writes
 nothing and opens no history. The dump format is the original's and is not
@@ -2444,6 +2444,12 @@ the Build syntax, so it is never pasted into the recipe editor.</p>
 <td></td>
 </tr>
 <tr>
+<td><span id="fontlabapp.studios.component_studio.build.STALE"></span><a href="build/members-001.html#fontlabapp.studios.component_studio.build.STALE"><code>STALE</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios.component_studio.build.UNSAFE_TEXT"></span><a href="build/members-001.html#fontlabapp.studios.component_studio.build.UNSAFE_TEXT"><code>UNSAFE_TEXT</code></a></td>
 <td>attribute</td>
 <td></td>
@@ -2476,8 +2482,8 @@ the Build syntax, so it is never pasted into the recipe editor.</p>
 <tr>
 <td><span id="fontlabapp.studios.component_studio.build.dump_text"></span><a href="build/members-001.html#fontlabapp.studios.component_studio.build.dump_text"><code>dump_text</code></a></td>
 <td>function</td>
-<td><code>() -&gt; tuple&#91;str, str&#93;</code></td>
-<td>(recipes, summary) of the selected layers; the Dump Component Recipes report.</td>
+<td><code>() -&gt; tuple&#91;str, str, int&#93;</code></td>
+<td>Recipes, summary and selected-layer count; reads only.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.component_studio.build.parse"></span><a href="build/members-001.html#fontlabapp.studios.component_studio.build.parse"><code>parse</code></a></td>
@@ -2490,6 +2496,12 @@ the Build syntax, so it is never pasted into the recipe editor.</p>
 <td>attribute</td>
 <td></td>
 <td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.component_studio.build.protect_locked"></span><a href="build/members-001.html#fontlabapp.studios.component_studio.build.protect_locked"><code>protect_locked</code></a></td>
+<td>function</td>
+<td><code>(package: Any, results: list&#91;Result&#93;, &#42;, replacing: bool=False) -&gt; list&#91;Result&#93;</code></td>
+<td>Turn checked existing locked targets into blocking rows.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.component_studio.build.recipes_model"></span><a href="build/members-001.html#fontlabapp.studios.component_studio.build.recipes_model"><code>recipes_model</code></a></td>

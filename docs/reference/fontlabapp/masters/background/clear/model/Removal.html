@@ -2345,7 +2345,9 @@
 
 
 
-        <p>One original native mask identity and every mapped foreground owner.</p>
+        <p>One original mask and every mapped foreground owner.</p>
+<p><code>mask_id</code> is None for a mask embedded in its one foreground layer: such a
+mask has no identity of its own, and the layer's id must never be removed.</p>
 
 
 
@@ -2407,7 +2409,7 @@
 <tr>
 <td><span id="fontlabapp.masters.background.clear.model.Removal.mask_id"></span><a href="Removal/members-001.html#fontlabapp.masters.background.clear.model.Removal.mask_id"><code>mask_id</code></a></td>
 <td>attribute</td>
-<td><code>int</code></td>
+<td><code>int &#124; None</code></td>
 <td></td>
 </tr>
 <tr>

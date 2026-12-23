@@ -2300,6 +2300,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#complete-member-index" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Complete member index
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2346,14 +2357,15 @@ glyph's Unicodes, all kerning pairs, groups and features. On a live
 lagged by seconds. Typing and view settings never change the font, so those
 reads can be reused until a font change, an Undo, or a write of our own.</p>
 <p>What: <code>FontReads(font)</code> answers <code>keys()</code>, <code>in</code>, <code>kerning</code>, <code>groups</code>,
-<code>features.text</code>, <code>info</code>, <code>glyphOrder</code>, <code>defaultLayerName</code> and
+<code>features.text</code>, <code>info</code>, <code>glyphOrder</code>, <code>defaultLayerName</code>, <code>current_master</code> and
 <code>glyph_summaries()</code> and <code>font[name]</code> from memory after the first read.
 On an older Fontport every <code>font[name]</code> re-lists the whole layer to check
 that the name exists, so a per-glyph loop costs a scan per glyph; remembering
 each glyph object keeps later keystrokes free of those scans. Every other
 attribute passes straight through to <code>font</code>. <code>reset()</code> forgets
-everything. Write through <code>view.font</code>; the one exception is <code>view.info</code>,
-whose attribute writes go to the font's info and drop that cached value.</p>
+everything and refreshes a font that has <code>refresh()</code>. Write through
+<code>view.font</code>; the one exception is <code>view.info</code>, whose attribute writes go
+to the font's info and drop that cached value.</p>
 
 
 
@@ -2385,6 +2397,26 @@ whose attribute writes go to the font's info and drop that cached value.</p>
 <ul>
 <li><a href="_font_reads/FontReads.html#fontlabapp.fontui._font_reads.FontReads"><code>FontReads</code></a></li>
 </ul>
+<h2 id="complete-member-index">Complete member index</h2>
+<p>Every captured member retains its own identity. Identical captured declaration text is linked once; this does not establish native inheritance or interchangeable objects.</p>
+<table>
+<thead>
+<tr>
+<th>Member</th>
+<th>Kind</th>
+<th>Signature</th>
+<th>Summary</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span id="fontlabapp.fontui._font_reads.LOG"></span><a href="../core/sharing/members-001.html#fontlabapp.core.sharing.LOG"><code>LOG</code></a></td>
+<td>attribute</td>
+<td></td>
+<td>(shared captured text)</td>
+</tr>
+</tbody>
+</table>
 
 
 

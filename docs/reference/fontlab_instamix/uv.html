@@ -2403,6 +2403,24 @@ SHA-256 is checked against the <code>.sha256</code> file published with the rele
 <td></td>
 </tr>
 <tr>
+<td><span id="fontlab_instamix.uv.CERT_VARIABLES"></span><a href="uv/members-001.html#fontlab_instamix.uv.CERT_VARIABLES"><code>CERT_VARIABLES</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlab_instamix.uv.HTTPS_ONLY"></span><a href="uv/members-001.html#fontlab_instamix.uv.HTTPS_ONLY"><code>HTTPS_ONLY</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlab_instamix.uv.MAC_CURL"></span><a href="uv/members-001.html#fontlab_instamix.uv.MAC_CURL"><code>MAC_CURL</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td><span id="fontlab_instamix.uv.RELEASES"></span><a href="uv/members-001.html#fontlab_instamix.uv.RELEASES"><code>RELEASES</code></a></td>
 <td>attribute</td>
 <td></td>
@@ -2418,6 +2436,12 @@ SHA-256 is checked against the <code>.sha256</code> file published with the rele
 <td><span id="fontlab_instamix.uv.asset_url"></span><a href="uv/members-001.html#fontlab_instamix.uv.asset_url"><code>asset_url</code></a></td>
 <td>function</td>
 <td><code>(version: str &#124; None=None, plat: str=sys.platform) -&gt; str</code></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlab_instamix.uv.curl_bytes"></span><a href="uv/members-001.html#fontlab_instamix.uv.curl_bytes"><code>curl_bytes</code></a></td>
+<td>function</td>
+<td><code>(url: str, curl: Path, runner=subprocess.run) -&gt; bytes</code></td>
 <td></td>
 </tr>
 <tr>
@@ -2447,8 +2471,8 @@ SHA-256 is checked against the <code>.sha256</code> file published with the rele
 <tr>
 <td><span id="fontlab_instamix.uv.fetch_bytes"></span><a href="uv/members-001.html#fontlab_instamix.uv.fetch_bytes"><code>fetch_bytes</code></a></td>
 <td>function</td>
-<td><code>(url: str) -&gt; bytes</code></td>
-<td>Download <code>&lt;code&gt;url&lt;/code&gt;</code> (kept small so tests can replace it).</td>
+<td><code>(url: str, &#42;, plat: str=sys.platform, urlopen=urllib.request.urlopen, runner=subprocess.run) -&gt; bytes</code></td>
+<td>Download <code>&lt;code&gt;url&lt;/code&gt;</code>.</td>
 </tr>
 <tr>
 <td><span id="fontlab_instamix.uv.find"></span><a href="uv/members-001.html#fontlab_instamix.uv.find"><code>find</code></a></td>
@@ -2463,10 +2487,34 @@ SHA-256 is checked against the <code>.sha256</code> file published with the rele
 <td>Where instamix keeps its own uv: <code>&lt;code&gt;&amp;lt;data&amp;gt;/python/uv/uv&lt;/code&gt;</code>.</td>
 </tr>
 <tr>
+<td><span id="fontlab_instamix.uv.platform_curl"></span><a href="uv/members-001.html#fontlab_instamix.uv.platform_curl"><code>platform_curl</code></a></td>
+<td>function</td>
+<td><code>(plat: str=sys.platform) -&gt; Path &#124; None</code></td>
+<td>The operating system's own curl, which verifies TLS with the system store.</td>
+</tr>
+<tr>
+<td><span id="fontlab_instamix.uv.python_install_dir"></span><a href="uv/members-001.html#fontlab_instamix.uv.python_install_dir"><code>python_install_dir</code></a></td>
+<td>function</td>
+<td><code>(data: Path) -&gt; Path</code></td>
+<td>Private folder for uv-managed Pythons: <code>&lt;code&gt;&amp;lt;data&amp;gt;/python/uv/python&lt;/code&gt;</code>.</td>
+</tr>
+<tr>
 <td><span id="fontlab_instamix.uv.run"></span><a href="uv/members-001.html#fontlab_instamix.uv.run"><code>run</code></a></td>
 <td>function</td>
-<td><code>(uv: Path, args: list&#91;str&#93;, runner=subprocess.run) -&gt; subprocess.CompletedProcess</code></td>
+<td><code>(uv: Path, args: list&#91;str&#93;, runner=subprocess.run, &#42;, data: Path &#124; None=None) -&gt; subprocess.CompletedProcess</code></td>
 <td>Run <code>&lt;code&gt;uv &amp;lt;args&amp;gt;&lt;/code&gt;&lt;code&gt;; raise :class:&lt;/code&gt;UvError</code> on failure.</td>
+</tr>
+<tr>
+<td><span id="fontlab_instamix.uv.run_env"></span><a href="uv/members-001.html#fontlab_instamix.uv.run_env"><code>run_env</code></a></td>
+<td>function</td>
+<td><code>(data: Path &#124; None) -&gt; dict&#91;str, str&#93; &#124; None</code></td>
+<td>Environment for uv on Windows, or <code>&lt;code&gt;None&lt;/code&gt;</code> to inherit it unchanged.</td>
+</tr>
+<tr>
+<td><span id="fontlab_instamix.uv.system_curl"></span><a href="uv/members-001.html#fontlab_instamix.uv.system_curl"><code>system_curl</code></a></td>
+<td>function</td>
+<td><code>() -&gt; Path &#124; None</code></td>
+<td>Windows' own <code>&lt;code&gt;curl.exe&lt;/code&gt;</code>; it verifies TLS with the system store (Schannel).</td>
 </tr>
 </tbody>
 </table>

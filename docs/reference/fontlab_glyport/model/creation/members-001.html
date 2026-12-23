@@ -2334,6 +2334,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlab_glyport.model.creation.element_component" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        element_component
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlab_glyport.model.creation.glyph_json" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2389,10 +2400,32 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlab_glyport.model.creation.resolved" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        resolved
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlab_glyport.model.creation.restore" class="md-nav__link">
     <span class="md-ellipsis">
       
         restore
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlab_glyport.model.creation.shared_parts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        shared_parts
       
     </span>
   </a>
@@ -2538,6 +2571,26 @@
 <div class="doc doc-object doc-function">
 
 
+<h2 id="fontlab_glyport.model.creation.element_component" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">element_component</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">element_component</span><span class="p">(</span><span class="n">element</span><span class="p">)</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>The component of a resolved element, direct or in <code>elementData</code>; else None.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
 <h2 id="fontlab_glyport.model.creation.glyph_json" class="doc doc-heading">
             <span class="doc doc-object-name doc-function-name">glyph_json</span>
 
@@ -2645,6 +2698,28 @@ restore is needed the entire original JSON (including anchors) is submitted.</p>
 <div class="doc doc-object doc-function">
 
 
+<h2 id="fontlab_glyport.model.creation.resolved" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">resolved</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">resolved</span><span class="p">(</span><span class="n">element</span><span class="p">,</span> <span class="n">elements</span><span class="p">,</span> <span class="n">contents</span><span class="p">)</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>The element with its shared parts filled in; refuse a missing one.</p>
+<p>FontLab writes a part that it has already written as the bare id or as
+<code>{"href": id}</code>.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
 <h2 id="fontlab_glyport.model.creation.restore" class="doc doc-heading">
             <span class="doc doc-object-name doc-function-name">restore</span>
 
@@ -2654,6 +2729,26 @@ restore is needed the entire original JSON (including anchors) is submitted.</p>
 </code></pre></div>
 
     <div class="doc doc-contents first">
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlab_glyport.model.creation.shared_parts" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">shared_parts</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">shared_parts</span><span class="p">(</span><span class="n">data</span><span class="p">)</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>The shared elements and element data of a glyph, each by its id.</p>
 
 
     </div>

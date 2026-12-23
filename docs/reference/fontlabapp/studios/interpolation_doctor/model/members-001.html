@@ -2978,6 +2978,8 @@
     <div class="doc doc-contents first">
 
         <p>Scriptmix <code>plan_content</code>: lines of <code>master</code> that are cubic in any other master become cubic.</p>
+<p>A group, smart corner or stroke that matches in all masters is kept and named. FontLab
+makes its contours, so a difference cannot be repaired here and refuses the glyph.</p>
 
 
     </div>
@@ -3211,7 +3213,7 @@
 
     <div class="doc doc-contents first">
 
-        <p>Scriptmix <code>max(set(values), key=values.count)</code> with a stable tie-break (first seen).</p>
+        <p>Prefer the smaller count on a tie, independent of master order.</p>
 
 
     </div>
@@ -3481,6 +3483,7 @@
     <div class="doc doc-contents first">
 
         <p>Scriptmix <code>outline_shapes</code> notes: shared or scaled/rotated own outlines are kept whole.</p>
+<p>Groups, smart corners and strokes give no note; <code>compatible_plan</code> keeps only them.</p>
 
 
     </div>
