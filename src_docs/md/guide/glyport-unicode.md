@@ -5,7 +5,7 @@ this_file: src_docs/md/guide/glyport-unicode.md
 # Global Unicode Glyph Info
 
 Use `Glyphs.glyphInfoForUnicode(string_or_int, font=None)` in the default Glyphs4
-profile. Glyphs2/3 use `String` instead. The current private candidate returns
+profile. Glyphs2/3 use `String` instead. The current Glyport candidate returns
 the selected manager's read-only `GSGlyphInfo` view or `None`; omitting font
 selects shared metadata without reading the active font. Its maintained
 GlyphData index includes primary and legacy encodings. The returned record keeps

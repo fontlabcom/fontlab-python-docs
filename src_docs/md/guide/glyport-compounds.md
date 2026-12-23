@@ -16,7 +16,7 @@ the final spelling alone does not describe how the records were resolved.
 A whole-name database hit can preempt composition, and a suffix can introduce
 a nested compound. These metadata queries do not implement glyph editing/export.
 
-The current private candidate follows the retained Glyphs 4 compound contract.
+The current Glyport candidate follows the retained Glyphs 4 compound contract.
 Source and genuine Glyport archives pass their recorded checks; the new matching
 Echopy/ordinary consumer cohort is still being qualified. Native FontLab/Glyphs
 workflows, custom/local managers and complete proprietary recipes remain open.
@@ -220,6 +220,6 @@ with no runtime native bridge. Neither proof qualifies all Glyphs versions.
 Genuine source/archive checks remain separate from a fresh ordinary installed
 provider/consumer cohort and native FontLab histories, saved/reopened results,
 UI/cache/lifetime preservation and original workflows. Generated references,
-source-lock refresh, rendered pages, browser accessibility and publication remain
-held under D29/D30. See [stored production](glyport-production.md),
+source-lock refresh, rendered pages and browser accessibility remain held under
+D29/D30. Check the published site separately. See [stored production](glyport-production.md),
 [descriptions](glyport-descriptions.md), [global Unicode](glyport-unicode.md) and the [Glyport package](../packages/glyport.md).

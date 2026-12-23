@@ -12,7 +12,7 @@ ordinary tuple or native behavior. Run the [owned graph setup](glyport-managers.
 first for examples using `owned_parsed_manager`; those examples explicitly select
 actual parsed owned data before a metadata refresh or rename.
 
-Glyport's current private candidate exposes `GSGlyphInfo.unicodeLegacy` as a
+The current Glyport candidate exposes `GSGlyphInfo.unicodeLegacy` as a
 separate metadata field. Reading a legacy encoding does not make it the primary
 Unicode, assign it to a glyph or refresh that glyph. ROS processing has a distinct
 data boundary: the five proprietary shared-manager maps are unavailable, so a
@@ -322,8 +322,8 @@ native name collisions, complete suffix synthesis, Undo/Redo, saved/reopened
 fonts or original callers. Metadata early returns can bypass these stages;
 the guard is not a global validator for every font with a ROS parameter.
 
-Use archive hashes and installed-origin/byte checks to identify a private
-candidate; repeated dirty development versions are not sufficient. Historical
+Use archive hashes and installed-origin/byte checks to identify an unpublished
+build; repeated dirty development versions are not sufficient. Historical
 hashes on the [Glyport package page](../packages/glyport.md) stay historical.
 The central generated source-lock review, full build, archive/routes, browser
 accessibility and publication gates remain separate. Authored-source checks do

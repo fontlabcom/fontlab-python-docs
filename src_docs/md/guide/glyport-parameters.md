@@ -12,7 +12,7 @@ ordinary tuple or native behavior. Run the [owned graph setup](glyport-managers.
 first for examples using `owned_parsed_manager`; those examples explicitly select
 actual parsed owned data before a metadata refresh or rename.
 
-Glyport's private candidate now preserves parameter order, duplicate names,
+The current Glyport candidate now preserves parameter order, duplicate names,
 active flags and live parameter objects. Its Arabic presentation stage can append
 legacy presentation-form encodings during an explicit metadata refresh. These
 are source and installed-artifact capabilities; native FontLab history,
@@ -345,8 +345,8 @@ not a substitute for those recovery operations.
 
 ## Candidate identity and acceptance
 
-These authored examples require the current private source/ordinary-artifact
-candidate. Several uncommitted builds can share one hatch-vcs version string;
+These authored examples require the current Glyport source or its matching
+wheel or sdist. Several uncommitted builds can share one hatch-vcs version string;
 use its wheel/sdist hashes and byte/origin audit to identify the tested tuple.
 Historical hashes on the [Glyport package page](../packages/glyport.md) remain
 historical and are not silently updated to identify this candidate.

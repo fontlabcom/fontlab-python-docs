@@ -216,4 +216,4 @@ Real FontLab acceptance still needs the installed candidate, observed host build
 Font/Glyph-window switching, foreground/background applications, Close/reopen,
 parent destruction and all four named fonts' complete preservation/history tests.
 Qt flags, a passing standalone experiment and source coverage do not establish
-those results. Generated API reference, source-lock and publication remain held.
+those results. The generated API reference and source lock remain held. Check the published site separately.

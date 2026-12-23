@@ -5,12 +5,12 @@ this_file: src_docs/md/guide/install.md
 # Install and connect
 
 Use the reviewed wheel or source distribution from each package's GitHub release.
-Private repositories require authenticated access. Keep credentials in your
-normal GitHub tooling; never put them in documentation, URLs or Python scripts.
+The repositories are public on GitHub. Keep credentials in your GitHub tooling
+and out of documentation, URLs and Python scripts.
 
 ## Install inside FontLab
 
-Install **Instamix 1.0.13 or newer** first. Download its standalone
+Install **Instamix 1.0.21 or newer** first. Download its standalone
 [install.vfpy](https://code.fontlab.com/fontlab-python-instamix/install.vfpy),
 then open that file in FontLab. It bootstraps the stdlib-only installer from a
 validated wheel; a pre-existing pip or venv is not required. The current generated
@@ -65,7 +65,7 @@ ordinary arm64 Python 3.11 environment.
 That is an ordinary package-install check, not a FontLab plugin deployment test.
 Use the reviewed source installer or extension pack for its Scripts and bundles.
 Recheck publication status when choosing later releases; keep version floors and
-artifact identity aligned. Instamix 1.0.13 or newer is still needed for legacy
+artifact identity aligned. Instamix 1.0.21 or newer is still needed for legacy
 project upgrades.
 
 The captured API uses FontLab9, Python3.11 and Qt5. The source-only documentation

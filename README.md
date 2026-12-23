@@ -8,6 +8,8 @@ Use the [scripting guides](src_docs/md/index.md) and API reference to work
 with fonts, connect from an external Python process and build PythonQt
 dialogs in FontLab 9.1 or later.
 
+Read the [published documentation](https://code.fontlab.com/fontlab-python-docs/).
+
 ## Development status
 
 The guides cover [F1 Quick Help](src_docs/md/guide/dialog-help.md) and
@@ -55,7 +57,7 @@ reject missing, new or modified inputs; source changes require an explicit lock 
 The first synchronization may fetch locked build dependencies. Subsequent offline
 builds use the provisioned cache and source checkouts. To use installed artifacts,
 set `FONTLAB_API_SOURCE_ROOT` to their Python package directory. It must contain
-all documented packages, including the Echopy capture metadata. Private sources use normal authenticated GitHub provisioning without credentials in build configuration.
+all documented packages, including the Echopy capture metadata. Provider repositories are public on GitHub. Keep credentials out of build configuration.
 
 `./build.sh --refresh-native` requires running FontLab and sibling Echopy and
 Remopy checkouts. It captures the native API, regenerates and enriches Echopy,

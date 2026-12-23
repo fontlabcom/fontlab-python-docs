@@ -14,7 +14,7 @@ Read `GSGlyphInfo.productionName` when you need the stored production metadata o
 an identified record. Keep `None`, empty text and explicit text distinct. An
 explicit value equal to the nice name remains that text; it is not changed to
 `None`. This describes the retained Glyphs 4 getter contract implemented by the
-current private source candidate, not every Glyphs version or a published release.
+current Glyport source candidate. The examples below cover that candidate only.
 
 The field is separate from `GSGlyph.production`, glyph storage flags and
 `Glyphs.productionGlyphName`. A Glyph Info read does not qualify those glyph

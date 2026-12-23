@@ -4,6 +4,11 @@ this_file: WORK.md
 
 # Work in progress
 
+## Release 1.2.11 corrections
+
+Updated the Instamix minimum and documented the public site and pre-push gate.
+All 11 reference-page tests passed.
+
 ## 2026-12-23 — Release 1.2.11 documentation
 
 Prepared the release notes, checked the build instructions and closed the

@@ -11,8 +11,8 @@ namespaces. Runtime inspection is disabled throughout normal documentation build
 Use Python 3.12 or later, Node 22 or later, and uv.
 Source checkout mode uses sibling ecosystem repositories. Installed artifact
 mode selects one provisioned Python package directory with
-`FONTLAB_API_SOURCE_ROOT`. Private sources are provisioned using authenticated
-GitHub tooling, without embedding credentials in the project.
+`FONTLAB_API_SOURCE_ROOT`. Provider repositories are public on GitHub.
+Keep credentials out of the project.
 
 ```bash
 ./build.sh

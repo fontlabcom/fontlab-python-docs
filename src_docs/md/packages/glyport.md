@@ -576,7 +576,7 @@ assert glyph.name == "A" and glyph.unicodes == ["0061"]
 
 These are owned offline checks against retained upstream analysis, not native
 measurements. Custom data, full ROS mapping, complex small-cap mapping and language suffixes remain
-unqualified. The current private parameter/presentation update is described in
+unqualified. The current parameter and presentation update is described in
 the [ordered parameter guide](../guide/glyport-parameters.md). Additional encodings now follow the
 audited helper gates; native workflow acceptance remains open. Earlier artifact hashes and examples above identify their
 historical, narrower candidates; they do not identify this source revision.
@@ -638,7 +638,7 @@ native font-workflow acceptance.
 
 ## Ordered parameters and Arabic presentation forms
 
-The current private candidate preserves ordered duplicate parameters and live
+The current Glyport candidate preserves ordered duplicate parameters and live
 name/value/active edits. Name lookup selects the first active value; name writes
 and removal address the first matching object, even when inactive. Master and
 font parameter storage remain distinct from ordinary userData. The Arabic stage
@@ -659,7 +659,7 @@ workflow acceptance is implied.
 
 ## What is supported
 
-- The private candidate’s [global Unicode Glyph Info](../guide/glyport-unicode.md):
+- Glyport’s [global Unicode Glyph Info](../guide/glyport-unicode.md):
   exact combined primary/legacy lookup and audited synthesis on a miss, returning
   read-only name, Unicode, separate legacy Unicode, category, subCategory, script,
   case and supported component snapshots. Font-local managers, arbitrary bridge
@@ -735,8 +735,8 @@ The [production metadata guide](../guide/glyport-production.md) adds owned
 examples for the represented-record `GSGlyphInfo.productionName` contract:
 raw nullable reads, exact-name/alias nil fill, helper output, Unicode and
 suffix copies, model overlays and explicit unavailable-source errors. An equal
-stored name stays text, and empty text stays empty. These private candidate capabilities now pass source and two independent normal
-wheel/sdist prefixes: 5,697 Glyport tests, 370 Echopy tests, 479 focused controls,
+stored name stays text, and empty text stays empty. These checks passed against
+source and in separate wheel and sdist installs: 5,697 Glyport tests, 370 Echopy tests, 479 focused controls,
 46 isolation checks, 15 package examples and all 35 central examples per prefix.
 All 702 runtime/data files, six provider versions and 40 pins match the exact
 ordinary tuple. Consumers pass 4,481 Scriptmix tests/one existing skip and 2,436

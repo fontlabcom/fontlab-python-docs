@@ -173,6 +173,7 @@ parent-aware manager, font/UI effects and native workflow remain unqualified.
 The owned reader and model constructor checks do not prove that whole script.
 Fresh matching archives, ordinary providers/consumers, native histories and
 saved/reopened outputs retain separate gates. Source-lock refresh, generated
-references, rendering, accessibility and publication remain held under D29/D30.
+references, rendering and accessibility remain held under D29/D30. Check the
+published site separately.
 See [stored production](glyport-production.md), [compound metadata](glyport-compounds.md)
 and the [Glyport package](../packages/glyport.md).

@@ -14,6 +14,7 @@ publication separately.
 - [ ] Check the rendered Glyph Info, constructor, alias and collision examples against the selected providers.
 - [ ] Review the rendered guides, API coverage, archive routes, search, keyboard access, light theme and licences.
 - [ ] Verify Actions and Pages against the exact source and generated commits. Cover unchanged output, code-only pushes, stale main and cross-UTC-day runs. Check live search and the Instamix and 9.1 guides.
+- [ ] Verify the GitHub release for 1.2.11.
 - [ ] Review the integrated changes, run the required checks and verify the delivered remote head.
 - [ ] Check old branches and files for unique work before removing them.
 - [ ] Test Instamix setup and reinstall on Windows. Test installation, direct script connections and MCP in a supported FontLab build.

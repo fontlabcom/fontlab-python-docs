@@ -4,6 +4,8 @@ this_file: CHANGELOG.md
 
 ## 1.2.11 — 2026-12-23
 
+- Documented the public site, the pre-push test and lint gate, and the Instamix 1.0.21 minimum.
+
 ### 2026-12-23 — Issue 280 T52 — Pinned search sources restored
 
 Version 1.2.10 reformatted 308 vendored or generated files, mostly below

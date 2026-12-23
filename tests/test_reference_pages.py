@@ -269,8 +269,8 @@ def test_current_install_and_import_guides_match_project_stubs() -> None:
     root = Path(__file__).resolve().parents[1] / "src_docs/md"
     for page in ("guide/install", "packages/index", "packages/instamix", "packages/plugmix"):
         text = (root / f"{page}.md").read_text()
-        assert "1.0.13 or newer" in text, page
-    assert "fontlab-python-instamix>=1.0.13" in (root / "packages/instamix.md").read_text()
+        assert "1.0.21 or newer" in text, page
+    assert "fontlab-python-instamix>=1.0.21" in (root / "packages/instamix.md").read_text()
     for page in ("guide/native", "packages/fly"):
         text = (root / f"{page}.md").read_text()
         assert re.search(r"`(?:fly\.)?pens`\s*\| `fontlab_pens`", text), page

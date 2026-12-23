@@ -74,7 +74,7 @@ export items and Glyph-window painters; `unload()` removes them all.
 
 ## Ordered parameters and Arabic encodings
 
-The private candidate's [parameter and Arabic guide](glyport-parameters.md) explains
+Glyport's [parameter and Arabic guide](glyport-parameters.md) explains
 first-active duplicate selection, live object edits, master/userData isolation and
 explicit encoding refresh. Its self-contained examples use owned offline models.
 Typed macOS string conversion, stored-script ordering and remaining ROS/native
@@ -92,7 +92,7 @@ Complete default/private resources and native initialization/reload remain separ
 
 ## Global Unicode metadata
 
-The private candidate’s [global Unicode guide](glyport-unicode.md) supplies eight
+Glyport’s [global Unicode guide](glyport-unicode.md) supplies eight
 owned examples for `Glyphs.glyphInfoForUnicode(String, font=None)`, integer/bool
 formatting and early integer name dispatch. It explains exact combined primary/legacy-index
 lookup, raw-spelling synthesis on a true miss, UTF16 gates, historical classification

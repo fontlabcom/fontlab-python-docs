@@ -30,7 +30,7 @@ the current limits; the API reference links lead to every documented member.
 
 ## Install into FontLab
 
-Start with [Instamix 1.0.13 or newer](instamix.md), then use the reviewed project
+Start with [Instamix 1.0.21 or newer](instamix.md), then use the reviewed project
 installer or extension manifest. It provisions uv and a matching shared Python
 environment; distribution requirements can be installed from FontLab with
 `fontlab_instamix.install_packages(...)`. Read [Install and connect](../guide/install.md)
@@ -62,8 +62,8 @@ compiled extensions must match FontLab's architecture (arm64 on Apple silicon).
 
 Install packages that run outside FontLab (Remopy, the documentation tools,
 TypeRig's core) into an ordinary environment with `uv pip install PATH_TO_WHEEL`.
-Private repositories require authenticated GitHub access; keep credentials in your
-GitHub tooling, never in scripts or URLs.
+The provider repositories are public on GitHub. Keep credentials in your GitHub
+tooling and out of scripts and URLs.
 
 ## How this reference is built
 

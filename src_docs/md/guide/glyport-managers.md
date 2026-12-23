@@ -9,7 +9,7 @@ document. Use `Glyphs.glyphInfoForName(..., font=font)` or the Unicode method wh
 you explicitly choose a font. Omitting the font selects the shared manager; it
 does not mean the current font. These routes return the selected manager's result.
 
-This guide describes private Glyport source checkpoint
+This guide describes Glyport source checkpoint
 `5a54b4b681f3a5cf1d80830c57204c4b36e92711`. Matching Echopy producer
 provenance is qualified separately from these authored source examples.
 Owned Python examples qualify the source contracts below. Fresh ordinary

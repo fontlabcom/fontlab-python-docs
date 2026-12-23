@@ -19,8 +19,8 @@ font, preference or user document is accessed. Temporary generated declarations
 in the last experiment belong only to its disposable owned directory.
 
 The experiments verify source behavior, not the deployed FontLab API. Existing
-native-capture, generated-reference, source-lock, site and publication holds
-remain in force. A successful example does not authorize refreshing those inputs.
+native-capture, generated-reference and source-lock holds remain in force.
+Check the published site separately. A successful example does not authorize refreshing those inputs.
 For live attribute delegation, see [native values and aliases](echopy-values.md).
 
 ## Retain names hidden by a custom directory listing
