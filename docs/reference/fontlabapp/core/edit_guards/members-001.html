@@ -2432,6 +2432,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#fontlabapp.core.edit_guards.stop_background_save" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        stop_background_save
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -2788,6 +2799,32 @@ before Unicode writes and before <code>FL.fl.Select</code>/<code>Unselect</code>
 <p><code>native</code> is the <code>fontlab</code> module (default: the native one). Read
 <code>flGlyph.updatedFgGlyphs()</code> once and never clear it: clearing the queue
 hides the defect instead of avoiding it (FontLab issue 8537).</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.core.edit_guards.stop_background_save" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">stop_background_save</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">stop_background_save</span><span class="p">(</span><span class="n">native</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Stop a running autosave and wait for it, before a script reads kerning classes.</p>
+<p>The autosave thread of FontLab 9.2 reads the live font. Reading a kerning
+class rebuilds a list that this thread also uses, and FontLab crashes
+(Fontlab/fl#8771). An empty notification only stops the save: it adds no
+Undo step. A new autosave starts only when events run, so do not process
+events between this call and the end of the read. FontLab gives up waiting
+after 10 seconds. Outside FontLab this does nothing.</p>
 
 
     </div>

@@ -2352,9 +2352,10 @@
         <p>Qt pieces shared by the studio tabs: control factories and the kerning panels.</p>
 <p>What: small control factories (button, check box, label, combo, spin box, number
 field, form row) for every studio; <code>help=</code> gives a control and its label F1
-help. Then <code>Panel</code> (a tab bound to a <code>studios._kerning.Tool</code>: subtitle, sortable
-<code>GlyphTable</code> tables, status-line errors), <code>CheckTable</code> (a table whose
-first column is ticked, for Exceptions and Copy masters) and <code>PlanPanel</code>,
+help. Then <code>Panel</code> (a <code>FlyPage</code> bound to a <code>studios._kerning.Tool</code>: masters,
+sortable <code>GlyphTable</code> tables, status-line errors), <code>CheckTable</code> (a table whose
+first column is ticked, for Exceptions), <code>TaskPage</code> (a tab that switches
+between related panels), <code>BarText</code> (a result shown in the action bar) and <code>PlanPanel</code>,
 the dry-run-then-Apply tab of Kerning Batch: Refresh takes one kerning
 snapshot and builds the plan, the table and count show exactly that plan, and
 Apply writes exactly that plan with <code>expected=</code> the snapshot, so any outside
@@ -2391,6 +2392,9 @@ Used by the tab modules of <code>fontlabapp.studios.kerning_browser</code> and
 </div><h2 id="classes">Classes</h2>
 <ul>
 <li><a href="_kerning_ui/GlyphTargets.html#fontlabapp.studios._kerning_ui.GlyphTargets"><code>GlyphTargets</code></a></li>
+<li><a href="_kerning_ui/TaskPage.html#fontlabapp.studios._kerning_ui.TaskPage"><code>TaskPage</code></a></li>
+<li><a href="_kerning_ui/BarText.html#fontlabapp.studios._kerning_ui.BarText"><code>BarText</code></a></li>
+<li><a href="_kerning_ui/CountText.html#fontlabapp.studios._kerning_ui.CountText"><code>CountText</code></a></li>
 <li><a href="_kerning_ui/Panel.html#fontlabapp.studios._kerning_ui.Panel"><code>Panel</code></a></li>
 <li><a href="_kerning_ui/CheckTable.html#fontlabapp.studios._kerning_ui.CheckTable"><code>CheckTable</code></a></li>
 <li><a href="_kerning_ui/PlanPanel.html#fontlabapp.studios._kerning_ui.PlanPanel"><code>PlanPanel</code></a></li>
@@ -2426,6 +2430,12 @@ Used by the tab modules of <code>fontlabapp.studios.kerning_browser</code> and
 <td></td>
 </tr>
 <tr>
+<td><span id="fontlabapp.studios._kerning_ui.READY"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.READY"><code>READY</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios._kerning_ui.SCOPE_HELP"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.SCOPE_HELP"><code>SCOPE_HELP</code></a></td>
 <td>attribute</td>
 <td></td>
@@ -2444,10 +2454,28 @@ Used by the tab modules of <code>fontlabapp.studios.kerning_browser</code> and
 <td>Keep displayed numeric text while sorting by value; load Qt only on construction.</td>
 </tr>
 <tr>
+<td><span id="fontlabapp.studios._kerning_ui.TABLE_WIDTH"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.TABLE_WIDTH"><code>TABLE_WIDTH</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.activate"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.activate"><code>activate</code></a></td>
+<td>function</td>
+<td><code>(shell: Any) -&gt; bool</code></td>
+<td>Run <code>&lt;code&gt;activated&lt;/code&gt;</code> of the panel the window shows; True when it filled the preview.</td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios._kerning_ui.apply_help"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.apply_help"><code>apply_help</code></a></td>
 <td>function</td>
 <td><code>(shell: Any) -&gt; None</code></td>
 <td>Match the shared button's F1 title and scope to the active kerning task.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.bar_button"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.bar_button"><code>bar_button</code></a></td>
+<td>function</td>
+<td><code>(owner: Any, text: str, slot: Callable&#91;&#91;&#93;, Any&#93;, help: str=&#x27;&#x27;) -&gt; Any</code></td>
+<td>A push button for the action bar; <code>&lt;code&gt;set&amp;#95;actions(more=)&lt;/code&gt;</code> places it.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios._kerning_ui.button"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.button"><code>button</code></a></td>
@@ -2510,6 +2538,12 @@ Used by the tab modules of <code>fontlabapp.studios.kerning_browser</code> and
 <td></td>
 </tr>
 <tr>
+<td><span id="fontlabapp.studios._kerning_ui.note"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.note"><code>note</code></a></td>
+<td>function</td>
+<td><code>(owner: Any, layout: Any, text: str=&#x27;&#x27;) -&gt; Any</code></td>
+<td>A line of text that takes no room while it is empty.</td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios._kerning_ui.number_field"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.number_field"><code>number_field</code></a></td>
 <td>function</td>
 <td><code>(owner: Any, layout: Any, text: str, placeholder: str=&#x27;&#x27;, help: str=&#x27;&#x27;) -&gt; Any</code></td>
@@ -2520,6 +2554,12 @@ Used by the tab modules of <code>fontlabapp.studios.kerning_browser</code> and
 <td>function</td>
 <td><code>(count: int, word: str) -&gt; str</code></td>
 <td>Format a count with a regular plural, such as 1 glyph or 2 glyphs.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.reloader"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.reloader"><code>reloader</code></a></td>
+<td>function</td>
+<td><code>(shell: Any, tool: Tool) -&gt; Callable&#91;&#91;&#93;, Any&#93;</code></td>
+<td>Refresh of the bar: read every tab again; only the visible one says its result.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios._kerning_ui.row"></span><a href="_kerning_ui/members-001.html#fontlabapp.studios._kerning_ui.row"><code>row</code></a></td>

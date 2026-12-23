@@ -3135,6 +3135,13 @@
 
     <div class="doc doc-contents first">
 
+        <p>The masters, then every other layer of any glyph.</p>
+<p>The names come from FontGate layers. FontLab 9.2 never releases an object or
+string that <code>flGlyph.layers</code> and <code>flLayer.name</code> return, so reading them for
+a whole font leaves some 30 MB behind each time. FontGate shows a
+layer that a script adds, renames or removes after <code>notifyChangesApplied</code> or
+<code>flGlyph.update()</code>; every edit of Fontport and App ends with one of them.</p>
+
 
     </div>
 

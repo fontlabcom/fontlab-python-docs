@@ -2350,15 +2350,15 @@
     <div class="doc doc-contents first">
 
         <p>The three Transform Studio tabs (Transform, Slant, Rotate &amp; reflect) and the shared <code>Tab</code> base.</p>
-<p>What: each tab is a plain Qt widget over the shared <code>Studio</code> state with the
-same glyph row (names field, "Use font selection", preview master, "All
-masters", the bases opt-in where the original script offered it) and a
-sortable <code>GlyphTable</code> of the last plan: one row per change, or one row per
-skipped layer with its note. Choosing a row shows that glyph in the TGlyph
-preview. Every action has a "Preview" button that plans, fills the table and
-draws the planned outline as a ghost (<code>preview.set_overlay</code>) without writing,
-and an apply button that writes one labelled Undo step. Hinted layers are
-skipped unless "Edit hinted layers anyway" is ticked or their hints are removed.
+<p>What: each tab is a <code>FlyPage</code> over the shared <code>Studio</code> state. Left: the
+glyphs and the masters. Middle: the settings and a sortable <code>GlyphTable</code> of
+the last plan, one row per change, or one row per skipped layer with its note.
+Right: the safety options (bases where the original script offered it, hinted
+layers, hint removal). Choosing a row, a glyph or a master shows it in the
+preview. The bar's Preview plans, fills the table and draws the planned outline
+as a ghost (<code>preview.set_overlay</code>) without writing; its last button writes
+one labelled Undo step. Hinted layers are skipped unless "Edit hinted layers
+anyway" is ticked or their hints are removed.
 Why: one window replaces six Scriptmix <code>Scripts/Contours</code> tools (Phase D A6).
 <code>Tab</code> and the field helpers are reused by <code>fontlabapp.studios.align_nudge.tabs</code>.</p>
 
@@ -2390,6 +2390,8 @@ Why: one window replaces six Scriptmix <code>Scripts/Contours</code> tools (Phas
 
 </div><h2 id="classes">Classes</h2>
 <ul>
+<li><a href="tabs/Gate.html#fontlabapp.studios.transform_studio.tabs.Gate"><code>Gate</code></a></li>
+<li><a href="tabs/Operation.html#fontlabapp.studios.transform_studio.tabs.Operation"><code>Operation</code></a></li>
 <li><a href="tabs/Tab.html#fontlabapp.studios.transform_studio.tabs.Tab"><code>Tab</code></a></li>
 <li><a href="tabs/TransformTab.html#fontlabapp.studios.transform_studio.tabs.TransformTab"><code>TransformTab</code></a></li>
 <li><a href="tabs/SlantTab.html#fontlabapp.studios.transform_studio.tabs.SlantTab"><code>SlantTab</code></a></li>
@@ -2408,13 +2410,25 @@ Why: one window replaces six Scriptmix <code>Scripts/Contours</code> tools (Phas
 </thead>
 <tbody>
 <tr>
-<td><span id="fontlabapp.studios.transform_studio.tabs.ALLOW_BASES_LABEL"></span><a href="tabs/members-001.html#fontlabapp.studios.transform_studio.tabs.ALLOW_BASES_LABEL"><code>ALLOW_BASES_LABEL</code></a></td>
+<td><span id="fontlabapp.studios.transform_studio.tabs.ALLOW_BASES_LABEL"></span><a href="../spacing_studio/tabs/members-001.html#fontlabapp.studios.spacing_studio.tabs.ALLOW_BASES_LABEL"><code>ALLOW_BASES_LABEL</code></a></td>
+<td>attribute</td>
+<td></td>
+<td>(shared captured text)</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.transform_studio.tabs.ALLOW_HINTED_LABEL"></span><a href="tabs/members-001.html#fontlabapp.studios.transform_studio.tabs.ALLOW_HINTED_LABEL"><code>ALLOW_HINTED_LABEL</code></a></td>
 <td>attribute</td>
 <td></td>
 <td></td>
 </tr>
 <tr>
-<td><span id="fontlabapp.studios.transform_studio.tabs.ALLOW_HINTED_LABEL"></span><a href="tabs/members-001.html#fontlabapp.studios.transform_studio.tabs.ALLOW_HINTED_LABEL"><code>ALLOW_HINTED_LABEL</code></a></td>
+<td><span id="fontlabapp.studios.transform_studio.tabs.COMPATIBLE_LABEL"></span><a href="../../contours/writer/members-001.html#fontlabapp.contours.writer.COMPATIBLE_LABEL"><code>COMPATIBLE_LABEL</code></a></td>
+<td>attribute</td>
+<td></td>
+<td>(shared captured text)</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.transform_studio.tabs.GAP"></span><a href="tabs/members-001.html#fontlabapp.studios.transform_studio.tabs.GAP"><code>GAP</code></a></td>
 <td>attribute</td>
 <td></td>
 <td></td>
@@ -2424,6 +2438,18 @@ Why: one window replaces six Scriptmix <code>Scripts/Contours</code> tools (Phas
 <td>attribute</td>
 <td></td>
 <td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.transform_studio.tabs.REFRESH_HELP"></span><a href="tabs/members-001.html#fontlabapp.studios.transform_studio.tabs.REFRESH_HELP"><code>REFRESH_HELP</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.transform_studio.tabs.TABLE_WIDTH"></span><a href="../../fontui/outline_studios/members-001.html#fontlabapp.fontui.outline_studios.TABLE_WIDTH"><code>TABLE_WIDTH</code></a></td>
+<td>attribute</td>
+<td></td>
+<td>(shared captured text)</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios.transform_studio.tabs.TAB_CLASSES"></span><a href="tabs/members-001.html#fontlabapp.studios.transform_studio.tabs.TAB_CLASSES"><code>TAB_CLASSES</code></a></td>

@@ -2352,7 +2352,10 @@
 
 
 
-        <p>Display detached values, with no active-font lookup or mutation callbacks.</p>
+        <p>Display detached values, with no mutation callbacks.</p>
+<p><code>glyphs=True</code> says that the glyph names belong to the current font; then a
+preview shows the glyphs of the selected row. Reports about other fonts leave
+it out, because the preview would show the wrong glyphs.</p>
 
 
 
@@ -2400,7 +2403,7 @@
 <tr>
 <td><span id="fontlabapp.proof.reports.ui.ReportDialog.__init__"></span><a href="ReportDialog/members-001.html#fontlabapp.proof.reports.ui.ReportDialog.__init__"><code>__init__</code></a></td>
 <td>function</td>
-<td><code>(self, parent: Any, title: str, key: str, text: str) -&gt; None</code></td>
+<td><code>(self, parent: Any, title: str, key: str, text: str, glyphs: bool=False) -&gt; None</code></td>
 <td></td>
 </tr>
 <tr>
@@ -2408,6 +2411,18 @@
 <td>function</td>
 <td><code>(self, event: Any) -&gt; None</code></td>
 <td>Release owned callbacks before the standard native close/deletion.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.proof.reports.ui.ReportDialog.copy"></span><a href="ReportDialog/members-001.html#fontlabapp.proof.reports.ui.ReportDialog.copy"><code>copy</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; None</code></td>
+<td>The table on show as lines with tabs, or the whole report as JSON.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.proof.reports.ui.ReportDialog.save"></span><a href="ReportDialog/members-001.html#fontlabapp.proof.reports.ui.ReportDialog.save"><code>save</code></a></td>
+<td>function</td>
+<td><code>(self, path: str &#124; None=None) -&gt; None</code></td>
+<td>Write the JSON text to <code>&lt;code&gt;path&lt;/code&gt;</code>, or ask for a file.</td>
 </tr>
 </tbody>
 </table>

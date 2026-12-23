@@ -139,6 +139,8 @@ REVIEWED_SOURCE_ADDITIONS = frozenset(
 # Names a package re-exports from a third-party library, which has no page here.
 REVIEWED_EXTERNAL_ALIASES = {
     "fontlab_remopy.setup.MCPError": "fontlab_remopy.mcp.compat.MCPError",
+    # ``hosting.__getattr__`` loads the class of ``_glyph_pane`` on first use.
+    "fontlabapp.fontui._lab_layouts.GlyphPane": "fontlabapp.fontui.hosting.GlyphPane",
 }
 
 

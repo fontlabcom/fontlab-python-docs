@@ -2290,6 +2290,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.studios.kerning_batch.copy_masters.CopyPanel.activated" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        activated
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.studios.kerning_batch.copy_masters.CopyPanel.apply" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2356,6 +2367,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.studios.kerning_batch.copy_masters.CopyPanel.row_chosen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        row_chosen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.studios.kerning_batch.copy_masters.CopyPanel.set_targets" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2367,10 +2389,32 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.studios.kerning_batch.copy_masters.CopyPanel.show_change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        show_change
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.studios.kerning_batch.copy_masters.CopyPanel.source_master" class="md-nav__link">
     <span class="md-ellipsis">
       
         source_master
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlabapp.studios.kerning_batch.copy_masters.CopyPanel.target_clicked" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        target_clicked
       
     </span>
   </a>
@@ -2435,6 +2479,24 @@
 
 </h2>
 <div class="doc-signature highlight"><pre><span></span><code><span class="nf">__init__</span><span class="p">(</span><span class="n">tool</span><span class="p">:</span> <span class="n"><a class="autorefs autorefs-internal" title="fontlabapp.studios.shape_generators.app.Tool (fontlabapp.studios._kerning.Tool)" href="../../../_kerning/Tool.html#fontlabapp.studios._kerning.Tool">Tool</a></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.studios.kerning_batch.copy_masters.CopyPanel.activated" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">activated</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">activated</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="bool">bool</span></span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
@@ -2533,7 +2595,7 @@
 
     <div class="doc doc-contents first">
 
-        <p>One checkable row per master other than the source.</p>
+        <p>The targets are the masters other than the source; none is ticked at first.</p>
 
 
     </div>
@@ -2563,6 +2625,24 @@
 <div class="doc doc-object doc-function">
 
 
+<h2 id="fontlabapp.studios.kerning_batch.copy_masters.CopyPanel.row_chosen" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">row_chosen</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">row_chosen</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n">master</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
 <h2 id="fontlabapp.studios.kerning_batch.copy_masters.CopyPanel.set_targets" class="doc doc-heading">
             <span class="doc doc-object-name doc-function-name">set_targets</span>
 
@@ -2583,12 +2663,50 @@
 <div class="doc doc-object doc-function">
 
 
+<h2 id="fontlabapp.studios.kerning_batch.copy_masters.CopyPanel.show_change" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">show_change</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">show_change</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="bool">bool</span></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Preview the pairs that change most in a ticked target, below the same in the source.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
 <h2 id="fontlabapp.studios.kerning_batch.copy_masters.CopyPanel.source_master" class="doc doc-heading">
             <span class="doc doc-object-name doc-function-name">source_master</span>
 
 
 </h2>
 <div class="doc-signature highlight"><pre><span></span><code><span class="nf">source_master</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="str">str</span></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.studios.kerning_batch.copy_masters.CopyPanel.target_clicked" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">target_clicked</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">target_clicked</span><span class="p">(</span><span class="n">master</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
@@ -2629,7 +2747,7 @@
 
     <div class="doc doc-contents first">
 
-        <p>Re-plan from one fresh snapshot and fill the counts in place.</p>
+        <p>Re-plan from one fresh snapshot and list the counts of each target.</p>
 
 
     </div>

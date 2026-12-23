@@ -2351,8 +2351,8 @@
 
         <p>Kerning Batch Punctuation tab: Scriptmix Unbundle Punctuation Kerning.</p>
 <p>What: turn inherited (class) values involving the selected glyphs into
-explicit glyph-pair exceptions on the current master (default) or all
-masters. Class definitions, class pairs and every existing explicit glyph
+explicit glyph-pair exceptions on the ticked masters (default: the current
+one). Class definitions, class pairs and every existing explicit glyph
 pair (zero included) stay. "Unicode punctuation only" (on by default)
 keeps glyphs outside the Unicode P* categories; an unencoded alternate uses
 its base-name glyph's code points (read from the Fontport font, never
@@ -2361,8 +2361,8 @@ class members is named and kept; invalid numeric data on any master keeps the
 whole font (the writer validates numeric history font-wide). The table lists
 every planned pair and every kept message (first 500 rows shown); Add
 Exceptions writes exactly the planned pairs as one <code>Kerning Batch: Add
-exceptions for &lt;n&gt; glyphs on &lt;masters&gt;</code> Undo step. "Use selection" re-reads the Font window
-selection. <code>is_punctuation</code>, <code>expand</code>, <code>numeric_problem</code>,
+exceptions for &lt;n&gt; glyphs on &lt;masters&gt;</code> Undo step. "Use font selection" re-reads the Font window
+selection; names can also be typed. <code>is_punctuation</code>, <code>expand</code>, <code>numeric_problem</code>,
 <code>master_problem</code> and <code>Row</code> are the original bodies; only the two Fly
 imports in the last two now read the same App modules through
 <code>core.scripting.kerning_tool_backends</code>.</p>
@@ -2413,12 +2413,6 @@ Used by <code>fontlabapp.studios.kerning_batch</code> (tab builder).</p>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td><span id="fontlabapp.studios.kerning_batch.punctuation.MAX_NAMES"></span><a href="../../contours/selection/panel/model/members-001.html#fontlabapp.contours.selection.panel.model.MAX_NAMES"><code>MAX_NAMES</code></a></td>
-<td>attribute</td>
-<td></td>
-<td>(shared captured text)</td>
-</tr>
 <tr>
 <td><span id="fontlabapp.studios.kerning_batch.punctuation.MAX_ROWS"></span><a href="../../anchors/panel/model/members-001.html#fontlabapp.anchors.panel.model.MAX_ROWS"><code>MAX_ROWS</code></a></td>
 <td>attribute</td>

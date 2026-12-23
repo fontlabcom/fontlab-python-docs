@@ -2356,7 +2356,7 @@ default 100 %, halves away from zero), in one of three modes: Replace all
 pairs (target pairs absent from the source are deleted), Add missing pairs
 only, or Overwrite matching pairs, keep others. The plan is the shared
 <code>kerning.edit.model.copy_plan</code>/<code>summary</code>, unchanged; explicit zero and
-absence stay distinct. The confirmation is the original's: the "To masters"
+absence stay distinct. The confirmation is the original's: the
 table shows each target's Pairs now, Added, Changed and Removed counts, and
 Copy is enabled only when a target is ticked and the plan changes something;
 there is no modal box (the original had none). Copy writes exactly the
@@ -2419,6 +2419,12 @@ Used by <code>fontlabapp.studios.kerning_batch</code> (tab builder).</p>
 <td></td>
 </tr>
 <tr>
+<td><span id="fontlabapp.studios.kerning_batch.copy_masters.SHOWN_PAIRS"></span><a href="copy_masters/members-001.html#fontlabapp.studios.kerning_batch.copy_masters.SHOWN_PAIRS"><code>SHOWN_PAIRS</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios.kerning_batch.copy_masters.TITLE"></span><a href="copy_masters/members-001.html#fontlabapp.studios.kerning_batch.copy_masters.TITLE"><code>TITLE</code></a></td>
 <td>attribute</td>
 <td></td>
@@ -2429,6 +2435,12 @@ Used by <code>fontlabapp.studios.kerning_batch</code> (tab builder).</p>
 <td>function</td>
 <td><code>(edit: Any, pairs: dict, source: str, targets: list&#91;str&#93;, mode: str, percent: float, &#42;, unresolved: Collectio…</code></td>
 <td><code>&lt;code&gt;{target: {pair: value or None}}&lt;/code&gt;</code> for each ticked target, from one snapshot's pairs.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios.kerning_batch.copy_masters.largest"></span><a href="copy_masters/members-001.html#fontlabapp.studios.kerning_batch.copy_masters.largest"><code>largest</code></a></td>
+<td>function</td>
+<td><code>(old: dict, new: dict, count: int=SHOWN&#95;PAIRS) -&gt; list&#91;tuple&#93;</code></td>
+<td>The pairs of <code>&lt;code&gt;new&lt;/code&gt;&lt;code&gt; whose value differs most from &lt;/code&gt;&lt;code&gt;old&lt;/code&gt;</code>; a missing pair counts as 0.</td>
 </tr>
 </tbody>
 </table>

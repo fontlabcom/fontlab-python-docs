@@ -2334,6 +2334,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.studios._kerning_ui.PlanPanel.activated" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        activated
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.studios._kerning_ui.PlanPanel.apply" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2389,6 +2400,28 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.studios._kerning_ui.PlanPanel.own_text" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        own_text
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlabapp.studios._kerning_ui.PlanPanel.pair_of" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        pair_of
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.studios._kerning_ui.PlanPanel.plan" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2437,6 +2470,17 @@
     <span class="md-ellipsis">
       
         row_chosen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlabapp.studios._kerning_ui.PlanPanel.show_row" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        show_row
       
     </span>
   </a>
@@ -2594,6 +2638,24 @@
 <div class="doc doc-object doc-function">
 
 
+<h2 id="fontlabapp.studios._kerning_ui.PlanPanel.activated" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">activated</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">activated</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="bool">bool</span></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
 <h2 id="fontlabapp.studios._kerning_ui.PlanPanel.apply" class="doc doc-heading">
             <span class="doc doc-object-name doc-function-name">apply</span>
 
@@ -2624,7 +2686,7 @@
 
     <div class="doc doc-contents first">
 
-        <p>Hook for widgets that depend on the masters (scope and source combos).</p>
+        <p>Hook for what the plan reads apart from the font, such as the selection.</p>
 
 
     </div>
@@ -2681,6 +2743,44 @@
     <div class="doc doc-contents first">
 
         <p><code>"Regular, Bold"</code>: the masters the plan changes.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.studios._kerning_ui.PlanPanel.own_text" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">own_text</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">own_text</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="str">str</span></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.studios._kerning_ui.PlanPanel.pair_of" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">pair_of</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">pair_of</span><span class="p">(</span><span class="n">row</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>The two sides of a table row; empty names for a row without a pair.</p>
 
 
     </div>
@@ -2771,6 +2871,26 @@
 </code></pre></div>
 
     <div class="doc doc-contents first">
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.studios._kerning_ui.PlanPanel.show_row" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">show_row</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">show_row</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="bool">bool</span></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Preview the row the user chose, else the first one with a pair; True when there is one.</p>
 
 
     </div>

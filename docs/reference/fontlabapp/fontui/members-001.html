@@ -2664,6 +2664,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.fontui.text_view" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        text_view
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.fontui.transform_editor" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2786,7 +2797,7 @@ set, Start refuses to run and says so in the panel status.</p>
 
 
 </h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">category_report</span><span class="p">(</span><span class="n">shell</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">classify</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">category_report</span><span class="p">(</span><span class="n">shell</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">classify</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">tab</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
 </code></pre></div>
 
     <div class="doc doc-contents first">
@@ -3083,7 +3094,8 @@ activated glyph; <code>multiple</code> allows a multi-selection.</p>
 
     <div class="doc doc-contents first">
 
-        <p>Return an owned TGlyph glyph view (<code>load</code>, <code>refresh</code>, <code>set_overlay</code>, <code>highlight</code>).</p>
+        <p>Return an owned glyph view (<code>load</code>, <code>refresh</code>, <code>set_overlay</code>, <code>highlight</code>).</p>
+<p>An embedded view is a <code>TText</code>; <code>controls=True</code> gives the <code>TGlyph</code> editor window.</p>
 
 
     </div>
@@ -3270,8 +3282,9 @@ legacy <code>"@name"</code> strings for groups.</p>
 
     <div class="doc doc-contents first">
 
-        <p>Return an owned TMetrics text preview (<code>set_text</code>, <code>set_layer</code>, <code>set_view</code>, <code>highlight_pair</code>).</p>
-<p><code>read_only=True</code> refuses every metric and kerning write (a pure proof preview).</p>
+        <p>Return an owned text preview (<code>set_text</code>, <code>set_layer</code>, <code>set_view</code>, <code>highlight_pair</code>).</p>
+<p>A read-only one without controls is a <code>TText</code>; otherwise <code>TMetrics</code>, whose
+fields and keys write metrics and kerning.</p>
 
 
     </div>
@@ -3435,6 +3448,27 @@ runs the history step (<code>AppShell.history</code> in studios). Returns the
     <div class="doc doc-contents first">
 
         <p>Open contour order, node statistics and guarded compatibility tasks.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.fontui.text_view" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">text_view</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">text_view</span><span class="p">(</span><span class="n">font</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">parent</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="o">**</span><span class="n">options</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Return an owned <code>TText</code>: the preview for a glyph, a line or many lines.</p>
+<p><code>text=</code> starts with text, <code>name=</code> with a glyph; see <code>fontlabapp.fontui.ttext</code>.</p>
 
 
     </div>

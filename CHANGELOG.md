@@ -2,12 +2,13 @@
 this_file: CHANGELOG.md
 ---
 
-## 1.2.12 — 2026-12-23
+## 1.2.12 — 2026-12-24
 
-- The API reference now describes the packages released on 23 December 2026,
-  for example App 1.2.44 and Echopy 1.1.25. Before, it described the sources of
-  17 November. CI reads private packet `inputs-7344196297b9`. Aidus and the
-  TypeRig snapshot are unchanged.
+- The API reference now describes the packages tagged on 23 and 24 December 2026,
+  for example App 1.2.46, Fontport 1.2.22 and Echopy 1.1.26. Before, it described
+  the sources of 17 November. New pages cover the Fly windows (`FlyWidget`,
+  `FlyDialog`, `FlyPalette`) and the text preview `TText`. CI reads private packet
+  `inputs-c90e6262735e`. Aidus and the TypeRig snapshot are unchanged.
 - Added pages for the FontLab 9.2 members that Echopy declares: layer masks and
   bones, `flLayerBones`, glyph order, file tags, four preferences and the two
   `fontpr` layer geometry functions. Echopy's identity capture still comes from

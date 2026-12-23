@@ -2341,7 +2341,9 @@
 
 
 
-        <p>A tab widget bound to the tool; <code>refresh</code> runs after every reload.</p>
+        <p>A <code>FlyPage</code> bound to the tool; <code>refresh</code> runs after every reload.</p>
+<p><code>self.layout</code> is the middle area. <code>self.page.inputs</code> and
+<code>self.page.extras</code> are the areas at its sides.</p>
 
 
 
@@ -2383,10 +2385,52 @@
 </thead>
 <tbody>
 <tr>
+<td><span id="fontlabapp.studios._kerning_ui.Panel.BAR_STATUS"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.BAR_STATUS"><code>BAR_STATUS</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.Panel.QUIET_SUBTITLE"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.QUIET_SUBTITLE"><code>QUIET_SUBTITLE</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios._kerning_ui.Panel.__init__"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.__init__"><code>__init__</code></a></td>
 <td>function</td>
 <td><code>(self, tool: Tool) -&gt; None</code></td>
 <td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.Panel.activated"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.activated"><code>activated</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; bool</code></td>
+<td>The window now shows this panel; True when it filled the preview.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.Panel.active"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.active"><code>active</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; bool</code></td>
+<td>True while the window shows this panel.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.Panel.bar_buttons"></span><a href="../../fontui/guide_studio/Tab/members-001.html#fontlabapp.fontui.guide_studio.Tab.bar_buttons"><code>bar_buttons</code></a></td>
+<td>attribute</td>
+<td><code>tuple</code></td>
+<td>(shared captured text)</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.Panel.bar_text"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.bar_text"><code>bar_text</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; str</code></td>
+<td><code>&lt;code&gt;own&amp;#95;text&lt;/code&gt;</code>, else "Ready.".</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.Panel.chosen_masters"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.chosen_masters"><code>chosen_masters</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; list&#91;str&#93;</code></td>
+<td>The masters to change; ValueError when none is ticked.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios._kerning_ui.Panel.clear"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.clear"><code>clear</code></a></td>
@@ -2401,6 +2445,18 @@
 <td>Wrap a refresh or widget slot: <code>&lt;code&gt;ERRORS&lt;/code&gt;&lt;code&gt; go to &lt;/code&gt;&lt;code&gt;failed&lt;/code&gt;</code>; other tabs keep refreshing.</td>
 </tr>
 <tr>
+<td><span id="fontlabapp.studios._kerning_ui.Panel.discard_preview"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.discard_preview"><code>discard_preview</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; None</code></td>
+<td>The "Discard preview" button of a tab whose <code>&lt;code&gt;refresh&lt;/code&gt;</code> drops the plan.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.Panel.error"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.error"><code>error</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
 <td><span id="fontlabapp.studios._kerning_ui.Panel.failed"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.failed"><code>failed</code></a></td>
 <td>function</td>
 <td><code>(self, error: BaseException) -&gt; None</code></td>
@@ -2410,6 +2466,48 @@
 <td><span id="fontlabapp.studios._kerning_ui.Panel.fill_scope"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.fill_scope"><code>fill_scope</code></a></td>
 <td>function</td>
 <td><code>(self, box: Any) -&gt; None</code></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.Panel.follow_masters"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.follow_masters"><code>follow_masters</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; None</code></td>
+<td>Fill the list again only when the masters or the current one changed.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.Panel.hidden"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.hidden"><code>hidden</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; bool</code></td>
+<td>True while the window shows another panel; False before the bar knows this one.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.Panel.master_input"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.master_input"><code>master_input</code></a></td>
+<td>attribute</td>
+<td><code>Any</code></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.Panel.masters_input"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.masters_input"><code>masters_input</code></a></td>
+<td>function</td>
+<td><code>(self, mode: str=&#x27;ticks&#x27;, &#42;&#42;options: Any) -&gt; Any</code></td>
+<td>The masters this tab works on, in the left area; see <code>&lt;code&gt;MasterInput&lt;/code&gt;</code>.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.Panel.outdated"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.outdated"><code>outdated</code></a></td>
+<td>attribute</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.Panel.own_text"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.own_text"><code>own_text</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; str &#124; None</code></td>
+<td>The current result of the panel for the action bar; None when it has no such text.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.Panel.primary"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.primary"><code>primary</code></a></td>
+<td>attribute</td>
+<td><code>str &#124; None</code></td>
 <td></td>
 </tr>
 <tr>
@@ -2435,6 +2533,12 @@
 <td>function</td>
 <td><code>(self, layout: Any, &#42;, plain: bool=False, title: str=&#x27;Masters&#x27;) -&gt; Any</code></td>
 <td>The originals' master scope combo: current master first (the default), then all.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.studios._kerning_ui.Panel.speaking"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.speaking"><code>speaking</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; Iterator&#91;None&#93;</code></td>
+<td>Read the font for this panel: only the visible panel writes to the action bar.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.studios._kerning_ui.Panel.table"></span><a href="Panel/members-001.html#fontlabapp.studios._kerning_ui.Panel.table"><code>table</code></a></td>

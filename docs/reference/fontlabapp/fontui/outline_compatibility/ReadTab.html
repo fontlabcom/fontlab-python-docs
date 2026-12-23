@@ -2364,6 +2364,8 @@
 
 
         <p>Read the captured font; select only flags from the exact displayed snapshot.</p>
+<p>Left: the glyphs and the scope. Middle: the table and, for contour order,
+one drawing for each master. The buttons are in the action bar.</p>
 
 
 
@@ -2394,14 +2396,26 @@
 
 </div><h2 id="source-bases">Source bases</h2>
 <ul>
-<li><a href="../lifecycle/Owned.html#fontlabapp.fontui.lifecycle.Owned"><code>Owned</code></a></li>
+<li><a href="../fly_page/FlyPage.html#fontlabapp.fontui.fly_page.FlyPage"><code>FlyPage</code></a></li>
 </ul>
 <h2 id="inherited-member-index">Inherited member index</h2>
 <p>Source-proven inherited members; local declarations override these entries.</p>
 <ul>
+<li><a href="../fly_page/FlyPage/members-001.html#fontlabapp.fontui.fly_page.FlyPage.add_glyphs"><code>add_glyphs</code></a> — defined by <code>fontlabapp.fontui.fly_page.FlyPage.add_glyphs</code></li>
+<li><a href="../fly_page/FlyPage/members-001.html#fontlabapp.fontui.fly_page.FlyPage.add_masters"><code>add_masters</code></a> — defined by <code>fontlabapp.fontui.fly_page.FlyPage.add_masters</code></li>
+<li><a href="../fly_page/FlyPage/members-001.html#fontlabapp.fontui.fly_page.FlyPage.add_row"><code>add_row</code></a> — defined by <code>fontlabapp.fontui.fly_page.FlyPage.add_row</code></li>
+<li><a href="../fly_page/FlyPage/members-001.html#fontlabapp.fontui.fly_page.FlyPage.add_table"><code>add_table</code></a> — defined by <code>fontlabapp.fontui.fly_page.FlyPage.add_table</code></li>
 <li><a href="../lifecycle/Owned/members-001.html#fontlabapp.fontui.lifecycle.Owned.as_tab_page"><code>as_tab_page</code></a> — defined by <code>fontlabapp.fontui.lifecycle.Owned.as_tab_page</code></li>
-<li><a href="../lifecycle/Owned/members-001.html#fontlabapp.fontui.lifecycle.Owned.close"><code>close</code></a> — defined by <code>fontlabapp.fontui.lifecycle.Owned.close</code></li>
+<li><a href="../fly_page/FlyPage/members-001.html#fontlabapp.fontui.fly_page.FlyPage.close"><code>close</code></a> — defined by <code>fontlabapp.fontui.fly_page.FlyPage.close</code></li>
 <li><a href="../lifecycle/Owned/members-001.html#fontlabapp.fontui.lifecycle.Owned.connect"><code>connect</code></a> — defined by <code>fontlabapp.fontui.lifecycle.Owned.connect</code></li>
+<li><a href="../fly_page/FlyPage/members-001.html#fontlabapp.fontui.fly_page.FlyPage.embed"><code>embed</code></a> — defined by <code>fontlabapp.fontui.fly_page.FlyPage.embed</code></li>
+<li><a href="../fly_page/FlyPage/members-001.html#fontlabapp.fontui.fly_page.FlyPage.extras"><code>extras</code></a> — defined by <code>fontlabapp.fontui.fly_page.FlyPage.extras</code></li>
+<li><a href="../fly_page/FlyPage/members-001.html#fontlabapp.fontui.fly_page.FlyPage.inputs"><code>inputs</code></a> — defined by <code>fontlabapp.fontui.fly_page.FlyPage.inputs</code></li>
+<li><a href="../fly_page/FlyPage/members-001.html#fontlabapp.fontui.fly_page.FlyPage.process"><code>process</code></a> — defined by <code>fontlabapp.fontui.fly_page.FlyPage.process</code></li>
+<li><a href="../fly_page/FlyPage/members-001.html#fontlabapp.fontui.fly_page.FlyPage.process_row"><code>process_row</code></a> — defined by <code>fontlabapp.fontui.fly_page.FlyPage.process_row</code></li>
+<li><a href="../fly_page/FlyPage/members-001.html#fontlabapp.fontui.fly_page.FlyPage.share_width"><code>share_width</code></a> — defined by <code>fontlabapp.fontui.fly_page.FlyPage.share_width</code></li>
+<li><a href="../fly_page/FlyPage/members-001.html#fontlabapp.fontui.fly_page.FlyPage.show_extras"><code>show_extras</code></a> — defined by <code>fontlabapp.fontui.fly_page.FlyPage.show_extras</code></li>
+<li><a href="../lifecycle/Owned/members-001.html#fontlabapp.fontui.lifecycle.Owned.window_key"><code>window_key</code></a> — defined by <code>fontlabapp.fontui.lifecycle.Owned.window_key</code></li>
 </ul>
 <h2 id="complete-member-index">Complete member index</h2>
 <p>Every captured member retains its own identity. Identical captured declaration text is linked once; this does not establish native inheritance or interchangeable objects.</p>
@@ -2428,10 +2442,28 @@
 <td></td>
 </tr>
 <tr>
+<td><span id="fontlabapp.fontui.outline_compatibility.ReadTab.glyph_chosen"></span><a href="ReadTab/members-001.html#fontlabapp.fontui.outline_compatibility.ReadTab.glyph_chosen"><code>glyph_chosen</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; None</code></td>
+<td>Contour order reads the clicked glyph; statistics only shows it.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.fontui.outline_compatibility.ReadTab.glyph_name"></span><a href="ReadTab/members-001.html#fontlabapp.fontui.outline_compatibility.ReadTab.glyph_name"><code>glyph_name</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; str</code></td>
+<td>The highlighted glyph of the list, or <code>&lt;code&gt;&amp;quot;&amp;quot;&lt;/code&gt;</code>.</td>
+</tr>
+<tr>
 <td><span id="fontlabapp.fontui.outline_compatibility.ReadTab.guard_refresh"></span><a href="ReadTab/members-001.html#fontlabapp.fontui.outline_compatibility.ReadTab.guard_refresh"><code>guard_refresh</code></a></td>
 <td>function</td>
 <td><code>(self) -&gt; None</code></td>
 <td></td>
+</tr>
+<tr>
+<td><span id="fontlabapp.fontui.outline_compatibility.ReadTab.list_names"></span><a href="ReadTab/members-001.html#fontlabapp.fontui.outline_compatibility.ReadTab.list_names"><code>list_names</code></a></td>
+<td>function</td>
+<td><code>(self) -&gt; None</code></td>
+<td>Fill the glyph list once, with its first glyph highlighted.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.fontui.outline_compatibility.ReadTab.read"></span><a href="ReadTab/members-001.html#fontlabapp.fontui.outline_compatibility.ReadTab.read"><code>read</code></a></td>

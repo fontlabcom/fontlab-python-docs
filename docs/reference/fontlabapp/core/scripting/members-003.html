@@ -2554,6 +2554,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.core.scripting.release_script_tool" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        release_script_tool
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.core.scripting.review_action" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2642,6 +2653,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.core.scripting.show_script_tool" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        show_script_tool
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.core.scripting.spacing_offset_backends" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2690,28 +2712,6 @@
     <span class="md-ellipsis">
       
         vertical_metrics_dialog_type
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#fontlabapp.core.scripting.vertical_metrics_views" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        vertical_metrics_views
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#fontlabapp.core.scripting.write_feature_blocks" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        write_feature_blocks
       
     </span>
   </a>
@@ -3262,6 +3262,26 @@ native loads until a backend function runs.</p>
 <div class="doc doc-object doc-function">
 
 
+<h2 id="fontlabapp.core.scripting.release_script_tool" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">release_script_tool</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">release_script_tool</span><span class="p">(</span><span class="n">tool</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">key</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Disconnect the guarded slots of a closing tool and forget it.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
 <h2 id="fontlabapp.core.scripting.review_action" class="doc doc-heading">
             <span class="doc doc-object-name doc-function-name">review_action</span>
 
@@ -3433,6 +3453,29 @@ queued glyph ids (FontLab 9.0.9790, issue 122 M1; FontLab issue 8537).</p>
 <div class="doc doc-object doc-function">
 
 
+<h2 id="fontlabapp.core.scripting.show_script_tool" class="doc doc-heading">
+            <span class="doc doc-object-name doc-function-name">show_script_tool</span>
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">show_script_tool</span><span class="p">(</span><span class="n">factory</span><span class="p">:</span> <span class="n"><span title="collections.abc.Callable">Callable</span></span><span class="p">[[],</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">],</span> <span class="n">key</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Float the <code>FlyWidget</code> made by <code>factory</code>; one window for each <code>key</code>.</p>
+<p>The script keeps its own tool alive here; after its <code>close</code> it is forgotten.
+Escape closes the window. The <code>return_presses</code> of the tool lets Return press
+its blue button.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
 <h2 id="fontlabapp.core.scripting.spacing_offset_backends" class="doc doc-heading">
             <span class="doc doc-object-name doc-function-name">spacing_offset_backends</span>
 
@@ -3532,48 +3575,6 @@ native loads until a backend function runs. Used by
     <div class="doc doc-contents first">
 
         <p>Load the all-master stored vertical-metrics report only on invocation.</p>
-
-
-    </div>
-
-</div>
-
-<div class="doc doc-object doc-function">
-
-
-<h2 id="fontlabapp.core.scripting.vertical_metrics_views" class="doc doc-heading">
-            <span class="doc doc-object-name doc-function-name">vertical_metrics_views</span>
-
-
-</h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">vertical_metrics_views</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
-</code></pre></div>
-
-    <div class="doc doc-contents first">
-
-        <p>Return the Qt module with the Italic Angle <code>Gauge</code> (<code>masters.angles.views</code>).</p>
-<p>Separate from <code>vertical_metrics_backends</code> because it loads PythonQt.
-Used by the Italic angle tab of <code>fontlabapp.studios.vertical_metrics</code>.</p>
-
-
-    </div>
-
-</div>
-
-<div class="doc doc-object doc-function">
-
-
-<h2 id="fontlabapp.core.scripting.write_feature_blocks" class="doc doc-heading">
-            <span class="doc doc-object-name doc-function-name">write_feature_blocks</span>
-
-
-</h2>
-<div class="doc-signature highlight"><pre><span></span><code><span class="nf">write_feature_blocks</span><span class="p">(</span><span class="n">package</span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n">expected</span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">,</span> <span class="n">updated</span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">references</span><span class="p">:</span> <span class="n"><span title="collections.abc.Iterable">Iterable</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n">undo_name</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="int">int</span></span><span class="p">]</span>
-</code></pre></div>
-
-    <div class="doc doc-contents first">
-
-        <p>Write guarded VFJ feature source; see <code>fontui.feature_blocks</code>.</p>
 
 
     </div>

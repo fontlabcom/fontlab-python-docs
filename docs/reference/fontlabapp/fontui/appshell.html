@@ -2349,17 +2349,11 @@
 
     <div class="doc doc-contents first">
 
-        <p>AppShell: the window every studio app shares.</p>
-<p>What: one owned window with a resizable splitter, a tab per task, an optional
-embedded preview (TGlyph on the right, or TMetrics on top) and a status line.
-The shell owns the content-driven initial window size and title; embedded
-widgets never size or title themselves. Later user resizing is retained.</p>
-<p>Edits: host-mode tab writes go through <code>AppShell.history(label, glyphs, ...)</code>.
-It first calls <code>core.edit_guards.require_history_scope</code> and then the existing
-<code>core.history</code> commit path, so every write is one named Undo step on the
-explicit live layers the caller passes. A refusal or a partial write never
-raises out of a button: its message goes to the status line.</p>
-<p>Use: <code>shell = show_app("Kerning Studio", preview="tmetrics", tabs=[TabSpec(...)])</code>.
+        <p>AppShell: a <code>FlyWidget</code> that opens in its own <code>FlyPalette</code>.</p>
+<p>What: the older name for the window of a studio. The layout, the preview and
+the actions are in <code>fly.FlyWidget</code>; the window is in <code>fly_windows</code>.
+Why it stays: the studios and scripts in other packages open their tabs with
+<code>shell = show_app("Kerning Studio", preview="tmetrics", tabs=[TabSpec(...)])</code>.
 A tab spec is any object with <code>title</code> and <code>build(shell)</code>; <code>build</code> returns
 an <code>Owned</code> (closed with the shell) or a plain widget.</p>
 
@@ -2405,66 +2399,6 @@ an <code>Owned</code> (closed with the shell) or a plain widget.</p>
 </tr>
 </thead>
 <tbody>
-<tr>
-<td><span id="fontlabapp.fontui.appshell.GLYPH_PREVIEW_HEIGHT"></span><a href="appshell/members-001.html#fontlabapp.fontui.appshell.GLYPH_PREVIEW_HEIGHT"><code>GLYPH_PREVIEW_HEIGHT</code></a></td>
-<td>attribute</td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td><span id="fontlabapp.fontui.appshell.GLYPH_PREVIEW_WIDTH"></span><a href="appshell/members-001.html#fontlabapp.fontui.appshell.GLYPH_PREVIEW_WIDTH"><code>GLYPH_PREVIEW_WIDTH</code></a></td>
-<td>attribute</td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td><span id="fontlabapp.fontui.appshell.HEIGHT_SHARE"></span><a href="appshell/members-001.html#fontlabapp.fontui.appshell.HEIGHT_SHARE"><code>HEIGHT_SHARE</code></a></td>
-<td>attribute</td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td><span id="fontlabapp.fontui.appshell.NO_FONT_TEXT"></span><a href="appshell/members-001.html#fontlabapp.fontui.appshell.NO_FONT_TEXT"><code>NO_FONT_TEXT</code></a></td>
-<td>attribute</td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td><span id="fontlabapp.fontui.appshell.PREVIEWS"></span><a href="appshell/members-001.html#fontlabapp.fontui.appshell.PREVIEWS"><code>PREVIEWS</code></a></td>
-<td>attribute</td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td><span id="fontlabapp.fontui.appshell.READY_TEXT"></span><a href="appshell/members-001.html#fontlabapp.fontui.appshell.READY_TEXT"><code>READY_TEXT</code></a></td>
-<td>attribute</td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td><span id="fontlabapp.fontui.appshell.TEXT_PREVIEW_HEIGHT"></span><a href="appshell/members-001.html#fontlabapp.fontui.appshell.TEXT_PREVIEW_HEIGHT"><code>TEXT_PREVIEW_HEIGHT</code></a></td>
-<td>attribute</td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td><span id="fontlabapp.fontui.appshell.TEXT_PREVIEW_WIDTH"></span><a href="appshell/members-001.html#fontlabapp.fontui.appshell.TEXT_PREVIEW_WIDTH"><code>TEXT_PREVIEW_WIDTH</code></a></td>
-<td>attribute</td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td><span id="fontlabapp.fontui.appshell.WIDTH_SHARE"></span><a href="appshell/members-001.html#fontlabapp.fontui.appshell.WIDTH_SHARE"><code>WIDTH_SHARE</code></a></td>
-<td>attribute</td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td><span id="fontlabapp.fontui.appshell.available_geometry"></span><a href="appshell/members-001.html#fontlabapp.fontui.appshell.available_geometry"><code>available_geometry</code></a></td>
-<td>function</td>
-<td><code>(widget: Any) -&gt; Any</code></td>
-<td>The available rectangle on the widget's screen, or the primary screen.</td>
-</tr>
 <tr>
 <td><span id="fontlabapp.fontui.appshell.show_app"></span><a href="appshell/members-001.html#fontlabapp.fontui.appshell.show_app"><code>show_app</code></a></td>
 <td>function</td>

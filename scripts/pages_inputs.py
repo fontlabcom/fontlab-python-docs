@@ -12,10 +12,10 @@ import sys
 import tarfile
 from pathlib import Path
 
-ARCHIVE = "inputs-7344196297b9.tar.gz"
+ARCHIVE = "inputs-c90e6262735e.tar.gz"
 NAMES = "private-repository-names.json"
 HASHES = {
-    ARCHIVE: "7344196297b965b48fab5cc9879a5776ee1d6c1d36c0de6bf02b88f0874351ba",
+    ARCHIVE: "c90e6262735e04376b65a15d4ce2c571e8357ddfc06e25e43a335913e9d93437",
     NAMES: "9aaf92ea8816ed59c604d537a3626ee907137f722b753e64323d64529889d15a",
 }
 

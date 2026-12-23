@@ -2367,10 +2367,43 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fontlabapp.studios._kerning.Tool.show_glyph" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        show_glyph
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlabapp.studios._kerning.Tool.show_master" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        show_master
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#fontlabapp.studios._kerning.Tool.show_pair" class="md-nav__link">
     <span class="md-ellipsis">
       
         show_pair
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fontlabapp.studios._kerning.Tool.show_pairs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        show_pairs
       
     </span>
   </a>
@@ -2504,7 +2537,7 @@ status line; it never escapes the Refresh slot or skips the other views.</p>
 
     <div class="doc doc-contents first">
 
-        <p>Show <code>text</code> in the shell status line.</p>
+        <p>Show <code>text</code> in the shell status line, unless a hidden panel says it.</p>
 
 
     </div>
@@ -2574,6 +2607,46 @@ status line; it never escapes the Refresh slot or skips the other views.</p>
 <div class="doc doc-object doc-function">
 
 
+<h2 id="fontlabapp.studios._kerning.Tool.show_glyph" class="doc doc-heading">
+            fontlabapp.studios.shape_generators.app.Tool.show_glyph
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">show_glyph</span><span class="p">(</span><span class="n">name</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n">master</span><span class="p">:</span> <span class="n"><span title="str">str</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Preview one glyph on <code>master</code> or on the current one.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.studios._kerning.Tool.show_master" class="doc doc-heading">
+            fontlabapp.studios.shape_generators.app.Tool.show_master
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">show_master</span><span class="p">(</span><span class="n">master</span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Show the same pairs or glyph on <code>master</code>: the user clicked its name.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
 <h2 id="fontlabapp.studios._kerning.Tool.show_pair" class="doc doc-heading">
             fontlabapp.studios.shape_generators.app.Tool.show_pair
 
@@ -2585,6 +2658,27 @@ status line; it never escapes the Refresh slot or skips the other views.</p>
     <div class="doc doc-contents first">
 
         <p>Preview a pair on <code>master</code>; a <code>@class</code> side shows its first member.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h2 id="fontlabapp.studios._kerning.Tool.show_pairs" class="doc doc-heading">
+            fontlabapp.studios.shape_generators.app.Tool.show_pairs
+
+
+</h2>
+<div class="doc-signature highlight"><pre><span></span><code><span class="nf">show_pairs</span><span class="p">(</span><span class="n">pairs</span><span class="p">:</span> <span class="n"><span title="collections.abc.Sequence">Sequence</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">],</span> <span class="n">masters</span><span class="p">:</span> <span class="n"><span title="collections.abc.Sequence">Sequence</span></span><span class="p">[</span><span class="n"><span title="typing.Any">Any</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+</code></pre></div>
+
+    <div class="doc doc-contents first">
+
+        <p>Preview <code>pairs</code> between plain letters, one line for each master.</p>
+<p>A <code>@class</code> side shows the first member it has in the first master.</p>
 
 
     </div>

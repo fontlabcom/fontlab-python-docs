@@ -2398,6 +2398,7 @@ release. Fontport now has no UI; its <code>ui</code> package only raises <code>I
 <ul>
 <li><a href="fontui/_font_reads.html#fontlabapp.fontui._font_reads"><code>_font_reads</code></a></li>
 <li><a href="fontui/_fontport.html#fontlabapp.fontui._fontport"><code>_fontport</code></a></li>
+<li><a href="fontui/_text_field.html#fontlabapp.fontui._text_field"><code>_text_field</code></a></li>
 <li><a href="fontui/anchor_components.html#fontlabapp.fontui.anchor_components"><code>anchor_components</code></a></li>
 <li><a href="fontui/anchor_components_studio.html#fontlabapp.fontui.anchor_components_studio"><code>anchor_components_studio</code></a></li>
 <li><a href="fontui/appshell.html#fontlabapp.fontui.appshell"><code>appshell</code></a></li>
@@ -2411,12 +2412,16 @@ release. Fontport now has no UI; its <code>ui</code> package only raises <code>I
 <li><a href="fontui/designspace.html#fontlabapp.fontui.designspace"><code>designspace</code></a></li>
 <li><a href="fontui/designspace_sources.html#fontlabapp.fontui.designspace_sources"><code>designspace_sources</code></a></li>
 <li><a href="fontui/detached_transform.html#fontlabapp.fontui.detached_transform"><code>detached_transform</code></a></li>
+<li><a href="fontui/dialog_page.html#fontlabapp.fontui.dialog_page"><code>dialog_page</code></a></li>
 <li><a href="fontui/feature_blocks.html#fontlabapp.fontui.feature_blocks"><code>feature_blocks</code></a></li>
 <li><a href="fontui/feature_proof.html#fontlabapp.fontui.feature_proof"><code>feature_proof</code></a></li>
 <li><a href="fontui/feature_source.html#fontlabapp.fontui.feature_source"><code>feature_source</code></a></li>
 <li><a href="fontui/features.html#fontlabapp.fontui.features"><code>features</code></a></li>
 <li><a href="fontui/features_state.html#fontlabapp.fontui.features_state"><code>features_state</code></a></li>
 <li><a href="fontui/features_view.html#fontlabapp.fontui.features_view"><code>features_view</code></a></li>
+<li><a href="fontui/fly.html#fontlabapp.fontui.fly"><code>fly</code></a></li>
+<li><a href="fontui/fly_page.html#fontlabapp.fontui.fly_page"><code>fly_page</code></a></li>
+<li><a href="fontui/fly_windows.html#fontlabapp.fontui.fly_windows"><code>fly_windows</code></a></li>
 <li><a href="fontui/font_info_metrics.html#fontlabapp.fontui.font_info_metrics"><code>font_info_metrics</code></a></li>
 <li><a href="fontui/font_revision_comparison.html#fontlabapp.fontui.font_revision_comparison"><code>font_revision_comparison</code></a></li>
 <li><a href="fontui/fontinfo.html#fontlabapp.fontui.fontinfo"><code>fontinfo</code></a></li>
@@ -2432,6 +2437,7 @@ release. Fontport now has no UI; its <code>ui</code> package only raises <code>I
 <li><a href="fontui/hint_removal.html#fontlabapp.fontui.hint_removal"><code>hint_removal</code></a></li>
 <li><a href="fontui/hint_tools.html#fontlabapp.fontui.hint_tools"><code>hint_tools</code></a></li>
 <li><a href="fontui/hinting.html#fontlabapp.fontui.hinting"><code>hinting</code></a></li>
+<li><a href="fontui/hosting.html#fontlabapp.fontui.hosting"><code>hosting</code></a></li>
 <li><a href="fontui/identity_tools.html#fontlabapp.fontui.identity_tools"><code>identity_tools</code></a></li>
 <li><a href="fontui/interpolation_preview.html#fontlabapp.fontui.interpolation_preview"><code>interpolation_preview</code></a></li>
 <li><a href="fontui/kerning.html#fontlabapp.fontui.kerning"><code>kerning</code></a></li>
@@ -2484,6 +2490,10 @@ release. Fontport now has no UI; its <code>ui</code> package only raises <code>I
 <li><a href="fontui/tmetrics_model.html#fontlabapp.fontui.tmetrics_model"><code>tmetrics_model</code></a></li>
 <li><a href="fontui/transform.html#fontlabapp.fontui.transform"><code>transform</code></a></li>
 <li><a href="fontui/transform_view.html#fontlabapp.fontui.transform_view"><code>transform_view</code></a></li>
+<li><a href="fontui/ttext.html#fontlabapp.fontui.ttext"><code>ttext</code></a></li>
+<li><a href="fontui/ttext_bar.html#fontlabapp.fontui.ttext_bar"><code>ttext_bar</code></a></li>
+<li><a href="fontui/ttext_model.html#fontlabapp.fontui.ttext_model"><code>ttext_model</code></a></li>
+<li><a href="fontui/ttext_paint.html#fontlabapp.fontui.ttext_paint"><code>ttext_paint</code></a></li>
 <li><a href="fontui/twindow_host.html#fontlabapp.fontui.twindow_host"><code>twindow_host</code></a></li>
 <li><a href="fontui/ufo_roundtrip.html#fontlabapp.fontui.ufo_roundtrip"><code>ufo_roundtrip</code></a></li>
 <li><a href="fontui/ufo_roundtrip_editor.html#fontlabapp.fontui.ufo_roundtrip_editor"><code>ufo_roundtrip_editor</code></a></li>
@@ -2523,7 +2533,7 @@ release. Fontport now has no UI; its <code>ui</code> package only raises <code>I
 <tr>
 <td><span id="fontlabapp.fontui.category_report"></span><a href="fontui/members-001.html#fontlabapp.fontui.category_report"><code>category_report</code></a></td>
 <td>function</td>
-<td><code>(shell: Any, classify: Any) -&gt; Any</code></td>
+<td><code>(shell: Any, classify: Any, tab: Any=None) -&gt; Any</code></td>
 <td>Return an owned complete category XML report pane for a captured studio.</td>
 </tr>
 <tr>
@@ -2608,7 +2618,7 @@ release. Fontport now has no UI; its <code>ui</code> package only raises <code>I
 <td><span id="fontlabapp.fontui.glyph_view"></span><a href="fontui/members-001.html#fontlabapp.fontui.glyph_view"><code>glyph_view</code></a></td>
 <td>function</td>
 <td><code>(font: Any, parent: Any=None, &#42;, name: str &#124; None=None, layer: str &#124; None=None, controls: bool=False, read&#95;on…</code></td>
-<td>Return an owned TGlyph glyph view (<code>&lt;code&gt;load&lt;/code&gt;&lt;code&gt;, &lt;/code&gt;&lt;code&gt;refresh&lt;/code&gt;&lt;code&gt;, &lt;/code&gt;&lt;code&gt;set&amp;#95;overlay&lt;/code&gt;&lt;code&gt;, &lt;/code&gt;&lt;code&gt;highlight&lt;/code&gt;</code>).</td>
+<td>Return an owned glyph view (<code>&lt;code&gt;load&lt;/code&gt;&lt;code&gt;, &lt;/code&gt;&lt;code&gt;refresh&lt;/code&gt;&lt;code&gt;, &lt;/code&gt;&lt;code&gt;set&amp;#95;overlay&lt;/code&gt;&lt;code&gt;, &lt;/code&gt;&lt;code&gt;highlight&lt;/code&gt;</code>).</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.fontui.groups_editor"></span><a href="fontui/members-001.html#fontlabapp.fontui.groups_editor"><code>groups_editor</code></a></td>
@@ -2662,7 +2672,7 @@ release. Fontport now has no UI; its <code>ui</code> package only raises <code>I
 <td><span id="fontlabapp.fontui.metrics_preview"></span><a href="fontui/members-001.html#fontlabapp.fontui.metrics_preview"><code>metrics_preview</code></a></td>
 <td>function</td>
 <td><code>(font: Any, parent: Any=None, &#42;, text: str &#124; None=None, controls: bool=False, layer: str &#124; None=None, label&#95;p…</code></td>
-<td>Return an owned TMetrics text preview (<code>&lt;code&gt;set&amp;#95;text&lt;/code&gt;&lt;code&gt;, &lt;/code&gt;&lt;code&gt;set&amp;#95;layer&lt;/code&gt;&lt;code&gt;, &lt;/code&gt;&lt;code&gt;set&amp;#95;view&lt;/code&gt;&lt;code&gt;, &lt;/code&gt;&lt;code&gt;highlight&amp;#95;pair&lt;/code&gt;</code>).</td>
+<td>Return an owned text preview (<code>&lt;code&gt;set&amp;#95;text&lt;/code&gt;&lt;code&gt;, &lt;/code&gt;&lt;code&gt;set&amp;#95;layer&lt;/code&gt;&lt;code&gt;, &lt;/code&gt;&lt;code&gt;set&amp;#95;view&lt;/code&gt;&lt;code&gt;, &lt;/code&gt;&lt;code&gt;highlight&amp;#95;pair&lt;/code&gt;</code>).</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.fontui.metrics_window"></span><a href="fontui/members-001.html#fontlabapp.fontui.metrics_window"><code>metrics_window</code></a></td>
@@ -2711,6 +2721,12 @@ release. Fontport now has no UI; its <code>ui</code> package only raises <code>I
 <td>function</td>
 <td><code>(&#42;args: Any, &#42;&#42;kwargs: Any) -&gt; Any</code></td>
 <td>Open contour order, node statistics and guarded compatibility tasks.</td>
+</tr>
+<tr>
+<td><span id="fontlabapp.fontui.text_view"></span><a href="fontui/members-001.html#fontlabapp.fontui.text_view"><code>text_view</code></a></td>
+<td>function</td>
+<td><code>(font: Any, parent: Any=None, &#42;&#42;options: Any) -&gt; Any</code></td>
+<td>Return an owned <code>&lt;code&gt;TText&lt;/code&gt;</code>: the preview for a glyph, a line or many lines.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.fontui.transform_editor"></span><a href="fontui/members-001.html#fontlabapp.fontui.transform_editor"><code>transform_editor</code></a></td>

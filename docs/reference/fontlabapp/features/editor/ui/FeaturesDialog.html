@@ -2353,6 +2353,8 @@
 
 
         <p>Reuse the proven panel lifecycle with each tool's original content.</p>
+<p><code>uses_page = True</code> puts a subclass on a <code>DialogPage</code>; without it the panel
+keeps its own status, Close and Apply, for a tool that opens alone.</p>
 
 
 
@@ -2419,7 +2421,7 @@
 <td><span id="fontlabapp.features.editor.ui.FeaturesDialog.prepare"></span><a href="FeaturesDialog/members-001.html#fontlabapp.features.editor.ui.FeaturesDialog.prepare"><code>prepare</code></a></td>
 <td>function</td>
 <td><code>(self) -&gt; Any</code></td>
-<td>Create a content layout before the shared footer for tool controls.</td>
+<td>Return the layout for the tool's controls: <code>&lt;code&gt;process&lt;/code&gt;</code> on a page.</td>
 </tr>
 <tr>
 <td><span id="fontlabapp.features.editor.ui.FeaturesDialog.safe"></span><a href="FeaturesDialog/members-001.html#fontlabapp.features.editor.ui.FeaturesDialog.safe"><code>safe</code></a></td>
