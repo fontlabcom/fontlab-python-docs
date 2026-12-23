@@ -2,6 +2,18 @@
 this_file: CHANGELOG.md
 ---
 
+## 1.2.12 — 2026-12-23
+
+- The API reference now describes the packages released on 23 December 2026,
+  for example App 1.2.44 and Echopy 1.1.25. Before, it described the sources of
+  17 November. CI reads private packet `inputs-7344196297b9`. Aidus and the
+  TypeRig snapshot are unchanged.
+- Added pages for the FontLab 9.2 members that Echopy declares: layer masks and
+  bones, `flLayerBones`, glyph order, file tags, four preferences and the two
+  `fontpr` layer geometry functions. Echopy's identity capture still comes from
+  FontLab 9.1.9813, so `scripts/reconcile_coverage.py` lists these 26 names. The
+  build stops if a name on the list is captured later, or if another name is missing.
+
 ## 1.2.11 — 2026-12-23
 
 - Documented the public site, the pre-push test and lint gate, and the Instamix 1.0.21 minimum.

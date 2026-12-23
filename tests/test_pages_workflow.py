@@ -47,7 +47,7 @@ def test_workflow_when_every_main_push_then_x_y_rebuild_same_frozen_inputs():
         ]
         assert len(private) == 1
         settings = private[0]["with"]
-        assert settings["ref"] == "b4d26e1a9160386d97dea5ee2fdc162705c185d6"
+        assert settings["ref"] == "c8eebf1bca7872ea46357f2ddb6fd2c7be5b6d5d"
         assert settings["ssh-key"] == "${{ secrets.DOCS_INPUTS_SSH_KEY }}"
         assert (
             settings["ssh-strict"] == "true"

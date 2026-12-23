@@ -177,6 +177,48 @@ def test_reconcile_when_native_symbol_was_never_captured_then_reported():
     assert unexplained == {("not-captured", "fontlab.Node.invented")}
 
 
+def test_reconcile_when_native_symbol_is_a_reviewed_source_addition_then_explained():
+    symbols = _symbols()
+    symbols["fontpr.get_layer_geometry"] = {
+        "id": "fontpr.get_layer_geometry",
+        "kind": "function",
+        "occurrences": 1,
+    }
+    report, unexplained = _unexplained(symbols=symbols)
+    assert unexplained == set()
+    assert report["explained"]["source_addition"] == ["fontpr.get_layer_geometry"]
+
+
+def test_reconcile_when_reviewed_source_addition_is_captured_then_reported():
+    manifest = copy.deepcopy(MANIFEST)
+    manifest["scopes"]["fontlab"]["names"].append("flLayerBones")
+    symbols = _symbols()
+    symbols["fontlab.flLayerBones"] = {
+        "id": "fontlab.flLayerBones",
+        "kind": "class",
+        "occurrences": 1,
+    }
+    _, unexplained = _unexplained(manifest, symbols=symbols)
+    assert unexplained == {("reviewed-addition-captured", "fontlab.flLayerBones")}
+
+
+def test_reconcile_when_reviewed_external_alias_target_changes_then_reported():
+    alias = "fontlab_remopy.setup.MCPError"
+    for target, expected in (
+        ("fontlab_remopy.mcp.compat.MCPError", set()),
+        ("fontlab_remopy.mcp.other.MCPError", {("alias-unresolved", alias)}),
+    ):
+        report = reconcile(
+            MANIFEST,
+            _symbols(),
+            {},
+            provenance_capture_sha256=MANIFEST["capture_sha256"],
+            raw_aliases={alias: target},
+        )
+        rows = {(row["problem"], row["id"]) for row in report["unexplained"]}
+        assert {row for row in rows if row[1] == alias} == expected
+
+
 def test_reconcile_when_manifest_belongs_to_other_capture_then_reported():
     report = reconcile(MANIFEST, _symbols(), {}, provenance_capture_sha256="b" * 64)
     assert ("capture-mismatch", "a" * 64) in {

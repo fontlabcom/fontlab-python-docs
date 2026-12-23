@@ -47,7 +47,7 @@ def _captured(
 # CI input packet; any further declaration makes the row unexplained.
 REVIEWED_REDEFINITIONS: dict[str, tuple[tuple[int, ...], str]] = {
     "fontlabapp.core.host.MENU_API": (
-        (30, 338),
+        (30, 370),
         "empty placeholder before class Menu; the final value is assigned after it",
     ),
     "typerig.core.objects.matrix.Table.__eq__": (
@@ -95,6 +95,50 @@ REVIEWED_REDEFINITION_HASHES = {
         "3156add7aeedd303cb7a93e269699b339bb79ebc9129b3e7e27e32c3f0ecedfa",
         "18d85701aa0c6c0551ab850cc55966e9a28512bb0d111cd2a234c794edad3369",
     ),
+}
+
+
+# Members that Echopy declares from the FontLab 9.2.9835 source while its identity
+# capture still comes from 9.1.9813. Exact names only: any other uncaptured native
+# name stays unexplained, and a name that a later capture holds must leave this list.
+REVIEWED_SOURCE_ADDITIONS = frozenset(
+    [
+        *(
+            "fontlab.flLayer." + name
+            for name in (
+                "bones",
+                "clearBones",
+                "clearMask",
+                "createBones",
+                "getBonesLayer",
+                "hasBones",
+                "hasEmbeddedMask",
+                "hasLegacyMask",
+                "hasMask",
+                "isGeometryView",
+                "mask",
+                "ownerLayer",
+            )
+        ),
+        "fontlab.flLayerBones",
+        *(
+            "fontlab.flLayerBones." + name
+            for name in ("__init__", "asDict", "asTuple", "metadata", "shapes")
+        ),
+        "fontlab.flPackage.fileTags",
+        "fontlab.flPackage.glyphOrder",
+        "fontlab.flPreferences.editorAutoActivateInstance",
+        "fontlab.flPreferences.fontShowBones",
+        "fontlab.flPreferences.openRestoreViewSettings",
+        "fontlab.flPreferences.tabCloseButtonLocation",
+        "fontpr.get_layer_geometry",
+        "fontpr.set_layer_geometry",
+    ]
+)
+
+# Names a package re-exports from a third-party library, which has no page here.
+REVIEWED_EXTERNAL_ALIASES = {
+    "fontlab_remopy.setup.MCPError": "fontlab_remopy.mcp.compat.MCPError",
 }
 
 
@@ -185,13 +229,19 @@ def reconcile(
     for identifier in extensions:
         if identifier not in symbols:
             gap("missing", identifier, source="maintained extension")
+    for identifier in sorted(REVIEWED_SOURCE_ADDITIONS & sources):
+        gap("reviewed-addition-captured", identifier)
+    additions = []
     for identifier in sorted(symbols):
         if (
             identifier.partition(".")[0] in NATIVE
             and identifier not in sources
             and identifier not in extensions
         ):
-            gap("not-captured", identifier)
+            if identifier in REVIEWED_SOURCE_ADDITIONS:
+                additions.append(identifier)
+            else:
+                gap("not-captured", identifier)
     multiple = {}
     for identifier, row in sorted(symbols.items()):
         if row.get("occurrences", 1) > 1:
@@ -205,6 +255,8 @@ def reconcile(
             gap("alias-target-missing", alias, target=target)
     # Declared aliases that resolution discarded (missing or cyclic targets).
     for alias, target in sorted((raw_aliases or {}).items()):
+        if REVIEWED_EXTERNAL_ALIASES.get(alias) == target:
+            continue
         if alias not in aliases and target not in symbols:
             gap("alias-unresolved", alias, target=target)
     for shim, names in sorted((shim_exports or {}).items()):
@@ -233,6 +285,7 @@ def reconcile(
         "native_spellings": dict(sorted(spellings.items())),
         "explained": {
             "maintained_extension": extensions,
+            "source_addition": additions,
             "absent_optional_module": absent,
             "multiple_declarations": multiple,
             "enrichment_gaps": {

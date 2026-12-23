@@ -28,7 +28,9 @@ Qualify strict rendering, every provider, complete search, archive routes, brows
 
 Author pages in `src_docs/md/` and configure the site in `src_docs/mkdocs.yml`.
 `scripts/` builds and verifies the site, `tests/` holds the Python tests, and
-`api-sources.lock.json` pins API inputs. Builds stage the site at `.build/site`
+`api-sources.lock.json` pins API inputs. Build with `FONTLAB_API_SOURCE_ROOT` set to
+the unpacked CI packet (`python -m scripts.pages_inputs prepare STORE TARGET`), not with
+the repositories next to this one: their newer sources differ from the lock. Builds stage the site at `.build/site`
 and can promote it into `docs/`, the Pages source. `archive/` holds the frozen
 FontLab 7 snapshot.
 
