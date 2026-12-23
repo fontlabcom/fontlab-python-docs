@@ -4,6 +4,18 @@ this_file: WORK.md
 
 # Work in progress
 
+## 2026-12-23 — Release 1.2.11 documentation
+
+Prepared the release notes, checked the build instructions and closed the
+checksum and Git-ignore defects. The focused reference, archive and promotion
+suite passed 103 tests. The search backend passed 27 tests. Both archive
+inventories and all five search bundles matched their recorded hashes, and Git
+reported the seven affected App pages as eligible for promotion.
+
+The earlier guide round's test results are recorded below. Full offline build
+and promotion, Mac/CI output parity, provider and install checks, live FontLab,
+Windows, theme and publication checks remain open.
+
 ## 2026-12-23 — Scripting guide cleanup
 
 Consolidated 53 tasks into 18. The builder and source lock use Agentus,

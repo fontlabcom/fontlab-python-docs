@@ -14,21 +14,33 @@ Record deferred checks and known limits plainly. Do not call untested native, in
 
 Choose the next substantial useful feature or shared fix and carry its affected providers and consumers together. Timebox supporting investigation; once focused checks establish a usable increment, continue functionality work. Queue detailed testing for a later pass with its concrete remaining checks instead of letting test infrastructure displace product delivery.
 
-## Current scope — 2026-11-05
+## Current scope
 
-Issue 230 documentation reconciliation is current. Issue 123 remains paused. The qualified Issue 207 isolated candidate is separate from canonical source, installed artifacts, native acceptance and publication. Reconcile that candidate with later work before integration. Issue 210 specifies future architecture; Issue 211 retains unfinished follow-up checks. Retained dated receipts describe their original source and acceptance surface only.
+See TODO.md for current verification work. Issue 123 remains paused. The qualified Issue 207 isolated candidate is separate from canonical source, installed artifacts, native acceptance and publication. Reconcile that candidate with later work before integration. Issue 210 specifies future architecture; Issue 211 retains unfinished follow-up checks. Retained dated receipts describe their original source and acceptance surface only.
 
-Canonical source inspected for this proposal: `a07ffa5c1258`. This is a dated source observation, not an installed or native acceptance claim.
+The earlier reconciliation inspected canonical source `a07ffa5c1258`. Use the source lock to identify the inputs to the current reference.
 
-Reconcile Issue 207 provider/source-lock and generated documentation with current App/Plugmix APIs. Complete the source/export and artifact tuple before intentional lock refresh.
+Reconcile Issue 207 provider/source-lock and generated documentation with current App/Plugmix APIs. Complete the source and artifact tuple before intentional lock refresh.
 
 Qualify strict rendering, every provider, complete search, archive routes, browser accessibility and licences; owner installation, native capture and publication need their own evidence.
 
 ## Organization and checks
 
-`src_docs/` contains authored pages/configuration; `scripts/` builds and checks the site; `tests/` checks contracts; `api-sources.lock.json` pins inputs; `docs/` is generated output; `archive/` preserves old documentation.
+Author pages in `src_docs/md/` and configure the site in `src_docs/mkdocs.yml`.
+`scripts/` builds and verifies the site, `tests/` holds the Python tests, and
+`api-sources.lock.json` pins API inputs. Builds stage the site at `.build/site`
+and can promote it into `docs/`, the Pages source. `archive/` holds the frozen
+FontLab 7 snapshot.
 
-Use Python 3.12+, Node 22+ and `uv sync --locked --group dev`. Provision Playwright Chromium and the matching approved Echopy/source tuple. Run `uv run --group dev --with-editable ../fontlab-echopy python -B -m pytest -q -p no:cacheprovider tests` for Python source tests; run the separate Node lane below. After source/export provisioning, `./scripts/accept-consumer.sh --offline` runs the build/consumer gate. `./build.sh --check` checks the accepted baseline; ordinary builds can update `docs/`.
+Use Python 3.12+ (CI uses 3.12), Node 22+ and `uv sync --locked --group dev`.
+With the approved sibling Echopy checkout, run
+`uv run --group dev --with-editable ../fontlab-echopy python -B -m pytest -q -p no:cacheprovider tests`.
+CI runs against the approved source packet with `FONTLAB_API_SOURCE_ROOT` and
+`PYTHONPATH` set. Provision the matching inputs, locked dependencies and
+Playwright Chromium before `./scripts/accept-consumer.sh --offline`. The
+wrapper synchronizes dependencies and runs the browser installer before
+invoking the offline build. `./build.sh --check` regenerates API inputs in a
+temporary tree and verifies the existing accepted rendered site.
 
 <!-- shared-theme-integration:start -->
 
@@ -72,7 +84,15 @@ installing into its user folder or publishing a site.
 
 ## Search backend development lane
 
-Use Node22+ for this documentation site. Run `node --test scripts/search_backend/tests.cjs` separately from Python pytest. If handwritten backend source changes, follow README's locked compiler setup with esbuild0.25.12 and `node scripts/search_backend/compile.cjs`; commit the rebuilt bundle and its hashes together. Ordinary builds consume the committed bundle. Offline recompilation needs the provisioned npm cache. Browser/search, source-lock, archive and publication checks remain separate.
+Run `node --test scripts/search_backend/tests.cjs` separately from Python
+pytest. CI also runs `node --test scripts/archive_search/tests.cjs` and
+`node --test scripts/archive_search/tests-ui.cjs` with the locked archive
+dependencies. If handwritten backend source changes, follow README's locked
+esbuild 0.25.12 setup, run `node scripts/search_backend/compile.cjs` and commit
+the rebuilt bundles and hashes together. Ordinary builds consume the committed
+bundles. Offline recompilation needs the provisioned npm cache. Preserve
+byte-pinned assets and provenance. Browser/search, source-lock, archive and
+publication checks remain separate.
 
 ## Integration rounds
 

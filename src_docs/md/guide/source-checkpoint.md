@@ -4,12 +4,10 @@ this_file: src_docs/md/guide/source-checkpoint.md
 
 # Source checkpoint
 
-Each build of this site reads the sibling source checkouts of every documented
-package and records a SHA-256 hash of each input file in `api-sources.lock.json`.
-The published `build-info.json` repeats those hashes together with the hash of
-every generated page and the native capture identity. A build fails when a
-source file changes without an explicit lock update, so the lock, not a list of
-commits on this page, identifies the documented source.
+The site builds from sibling source checkouts or an approved package directory.
+`api-sources.lock.json` lists the exact input hashes. A build stops if an input
+is missing, added or changed. The site's `build-info.json` records the sources,
+generated reference pages and native capture used for that build.
 
 The native `fontlab`, `fontgate`, `fontpr`, `FL` and PythonQt pages come from
 the declarations in fontlab-echopy and its capture identity manifest. Native

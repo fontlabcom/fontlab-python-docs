@@ -10,8 +10,8 @@ native FontGate glyphs, detached FontParts and UFO snapshots, and live FontParts
 objects bound to an open FontLab document.
 
 !!! note "No user interface"
-Fontport has no UI. Its Qt editors now live in
-[`fontlabapp.fontui`](fontlabapp.md#fontui-font-and-glyph-browsers-and-editors).
+    Fontport has no UI. Its Qt editors now live in
+    [`fontlabapp.fontui`](fontlabapp.md#fontui-font-and-glyph-browsers-and-editors).
 
 ## Install
 

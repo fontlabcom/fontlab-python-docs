@@ -9,9 +9,9 @@ hooks live on the host objects, so you need no helper package to use them.
 Plugmix and Glyport wrap them with friendlier APIs.
 
 !!! warning "Host build"
-These methods exist only in FontLab 9 builds that include the Python
-scripting hooks. Check `hasattr(flCanvas, "appendPythonPainter")` before
-relying on them.
+    These methods exist only in FontLab 9 builds that include the Python
+    scripting hooks. Check `hasattr(flCanvas, "appendPythonPainter")` before
+    relying on them.
 
 Everything here runs on the GUI thread. Calling a registration function from
 another thread raises `RuntimeError`.

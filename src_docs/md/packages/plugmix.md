@@ -13,18 +13,18 @@ FontLab's PythonQt and, on older builds, Fontlabapp's editor painters. It does n
 use PySide2, and it does not emulate Glyphs.app.
 
 !!! note "Under revision"
-Plugmix is being revised. This page describes the stable concepts. Exact
-module names and defaults can still change.
+    Plugmix is being revised. This page describes the stable concepts. Exact
+    module names and defaults can still change.
 
 !!! note "Bundle delivery and the compatibility runtime"
-The current extension pack uses App's bundle loader. New bundles use lowercase
-`.fontlabreporter`, `.fontlabfilter`, `.fontlabtool`, `.fontlabpalette` and
-`.fontlabgeneral` suffixes and require App 1.2.31 or newer. Instamix installs
-their extension payloads and refuses conflicting modified/unowned legacy
-bundles. Use Instamix 1.0.13 or newer for source-project upgrades. The separate
-`fontlab_plugmix` compatibility runtime described below remains supported;
-do not activate both representations of the same plugins in one session.
-See [Instamix](instamix.md) and the [current release inputs](../guide/install.md#temporary-release-inputs).
+    The current extension pack uses App's bundle loader. New bundles use lowercase
+    `.fontlabreporter`, `.fontlabfilter`, `.fontlabtool`, `.fontlabpalette` and
+    `.fontlabgeneral` suffixes and require App 1.2.31 or newer. Instamix installs
+    their extension payloads and refuses conflicting modified/unowned legacy
+    bundles. Use Instamix 1.0.13 or newer for source-project upgrades. The separate
+    `fontlab_plugmix` compatibility runtime described below remains supported;
+    do not activate both representations of the same plugins in one session.
+    See [Instamix](instamix.md) and the [current release inputs](../guide/install.md#temporary-release-inputs).
 
 ## How it works
 

@@ -4,9 +4,10 @@ this_file: DEPENDENCIES.md
 
 # Documentation build dependencies
 
-ProperDocs1.6.7 builds the site; MaterialX10.1.5 is the tested compatible theme
-baseline. Evaluate10.2 against full browser/theme evidence before adopting it.
-Mkdocstrings1.0.7, Python handler2.0.9, autorefs1.4.4 and Griffe2.3.2 consume
+Python 3.12+ runs the build. ProperDocs 1.6.7 builds the site with MaterialX
+10.1.5. Hatchling and Hatch VCS provide tag-derived package metadata.
+`pyproject.toml` declares these dependencies and `uv.lock` pins the site environment.
+Mkdocstrings 1.0.7, Python handler 2.0.9, autorefs 1.4.4 and Griffe 2.3.2 consume
 actual source/stub pairs. PyMdown Extensions render authored Markdown features.
 Pytest verifies extraction and consumer contracts; Playwright verifies actual
 browser interaction. All resolved packages are pinned in uv.lock.
@@ -38,12 +39,8 @@ is in `src_docs/md/licenses/mit-fflate.txt` and in the generated bundle.
 ## Documentation plugins
 
 Added codeinclude 0.3.1, awesome-nav 3.3.0, live-edit 0.4.1, categories 0.6.0
-and include-markdown 7.3.0. Scriptmix also uses print-site 2.9. Existing
-mkdocstrings/Python/autorefs/Griffe and PyMdown provide reference and Markdown
-support. MaterialX supplies meta, tags, search, native breadcrumbs and ToC.
-The complete tested resolution is in uv.lock. The old breadcrumbs and
-ToC-sidebar packages are excluded after compatibility trials; see
-`src_docs/md/plugins.md` in the smaller sites.
+and include-markdown 7.3.0. MaterialX supplies meta, tags, search, breadcrumbs
+and the table of contents. See `src_docs/mkdocs.yml` for the enabled plugins.
 
 ## PythonQt archive search maintainer lane
 

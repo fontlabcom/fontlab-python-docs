@@ -8,30 +8,37 @@ Use the [scripting guides](src_docs/md/index.md) and API reference to work
 with fonts, connect from an external Python process and build PythonQt
 dialogs in FontLab 9.1 or later.
 
-## Development status — 2026-11-05
+## Development status
 
-Canonical source inspected for this proposal: `a07ffa5c1258`. This is a dated source observation, not an installed or native acceptance claim.
-
-Reconcile Issue 207 provider/source-lock and generated documentation with current App/Plugmix APIs. Complete the source/export and artifact tuple before intentional lock refresh.
-
-Qualify strict rendering, every provider, complete search, archive routes, browser accessibility and licences; owner installation, native capture and publication need their own evidence.
-
-The frozen-input local checkpoint retains 253,151 member identities on 7,018
-reference pages, 78,486 search rows and all 242,654 captured native identities.
-The older Status totals below remain historical. Current-provider, native and
-published-site acceptance remain separate.
+The guides cover [F1 Quick Help](src_docs/md/guide/dialog-help.md) and
+[scripting changes in FontLab 9.2](src_docs/md/guide/whats-new-9-2.md).
 
 ## Repository and development
 
-`src_docs/` contains authored pages/configuration; `scripts/` builds and checks the site; `tests/` checks contracts; `api-sources.lock.json` pins inputs; `docs/` is generated output; `archive/` preserves old documentation.
+Edit pages in `src_docs/md/`. Site configuration is in `src_docs/mkdocs.yml`,
+build and check scripts are in `scripts/`, and Python tests are in `tests/`.
+`api-sources.lock.json` pins API inputs. `docs/` holds the generated Pages
+site, and `archive/` holds the frozen FontLab 7 snapshot.
 
-Use Python 3.12+, Node 22+ (also required by `scripts/verify_site.py`, whose search size budgets call the bundled node gzip codec) and `uv sync --locked --group dev`. Provision Playwright Chromium and the matching approved Echopy/source tuple. Run `uv run --group dev --with-editable ../fontlab-echopy python -B -m pytest -q -p no:cacheprovider tests` for Python source tests; run the separate Node lane below. After source/export provisioning, `./scripts/accept-consumer.sh --offline` runs the build/consumer gate. `./build.sh --check` checks the accepted baseline; ordinary builds can update `docs/`.
+Use Python 3.12+ (CI uses 3.12), Node 22+ and uv. With the approved sibling
+Echopy checkout, run the Python source tests:
 
-Keep runtime, ordinary installed artifacts, native workflows and published documentation as separate acceptance results. Track open checks in [TODO.md](TODO.md), the implementation route in [PLAN.md](PLAN.md), and dated evidence in [CHANGELOG.md](CHANGELOG.md).
+```bash
+uv sync --locked --group dev
+uv run --group dev --with-editable ../fontlab-echopy python -B -m pytest -q -p no:cacheprovider tests
+```
+
+The CI build exposes the approved source packet through
+`FONTLAB_API_SOURCE_ROOT` and `PYTHONPATH` before running the suite.
+Some tests also require matching provider sources or a working Playwright Chromium.
+
+Open checks, remaining work and release history are in [TODO.md](TODO.md),
+[PLAN.md](PLAN.md) and [CHANGELOG.md](CHANGELOG.md).
 
 ## Build
 
-Use Python 3.12+ and uv. Clone the ecosystem repositories beside this checkout.
+Provision the locked provider sources as sibling checkouts or use the
+package directory described below.
 
 ```bash
 ./build.sh
@@ -47,26 +54,29 @@ reject missing, new or modified inputs; source changes require an explicit lock 
 
 The first synchronization may fetch locked build dependencies. Subsequent offline
 builds use the provisioned cache and source checkouts. To use installed artifacts,
-set FONTLAB_API_SOURCE_ROOT to their Python package directory; all documented
-packages must be available there. Private sources use normal authenticated GitHub provisioning without credentials in build configuration.
+set `FONTLAB_API_SOURCE_ROOT` to their Python package directory. It must contain
+all documented packages, including the Echopy capture metadata. Private sources use normal authenticated GitHub provisioning without credentials in build configuration.
 
-Explicit ./build.sh --refresh-native captures through the running FontLab's scripting surface, then regenerates/enriches Echopy before building the site.
-It requires sibling Echopy/Remopy checkouts and FontLab. Ordinary builds do not.
+`./build.sh --refresh-native` requires running FontLab and sibling Echopy and
+Remopy checkouts. It captures the native API, regenerates and enriches Echopy,
+refreshes the source lock, then builds the site.
 
-Authored pages are in `src_docs/md/`, with configuration in `src_docs/mkdocs.yml`.
-The build stages the complete API under `.build/site`, then copies the verified
-artifact into `docs/`. This is a local build; publication remains a separate gate. A successful strict build seals generated-input and rendered-file manifests.
-`--check` regenerates in a temporary tree and compares those manifests without
-rewriting the accepted baseline; missing baselines or stale HTML fail.
+A strict build stages the site at `.build/site`, seals the generated-input
+and rendered-file manifests, then promotes the verified site into `docs/`.
+`--check` regenerates API inputs in a temporary tree and verifies the existing
+rendered site against the accepted manifests. Run a normal build to refresh
+the baseline. `--serve` previews the site without promoting it.
 
-Run `./scripts/accept-consumer.sh --offline` for the required build-plus-consumer
-gate after dependency/source provisioning. The gate provisions Playwright
-Chromium (network needed if uncached) and requires all 20 shipped-worker queries;
-missing inputs cannot silently skip. Lightweight test-only runs may skip this full-corpus case.
+Run `./scripts/accept-consumer.sh --offline` after provisioning the locked
+dependencies, provider inputs and Playwright Chromium. The wrapper runs uv
+sync and the browser installer before passing `--offline` to the site build.
+The consumer test requires all 20 shipped-worker queries and fails if its
+inputs are missing.
 
-Accessibility acceptance is local: run `uv run python scripts/a11y_check.py --site .build/site --out a11y.json` locally; `--pages` overrides the fixed representative page list.
-Interaction receipts (deep links, type links, aliases, a deliberately late search
-shard, keyboard paths) come from `uv run python -m scripts.interaction_check --site .build/site --out DIR/receipt.json`; screenshots are written beside the receipt.
+Run `uv run python scripts/a11y_check.py --site .build/site --out a11y.json`
+for accessibility checks. Use `--pages` to choose pages.
+Run `uv run python -m scripts.interaction_check --site .build/site --out DIR/receipt.json`
+for link, keyboard and search checks. Screenshots go beside the receipt.
 
 Complete search retains every original row in content-addressed page shards. Its checked global vocabulary/postings load before readiness; queries hydrate
 complete matching rows through the original MaterialX/Lunr engine. The initial
@@ -84,19 +94,9 @@ npm ci --prefix .build/search-compiler --ignore-scripts --no-audit --no-fund
 node scripts/search_backend/compile.cjs
 ```
 
-The compiler bootstrap installs locked esbuild 0.25.12 and fflate 0.8.3. Later use
-`npm ci --offline --prefix .build/search-compiler --ignore-scripts --no-audit --no-fund`
-from its populated cache, or rebuild with the existing compiler. Commit updated
-bundles and hashes together. Regular `./build.sh --offline` needs neither compiler
-nor npm cache. Search failures expose Retry beside the stock search results; each Retry doubles the shard deadline.
-Complex fuzzy/wildcard/prohibited-only queries can require all shards. Tested
-100 Mbps/20 ms named-query latency passes; cold broad queries at 20 Mbps/100 ms
-can exceed two seconds. Global BM25 scores/order can vary while complete result
-sets and named target discovery are retained. Final full-site acceptance is pending.
-
-Full coverage, browser/search and deployment
-acceptance remain in progress; do not treat this source rewrite as a published
-site. The immutable FontLab 7 archive and route checks remain part of every full build.
+The compiler uses esbuild 0.25.12 and fflate 0.8.3. Add `--offline` to the
+`npm ci` command when its cache is populated. Commit updated bundles and
+hashes together. Ordinary site builds use the committed bundles.
 
 ## Coverage and archive
 
@@ -105,39 +105,31 @@ every member occurrence; identical captured declaration text is rendered once
 and linked, without assuming native inheritance. References are paginated rather
 than dropping declarations to fit page budgets.
 
-The previous FontLab7/PythonQt site is preserved byte-for-byte in a verified
-archive. Published archival pages retain original fragments and an archive banner;
-old routes redirect while preserving fragments. Legacy generators remain source
-history, not a Python2 dependency of the new build. Built `route-map.json` records
-every old HTML route and fragment, exact current API targets when proven, and
-internal links broken in the original snapshot. Build verification checks archive
-anchors and redirect targets against this deterministic map. Archived pages with an exact current
-identity link to it ("Current version of this page"), using the mapped
-current anchor for the URL fragment when one exists.
+The frozen archive preserves the original FontLab 7 and PythonQt site bytes.
+The published archive adds a banner and retains the original anchors.
+`route-map.json` records legacy routes and fragments, exact current targets
+when known, and links already broken in the original site. Every full build
+checks the archive and its routes.
 
-## Shims of runtime-built APIs (issue 104)
+## Shims of runtime-built APIs
 
-Echopy ships static shims for APIs that only exist at run time; they render as
-their own top-level references: `fontlabapp_shim` (FontLab menus, 606 QActions,
-panels, glyph actions; from fontlabapp's read-only capture), `GlyphsApp` (the
-module glyport synthesizes per Glyphs script; GS\* classes link to fontlab_glyport)
-and `aidus_code_tools` (the FontLab tools the Aidus agent calls). A shim is a
-`fontlab_echopy/<name>/` package marked by `_shim.json`, which is a locked input.
+Echopy supplies the native declarations for `fontlab`, `fontgate`,
+`fontpr`, `FL` and `PythonQt`. The reference also lists `GlyphsApp` and
+the provider APIs separately. FontLab menu and panel declarations come from
+Fontlabapp. Aidus tools are documented under `fontlab_aidus_agentus`.
+The lock includes the Echopy capture manifests and any shipped `_shim.json`
+descriptors.
 
-## Routing and search decisions (issue 104)
+## Routing and search decisions
 
 - **Pages present in the archive and the current reference.** Old FontLab7 routes
-  keep redirecting to their archived page, with the fragment. Only the archive
-  preserves every one of the 128,733 old route/fragment pairs; 45,113 have a current
-  target. Archived pages with an exact current identity carry a "Current version of
-  this page" link that follows the mapped fragment. `verify_site` enforces both.
+  redirect to their archived pages with the fragment. The root index and 404
+  keep their own handling. The checked-in route map records 128,733 old
+  route/fragment pairs, including 45,149 with current targets. Where a match
+  exists, **Current version of this page** follows the mapped fragment.
 - **After the 1.8 s shard deadline.** A search whose shard misses the deadline
-  shows no partial results (ranking and completeness need every candidate shard);
-  it shows "Documentation search is unavailable" with Retry. Each consecutive Retry
-  of the same query doubles the per-shard deadline (3.6, 7.2, 14.4, 28.8 s, capped
-  at the 30 s startup deadline), so a slow but live host completes while a dead host
-  still fails fast. Typing a new query resets the deadline to 1.8 s. Tested in
-  `scripts/search_backend/tests.cjs` and the `search_slow_shard` interaction case.
+  shows **Retry search**. Each retry of the same query doubles the per-shard
+  deadline up to 30 s. Typing a new query resets it to 1.8 s.
 
 ## Examples
 
@@ -151,90 +143,54 @@ local paths, the auditing user's identity, credentials, unreviewed e-mail
 addresses, absolute source-map sources and missing licence texts. Text is checked
 raw and after each decoded layer (JSON/JS escapes, percent-encoding, HTML character
 references, JSON nested in strings); content deeper than the decoder's bounds is a
-`decode-limit` finding, so the audit fails closed. Upstream Qt
-examples such as `/home/bob/` are allowed only in the reviewed list and scope.
+`decode-limit` finding, so the audit fails closed. Upstream Qt example paths are allowed only within the reviewed list and scope.
 The site's [licences page](src_docs/md/licenses.md) carries every applicable text.
-The written receipt redacts every finding's text and filename (digests only);
-`--reveal` prints the unredacted findings to the terminal, never to a file.
+The receipt records digests in place of each finding's text and filename.
+`--reveal` prints unredacted findings to stderr.
 
 ## Contribute
 
-Agree to the FontLab Individual Contributor License Agreement before contributing:
-https://cla-assistant.io/fontlabcom/fontlab-python-docs.
+Agree to the [FontLab Individual Contributor License Agreement](https://cla-assistant.io/fontlabcom/fontlab-python-docs) before contributing.
 Update source/enrichment or authored guides, regenerate, and verify real rendered
 anchors, inventory, search and browser behavior. Do not edit generated output as
-its source. Documentation retains the repository Apache2 license and upstream
-Qt/PySide documentation attribution. Shared theme ownership is in THEME.md.
+its source. Documentation retains the repository Apache 2.0 licence and upstream
+Qt/PySide documentation attribution. See [THEME.md](THEME.md) for shared theme ownership.
 
 ## Status
 
-Built and verified locally (unpublished; evidence in the workspace
-`verification/issue-101-ecosystem/evidence/`):
+The checked-in site snapshot records 260,651 member identities on 9,241
+generated reference pages, including all 243,134 captured native identities.
+Its complete-search manifest records 92,775 rows. See `docs/build-info.json`
+and `docs/search/complete/manifest.json` for the snapshot counts.
 
-- Source-only reference from Echopy and the ecosystem packages with ProperDocs,
-  MaterialX, fltheme26, mkdocstrings (Python handler), autorefs and Griffe; no
-  native imports in normal builds. Latest strict render 177 s; native inspection remains disabled.
-- Coverage report: 249,796 member identities on 5,368 pages, native aliases,
-  per-class inherited indexes, declaration-time base binding (N1).
-- Reconciliation (R014): every build checks coverage against Echopy's shipped
-  capture identity manifest (`fontlab_echopy/_identities.json`, locked). All
-  242,654 captured identities are documented, 1,216 of them under the source
-  spelling of a sanitized native name (`QWidget.raise` → `raise_`,
-  `QPainter::PixmapFragment` → `QPainter__PixmapFragment`), recorded in
-  `coverage.json` `reconciliation.native_spellings`. Extensions, absent native
-  modules, multiple declarations and enrichment gaps carry derived reasons.
-  Any unexplained row fails the build.
-- Sharded search over all 69,394 rows with a 3,140,799-byte initial transfer;
-  named native searches reach the right anchors.
-- Legacy routes: route map, versioned archive, fragment mapping; archived pages
-  link to their current page.
-- Browser acceptance (R043): keyboard, focus, deep/type links, aliases, late shard
-  search, accessibility 28/28 against the published fltheme26 theme.
-- Pinned API sources (`api-sources.lock.json`) and `--check` regeneration.
-
-Issue 233 supersedes the earlier D3 CI removal for this public site. The reviewed
-workflow candidate rebuilds every main push with the exact private input packet,
-then independently rebuilds the immutable generated commit before requesting
-Pages from `main:/docs`. Real Actions, Pages and live acceptance are separate
-delivery gates; local tests do not establish them.
+The checked-in Pages workflow builds on pushes to `main` with the locked
+input packet. It checks the generated commit in a second build before requesting
+publication from `main:/docs`. Hosted checks and live Pages acceptance are open
+for this release.
 
 ## Pinned source checkpoint
 
-The reviewed App .98 checkpoint includes Examples 37 and Scriptmix 107 menus.
-See the source revisions and native acceptance limits in
-[src_docs/md/guide/source-checkpoint.md](src_docs/md/guide/source-checkpoint.md).
-The earlier App .80 lock is historical; later .100 development is excluded.
-
-Metrics in the earlier Status section describe older builds.
-
-The authored [namespace discovery guide](src_docs/md/guide/echopy-discovery.md)
-adds five executable owned experiments over maintained Echopy discovery and its
-capture/generate/merge pipeline. They preserve native/generated/publication holds.
-
-The [original node-action guide](src_docs/md/guide/original-node-actions.md) explains
-three distinct menu scopes and four executable experiments over the actual App planning engine, with separate native preservation/history acceptance.
-
-The [layer-identity guide](src_docs/md/guide/glyport-layer-identities.md) adds eight owned experiments over actual native-boundary projection/history. [Window recovery](src_docs/md/guide/owned-window-recovery.md) explains priority, Close refusal and six standalone experiments; native acceptance stays separate.
+The [source checkpoint](src_docs/md/guide/source-checkpoint.md) describes the
+workflows introduced in App .98. The current provider inputs are identified by
+`api-sources.lock.json`. See the [Scriptmix guide](src_docs/md/packages/scriptmix.md)
+for the current menu layout.
 
 ## Search backend development lane
 
-Use Node22+ for this documentation site. Run `node --test scripts/search_backend/tests.cjs` separately from Python pytest. If handwritten backend source changes, follow README's locked compiler setup with esbuild0.25.12 and `node scripts/search_backend/compile.cjs`; commit the rebuilt bundle and its hashes together. Ordinary builds consume the committed bundle. Offline recompilation needs the provisioned npm cache. Browser/search, source-lock, archive and publication checks remain separate.
+Run `node --test scripts/search_backend/tests.cjs` separately from Python tests.
+If backend source changes, use the locked compiler recipe under Build. The
+archive has two separate Node suites.
 
 ## PythonQt archive worker maintenance
 
 The archive has a separately verified literal-completion derivative. See
 [scripts/archive_search](scripts/archive_search/README.md) for the frozen query
 contract, pinned compiler, immutable provenance, regression and coverage commands.
-Ordinary builds use its committed assets; source-X/generated-Y tests also run
-the locked archive Node lane. Root search and FontLab7 keep their existing engine.
+Ordinary builds use the committed assets. The separate UI derivative preserves
+literal help text and highlights matches in context. Provision the locked
+archive dependencies before running the worker and UI suites.
 
-The PythonQt archive's separate UI derivative preserves literal help text and
-places generated highlights in their original sentence contexts. Its complete
-preferred sources, frozen compiler/CSS identities, full notices and maintainer
-recipe are in [the archive search guide](scripts/archive_search/README.md).
-Root and FontLab7 search retain their existing renderers. Independent review,
-actual hosted CI/Pages and complete browser acceptance remain separate gates.
-
-The archived content initializer preserves its component order and RxJS lifecycle
-without passing every article link as a function argument. The archived404 search
-base resolves its existing local index after strict original-config preflight.
+```bash
+node --test scripts/archive_search/tests.cjs
+node --test scripts/archive_search/tests-ui.cjs
+```

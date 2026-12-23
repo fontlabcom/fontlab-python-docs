@@ -6,8 +6,9 @@ this_file: PLAN.md
 
 ## Guide checks
 
-Verify the live Instamix and 9.1 pages and test the documented workflows in
-FontLab. Check Quick Help and the 9.2 API changes in a running application.
+Verify the live Instamix and 9.1 pages. Test Instamix setup and reinstall on
+Windows and run the documented connection workflows in FontLab. Check Quick
+Help in both themes and verify the 9.1 and 9.2 API changes in FontLab.
 
 ## Functional work order — 2026-11-14
 
@@ -15,13 +16,12 @@ Prioritize usable current-provider reference pages, search and runnable teaching
 
 Use small smoke checks and focused regressions for changed behavior and package boundaries. Keep the existing detailed acceptance tasks for a later testing pass; mandatory delivery hooks and current holds remain in force.
 
-## Task 414 remaining acceptance
+## Offline build and promotion
 
-The portable gzip source and Node regression pass. Provision the matched native
-sidecars/provider inputs and working Chromium permissions; resolve the recorded
-promotion-fixture Git-ignore failures, rerun full Python/offline build gates,
-and measure actual Mac/CI output parity. Do not clear historical 77-file output
-differences from codec-only evidence. See WORK.md and .build/task414/REPORT.md.
+Provision the matched native sidecars and provider inputs and use working
+Playwright Chromium. Rerun the full Python and offline build gates, verify
+full promotion and compare actual Mac and CI output. Confirm whether the
+77 historical output differences are resolved.
 
 ## Public Pages acceptance (Issue 233)
 
@@ -32,7 +32,7 @@ Include code-only, unchanged-output, stale-main and cross-UTC-day cases. Preserv
 the reviewed source lock; this publication checkpoint does not qualify current
 provider parity or native workflows.
 
-Issue 230 reconciliation is current. Issue 123 implementation remains paused; its acceptance backlog below is preserved, not resumed. Keep qualified Issue 207 candidates distinct from canonical source, ordinary installed artifacts, native acceptance and publication. Issue 210 defines the future plugin split; Issue 211 retains follow-up checks. The owner corrected the preparation catalogue reference to Issue 214.
+Issue 123 implementation remains paused; its acceptance backlog below is preserved, not resumed. Keep qualified Issue 207 candidates distinct from canonical source, ordinary installed artifacts, native acceptance and publication. Issue 210 defines the future plugin split; Issue 211 retains follow-up checks. The preparation catalogue reference is Issue 214.
 
 ## Authored guides and exact input tuple
 
@@ -48,38 +48,19 @@ Retain manager/default/custom/local/resource/ABI/version and original font-workf
 
 Run the two Echopy native identity snippets in the installed host; signature/descriptor/receiver/constructor/alias/collision examples also need rendered-page checks. The two PythonQt UI examples need actual QFileDialog isolation in a disposable OS account or VM. Native writer guidance, background preview/apply, bound selection/chart/filter semantics, Glyph Info custom-data lookup and script lifecycle remain separately unqualified even when offline snippets pass.
 
-## Python, Node and generated-site lanes
+## Python, Node and generated-site checks
 
-Use the Python 3.12+ dev/Playwright/Echopy recipe below and the exact approved lock/source/artifact context. Browser launch failures remain errors. Normal tests can inspect or generate catalogues, so use the isolated tree and avoid concurrent catalogue-mutating suites.
-
-Run the JavaScript search backend tests separately:
-
-```sh
-node --test scripts/search_backend/tests.cjs
-```
-
-The backend source is `scripts/search_backend/`. Node22+ is required for the documented site workflow. A changed handwritten backend also needs the locked esbuild0.25.12 compiler lane from README: provision `.build/search-compiler` with the pinned package files, run `npm ci --prefix .build/search-compiler --ignore-scripts --no-audit --no-fund`, then `node scripts/search_backend/compile.cjs`. Rebuild bundles and hashes together. Ordinary site builds use the committed bundle; they do not download npm/language assets. Offline compilation requires the populated npm cache. Python pytest is not the entire docsite verification.
-
-Build the verified Examples retained-catalogue export first. Intentional source-lock updates require reviewed producer/input changes. `./build.sh --check` compares the accepted baseline in a temporary tree. Bare builds can promote generated output into `docs/`; they are a separate explicit operation. Keep authored source, generated API, source lock, rendered site and actual publication separate.
+Run the repository checks in [AGENTS.md](AGENTS.md) with the approved
+source/artifact tuple and Playwright Chromium. Treat browser launch failures
+as errors. Use the isolated tree and serialize suites that write catalogues. Use the root search and both archive Node suites. Qualify source
+changes, generated references, rendered site and publication separately.
+Review producer and input changes before refreshing the source lock.
 
 ## Full site and delivery acceptance
 
 Qualify strict full coverage and all provider renders, source/inventory/type/deep anchors, complete sharded search and the 20 shipped-worker queries, initial/page transfer budgets, slow/late-shard Retry, keyboard/focus/back restoration, archive fragment/route preservation and real browser accessibility. Retain multilingual asset and legacy FontLab7 conditions, attribution/licences/source-availability and release-content audit across every decoded published byte. Final publication and owner/native capture need their own receipts.
 
 Retain the X4 D14 review of Fontport docstrings/signatures (Apache-2.0), fly.fp exception removal d2ed4c1 and final-10 lock6395a8f. Reconcile that dated review range against the current tuple rather than resetting current source to it. The historical final-rebuild.sh/16-gate receipt is context for the next current short rebuild; verify availability and current exact inputs before use. Local 2026-10-18 src_docs setup/build/browser acceptance does not publish the present site.
-
-## Development checks
-
-Use an isolated Python3.12+ documentation environment and Node22+. Provision the exact approved source/artifact context first:
-
-```sh
-uv sync --locked --group dev
-uv run --no-sync python -m playwright install chromium
-uv run --group dev --with-editable ../fontlab-echopy python -B -m pytest -q -p no:cacheprovider tests
-node --test scripts/search_backend/tests.cjs
-```
-
-The Chromium prerequisite can need network/cache writes. The separate compiler, build/consumer/browser/archive/release lanes above remain required. No command was executed by this authoring pass.
 
 ## Review, integration and cleanup
 

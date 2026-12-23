@@ -8,6 +8,7 @@ The reference consumes Echopy's captured/enriched Python sources and adjacent
 stubs. It renders as the actual `fontlab`, `fontgate`, `fontpr`, `PythonQt.*`
 namespaces. Runtime inspection is disabled throughout normal documentation builds.
 
+Use Python 3.12 or later, Node 22 or later, and uv.
 Source checkout mode uses sibling ecosystem repositories. Installed artifact
 mode selects one provisioned Python package directory with
 `FONTLAB_API_SOURCE_ROOT`. Private sources are provisioned using authenticated
@@ -20,9 +21,11 @@ GitHub tooling, without embedding credentials in the project.
 ```
 
 The first environment synchronization may fetch locked dependencies. Once the
-dependency cache and source inputs exist, normal builds require neither FontLab
-nor network access. Explicit native refresh is a separate source-production
-operation; it captures inside FontLab before generation and enrichment.
+dependency cache and source inputs exist, run `./build.sh --offline` to build without network access or FontLab.
+`--check` regenerates API inputs in a temporary directory and verifies the
+existing rendered site against the accepted build. Run `--serve` for a local
+preview. Explicit native refresh captures inside FontLab before generation
+and enrichment.
 
 Generated coverage records every identity and exact source hash. Class indexes
 retain each member occurrence; identical captured text is linked to one full

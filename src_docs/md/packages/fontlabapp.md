@@ -9,9 +9,9 @@ actions, panels, preferences, versions and paths, Glyph and Preview windows,
 drawing overlays, and docks, dialogs and widgets you create yourself.
 
 !!! note "Fontport's Qt editors live here"
-Fontport's Qt editors moved into Fontlabapp as `fontlabapp.fontui`.
-Fontlabapp is where FontLab user interface code belongs; Fontport keeps
-font-data interoperability only.
+    Fontport's Qt editors moved into Fontlabapp as `fontlabapp.fontui`.
+    Fontlabapp is where FontLab user interface code belongs; Fontport keeps
+    font-data interoperability only.
 
 ## Install
 

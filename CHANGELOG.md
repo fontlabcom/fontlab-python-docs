@@ -2,7 +2,9 @@
 this_file: CHANGELOG.md
 ---
 
-## 2026-12-23 — Issue 280 T52 — Pinned search sources restored
+## 1.2.11 — 2026-12-23
+
+### 2026-12-23 — Issue 280 T52 — Pinned search sources restored
 
 Version 1.2.10 reformatted 308 vendored or generated files, mostly below
 `scripts/archive_search` and `scripts/search_backend`. The build then stopped
@@ -14,9 +16,35 @@ The same version added `build/` and `dist/` to `.gitignore` after the rule that
 keeps `docs/`, so seven published App pages below a `build` folder were ignored
 and promotion stopped. The `docs/` rule is now last.
 
-## 2026-12-23 — Scripting guides
+- Verified the restored archive inventories and their outputs, and all five
+  root search bundles, against the existing SHA-256 pins (`27c2526c1`).
+- Fixed the Git-ignore ordering for generated App pages under `build/` while
+  retaining the Finder metadata exclusion (`27da7fe56`). All seven affected
+  paths passed the Git-ignore check. Full promotion remains an acceptance check.
+
+### 2026-12-23 — Scripting guides
 
 Added F1 and FontLab 9.2 guidance, corrected the Instamix minimum and Fly aliases, and retired obsolete review notes and completed tasks.
+
+- Updated the install and native scripting guides and added regression tests
+  for the Instamix version, Fly's Pens alias and warning rendering
+  (`a8c805cbb`).
+- Updated App, Glyport, Plugmix and the node-action and window-recovery guides
+  for Quick Help and the reorganized Scripts menu (`78161eb14`).
+- Corrected the Scriptmix inventory to 47 tools in 14 categories (`4f6b160f5`).
+
+### Backlog cleanup
+
+The following work was already present at the previous tag.
+
+- Added the Instamix guide and navigation (`852bc948b`). Publication and
+  native installation remain open.
+- Refreshed the native reference inputs from the FontLab 9.1.9813 capture
+  and updated the packet again (`b527e87ce`, `58e7264d4`).
+- Switched the reference generator and its input lock to
+  `fontlab_aidus_agentus` (`669cf136c`).
+- Switched the documentation package to tag-derived versioning
+  (`2344494b3`, Hatch VCS).
 
 ## 2026-11-17 — Issue 258 input packet refresh
 
