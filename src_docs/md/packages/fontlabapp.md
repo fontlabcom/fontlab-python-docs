@@ -39,6 +39,21 @@ with app.control as fl:
     fl.preview.set_text("Hamburgefonts").set_font_size(48)
 ```
 
+## F1 help
+
+In App 1.2.44, Scriptmix tools use `fontlabapp.ui.set_help` to set a
+control’s `statusTip`. FontLab shows it as [Quick Help](../guide/dialog-help.md)
+when you point at the control and press **F1**. After building the window,
+call `missing_help(window)` to list controls without help, including those
+on hidden tabs.
+
+```python
+from fontlabapp.ui import missing_help, set_help
+
+set_help(apply_button, "Apply", "Set the width of each selected glyph to 600 units.")
+print(missing_help(window))
+```
+
 ## Examples
 
 Draw on the Glyph window without changing the font. The overlay is removed when

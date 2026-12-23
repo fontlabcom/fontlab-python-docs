@@ -4,29 +4,21 @@ this_file: src_docs/md/guide/original-node-actions.md
 
 # Choose the original node-duplication scope explicitly
 
-Scriptmix now exposes three distinct Node Duplicator actions. They use App's
-guarded `node_duplicator_native.duplicate_selected_nodes` entry point, introduced
-in the matching `0.2.26.dev333` artifact. Older rescued adapters lack that name.
-Keep the separate **Node Duplicator** panel for its per-glyph reference selection,
-preview and declared-master controls.
+Select on-curve nodes. Open **Scripts → Contours → Node Editor** in
+[Scriptmix](../packages/scriptmix.md). Choose a tab and preview the changes
+before you apply them.
 
-| Menu action in Contours               | Source policy                                                                                                              |
-| ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Duplicate Nodes All Foreground Layers | Broadcast the first selected layer's on-curve indices to every stored foreground layer of each selected parent occurrence. |
-| Duplicate Nodes Current Layer         | Copy selected on-curves in the first selected layer only.                                                                  |
-| Duplicate Nodes with Two Handles      | First selected layer only; insert two coincident controls and a copied curve endpoint per selected on-curve.               |
+| Former command | Tab | Setting or action |
+| --- | --- | --- |
+| Node Duplicator | Per glyph | Choose the reference selection and masters for each glyph. |
+| Duplicate Nodes All Foreground Layers | Duplicate nodes | Set **Layers** to **All foreground layers**. |
+| Duplicate Nodes Current Layer | Duplicate nodes | Set **Layers** to **Current layer**. |
+| Duplicate Nodes with Two Handles | Two handles | Insert two coincident handles and a copy of each selected endpoint in the first selected layer. |
 
-The two-handle source's filename says “all masters”, but its body has no
-all-master loop. The actions preserve that distinction. All-layer mode retains
-auxiliary-layer identities and repeated parents; two layers with the same name
-remain separate targets. Missing target path/node indices are reported.
-
-These are immediate actions. Select nodes, activate the appropriate Font or
-Glyph window, and run the chosen menu entry. A broadcast that includes owners
-outside the active Glyph canvas is refused before staging; activate the Font
-window for that edit. Queued glyph ids are disclosed without clearing them.
-Automatic dependants, shared owners, hinted topology and unsupported generated
-or control mappings have explicit refusals.
+All foreground layers uses the same contour and node indices across layers.
+Check the node order first. Layers with the same name remain separate targets.
+The tool reports missing indices. If an edit reaches beyond the active Glyph
+window, activate the Font window first.
 
 The following experiments execute the actual immutable App planning engine.
 They use invented node/layer identities and metadata, with no FontLab, Qt,

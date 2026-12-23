@@ -4,48 +4,127 @@ this_file: src_docs/md/packages/scriptmix.md
 
 # Scriptmix
 
-Scriptmix (`fontlab-python-scriptmix`) is a menu collection of practical tools for
-FontLab 9: metrics, names and anchors editors, component writers, master
-navigation and layer copying, contour editing, kerning editors, proof texts,
-reports and drawing panels. The tools inspect, proof and edit fonts through
-FontLab's native APIs, PythonQt and Fontlabapp helpers.
+Use Scriptmix to space a word, compare masters or check a family before export.
+Its 48 tools appear in 14 categories in FontLab 9’s **Scripts** menu.
 
-Scriptmix is not an installable Python package. It is a set of scripts you copy
-into FontLab; its `pyproject.toml` only configures documentation tools.
+## Install and use
 
-## Install
+Open Scriptmix’s `install.vfpy` in FontLab and restart FontLab. Use matching
+versions of Fly, [Fontlabapp](fontlabapp.md), Fontport and Glyport. For a
+manual upgrade, move the old Scriptmix files out of the Scripts folder first.
+Keep your own scripts and edits. See the [installation guide](https://github.com/fontlabcom/fontlab-python-scriptmix/blob/main/src_docs/md/install.md).
 
-1. Install matching `fontlab-fly`, `fontlab-fontlabapp` and `fontlab-fontport` into
-   FontLab's Python folder; see [Install into FontLab](index.md#install-into-fontlab).
-   Some tools also need `fontTools`, and Glyphs-specific tools use Glyport.
-1. Open FontLab's Scripts folder from the application.
-1. Copy the category folders from the repository's `Scripts/` folder into it. Keep
-   the layout `Scripts/<Category>/<Tool>.py`; FontLab accepts one category level.
-1. Open a copy of a font, select the glyphs and master, and choose the tool from
-   the Script menu. Each tool's docstring states its controls, scopes and refusals.
+Open a copy of your font. Select the glyphs and master you want to work on.
+Point at a control and hold **F1** to read its Quick Help. Release the key
+to hide it. Tap **F1** once to keep help on as you move between controls.
+Tap it again to turn help off.
+
+## Where did my script go?
+
+The old menu had 197 entries. In the Scriptmix source, open
+`src_docs/md/moved.md` for the A–Z list of former scripts.
+Choose the category and tool, then open the tab listed for that task.
+
+| Former script | Category → tool → tab |
+| --- | --- |
+| Scale Advances | Metrics → Advance Widths → Round & scale |
+| Duplicate Unicodes | Names → Glyph Identity → Duplicates |
+| Text Filter | Proof → Proof Studio → Text |
+
+The 31 demonstrations moved to [FontLab Python Examples](examples.md).
+For example, find **TGlyph Window** under **Contours** and **Text Holder**
+under **Utilities** in the Examples collection. Open **Names → Glyph Browser**
+for the **Character Info**, **Glyph Finder**, **Glyph Metadata Tree** and
+**Glyph Name Completion** tabs.
 
 ## Categories
 
-Metrics, Names, Anchors, Components, Masters, Contours, Features, Font Info,
-Guides, Kerning, Cleanup, Proof, Reports and Utilities. Each is a folder under
-`Scripts/`.
+### Metrics
 
-## Examples
+- **Advance Widths** — Compare widths, make figures tabular or give marks zero advance.
+- **Spacing Studio** — Balance sidebearings and judge spacing in unkerned text.
+- **Vertical Metrics** — Compare heights across masters and set alignment zones.
 
-- **Metrics > Scale Advances** scales selected advances by a percentage, with a
-  preview, keeping outlines centred.
-- **Masters > Duplicate Current Layer** backs up the current master or all masters.
-- **Names > Duplicate Unicodes** scans the font and lets you choose assignments to
-  keep or remove.
-- **Proof > Text Filter** simplifies proof text with persistent input and regex
-  fields.
+### Proof
 
-## Limits
+- **Glyph Grid** — Compare selected glyphs across masters at one scale.
+- **Highest & Lowest Glyphs** — Find the drawings that extend furthest above and below the baseline.
+- **Proof Studio** — Make spacing strings, find words and compare text across masters.
+- **Show All Layers** — Open a proof of all foreground layers, one row per glyph.
 
-Source tests do not establish correct Undo/Redo, saved font state or panel
-lifetime inside FontLab; native acceptance is tracked separately in the
-repository. Work on owned copies of fonts.
+### Masters
 
-See the repository's README and porting backlog for the full tool list and
-status. Where a task needs an interface or helper you write yourself, build it on
-[Fontlabapp](fontlabapp.md).
+- **Background Tools** — Copy outlines to backgrounds or scale and shift existing backgrounds.
+- **Display Next Layer** — Step forward through each selected glyph’s layers within its master.
+- **Display Previous Layer** — Step back through each selected glyph’s layers within its master.
+- **Duplicate Current Layer** — Save a spare drawing of the current master or all masters before editing.
+- **Interpolation Doctor** — Find incompatible masters and preview the blend before making repairs.
+- **Layer Manager** — Back up, restore, copy and clean up glyph layers.
+- **Reorder Shapes** — Match shape order across layers without rearranging individual contours.
+- **Selection Layer Navigator** — Compare matching layers by name or step along a design axis.
+- **Use Layer As Master** — Promote a displayed backup or alternate to replace its master drawing.
+
+### Contours
+
+- **Align and Nudge** — Line up, distribute or move nodes with their handles.
+- **Contour Selection** — Select whole contours, runs of nodes or tiny shapes.
+- **Curve Editor** — Convert lines and curves, retract handles or simplify outlines.
+- **Derived Glyphs** — Build small caps, figures and variants from existing glyphs.
+- **Hint Tools** — Add or remove PostScript hints on selected layers.
+- **Node Editor** — Duplicate nodes or inspect their coordinates while drawing.
+- **Outline Compatibility** — Compare contour order and node counts before interpolation.
+- **Outline Doctor** — Find and fix outline problems across glyphs and masters.
+- **Shape Generators** — Cut ribbons into strips, punch holes or turn curves into angular outlines.
+- **Transform Studio** — Slant, rotate or reflect drawings and adjust ascenders.
+
+### Anchors
+
+- **Anchor Studio** — Place, align and rename anchors across masters.
+- **Anchor Transfer** — Reuse anchors from glyphs, masters, other fonts or a CSV file.
+- **Mark Attachment** — Check mark placement, align components and add cursive anchors.
+
+### Components
+
+- **Component Audit** — Trace component use and find missing bases or nested composites.
+- **Component Studio** — Build composites, replace bases and edit or decompose components.
+
+### Kerning
+
+- **Kerning Batch** — Round, scale, limit or copy kerning across masters.
+- **Kerning Browser** — Compare pairs, classes and exceptions across masters.
+- **Kerning Studio** — Edit kerning pairs across masters and judge the result in context.
+
+### Reports
+
+- **Font Audit** — Find empty glyphs, missing case partners and gaps in Unicode coverage.
+- **Font Revision Comparison** — Compare glyph sets and composite construction in open fonts.
+- **Geometry Audit** — Find open contours, near misses and risky handles.
+- **Live Glyph Info** — Watch widths, sidebearings and bounds across masters as you draw.
+
+### Names
+
+- **Character Consistency** — Check character coverage, case pairs and style links.
+- **Glyph Identity** — Rename glyphs, change suffixes and resolve duplicate Unicode values.
+- **Glyph Labels** — Add notes, tags and colour marks to groups of glyphs.
+
+### Guides
+
+- **Guide Studio** — Create grids and named or metric guides, then copy them between masters.
+
+### Font Info
+
+- **Encoding and Order** — Check coverage and export a custom glyph order for the Font window.
+- **Font Identity** — Update names, credits and versions or make trial fonts from exported files.
+
+### Features
+
+- **Feature Authoring** — Write OpenType substitutions and inspect classes, alternates and ligatures.
+- **Nastaliq Connections** — Compare joins between Qalmi alternates and save contextual substitutions.
+
+### Cleanup
+
+- **Start From Scratch** — Clear selected glyph data, stickers or backgrounds without deleting glyphs.
+
+### Utilities
+
+- **Magic Remover** — Remove matching details from compatible masters and intermediate layers.

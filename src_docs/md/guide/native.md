@@ -195,6 +195,8 @@ not mean every selected node required an edit.
 
 ### Preserve warnings when Raise Ascender fails
 
+For the same operation in Scriptmix, open **Contours → Transform Studio → Ascenders**.
+
 `Backend.execute()` accepts an optional mutable `disclosure` dictionary. It resets
 the dictionary at entry and fills it before history, so a caller can display the
 queue warning even when no result is returned. A failure before queue sampling, or a no-op, leaves
@@ -236,6 +238,8 @@ previous action’s warning after a no-op or an early failure.
 
 ### Perpendicular Guides uses the same warning
 
+In Scriptmix, open **Guides → Guide Studio → Create** and choose **Perpendicular guides**.
+
 `fontlabapp.guides.perpendicular.model.run()` plans guides for the first selected layer.
 When the sampled queue is nonempty, it prints the warning before a possible append.
 On success it returns `guides`,
@@ -253,9 +257,11 @@ belongs in a caller’s error handler.
 ### Preview complete background removal
 
 The background tools remove entire background layer objects, including their
-stored payload. They do not merely erase contours. Use **Clear All Layer Backgrounds** or **Clear Master Backgrounds** for a panel with a preview and
-an explicit Apply action. The programmatic equivalent below also separates
-inspection from the write.
+stored payload. They do not merely erase contours. Open **Cleanup → Start From Scratch → Cleanup checklist**.
+Choose **Whole font**, then **All masters**. For **Clear All Layer Backgrounds**,
+choose **All foreground layers**. For **Clear Master Backgrounds**, choose
+**Master layers**. Select **Backgrounds only**, review **Preview**, then
+choose **Clear backgrounds** and confirm.
 
 `masters=False` includes mapped backgrounds of all foreground layers in the
 current font, including auxiliary layers. `masters=True` restricts the plan to

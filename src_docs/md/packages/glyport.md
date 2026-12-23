@@ -267,7 +267,8 @@ The fixture does not show whether FontLab's importer preserves a Glyphs `None`
 name or converts it to an empty string. Do not use this filter as a qualified
 native deletion script. Removing layers additionally requires preservation of
 locks, active layers, automatic dependants, history and saved/reopened payloads.
-Those native workflows remain unverified. The broader Layer Cleanup menu has
+Those native workflows remain unverified. The former Layer Cleanup tool now lives under
+**Masters → Layer Manager → Clean-up**. It has
 its own explicit selection and layer-kind behavior; it is not an equivalent
 implementation of this predicate.
 

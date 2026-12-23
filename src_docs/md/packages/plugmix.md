@@ -67,8 +67,7 @@ except Exception as error: print(f"Plugmix startup: {error}")
 ```
 
 The package ships this snippet as `initScript-snippet.py`. Nothing in the package
-edits a FontLab installation. Alternatively, run `Install Plugmix Menu.py` from
-the Script menu.
+edits a FontLab installation.
 
 `install()` adds menu entries and restores your choices:
 
@@ -228,10 +227,9 @@ mapping still need an in-app recheck.
 
 ## The Scripts folder
 
-The repository's `Scripts/` folder holds two ordinary FontLab menu scripts:
-`Scripts/Plugmix/Install Plugmix Menu.py` installs the Plugmix menus, and
-`Scripts/Reports/Duplicate Anchor Rings.py` runs one reporter from the Script menu.
-Copy them into FontLab's Scripts folder to use them.
+Choose **Scripts → Plugmix → Show Reporters** to open the reporter list.
+For the Scriptmix version of **Duplicate Anchor Rings**, choose
+**Anchors → Anchor Studio → Overlays → Open live rings**.
 
 ## Limits
 

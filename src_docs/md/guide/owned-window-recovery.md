@@ -30,7 +30,7 @@ accepted = owned_panel.close()
 The Unicode Issues Dock uses this same factory. A hidden MainWindow produces a
 floating dock. Later undocking also requests the TypeRig-style priority hint;
 the dock keeps its parent, area, content and native window type. Common Glyphs
-applies priority inside its existing bounded display/recovery path. Plugin panels
+(**Names → Character Consistency → Coverage → Common Glyphs…**) applies priority inside its existing bounded display/recovery path. Plugin panels
 and filter dialogs request priority through `OwnedMenus.tool_window`; their shell
 is disposable, while the supplied plugin content remains caller-owned.
 
