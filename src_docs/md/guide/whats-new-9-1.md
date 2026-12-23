@@ -10,13 +10,12 @@ overrides for glyph cells. It also changes the FontGate brush: `fgBrush.size`
 is gone.
 
 !!! warning "Verification status"
-Verified live on 9.1.9812: every member on this page exists, `fgBrush.size`
-is gone, the clipboard JSON round trip works with a `QByteArray`, and
-passing Python `bytes` to `getObjectsFromJsonData` crashes FontLab. The
-behavior of the stroke, inktrap and presentation-override members is read
-from the FontLab 9.1 source and has not been checked in a running FontLab
-yet. The examples have not been run end to end. The API reference pages come from a FontLab 9.0 capture and
-do not list these members until Echopy ships a 9.1 capture.
+    Verified live on 9.1.9812: every member on this page exists, `fgBrush.size`
+    is gone, the clipboard JSON round trip works with a `QByteArray`, and
+    passing Python `bytes` to `getObjectsFromJsonData` crashes FontLab. The
+    behavior of the stroke, inktrap and presentation-override members is read
+    from the FontLab 9.1 source and has not been checked in a running FontLab
+    yet. The examples have not been run end to end.
 
 Detect features with `hasattr`, not with the build number:
 
@@ -55,23 +54,22 @@ objects = flModelProducer.getObjectsFromJsonData(data)   # pass the QByteArray
 ```
 
 !!! danger "Never pass `bytes` to `getObjectsFromJsonData`"
-Pass the `QByteArray` that `getClipboardDataJson` returned, unchanged. On
-9.1.9812, passing a Python `bytes` object instead crashes FontLab (SIGBUS
-in the native QByteArray converter).
+    Pass the `QByteArray` that `getClipboardDataJson` returned, unchanged. On
+    9.1.9812, passing a Python `bytes` object instead crashes FontLab (SIGBUS
+    in the native QByteArray converter).
 
-````
 If you only have bytes, for example read from a file, wrap them first.
 This route is also verified on 9.1.9812:
 
 ```python
 from PythonQt import QtCore
 
+raw = data.data()  # use the clipboard JSON from the previous example
 objects = flModelProducer.getObjectsFromJsonData(QtCore.QByteArray(raw))
 ```
 
 Do not pass `bytes`, `bytearray` or `str`. Echopy's
 `api91.objects_from_json(data)` does the wrapping for you.
-````
 
 Two more PythonQt details:
 
@@ -126,9 +124,9 @@ if shape.expandStroke():
 ```
 
 !!! note "No Undo, no notification"
-`getClipboardDataJson`, `getObjectsFromJsonData`, `penParameters` and
-`expandStroke` record no Undo step and send no change notification.
-Save a copy first and refresh the view yourself.
+    `getClipboardDataJson`, `getObjectsFromJsonData`, `penParameters` and
+    `expandStroke` record no Undo step and send no change notification.
+    Save a copy first and refresh the view yourself.
 
 ## Smart corners, axes and preferences
 
@@ -188,8 +186,8 @@ Note the different names: `fgBrush` uses `join_type` (int), while the
 `flShape.penParameters` dict uses `join`.
 
 !!! warning "Removed: `fgBrush.size`"
-`fgBrush.size` no longer exists in 9.1. Code that reads or writes it fails.
-Use `thickness` and the other stroke members.
+    `fgBrush.size` no longer exists in 9.1. Code that reads or writes it fails.
+    Use `thickness` and the other stroke members.
 
 `fontgate.fgCapParams(type=0, offset=0, shaping=0, rotation=0, curvature=0.554)`
 describes a cap. Types: 0 butt, 1 square, 2 round, 3 horizontal, 4 vertical,

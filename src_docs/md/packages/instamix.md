@@ -13,7 +13,8 @@ not provide another application window or a second Qt runtime.
 
 Download the standalone
 [install.vfpy](https://code.fontlab.com/fontlab-python-instamix/install.vfpy)
-and open it in FontLab. Use **1.0.9 or newer** before upgrading legacy installations: 1.0.8
+and open it in FontLab. Use **1.0.13 or newer** for Windows setup and reinstalls.
+Version 1.0.9 fixed a rollback problem in legacy installations where 1.0.8
 could remove other legacy-owned files when replacement failed. Current generated
 project stubs check for the corrected rollback capability before deployment;
 they replace an older provider through the validated wheel bootstrap or stop if
@@ -46,7 +47,7 @@ a source path. Its `[tool.fontlab-install]` table names packages, Scripts,
 bundles and requirements. Generate its shared entry point with:
 
 ```sh
-uvx --from "fontlab-python-instamix>=1.0.9" fontlab-instamix stub path/to/project
+uvx --from "fontlab-python-instamix>=1.0.13" fontlab-instamix stub path/to/project
 ```
 
 The command refuses an existing `install.vfpy` unless `--force` is explicit.
@@ -85,8 +86,8 @@ The external CLI has `env`, `pkg`, `ext`, `bootstrap`, `wrap`, `pack`, `stub`,
 `uv` and `venv` commands. Put global options before the subcommand:
 
 ```sh
-fontlab-instamix --data-dir "scratch/FontLab 9" env
-fontlab-instamix --data-dir "scratch/FontLab 9" pkg install fonttools
+uvx --from "fontlab-python-instamix>=1.0.13" fontlab-instamix --data-dir "scratch/FontLab 9" env
+uvx --from "fontlab-python-instamix>=1.0.13" fontlab-instamix --data-dir "scratch/FontLab 9" pkg install fonttools
 ```
 
 Optional Remopy enables `--remote`, where the host supplies target facts and a
@@ -125,8 +126,8 @@ is refused. Install records still track each extension separately.
 Wrap a single script without executing it, or pack several complete extensions:
 
 ```sh
-fontlab-instamix wrap width_report.py --out dist --id com.example.width-report --name "Width Report" --version 1.0.0 --zip
-fontlab-instamix pack com.example.first.fontlabext com.example.second.fontlabext --out tools.fontlabextz
+uvx --from "fontlab-python-instamix>=1.0.13" fontlab-instamix wrap width_report.py --out dist --id com.example.width-report --name "Width Report" --version 1.0.0 --zip
+uvx --from "fontlab-python-instamix>=1.0.13" fontlab-instamix pack com.example.first.fontlabext com.example.second.fontlabext --out tools.fontlabextz
 ```
 
 For draft plugins, add explicit `--kind`, `--plugin-id`, `--name`, `--entry` and

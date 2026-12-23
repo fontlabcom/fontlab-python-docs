@@ -30,23 +30,6 @@ Qualify strict rendering, every provider, complete search, archive routes, brows
 
 Use Python 3.12+, Node 22+ and `uv sync --locked --group dev`. Provision Playwright Chromium and the matching approved Echopy/source tuple. Run `uv run --group dev --with-editable ../fontlab-echopy python -B -m pytest -q -p no:cacheprovider tests` for Python source tests; run the separate Node lane below. After source/export provisioning, `./scripts/accept-consumer.sh --offline` runs the build/consumer gate. `./build.sh --check` checks the accepted baseline; ordinary builds can update `docs/`.
 
-<!-- this_file: AGENTS.md -->
-
-# fontlab-python-docs: agent guidance
-
-## Live font testing in FontLab (owner instruction, 2026-11-10)
-
-Test, verify and edit in the font that is open in FontLab 9. Don't hold back
-because the owner might be working on it. Just work in it. If no font is open,
-open a VFJ from `~/Desktop` first (File > Open, or `fontlab.flPackage(path)`
-and `flWorkspace.instance().addPackage`). Those VFJs are for agents. Add glyphs,
-kerning pairs, elements, contours, masters or anything else the test needs,
-and save the files when that helps. This replaces older rules that required an
-empty FontLab session or forbade editing open fonts. `fl-native.sh --mutating`
-now runs with fonts open (`FL_REQUIRE_EMPTY=1` restores the old check). The
-serialized lock still applies: one native run at a time. Don't quit or restart
-FontLab, and don't close fonts from Python, because that has crashed the host.
-
 <!-- shared-theme-integration:start -->
 
 ## Shared theme maintenance
@@ -104,4 +87,4 @@ After each important round, independently verify the result, refresh the actual 
 - Documents: CHANGELOG holds verified completed work; TODO only open or to-verify items; PLAN the major remaining changes; WORK.md the current round only (older WORK bytes are archived on the owner's workspace data volume, not public).
 - Native defects: issues at github.com/fontlab/fl; fixes as pull requests to fontlab/Proteus, fontlab/FontGate or fontlab/pyfontgate. Never commit to the local C++ snapshot.
 - Older "work directly" or "no delegation" lines in this guide are superseded by this section (Issue 250).
-- Live font editing (owner, 2026-11-10; workspace D44): test, verify and edit the font open in FontLab 9, and do not stop because the owner might be working in it. Open a VFJ from `~/Desktop` first (those files are for agents), then add glyphs, kerning pairs, elements, contours, masters or whatever the test needs, and save them freely. This supersedes, for live testing, every older line here that forbids mutating owner fonts or documents or requires owned fixtures only. FontLab preferences, Output folders and global update queues stay untouched. Keep the serialized host lock (`fl-native.sh`, one native run at a time; `--mutating` now allows open fonts); do not quit or restart FontLab and do not close fonts from Python, which has crashed the host.
+- Live font editing (owner, 2026-11-10; workspace D44): test, verify and edit the font open in FontLab 9, and do not stop because the owner might be working in it. If no font is open, open a VFJ from `~/Desktop` first (those files are for agents), then add glyphs, kerning pairs, elements, contours, masters or whatever the test needs, and save them freely. `FL_REQUIRE_EMPTY=1` restores the empty-session check. This supersedes, for live testing, every older line here that forbids mutating owner fonts or documents or requires owned fixtures only. FontLab preferences, Output folders and global update queues stay untouched. Keep the serialized host lock (`fl-native.sh`, one native run at a time; `--mutating` now allows open fonts); do not quit or restart FontLab and do not close fonts from Python, which has crashed the host.

@@ -21,7 +21,7 @@ The current extension pack uses App's bundle loader. New bundles use lowercase
 `.fontlabreporter`, `.fontlabfilter`, `.fontlabtool`, `.fontlabpalette` and
 `.fontlabgeneral` suffixes and require App 1.2.31 or newer. Instamix installs
 their extension payloads and refuses conflicting modified/unowned legacy
-bundles. Use Instamix 1.0.9 or newer for source-project upgrades. The separate
+bundles. Use Instamix 1.0.13 or newer for source-project upgrades. The separate
 `fontlab_plugmix` compatibility runtime described below remains supported;
 do not activate both representations of the same plugins in one session.
 See [Instamix](instamix.md) and the [current release inputs](../guide/install.md#temporary-release-inputs).

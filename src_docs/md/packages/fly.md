@@ -4,7 +4,7 @@ this_file: src_docs/md/packages/fly.md
 
 # Fly
 
-Fly gives the FontLab Python ecosystem nine short, lazy import aliases. Each
+Fly gives the FontLab Python ecosystem ten short, lazy import aliases. Each
 alias is the exact original module object, not a copy or wrapper.
 
 | Alias | Module             |
@@ -18,11 +18,12 @@ alias is the exact original module object, not a copy or wrapper.
 | `qs`  | `pythonqtside`     |
 | `gp`  | `fontlab_glyport`  |
 | `fp`  | `fontlab_fontport` |
+| `pens` | `fontlab_pens` |
 
 ## Install
 
 Install `fontlab-fly` with its target packages (Echopy, TypeRig, Fontlabapp,
-Pythonqtside, Glyport, Fontport) into FontLab's Python folder; see
+Pythonqtside, Glyport, Fontport, Pens) into FontLab's Python folder; see
 [Install into FontLab](index.md#install-into-fontlab).
 
 ## Quick start

@@ -261,3 +261,33 @@ def test_pythonqt_landing_when_bare_module_doc_then_written_overview_and_tables(
     assert "QtCore" in text and "Holds a bool for out parameters." in text
     assert "Core non-GUI classes: strings, byte arrays" in text
     assert "Native API for PythonQt.QtCore" not in text
+
+
+def test_current_install_and_import_guides_match_project_stubs() -> None:
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[1] / "src_docs/md"
+    for page in ("guide/install", "packages/index", "packages/instamix", "packages/plugmix"):
+        text = (root / f"{page}.md").read_text()
+        assert "1.0.13 or newer" in text, page
+    assert "fontlab-python-instamix>=1.0.13" in (root / "packages/instamix.md").read_text()
+    for page in ("guide/native", "packages/fly"):
+        text = (root / f"{page}.md").read_text()
+        assert re.search(r"`(?:fly\.)?pens`\s*\| `fontlab_pens`", text), page
+
+
+def test_native_warnings_render_with_their_instructions() -> None:
+    from pathlib import Path
+
+    import markdown
+
+    guide = Path(__file__).resolve().parents[1] / "src_docs/md/guide"
+    for page in ("whats-new-9-1", "install"):
+        source = (guide / f"{page}.md").read_text()
+        html = markdown.markdown(source, extensions=["admonition", "pymdownx.superfences"])
+        bodies = re.findall(r'<div class="admonition .*?">(.*?)</div>', html, re.S)
+        assert len(bodies) == source.count("!!! ") > 0
+        assert all("<p>" in body for body in bodies)
+        if page == "whats-new-9-1":
+            assert "```python" not in html
+            assert "raw = data.data()" in source

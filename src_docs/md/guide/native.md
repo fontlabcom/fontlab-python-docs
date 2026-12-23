@@ -28,7 +28,7 @@ and tables of its functions, classes and constants.
 
 ## Short imports
 
-Fly provides nine lazy module aliases:
+Fly provides ten lazy module aliases:
 
 | Alias    | Target             |
 | -------- | ------------------ |
@@ -41,6 +41,7 @@ Fly provides nine lazy module aliases:
 | `fly.qs` | `pythonqtside`     |
 | `fly.gp` | `fontlab_glyport`  |
 | `fly.fp` | `fontlab_fontport` |
+| `fly.pens` | `fontlab_pens` |
 
 They share the canonical module objects. Documentation names use the live API's
 natural namespaces, while source and enrichment hashes retain provenance.

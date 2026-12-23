@@ -30,7 +30,7 @@ the current limits; the API reference links lead to every documented member.
 
 ## Install into FontLab
 
-Start with [Instamix 1.0.9 or newer](instamix.md), then use the reviewed project
+Start with [Instamix 1.0.13 or newer](instamix.md), then use the reviewed project
 installer or extension manifest. It provisions uv and a matching shared Python
 environment; distribution requirements can be installed from FontLab with
 `fontlab_instamix.install_packages(...)`. Read [Install and connect](../guide/install.md)

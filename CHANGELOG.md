@@ -2,6 +2,10 @@
 this_file: CHANGELOG.md
 ---
 
+## 2026-12-23 — Scripting guides
+
+Added F1 and FontLab 9.2 guidance, corrected the Instamix minimum and Fly aliases, and retired obsolete review notes and completed tasks.
+
 ## 2026-11-17 — Issue 258 input packet refresh
 
 CI now reads private packet `inputs-282d9761d557` (docs-inputs `b4d26e1`). It

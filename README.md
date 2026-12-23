@@ -2,6 +2,12 @@
 this_file: README.md
 ---
 
+# FontLab Python documentation
+
+Use the [scripting guides](src_docs/md/index.md) and API reference to work
+with fonts, connect from an external Python process and build PythonQt
+dialogs in FontLab 9.1 or later.
+
 ## Development status — 2026-11-05
 
 Canonical source inspected for this proposal: `a07ffa5c1258`. This is a dated source observation, not an installed or native acceptance claim.
@@ -23,15 +29,9 @@ Use Python 3.12+, Node 22+ (also required by `scripts/verify_site.py`, whose sea
 
 Keep runtime, ordinary installed artifacts, native workflows and published documentation as separate acceptance results. Track open checks in [TODO.md](TODO.md), the implementation route in [PLAN.md](PLAN.md), and dated evidence in [CHANGELOG.md](CHANGELOG.md).
 
-# FontLab Python documentation
-
-Current source-derived documentation for FontLab's native Python APIs and scripting ecosystem. Echopy captures inside FontLab, then produces enriched,
-typed Python source. Mkdocstrings renders that source under the actual native fontlab/fontgate/fontpr/PythonQt names without runtime inspection.
-
 ## Build
 
-Use Python3.12+ and uv. Clone the ecosystem repositories beside this checkout.
-Build the examples site first to prepare its verified retained-catalogue export.
+Use Python 3.12+ and uv. Clone the ecosystem repositories beside this checkout.
 
 ```bash
 ./build.sh
@@ -141,12 +141,7 @@ and `aidus_code_tools` (the FontLab tools the Aidus agent calls). A shim is a
 
 ## Examples
 
-`examples/` consumes the verified retained-catalogue export from
-fontlab-python-examples (`src_docs/build.py`; run the examples build first): an index, 28 category pages, insights and recipes. The build reads it
-from `FONTLAB_EXAMPLES_EXPORT` (default `../fontlab-python-examples/.build/export`),
-verifies every page against the export's `manifest.json` sha256s, rejects
-unlisted pages, and pins the manifest and pages in `api-sources.lock.json`.
-A missing export fails the build.
+Browse the [separate examples site](https://code.fontlab.com/fontlab-python-examples/) for runnable scripts.
 
 ## Release audit
 

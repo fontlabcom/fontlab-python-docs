@@ -4,6 +4,28 @@ this_file: WORK.md
 
 # Work in progress
 
+## 2026-12-23 — Scripting guide cleanup
+
+Consolidated 53 tasks into 18. The builder and source lock use Agentus,
+and pyproject.toml uses dynamic versioning with hatch-vcs. Merge 852bc948b
+includes the Instamix guide. The 9.1.9813 refresh in b527e87ce and later
+packet 58e7264d4 supersede the old refresh requests. The 9.1 guide records
+live member checks and a QByteArray round trip. End-to-end native behavior,
+rendering and live site checks remain open.
+
+Both new pages resolve in the source navigation. The dialog sample ran with
+stand-in widgets, including its Close callback. Independent review confirmed
+all five warning and note bodies render in memory. The reference-page tests
+passed 11/11. Neither the site nor FontLab was launched.
+
+The baseline Python suite had 546 passes, 63 skips, 30 failures and six errors.
+The final run had 548 passes with the same 63 skips and the same 36 failing
+or errored test IDs. Node passed 27/27 before and after.
+The pinned Chromium was absent initially and macOS denied its launch after
+temporary installation. All five search bundles and the archive inventory
+match their pins in the parent of 2344494b3 but differ at that commit.
+No pins or search assets changed in this cleanup.
+
 ## 2026-11-17 — Public download links and release boundaries
 
 Standalone installation links now use the canonical public installer asset.

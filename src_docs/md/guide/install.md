@@ -10,7 +10,7 @@ normal GitHub tooling; never put them in documentation, URLs or Python scripts.
 
 ## Install inside FontLab
 
-Install **Instamix 1.0.9 or newer** first. Download its standalone
+Install **Instamix 1.0.13 or newer** first. Download its standalone
 [install.vfpy](https://code.fontlab.com/fontlab-python-instamix/install.vfpy),
 then open that file in FontLab. It bootstraps the stdlib-only installer from a
 validated wheel; a pre-existing pip or venv is not required. The current generated
@@ -65,7 +65,7 @@ ordinary arm64 Python 3.11 environment.
 That is an ordinary package-install check, not a FontLab plugin deployment test.
 Use the reviewed source installer or extension pack for its Scripts and bundles.
 Recheck publication status when choosing later releases; keep version floors and
-artifact identity aligned. Instamix 1.0.9 or newer is still needed for legacy
+artifact identity aligned. Instamix 1.0.13 or newer is still needed for legacy
 project upgrades.
 
 The captured API uses FontLab9, Python3.11 and Qt5. The source-only documentation
@@ -75,12 +75,12 @@ it is not loaded into FontLab's PythonQt runtime.
 ## Connect from another process
 
 !!! warning "FontLab 9.1.9813 bridge defect"
-The native MCP bridge can crash in `BridgeConnection::updateTimeout` on this
-build ([fontlab/fl#8657](https://github.com/Fontlab/fl/issues/8657)). Remopy
-setup/tools/run and Instamix `--remote` can time out. A submitted operation's
-outcome is unknown until its receipt is checked. Do not retry automatically.
-Until a fixed bridge ships, run an owned `.vfpy` directly through FontLab's
-File > Open and have it write a result file; submission alone proves no work.
+    The native MCP bridge can crash in `BridgeConnection::updateTimeout` on this
+    build ([fontlab/fl#8657](https://github.com/Fontlab/fl/issues/8657)). Remopy
+    setup/tools/run and Instamix `--remote` can time out. A submitted operation's
+    outcome is unknown until its receipt is checked. Do not retry automatically.
+    Until a fixed bridge ships, run an owned `.vfpy` directly through FontLab's
+    File > Open and have it write a result file; submission alone proves no work.
 
 On a build with a working MCP bridge, enable FontLab's MCP server, then connect:
 
