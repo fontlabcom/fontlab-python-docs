@@ -604,6 +604,62 @@
   
   
     <li class="md-nav__item">
+      <a href="whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="ui.html" class="md-nav__link">
         
   
@@ -2573,7 +2629,7 @@ ordinary tuple or native behavior.</p>
 an identified record. Keep <code>None</code>, empty text and explicit text distinct. An
 explicit value equal to the nice name remains that text; it is not changed to
 <code>None</code>. This describes the retained Glyphs 4 getter contract implemented by the
-current private source candidate, not every Glyphs version or a published release.</p>
+current Glyport source candidate. The examples below cover that candidate only.</p>
 <p>The field is separate from <code>GSGlyph.production</code>, glyph storage flags and
 <code>Glyphs.productionGlyphName</code>. A Glyph Info read does not qualify those glyph
 write/export or application conversion workflows.</p>
@@ -2671,6 +2727,7 @@ nice-name value and a different explicit production value survive direct and
 exact-name reads. The raw nil example uses a fresh dataset: an earlier name
 query can already have filled that shared record.</p>
 <!-- example: glyport-production-stored-values -->
+
 <div class="highlight"><pre><span></span><code><span class="n">rows</span> <span class="o">=</span> <span class="p">[</span>
     <span class="p">{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;nil&quot;</span><span class="p">,</span> <span class="s2">&quot;unicode&quot;</span><span class="p">:</span> <span class="s2">&quot;0041&quot;</span><span class="p">,</span> <span class="s2">&quot;category&quot;</span><span class="p">:</span> <span class="s2">&quot;Letter&quot;</span><span class="p">},</span>
     <span class="p">{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;empty&quot;</span><span class="p">,</span> <span class="s2">&quot;unicode&quot;</span><span class="p">:</span> <span class="s2">&quot;0042&quot;</span><span class="p">,</span> <span class="s2">&quot;production&quot;</span><span class="p">:</span> <span class="s2">&quot;&quot;</span><span class="p">,</span> <span class="s2">&quot;category&quot;</span><span class="p">:</span> <span class="s2">&quot;Letter&quot;</span><span class="p">},</span>
@@ -2695,6 +2752,7 @@ obtained earlier observes that fill. <code>copy</code> and <code>deepcopy</code>
 production values from the time they were copied; neither is a live view of the
 later shared fill.</p>
 <!-- example: glyport-production-shared-copy -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">copy</span><span class="w"> </span><span class="kn">import</span> <span class="n">copy</span><span class="p">,</span> <span class="n">deepcopy</span>
 
 <span class="k">with</span> <span class="n">owned_glyphs</span><span class="p">([{</span>
@@ -2718,6 +2776,7 @@ A direct Unicode miss can synthesize a record whose production is its constructe
 name. The name-factory fallback for a rejected scalar is a different route with
 a known nil value; these results do not qualify general complex-name synthesis.</p>
 <!-- example: glyport-production-unicode-copy -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_glyphs</span><span class="p">([{</span>
     <span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;ownedLetter&quot;</span><span class="p">,</span> <span class="s2">&quot;unicode&quot;</span><span class="p">:</span> <span class="s2">&quot;0041&quot;</span><span class="p">,</span> <span class="s2">&quot;category&quot;</span><span class="p">:</span> <span class="s2">&quot;Letter&quot;</span><span class="p">,</span>
 <span class="p">}])</span> <span class="k">as</span> <span class="n">exports</span><span class="p">:</span>
@@ -2750,6 +2809,7 @@ existing explicit raw field. Its represented rules are:</p>
 Derived suffix results expose the distinction. UTF16 units matter: a
 supplementary character occupies two units, unlike Python's scalar count.</p>
 <!-- example: glyport-production-helper-output -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_glyphs</span><span class="p">([</span>
     <span class="p">{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;owned-ar&quot;</span><span class="p">,</span> <span class="s2">&quot;unicode&quot;</span><span class="p">:</span> <span class="s2">&quot;0627&quot;</span><span class="p">,</span> <span class="s2">&quot;production&quot;</span><span class="p">:</span> <span class="s2">&quot;uniFFFF&quot;</span><span class="p">,</span>
      <span class="s2">&quot;script&quot;</span><span class="p">:</span> <span class="s2">&quot;arabic&quot;</span><span class="p">,</span> <span class="s2">&quot;category&quot;</span><span class="p">:</span> <span class="s2">&quot;Letter&quot;</span><span class="p">},</span>
@@ -2778,6 +2838,7 @@ Direct Unicode still selects its own stored record, even when that record's
 name has been shadowed in the name index. Lowercase <code>uni</code> exclusion applies to
 a production alias alone; it does not remove an exact stored primary name.</p>
 <!-- example: glyport-production-alias-order -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_glyphs</span><span class="p">([</span>
     <span class="p">{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;earlier&quot;</span><span class="p">,</span> <span class="s2">&quot;unicode&quot;</span><span class="p">:</span> <span class="s2">&quot;0041&quot;</span><span class="p">,</span> <span class="s2">&quot;category&quot;</span><span class="p">:</span> <span class="s2">&quot;Letter&quot;</span><span class="p">},</span>
     <span class="p">{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;later&quot;</span><span class="p">,</span> <span class="s2">&quot;production&quot;</span><span class="p">:</span> <span class="s2">&quot;earlier&quot;</span><span class="p">,</span> <span class="s2">&quot;altNames&quot;</span><span class="p">:</span> <span class="s2">&quot;First, Second&quot;</span><span class="p">,</span>
@@ -2800,6 +2861,7 @@ prefix takes priority over a shorter base; intermediate synthesized prefixes
 are not invented. Global lookup can fill the chosen shared base. The special
 <code>case</code>/<code>cap</code> context copies before its fill, preserving the earlier raw record.</p>
 <!-- example: glyport-production-generic-suffix -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_glyphs</span><span class="p">([</span>
     <span class="p">{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;unicode&quot;</span><span class="p">:</span> <span class="s2">&quot;0041&quot;</span><span class="p">,</span> <span class="s2">&quot;category&quot;</span><span class="p">:</span> <span class="s2">&quot;Letter&quot;</span><span class="p">},</span>
     <span class="p">{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;A.alt&quot;</span><span class="p">,</span> <span class="s2">&quot;unicode&quot;</span><span class="p">:</span> <span class="s2">&quot;0042&quot;</span><span class="p">,</span> <span class="s2">&quot;production&quot;</span><span class="p">:</span> <span class="s2">&quot;OwnedLongest&quot;</span><span class="p">,</span>
@@ -2818,6 +2880,7 @@ When the last token is consumed, the copy retains the raw production of that
 canonical record. With tokens remaining, the helper computes their derived
 output. The canonical record's explicit raw value remains unchanged.</p>
 <!-- example: glyport-production-canonical-suffix -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_glyphs</span><span class="p">([</span>
     <span class="p">{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;unicode&quot;</span><span class="p">:</span> <span class="s2">&quot;0041&quot;</span><span class="p">,</span> <span class="s2">&quot;category&quot;</span><span class="p">:</span> <span class="s2">&quot;Letter&quot;</span><span class="p">},</span>
     <span class="p">{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;A.alt&quot;</span><span class="p">,</span> <span class="s2">&quot;unicode&quot;</span><span class="p">:</span> <span class="s2">&quot;0042&quot;</span><span class="p">,</span> <span class="s2">&quot;unicodeLegacy&quot;</span><span class="p">:</span> <span class="s2">&quot;E001&quot;</span><span class="p">,</span>
@@ -2836,6 +2899,7 @@ applies. An enabled stored metadata flag forces a copy even when its value is
 equal to the resolved value. The example uses an owned fake font backend;
 it does not qualify an actual FontLab edit, history step or saved font.</p>
 <!-- example: glyport-production-model-stored-copy -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">Model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.fake_backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeBackend</span>
 
@@ -2858,6 +2922,7 @@ stage can fill an isolated named record, while presentation reads that record
 raw. Copying can occur even if an encoding is already present. None of these
 metadata fixtures establish glyph production storage or export behavior.</p>
 <!-- example: glyport-production-model-private-copy -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSGlyph</span><span class="p">,</span> <span class="n">Model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.fake_backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeBackend</span>
 
@@ -2873,6 +2938,7 @@ metadata fixtures establish glyph production storage or export behavior.</p>
     <span class="k">assert</span> <span class="n">detached</span><span class="o">.</span><span class="n">productionName</span> <span class="ow">is</span> <span class="kc">None</span>
 </code></pre></div>
 <!-- example: glyport-production-model-arabic-copy -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSGlyph</span><span class="p">,</span> <span class="n">Model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.fake_backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeBackend</span>
 
@@ -2909,6 +2975,7 @@ production value. The latter getter raises
 <code>None</code>, empty string or sanitized export name. The qualified snapshot remains
 read-only: attempts to assign its production name refuse separately.</p>
 <!-- example: glyport-production-unknown-source -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimpleNamespace</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">UnsupportedCapability</span>
 

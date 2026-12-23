@@ -599,6 +599,62 @@
   
   
     <li class="md-nav__item">
+      <a href="../guide/whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guide/dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../guide/ui.html" class="md-nav__link">
         
   
@@ -2483,7 +2539,8 @@ not provide another application window or a second Qt runtime.</p>
 <h2 id="start-with-the-standalone-installer">Start with the standalone installer</h2>
 <p>Download the standalone
 <a href="https://code.fontlab.com/fontlab-python-instamix/install.vfpy">install.vfpy</a>
-and open it in FontLab. Use <strong>1.0.9 or newer</strong> before upgrading legacy installations: 1.0.8
+and open it in FontLab. Use <strong>1.0.21 or newer</strong> for Windows setup and reinstalls.
+Version 1.0.9 fixed a rollback problem in legacy installations where 1.0.8
 could remove other legacy-owned files when replacement failed. Current generated
 project stubs check for the corrected rollback capability before deployment;
 they replace an older provider through the validated wheel bootstrap or stop if
@@ -2508,7 +2565,7 @@ returns paths kept because the deployed files changed.</p>
 <p><code>install_project(start, data=None)</code> reads the nearest <code>pyproject.toml</code> at or above
 a source path. Its <code>[tool.fontlab-install]</code> table names packages, Scripts,
 bundles and requirements. Generate its shared entry point with:</p>
-<div class="highlight"><pre><span></span><code>uvx<span class="w"> </span>--from<span class="w"> </span><span class="s2">&quot;fontlab-python-instamix&gt;=1.0.9&quot;</span><span class="w"> </span>fontlab-instamix<span class="w"> </span>stub<span class="w"> </span>path/to/project
+<div class="highlight"><pre><span></span><code>uvx<span class="w"> </span>--from<span class="w"> </span><span class="s2">&quot;fontlab-python-instamix&gt;=1.0.21&quot;</span><span class="w"> </span>fontlab-instamix<span class="w"> </span>stub<span class="w"> </span>path/to/project
 </code></pre></div>
 <p>The command refuses an existing <code>install.vfpy</code> unless <code>--force</code> is explicit.
 <code>data_dir(explicit=None)</code> resolves the data folder; the explicit argument wins,
@@ -2537,8 +2594,8 @@ directory. uv is kept under <code>&lt;data&gt;/python/uv</code>. An incompatible
 managed-path file is refused without replacement.</p>
 <p>The external CLI has <code>env</code>, <code>pkg</code>, <code>ext</code>, <code>bootstrap</code>, <code>wrap</code>, <code>pack</code>, <code>stub</code>,
 <code>uv</code> and <code>venv</code> commands. Put global options before the subcommand:</p>
-<div class="highlight"><pre><span></span><code>fontlab-instamix<span class="w"> </span>--data-dir<span class="w"> </span><span class="s2">&quot;scratch/FontLab 9&quot;</span><span class="w"> </span>env
-fontlab-instamix<span class="w"> </span>--data-dir<span class="w"> </span><span class="s2">&quot;scratch/FontLab 9&quot;</span><span class="w"> </span>pkg<span class="w"> </span>install<span class="w"> </span>fonttools
+<div class="highlight"><pre><span></span><code>uvx<span class="w"> </span>--from<span class="w"> </span><span class="s2">&quot;fontlab-python-instamix&gt;=1.0.21&quot;</span><span class="w"> </span>fontlab-instamix<span class="w"> </span>--data-dir<span class="w"> </span><span class="s2">&quot;scratch/FontLab 9&quot;</span><span class="w"> </span>env
+uvx<span class="w"> </span>--from<span class="w"> </span><span class="s2">&quot;fontlab-python-instamix&gt;=1.0.21&quot;</span><span class="w"> </span>fontlab-instamix<span class="w"> </span>--data-dir<span class="w"> </span><span class="s2">&quot;scratch/FontLab 9&quot;</span><span class="w"> </span>pkg<span class="w"> </span>install<span class="w"> </span>fonttools
 </code></pre></div>
 <p>Optional Remopy enables <code>--remote</code>, where the host supplies target facts and a
 shared-filesystem nonce proves access. uv work runs externally. A timeout is not
@@ -2567,8 +2624,8 @@ unknown targets/variables and ambiguous archive identities are refused. Optional
 archive installer hooks require explicit <code>run_hooks=True</code>; remote hook execution
 is refused. Install records still track each extension separately.</p>
 <p>Wrap a single script without executing it, or pack several complete extensions:</p>
-<div class="highlight"><pre><span></span><code>fontlab-instamix<span class="w"> </span>wrap<span class="w"> </span>width_report.py<span class="w"> </span>--out<span class="w"> </span>dist<span class="w"> </span>--id<span class="w"> </span>com.example.width-report<span class="w"> </span>--name<span class="w"> </span><span class="s2">&quot;Width Report&quot;</span><span class="w"> </span>--version<span class="w"> </span><span class="m">1</span>.0.0<span class="w"> </span>--zip
-fontlab-instamix<span class="w"> </span>pack<span class="w"> </span>com.example.first.fontlabext<span class="w"> </span>com.example.second.fontlabext<span class="w"> </span>--out<span class="w"> </span>tools.fontlabextz
+<div class="highlight"><pre><span></span><code>uvx<span class="w"> </span>--from<span class="w"> </span><span class="s2">&quot;fontlab-python-instamix&gt;=1.0.21&quot;</span><span class="w"> </span>fontlab-instamix<span class="w"> </span>wrap<span class="w"> </span>width_report.py<span class="w"> </span>--out<span class="w"> </span>dist<span class="w"> </span>--id<span class="w"> </span>com.example.width-report<span class="w"> </span>--name<span class="w"> </span><span class="s2">&quot;Width Report&quot;</span><span class="w"> </span>--version<span class="w"> </span><span class="m">1</span>.0.0<span class="w"> </span>--zip
+uvx<span class="w"> </span>--from<span class="w"> </span><span class="s2">&quot;fontlab-python-instamix&gt;=1.0.21&quot;</span><span class="w"> </span>fontlab-instamix<span class="w"> </span>pack<span class="w"> </span>com.example.first.fontlabext<span class="w"> </span>com.example.second.fontlabext<span class="w"> </span>--out<span class="w"> </span>tools.fontlabextz
 </code></pre></div>
 <p>For draft plugins, add explicit <code>--kind</code>, <code>--plugin-id</code>, <code>--name</code>, <code>--entry</code> and
 <code>--min-app-version</code>. Canonical suffixes are <code>.fontlabreporter</code>, <code>.fontlabfilter</code>,

@@ -784,6 +784,62 @@
   
   
     <li class="md-nav__item">
+      <a href="whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="ui.html" class="md-nav__link">
         
   
@@ -2628,7 +2684,7 @@ navigation: <a href="../reference/fontlab.html">fontlab</a>, <a href="../referen
 <a href="../reference/PythonQt.html">PythonQt</a>. Each module page starts with an overview
 and tables of its functions, classes and constants.</p>
 <h2 id="short-imports">Short imports</h2>
-<p>Fly provides nine lazy module aliases:</p>
+<p>Fly provides ten lazy module aliases:</p>
 <table>
 <thead>
 <tr>
@@ -2673,6 +2729,10 @@ and tables of its functions, classes and constants.</p>
 <td><code>fly.fp</code></td>
 <td><code>fontlab_fontport</code></td>
 </tr>
+<tr>
+<td><code>fly.pens</code></td>
+<td><code>fontlab_pens</code></td>
+</tr>
 </tbody>
 </table>
 <p>They share the canonical module objects. Documentation names use the live API's
@@ -2696,6 +2756,7 @@ Python scan, but cannot interrupt a blocking native call. The final identity
 check rejects a font switch; it does not prove an atomic snapshot if native
 state changes and changes back during the scan.</p>
 <!-- example: selection-read -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">time</span><span class="w"> </span><span class="kn">import</span> <span class="n">monotonic</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlabapp.core.scripting</span><span class="w"> </span><span class="kn">import</span> <span class="n">current_package</span><span class="p">,</span> <span class="n">names_font_window_selection</span>
 
@@ -2721,6 +2782,7 @@ function. Calling it changes the Font-window selection; it does not edit glyph
 outlines. Activate the regular Font window first. Readable selection data from a
 Glyph window does not make the legacy selection writers safe there.</p>
 <!-- example: selection-add -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlabapp.core.scripting</span><span class="w"> </span><span class="kn">import</span> <span class="n">select_glyphs</span>
 
 
@@ -2803,6 +2865,7 @@ queue or restore unrelated dates to conceal the change.</p>
 <p>Use the stored note when formatting a result. Reading the native queue again can
 observe different state and lose the warning that applied to this action.</p>
 <!-- example: writer-status -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlabapp.core.edit_guards</span><span class="w"> </span><span class="kn">import</span> <span class="n">append_note</span>
 
 
@@ -2817,6 +2880,7 @@ observe different state and lose the warning that applied to this action.</p>
 appends a nonempty note once. A zero-move result is still a valid outcome: it does
 not mean every selected node required an edit.</p>
 <h3 id="preserve-warnings-when-raise-ascender-fails">Preserve warnings when Raise Ascender fails</h3>
+<p>For the same operation in Scriptmix, open <strong>Contours → Transform Studio → Ascenders</strong>.</p>
 <p><code>Backend.execute()</code> accepts an optional mutable <code>disclosure</code> dictionary. It resets
 the dictionary at entry and fills it before history, so a caller can display the
 queue warning even when no result is returned. A failure before queue sampling, or a no-op, leaves
@@ -2824,6 +2888,7 @@ an empty disclosure; this does not prove that the native queue is empty. Without
 <p>This wrapper uses the formatter above. Defining it is safe outside FontLab;
 calling it requires FontLab and can change the current font.</p>
 <!-- example: raise-caller -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlabapp.core.edit_guards</span><span class="w"> </span><span class="kn">import</span> <span class="n">append_note</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlabapp.contours.raise_ascender.native</span><span class="w"> </span><span class="kn">import</span> <span class="n">Backend</span>
 
@@ -2850,6 +2915,7 @@ In a dialog, put the same formatted text in an owned status label instead of
 printing it. Keep the disclosure dictionary for that action only; do not reuse a
 previous action’s warning after a no-op or an early failure.</p>
 <h3 id="perpendicular-guides-uses-the-same-warning">Perpendicular Guides uses the same warning</h3>
+<p>In Scriptmix, open <strong>Guides → Guide Studio → Create</strong> and choose <strong>Perpendicular guides</strong>.</p>
 <p><code>fontlabapp.guides.perpendicular.model.run()</code> plans guides for the first selected layer.
 When the sampled queue is nonempty, it prints the warning before a possible append.
 On success it returns <code>guides</code>,
@@ -2864,9 +2930,11 @@ rollback from an exception. No queue clearing, automatic retry or global Undo
 belongs in a caller’s error handler.</p>
 <h3 id="preview-complete-background-removal">Preview complete background removal</h3>
 <p>The background tools remove entire background layer objects, including their
-stored payload. They do not merely erase contours. Use <strong>Clear All Layer Backgrounds</strong> or <strong>Clear Master Backgrounds</strong> for a panel with a preview and
-an explicit Apply action. The programmatic equivalent below also separates
-inspection from the write.</p>
+stored payload. They do not merely erase contours. Open <strong>Cleanup → Start From Scratch → Cleanup checklist</strong>.
+Choose <strong>Whole font</strong>, then <strong>All masters</strong>. For <strong>Clear All Layer Backgrounds</strong>,
+choose <strong>All foreground layers</strong>. For <strong>Clear Master Backgrounds</strong>, choose
+<strong>Master layers</strong>. Select <strong>Backgrounds only</strong>, review <strong>Preview</strong>, then
+choose <strong>Clear backgrounds</strong> and confirm.</p>
 <p><code>masters=False</code> includes mapped backgrounds of all foreground layers in the
 current font, including auxiliary layers. <code>masters=True</code> restricts the plan to
 master foreground layers. Neither scope means selected glyphs only. A background
@@ -2879,6 +2947,7 @@ master-only scope. A preview is bound to its original font and scope: the writer
 rechecks it before history and refuses stale facts rather than silently rescanning
 and applying a different plan.</p>
 <!-- example: background-caller -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlabapp.masters.background.clear.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">plan</span> <span class="k">as</span> <span class="n">background_plan</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlabapp.masters.background.clear.native</span><span class="w"> </span><span class="kn">import</span> <span class="n">Backend</span> <span class="k">as</span> <span class="n">BackgroundBackend</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlabapp.core.edit_guards</span><span class="w"> </span><span class="kn">import</span> <span class="n">append_note</span>

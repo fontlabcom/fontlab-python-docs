@@ -604,6 +604,62 @@
   
   
     <li class="md-nav__item">
+      <a href="whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="ui.html" class="md-nav__link">
         
   
@@ -2527,7 +2583,7 @@ preimages remain in verification evidence. Old receipts do not qualify the new
 ordinary tuple or native behavior. Run the <a href="glyport-managers.html#prepare-an-owned-graph">owned graph setup</a>
 first for examples using <code>owned_parsed_manager</code>; those examples explicitly select
 actual parsed owned data before a metadata refresh or rename.</p>
-<p>Glyport's current private candidate exposes <code>GSGlyphInfo.unicodeLegacy</code> as a
+<p>The current Glyport candidate exposes <code>GSGlyphInfo.unicodeLegacy</code> as a
 separate metadata field. Reading a legacy encoding does not make it the primary
 Unicode, assign it to a glyph or refresh that glyph. ROS processing has a distinct
 data boundary: the five proprietary shared-manager maps are unavailable, so a
@@ -2581,6 +2637,7 @@ do not qualify native history, save/reopen or complete original scripts. The
 <p>The owned application fixture supplies no host bridge or persistent defaults.
 It does not activate the synthetic <code>GlyphsApp</code> module.</p>
 <!-- example: glyport-legacy-primary -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimpleNamespace</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSApplication</span>
 
@@ -2596,6 +2653,7 @@ It does not activate the synthetic <code>GlyphsApp</code> module.</p>
 <p>Aliases resolve to the maintained canonical record, including its legacy field.
 They do not create a second independent primary-Unicode record.</p>
 <!-- example: glyport-legacy-alias -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimpleNamespace</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSApplication</span>
 
@@ -2623,6 +2681,7 @@ instance Unicode method. See the current <a href="glyport-managers.html">manager
 The fixture below preserves active-font isolation while explicitly checking
 selected-manager delegation and propagation of an invalid font's access error.</p>
 <!-- example: glyport-legacy-active-isolation -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimpleNamespace</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">UnsupportedCapability</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSApplication</span>
@@ -2654,6 +2713,7 @@ snapshot. This package makes snapshots read-only and refuses assignment with
 <code>GSGlyphInfo.unicodeLegacy</code>. Native Glyph Info has a setter; package read-only
 policy does not describe the native object's mutability.</p>
 <!-- example: glyport-legacy-raw-snapshot -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimpleNamespace</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">UnsupportedCapability</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSGlyphInfo</span>
@@ -2690,6 +2750,7 @@ nil-return branch: its snapshot keeps stored primary <code>FE8D</code> and legac
 Direct global lookup of <code>FE8D</code> returns <code>alef-ar.isol</code> with database primary <code>None</code>
 and legacy <code>FE8D</code>. The shared-index correction does not bypass the model branch.</p>
 <!-- example: glyport-legacy-model-snapshot -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSGlyphInfo</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSGlyph</span>
 
@@ -2731,6 +2792,7 @@ writes. The guard cannot know whether a particular glyph would be absent from
 the unavailable map, so that does not bypass refusal. The revision comparison
 below is an explicitly owned backend diagnostic, not native dirty-state proof.</p>
 <!-- example: glyport-ros-refusal -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">UnsupportedCapability</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">Model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.fake_backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeBackend</span>
@@ -2763,6 +2825,7 @@ has exactly three hyphen pieces, so comma fallback is suppressed and no shipped
 map matches. Conversely, <code>Adobe-Japan1-7\n</code> and <code>Adobe, Japan1, 7-extra</code> still
 require the missing map: the supplement is ignored after delimiter selection.</p>
 <!-- example: glyport-ros-unknown-text -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">Model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.fake_backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeBackend</span>
 
@@ -2782,6 +2845,7 @@ map request is not the selected value. Nontext values require an unqualified
 Objective-C description conversion; they raise <code>GSGlyphInfo.ROS.value</code> rather
 than using Python <code>str</code>, truthiness or an invented native representation.</p>
 <!-- example: glyport-ros-selection-and-value -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">UnsupportedCapability</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSCustomParameter</span><span class="p">,</span> <span class="n">Model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.fake_backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeBackend</span>
@@ -2818,8 +2882,8 @@ than using Python <code>str</code>, truthiness or an invented native representat
 native name collisions, complete suffix synthesis, Undo/Redo, saved/reopened
 fonts or original callers. Metadata early returns can bypass these stages;
 the guard is not a global validator for every font with a ROS parameter.</p>
-<p>Use archive hashes and installed-origin/byte checks to identify a private
-candidate; repeated dirty development versions are not sufficient. Historical
+<p>Use archive hashes and installed-origin/byte checks to identify an unpublished
+build; repeated dirty development versions are not sufficient. Historical
 hashes on the <a href="../packages/glyport.html">Glyport package page</a> stay historical.
 The central generated source-lock review, full build, archive/routes, browser
 accessibility and publication gates remain separate. Authored-source checks do

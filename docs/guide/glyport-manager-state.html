@@ -593,6 +593,62 @@
   
   
     <li class="md-nav__item">
+      <a href="whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="ui.html" class="md-nav__link">
         
   
@@ -2678,6 +2734,7 @@ and font tokens are owned Python models. The CF callback names are adapter
 contracts; they are not native pointers. No font file, framework, defaults
 database, application or workspace is accessed.</p>
 <!-- setup: glyport-owned-manager-state -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">contextlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">contextmanager</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">tempfile</span><span class="w"> </span><span class="kn">import</span> <span class="n">TemporaryDirectory</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimpleNamespace</span>
@@ -2797,6 +2854,7 @@ FontLab's live native objects.</p>
 <p>These getters return exact current storage. A read through <code>name2Info</code> sees
 later mutations to that same dictionary; it does not build a detached snapshot.</p>
 <!-- example: glyport-manager-raw-identity -->
+
 <div class="highlight"><pre><span></span><code><span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">owned_state_manager</span><span class="p">()</span>
 <span class="n">row</span> <span class="o">=</span> <span class="n">SimpleNamespace</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">&quot;owned.raw&quot;</span><span class="p">)</span>
 <span class="n">rows</span><span class="p">,</span> <span class="n">names</span><span class="p">,</span> <span class="n">codes</span> <span class="o">=</span> <span class="p">[</span><span class="n">row</span><span class="p">],</span> <span class="p">{</span><span class="s2">&quot;owned.raw&quot;</span><span class="p">:</span> <span class="n">row</span><span class="p">},</span> <span class="p">{</span><span class="s2">&quot;0041&quot;</span><span class="p">:</span> <span class="n">row</span><span class="p">}</span>
@@ -2818,6 +2876,7 @@ later mutations to that same dictionary; it does not build a detached snapshot.<
 <p>The list and group setters neither copy nor normalize. Each getter returns the
 identical assigned object. Python <code>None</code> represents the owned model's nil.</p>
 <!-- example: glyport-manager-setter-identity -->
+
 <div class="highlight"><pre><span></span><code><span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">owned_state_manager</span><span class="p">()</span>
 <span class="n">pairs</span> <span class="o">=</span> <span class="p">[</span>
     <span class="p">(</span><span class="n">manager</span><span class="o">.</span><span class="n">setGlyphInfos_</span><span class="p">,</span> <span class="n">manager</span><span class="o">.</span><span class="n">glyphInfos</span><span class="p">),</span>
@@ -2841,6 +2900,7 @@ identical assigned object. Python <code>None</code> represents the owned model's
 category reads the current subcategory-order dictionary and returns its value
 without copying it.</p>
 <!-- example: glyport-manager-subcategory-identity -->
+
 <div class="highlight"><pre><span></span><code><span class="n">uninitialized</span> <span class="o">=</span> <span class="n">GSGlyphsInfo</span><span class="o">.</span><span class="n">alloc</span><span class="p">()</span>
 <span class="k">assert</span> <span class="n">uninitialized</span><span class="o">.</span><span class="n">_subcategoriesForSidebarCategory_</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span> <span class="ow">is</span> <span class="kc">None</span>
 <span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">owned_state_manager</span><span class="p">()</span>
@@ -2856,6 +2916,7 @@ without copying it.</p>
 <p>Repeated keys overwrite earlier positions. A missing key returns the retained
 NSNotFound value, <code>2**63 - 1</code>, rather than <code>-1</code> or a new appended rank.</p>
 <!-- example: glyport-manager-script-ranks -->
+
 <div class="highlight"><pre><span></span><code><span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">owned_state_manager</span><span class="p">()</span>
 <span class="n">state</span><span class="o">.</span><span class="n">scriptIDs</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;latin&quot;</span><span class="p">,</span> <span class="s2">&quot;owned&quot;</span><span class="p">,</span> <span class="s2">&quot;latin&quot;</span><span class="p">]</span>
 <span class="k">assert</span> <span class="n">state</span><span class="o">.</span><span class="n">scriptOrder</span> <span class="ow">is</span> <span class="kc">None</span>
@@ -2869,6 +2930,7 @@ NSNotFound value, <code>2**63 - 1</code>, rather than <code>-1</code> or a new a
 categories, the algorithm assigns Icon, SF-Symbol, Private Use and Corner
 successive terminal positions. Their exact spellings matter.</p>
 <!-- example: glyport-manager-category-ranks -->
+
 <div class="highlight"><pre><span></span><code><span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">owned_state_manager</span><span class="p">()</span>
 <span class="n">state</span><span class="o">.</span><span class="n">categories</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;Wrong list&quot;</span><span class="p">]</span>
 <span class="n">state</span><span class="o">.</span><span class="n">sidebarCategories</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;Mark&quot;</span><span class="p">,</span> <span class="s2">&quot;Icon&quot;</span><span class="p">,</span> <span class="s2">&quot;Letter&quot;</span><span class="p">,</span> <span class="s2">&quot;Mark&quot;</span><span class="p">]</span>
@@ -2885,6 +2947,7 @@ useful when diagnosing a view whose raw category list and cached order disagree.
 The experiment observes that state; it does not recommend assigning private
 cache fields in an application.</p>
 <!-- example: glyport-manager-retained-ranks -->
+
 <div class="highlight"><pre><span></span><code><span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">owned_state_manager</span><span class="p">()</span>
 <span class="n">state</span><span class="o">.</span><span class="n">scriptIDs</span><span class="p">,</span> <span class="n">state</span><span class="o">.</span><span class="n">sidebarCategories</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;latin&quot;</span><span class="p">],</span> <span class="p">[</span><span class="s2">&quot;Letter&quot;</span><span class="p">]</span>
 <span class="k">assert</span> <span class="n">manager</span><span class="o">.</span><span class="n">indexOfObjectInScripts_</span><span class="p">(</span><span class="s2">&quot;latin&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span>
@@ -2912,6 +2975,7 @@ configures the then-current queue, then replaces name2Group. It does not load
 glyph data, create sidebar groups or register an observer. name2Group is not
 name2Info.</p>
 <!-- example: glyport-manager-debug-initial -->
+
 <div class="highlight"><pre><span></span><code><span class="n">provider</span><span class="p">,</span> <span class="n">manager</span> <span class="o">=</span> <span class="n">ManagerPrimitives</span><span class="p">(),</span> <span class="n">GSGlyphsInfo</span><span class="o">.</span><span class="n">alloc</span><span class="p">()</span>
 <span class="k">with</span> <span class="n">using_info_provider</span><span class="p">(</span><span class="n">provider</span><span class="p">):</span>
     <span class="k">assert</span> <span class="n">manager</span><span class="o">.</span><span class="n">initDebug</span><span class="p">()</span> <span class="ow">is</span> <span class="n">manager</span>
@@ -2928,6 +2992,7 @@ name2Info.</p>
 local URL, rank cache and observer flag survive. Changing the explicit provider
 changes the primitives used by later source operations.</p>
 <!-- example: glyport-manager-debug-reinitialize -->
+
 <div class="highlight"><pre><span></span><code><span class="n">old_provider</span><span class="p">,</span> <span class="n">provider</span> <span class="o">=</span> <span class="n">ManagerPrimitives</span><span class="p">(</span><span class="s2">&quot;first&quot;</span><span class="p">),</span> <span class="n">ManagerPrimitives</span><span class="p">(</span><span class="s2">&quot;second&quot;</span><span class="p">)</span>
 <span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">owned_state_manager</span><span class="p">(</span><span class="n">old_provider</span><span class="p">)</span>
 <span class="n">url</span><span class="p">,</span> <span class="n">old_groups</span> <span class="o">=</span> <span class="nb">object</span><span class="p">(),</span> <span class="p">{</span><span class="s2">&quot;old&quot;</span><span class="p">:</span> <span class="nb">object</span><span class="p">()}</span>
@@ -2954,6 +3019,7 @@ changes the primitives used by later source operations.</p>
 precomputed parsed result. The parser installs its row/name/Unicode containers
 while retaining the group dictionary created by debug initialization.</p>
 <!-- example: glyport-manager-debug-base-adoption -->
+
 <div class="highlight"><pre><span></span><code><span class="n">provider</span><span class="p">,</span> <span class="n">manager</span> <span class="o">=</span> <span class="n">ManagerPrimitives</span><span class="p">(),</span> <span class="n">GSGlyphsInfo</span><span class="o">.</span><span class="n">alloc</span><span class="p">()</span>
 <span class="k">with</span> <span class="n">using_info_provider</span><span class="p">(</span><span class="n">provider</span><span class="p">):</span>
     <span class="n">manager</span><span class="o">.</span><span class="n">initDebug</span><span class="p">()</span>
@@ -2978,6 +3044,7 @@ native row-prefix/recovery behavior can still refuse as an unsupported
 capability; an arbitrary malformed string is not evidence of an ordinary
 parser error.</p>
 <!-- example: glyport-manager-debug-base-failure -->
+
 <div class="highlight"><pre><span></span><code><span class="n">provider</span><span class="p">,</span> <span class="n">manager</span> <span class="o">=</span> <span class="n">ManagerPrimitives</span><span class="p">(),</span> <span class="n">GSGlyphsInfo</span><span class="o">.</span><span class="n">alloc</span><span class="p">()</span>
 <span class="k">with</span> <span class="n">using_info_provider</span><span class="p">(</span><span class="n">provider</span><span class="p">):</span>
     <span class="n">manager</span><span class="o">.</span><span class="n">initDebug</span><span class="p">()</span>
@@ -3001,6 +3068,7 @@ parser error.</p>
 replacement. A missing queue primitive is an explicit capability gap, not a
 successful empty initialization.</p>
 <!-- example: glyport-manager-debug-partial-failure -->
+
 <div class="highlight"><pre><span></span><code><span class="n">provider</span> <span class="o">=</span> <span class="n">ManagerPrimitives</span><span class="p">()</span>
 <span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">owned_state_manager</span><span class="p">(</span><span class="n">provider</span><span class="p">)</span>
 <span class="n">groups</span> <span class="o">=</span> <span class="n">state</span><span class="o">.</span><span class="n">name2Group</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;keep&quot;</span><span class="p">:</span> <span class="nb">object</span><span class="p">()}</span>
@@ -3032,6 +3100,7 @@ queued summaries/linking from the earlier lifecycle setup. Only the individual
 resource/queue primitives come from that setup. Observer registration follows
 the final queue drain.</p>
 <!-- example: glyport-manager-shared-drain-register -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_lifecycle</span><span class="p">()</span> <span class="k">as</span> <span class="p">(</span><span class="n">provider</span><span class="p">,</span> <span class="n">url</span><span class="p">,</span> <span class="n">data</span><span class="p">):</span>
     <span class="n">manager</span> <span class="o">=</span> <span class="n">GSGlyphsInfo</span><span class="o">.</span><span class="n">sharedManager</span><span class="p">()</span>
     <span class="n">state</span> <span class="o">=</span> <span class="n">manager</span><span class="o">.</span><span class="n">_lifecycle</span>
@@ -3054,6 +3123,7 @@ the final queue drain.</p>
 URL and state identity. Flag3 already has the low bit set, so registration is
 skipped. Exact-1 removal is a different condition, shown next.</p>
 <!-- example: glyport-manager-shared-existing-state -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_lifecycle</span><span class="p">()</span> <span class="k">as</span> <span class="p">(</span><span class="n">provider</span><span class="p">,</span> <span class="n">url</span><span class="p">,</span> <span class="n">data</span><span class="p">):</span>
     <span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">owned_state_manager</span><span class="p">(</span><span class="n">provider</span><span class="p">)</span>
     <span class="n">state</span><span class="o">.</span><span class="n">localURL</span><span class="p">,</span> <span class="n">state</span><span class="o">.</span><span class="n">observer_flag</span> <span class="o">=</span> <span class="n">url</span><span class="p">,</span> <span class="mi">3</span>
@@ -3071,6 +3141,7 @@ It removes the current global shared receiver, which need not be the original
 receiver. Every successful path then sends the explicit superclass primitive.
 The fixture records this dispatch without performing native destruction.</p>
 <!-- example: glyport-manager-dealloc-current-shared -->
+
 <div class="highlight"><pre><span></span><code><span class="n">provider</span> <span class="o">=</span> <span class="n">ManagerPrimitives</span><span class="p">()</span>
 <span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">owned_state_manager</span><span class="p">(</span><span class="n">provider</span><span class="p">)</span>
 <span class="n">current</span> <span class="o">=</span> <span class="nb">object</span><span class="p">()</span>
@@ -3093,6 +3164,7 @@ The fixture records this dispatch without performing native destruction.</p>
 <p>Failure order matters for recovery. The superclass primitive must not run after
 a failing observer-removal primitive; unrelated state remains available.</p>
 <!-- example: glyport-manager-dealloc-failure -->
+
 <div class="highlight"><pre><span></span><code><span class="n">provider</span> <span class="o">=</span> <span class="n">ManagerPrimitives</span><span class="p">()</span>
 <span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">owned_state_manager</span><span class="p">(</span><span class="n">provider</span><span class="p">)</span>
 <span class="n">state</span><span class="o">.</span><span class="n">observer_flag</span> <span class="o">=</span> <span class="mi">1</span>
@@ -3118,6 +3190,7 @@ creates and publishes a CF dictionary, then loads rows in order. Each nonnil
 graphics font is stored before its release. Missing files leave prior successful
 entries intact. The result below is an owned sized-font token.</p>
 <!-- example: glyport-manager-font-duplicates -->
+
 <div class="highlight"><pre><span></span><code><span class="n">provider</span> <span class="o">=</span> <span class="n">ManagerPrimitives</span><span class="p">()</span>
 <span class="n">first</span><span class="p">,</span> <span class="n">second</span> <span class="o">=</span> <span class="nb">object</span><span class="p">(),</span> <span class="nb">object</span><span class="p">()</span>
 <span class="n">provider</span><span class="o">.</span><span class="n">rows</span> <span class="o">=</span> <span class="p">[</span>
@@ -3141,6 +3214,7 @@ entries intact. The result below is an owned sized-font token.</p>
 uses the surviving nonnil cache; merely fixing the provider input does not
 restart enumeration.</p>
 <!-- example: glyport-manager-font-partial-cache -->
+
 <div class="highlight"><pre><span></span><code><span class="n">provider</span><span class="p">,</span> <span class="n">font</span> <span class="o">=</span> <span class="n">ManagerPrimitives</span><span class="p">(),</span> <span class="nb">object</span><span class="p">()</span>
 <span class="n">provider</span><span class="o">.</span><span class="n">rows</span> <span class="o">=</span> <span class="p">[[</span><span class="s2">&quot;latin&quot;</span><span class="p">,</span> <span class="s2">&quot;first&quot;</span><span class="p">],</span> <span class="p">[</span><span class="s2">&quot;greek&quot;</span><span class="p">,</span> <span class="s2">&quot;broken&quot;</span><span class="p">]]</span>
 <span class="n">provider</span><span class="o">.</span><span class="n">font_files</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;first&quot;</span><span class="p">:</span> <span class="n">font</span><span class="p">,</span> <span class="s2">&quot;broken&quot;</span><span class="p">:</span> <span class="ne">RuntimeError</span><span class="p">(</span><span class="s2">&quot;owned font failure&quot;</span><span class="p">)}</span>
@@ -3164,6 +3238,7 @@ restart enumeration.</p>
 the old dictionary or its values. The earlier per-font releases remain recorded;
 there is no invented extra ownership operation.</p>
 <!-- example: glyport-manager-font-invalidate -->
+
 <div class="highlight"><pre><span></span><code><span class="n">provider</span><span class="p">,</span> <span class="n">first</span><span class="p">,</span> <span class="n">second</span> <span class="o">=</span> <span class="n">ManagerPrimitives</span><span class="p">(),</span> <span class="nb">object</span><span class="p">(),</span> <span class="nb">object</span><span class="p">()</span>
 <span class="n">provider</span><span class="o">.</span><span class="n">rows</span><span class="p">,</span> <span class="n">provider</span><span class="o">.</span><span class="n">font_files</span> <span class="o">=</span> <span class="p">[[</span><span class="s2">&quot;latin&quot;</span><span class="p">,</span> <span class="s2">&quot;first&quot;</span><span class="p">]],</span> <span class="p">{</span><span class="s2">&quot;first&quot;</span><span class="p">:</span> <span class="n">first</span><span class="p">}</span>
 <span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">owned_state_manager</span><span class="p">(</span><span class="n">provider</span><span class="p">)</span>
@@ -3184,6 +3259,7 @@ there is no invented extra ownership operation.</p>
 <p>An explicit empty list is a fixture choice; it does not authorize a missing
 defaults or CF primitive to succeed. No framework is imported to fill that gap.</p>
 <!-- example: glyport-manager-font-missing-primitive -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_placeholder_cache</span><span class="p">(),</span> <span class="n">using_info_provider</span><span class="p">(</span><span class="nb">object</span><span class="p">()):</span>
     <span class="k">try</span><span class="p">:</span>
         <span class="n">GSGlyphsInfo</span><span class="o">.</span><span class="n">fontForScript_size_</span><span class="p">(</span><span class="s2">&quot;latin&quot;</span><span class="p">,</span> <span class="mi">10</span><span class="p">)</span>
@@ -3205,6 +3281,7 @@ defaults or CF primitive to succeed. No framework is imported to fill that gap.<
 the provider current at that call. A populated cache does not retain the first
 call's provider as an implicit default.</p>
 <!-- example: glyport-manager-font-current-provider -->
+
 <div class="highlight"><pre><span></span><code><span class="n">first</span><span class="p">,</span> <span class="n">second</span><span class="p">,</span> <span class="n">font</span> <span class="o">=</span> <span class="n">ManagerPrimitives</span><span class="p">(</span><span class="s2">&quot;first&quot;</span><span class="p">),</span> <span class="n">ManagerPrimitives</span><span class="p">(</span><span class="s2">&quot;second&quot;</span><span class="p">),</span> <span class="nb">object</span><span class="p">()</span>
 <span class="n">first</span><span class="o">.</span><span class="n">rows</span><span class="p">,</span> <span class="n">first</span><span class="o">.</span><span class="n">font_files</span> <span class="o">=</span> <span class="p">[[</span><span class="s2">&quot;latin&quot;</span><span class="p">,</span> <span class="s2">&quot;owned&quot;</span><span class="p">]],</span> <span class="p">{</span><span class="s2">&quot;owned&quot;</span><span class="p">:</span> <span class="n">font</span><span class="p">}</span>
 <span class="k">class</span><span class="w"> </span><span class="nc">AnotherManager</span><span class="p">(</span><span class="n">GSGlyphsInfo</span><span class="p">):</span>
@@ -3222,6 +3299,7 @@ call's provider as an implicit default.</p>
 <p>An unrelated or differently capitalized key leaves the pointer alone. The exact
 key dispatches the overridable invalidation selector and performs no font load.</p>
 <!-- example: glyport-manager-observer-key -->
+
 <div class="highlight"><pre><span></span><code><span class="n">provider</span><span class="p">,</span> <span class="n">font</span> <span class="o">=</span> <span class="n">ManagerPrimitives</span><span class="p">(),</span> <span class="nb">object</span><span class="p">()</span>
 <span class="n">provider</span><span class="o">.</span><span class="n">rows</span><span class="p">,</span> <span class="n">provider</span><span class="o">.</span><span class="n">font_files</span> <span class="o">=</span> <span class="p">[[</span><span class="s2">&quot;latin&quot;</span><span class="p">,</span> <span class="s2">&quot;owned&quot;</span><span class="p">]],</span> <span class="p">{</span><span class="s2">&quot;owned&quot;</span><span class="p">:</span> <span class="n">font</span><span class="p">}</span>
 <span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">owned_state_manager</span><span class="p">(</span><span class="n">provider</span><span class="p">)</span>
@@ -3247,6 +3325,7 @@ operations; an owned Python token is not a usable native font.</p>
 presentation return value. The error below is an owned InfoError subclass;
 native NSError identity and localization remain unqualified.</p>
 <!-- example: glyport-manager-error-presentation -->
+
 <div class="highlight"><pre><span></span><code><span class="n">provider</span> <span class="o">=</span> <span class="n">ManagerPrimitives</span><span class="p">()</span>
 <span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">owned_state_manager</span><span class="p">(</span><span class="n">provider</span><span class="p">)</span>
 <span class="k">assert</span> <span class="n">manager</span><span class="o">.</span><span class="n">reportInfoError</span><span class="p">()</span> <span class="ow">is</span> <span class="kc">None</span>
@@ -3263,6 +3342,7 @@ native NSError identity and localization remain unqualified.</p>
 primitive result is ignored; the manager still returns true after that call.
 Other options do not read userInfo or require a reveal primitive.</p>
 <!-- example: glyport-manager-recovery-options -->
+
 <div class="highlight"><pre><span></span><code><span class="n">provider</span> <span class="o">=</span> <span class="n">ManagerPrimitives</span><span class="p">()</span>
 <span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">owned_state_manager</span><span class="p">(</span><span class="n">provider</span><span class="p">)</span>
 <span class="k">for</span> <span class="n">code</span> <span class="ow">in</span> <span class="p">[</span><span class="mh">0x2AE2</span><span class="p">,</span> <span class="mh">0x8702</span><span class="p">]:</span>
@@ -3283,6 +3363,7 @@ Other options do not read userInfo or require a reveal primitive.</p>
 option. A dynamic error can therefore select0x8702 on the second read. This
 experiment exposes that order instead of caching or normalizing the first code.</p>
 <!-- example: glyport-manager-recovery-repeated-code -->
+
 <div class="highlight"><pre><span></span><code><span class="n">provider</span> <span class="o">=</span> <span class="n">ManagerPrimitives</span><span class="p">()</span>
 <span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">owned_state_manager</span><span class="p">(</span><span class="n">provider</span><span class="p">)</span>
 <span class="n">events</span><span class="p">,</span> <span class="n">codes</span> <span class="o">=</span> <span class="p">[],</span> <span class="nb">iter</span><span class="p">([</span><span class="mi">0</span><span class="p">,</span> <span class="mh">0x8702</span><span class="p">])</span>
@@ -3307,6 +3388,7 @@ experiment exposes that order instead of caching or normalizing the first code.<
 working directory. A failing workspace primitive propagates before a successful
 return. No real file-viewer action occurs in this owned experiment.</p>
 <!-- example: glyport-manager-recovery-nil-failure -->
+
 <div class="highlight"><pre><span></span><code><span class="n">provider</span> <span class="o">=</span> <span class="n">ManagerPrimitives</span><span class="p">()</span>
 <span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">owned_state_manager</span><span class="p">(</span><span class="n">provider</span><span class="p">)</span>
 <span class="n">error</span> <span class="o">=</span> <span class="n">SimpleNamespace</span><span class="p">(</span><span class="n">code</span><span class="o">=</span><span class="k">lambda</span><span class="p">:</span> <span class="mh">0x2AE2</span><span class="p">,</span> <span class="n">userInfo</span><span class="o">=</span><span class="k">lambda</span><span class="p">:</span> <span class="kc">None</span><span class="p">)</span>

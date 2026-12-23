@@ -593,6 +593,62 @@
   
   
     <li class="md-nav__item">
+      <a href="whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="ui.html" class="md-nav__link">
         
   
@@ -2312,43 +2368,44 @@
                   
 
 <h1 id="choose-the-original-node-duplication-scope-explicitly">Choose the original node-duplication scope explicitly</h1>
-<p>Scriptmix now exposes three distinct Node Duplicator actions. They use App's
-guarded <code>node_duplicator_native.duplicate_selected_nodes</code> entry point, introduced
-in the matching <code>0.2.26.dev333</code> artifact. Older rescued adapters lack that name.
-Keep the separate <strong>Node Duplicator</strong> panel for its per-glyph reference selection,
-preview and declared-master controls.</p>
+<p>Select on-curve nodes. Open <strong>Scripts → Contours → Node Editor</strong> in
+<a href="../packages/scriptmix.html">Scriptmix</a>. Choose a tab and preview the changes
+before you apply them.</p>
 <table>
 <thead>
 <tr>
-<th>Menu action in Contours</th>
-<th>Source policy</th>
+<th>Former command</th>
+<th>Tab</th>
+<th>Setting or action</th>
 </tr>
 </thead>
 <tbody>
 <tr>
+<td>Node Duplicator</td>
+<td>Per glyph</td>
+<td>Choose the reference selection and masters for each glyph.</td>
+</tr>
+<tr>
 <td>Duplicate Nodes All Foreground Layers</td>
-<td>Broadcast the first selected layer's on-curve indices to every stored foreground layer of each selected parent occurrence.</td>
+<td>Duplicate nodes</td>
+<td>Set <strong>Layers</strong> to <strong>All foreground layers</strong>.</td>
 </tr>
 <tr>
 <td>Duplicate Nodes Current Layer</td>
-<td>Copy selected on-curves in the first selected layer only.</td>
+<td>Duplicate nodes</td>
+<td>Set <strong>Layers</strong> to <strong>Current layer</strong>.</td>
 </tr>
 <tr>
 <td>Duplicate Nodes with Two Handles</td>
-<td>First selected layer only; insert two coincident controls and a copied curve endpoint per selected on-curve.</td>
+<td>Two handles</td>
+<td>Insert two coincident handles and a copy of each selected endpoint in the first selected layer.</td>
 </tr>
 </tbody>
 </table>
-<p>The two-handle source's filename says “all masters”, but its body has no
-all-master loop. The actions preserve that distinction. All-layer mode retains
-auxiliary-layer identities and repeated parents; two layers with the same name
-remain separate targets. Missing target path/node indices are reported.</p>
-<p>These are immediate actions. Select nodes, activate the appropriate Font or
-Glyph window, and run the chosen menu entry. A broadcast that includes owners
-outside the active Glyph canvas is refused before staging; activate the Font
-window for that edit. Queued glyph ids are disclosed without clearing them.
-Automatic dependants, shared owners, hinted topology and unsupported generated
-or control mappings have explicit refusals.</p>
+<p>All foreground layers uses the same contour and node indices across layers.
+Check the node order first. Layers with the same name remain separate targets.
+The tool reports missing indices. If an edit reaches beyond the active Glyph
+window, activate the Font window first.</p>
 <p>The following experiments execute the actual immutable App planning engine.
 They use invented node/layer identities and metadata, with no FontLab, Qt,
 framework, font, preference or document access. They do not establish native
@@ -2359,6 +2416,7 @@ parent;20/21 share another. The occurrence list selects the first parent twice.
 Only node1 in the first selected layer supplies the reference selection.
 The native adapter keeps display names separately from these stable identities.</p>
 <!-- setup: original-node-owned-source -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">dataclasses</span><span class="w"> </span><span class="kn">import</span> <span class="n">replace</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlabapp.node_duplicator</span><span class="w"> </span><span class="kn">import</span> <span class="n">Node</span><span class="p">,</span> <span class="n">Path</span><span class="p">,</span> <span class="n">Layer</span><span class="p">,</span> <span class="n">Source</span><span class="p">,</span> <span class="n">plan</span>
 
@@ -2378,6 +2436,7 @@ of the second receive one, even though they have no independent selected node.
 The source graph remains unchanged. History enrollment can deduplicate owners;
 the operation program must retain repeated occurrences.</p>
 <!-- example: original-node-all-occurrences -->
+
 <div class="highlight"><pre><span></span><code><span class="n">source</span> <span class="o">=</span> <span class="n">owned_source</span><span class="p">()</span>
 <span class="n">result</span> <span class="o">=</span> <span class="n">plan</span><span class="p">(</span><span class="n">source</span><span class="p">,</span> <span class="s2">&quot;all&quot;</span><span class="p">)</span>
 <span class="k">assert</span> <span class="n">result</span><span class="o">.</span><span class="n">inserted</span> <span class="o">==</span> <span class="mi">6</span>
@@ -2392,6 +2451,7 @@ and a curve endpoint copied from the target. The copied endpoint keeps its name,
 coordinates and properties; the new controls do not pretend to be copies.
 Only the first selected layer changes in either mode.</p>
 <!-- example: original-node-current-and-handles -->
+
 <div class="highlight"><pre><span></span><code><span class="n">source</span> <span class="o">=</span> <span class="n">owned_source</span><span class="p">()</span>
 <span class="n">current</span><span class="p">,</span> <span class="n">handles</span> <span class="o">=</span> <span class="n">plan</span><span class="p">(</span><span class="n">source</span><span class="p">,</span> <span class="s2">&quot;current&quot;</span><span class="p">),</span> <span class="n">plan</span><span class="p">(</span><span class="n">source</span><span class="p">,</span> <span class="s2">&quot;handles&quot;</span><span class="p">)</span>
 <span class="k">assert</span> <span class="n">current</span><span class="o">.</span><span class="n">inserted</span> <span class="o">==</span> <span class="mi">1</span> <span class="ow">and</span> <span class="n">handles</span><span class="o">.</span><span class="n">inserted</span> <span class="o">==</span> <span class="mi">3</span>
@@ -2412,6 +2472,7 @@ every target to have identical topology. Here one target has no path and another
 has too few nodes. Both skips retain their target identities and exact indices;
 the native result window supplies captured glyph/layer names alongside them.</p>
 <!-- example: original-node-missing-targets -->
+
 <div class="highlight"><pre><span></span><code><span class="n">source</span> <span class="o">=</span> <span class="n">owned_source</span><span class="p">()</span>
 <span class="n">layers</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">source</span><span class="o">.</span><span class="n">layers</span><span class="p">)</span>
 <span class="n">layers</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="n">replace</span><span class="p">(</span><span class="n">layers</span><span class="p">[</span><span class="mi">2</span><span class="p">],</span> <span class="n">paths</span><span class="o">=</span><span class="p">())</span>
@@ -2428,6 +2489,7 @@ asks for nodes when none are selected. Current mode uses the original truth of
 the entire selection; handle mode has no corresponding message branch.
 All three produce no insertions in this owned example.</p>
 <!-- example: original-node-empty-selection -->
+
 <div class="highlight"><pre><span></span><code><span class="n">source</span> <span class="o">=</span> <span class="n">replace</span><span class="p">(</span><span class="n">owned_source</span><span class="p">(),</span> <span class="n">selection</span><span class="o">=</span><span class="p">(),</span> <span class="n">any_selection</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 <span class="n">all_layers</span> <span class="o">=</span> <span class="n">plan</span><span class="p">(</span><span class="n">source</span><span class="p">,</span> <span class="s2">&quot;all&quot;</span><span class="p">)</span>
 <span class="n">current</span> <span class="o">=</span> <span class="n">plan</span><span class="p">(</span><span class="n">source</span><span class="p">,</span> <span class="s2">&quot;current&quot;</span><span class="p">)</span>

@@ -604,6 +604,62 @@
   
   
     <li class="md-nav__item">
+      <a href="whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="ui.html" class="md-nav__link">
         
   
@@ -3090,7 +3146,7 @@
 document. Use <code>Glyphs.glyphInfoForName(..., font=font)</code> or the Unicode method when
 you explicitly choose a font. Omitting the font selects the shared manager; it
 does not mean the current font. These routes return the selected manager's result.</p>
-<p>This guide describes private Glyport source checkpoint
+<p>This guide describes Glyport source checkpoint
 <code>5a54b4b681f3a5cf1d80830c57204c4b36e92711</code>. Matching Echopy producer
 provenance is qualified separately from these authored source examples.
 Owned Python examples qualify the source contracts below. Fresh ordinary
@@ -3226,6 +3282,7 @@ Replacing the document's selected manager affects later reads, while a retained
 old view continues to describe its original record. A returned nil is returned
 as nil; it is not permission to query another font.</p>
 <!-- example: glyport-manager-document-selection -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSGlyphsInfo</span>
 
 <span class="n">first</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">owned_manager</span><span class="p">(</span><span class="s2">&quot;First document&quot;</span><span class="p">)</span>
@@ -3249,6 +3306,7 @@ as nil; it is not permission to query another font.</p>
 A local miss can return the shared index's same view. A name fill changes the
 shared record's production cell; copies taken before that fill retain nil.</p>
 <!-- example: glyport-manager-raw-copy -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">copy</span><span class="w"> </span><span class="kn">import</span> <span class="n">copy</span><span class="p">,</span> <span class="n">deepcopy</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSGlyphsInfo</span>
 
@@ -3271,6 +3329,7 @@ shared record's production cell; copies taken before that fill retain nil.</p>
 preserves raw case, group, groupIdx and direction, while the property applies
 the selected record and enabled stored overlays. Neither read refreshes the glyph.</p>
 <!-- example: glyport-manager-frozen-constructor -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">UnsupportedCapability</span>
 
 <span class="n">manager</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">owned_manager</span><span class="p">()</span>
@@ -3302,6 +3361,7 @@ flags are <code>storeCase</code>, <code>storeGroup</code>, <code>storeScript</co
 its overlay. Keep-name categories and earlier explicit refusals have their own
 branches; do not infer a universal overlay result from this owned letter case.</p>
 <!-- example: glyport-manager-six-overlays -->
+
 <div class="highlight"><pre><span></span><code><span class="n">manager</span><span class="p">,</span> <span class="n">record</span> <span class="o">=</span> <span class="n">owned_manager</span><span class="p">()</span>
 <span class="n">exports</span><span class="p">,</span> <span class="n">font</span> <span class="o">=</span> <span class="n">owned_exports</span><span class="p">(</span><span class="n">manager</span><span class="p">)</span>
 <span class="n">glyph</span> <span class="o">=</span> <span class="n">font</span><span class="o">.</span><span class="n">glyphs</span><span class="p">[</span><span class="s2">&quot;A&quot;</span><span class="p">]</span>
@@ -3323,6 +3383,7 @@ enabled direction flag off resolves and stores the selected direction, and a
 detached direction reset refuses. Raw direction accepts owned integers 0–255;
 bool and arbitrary bridge coercions are outside these scalar setters.</p>
 <!-- example: glyport-manager-group-direction-reset -->
+
 <div class="highlight"><pre><span></span><code><span class="n">manager</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">owned_manager</span><span class="p">()</span>
 <span class="n">exports</span><span class="p">,</span> <span class="n">font</span> <span class="o">=</span> <span class="n">owned_exports</span><span class="p">(</span><span class="n">manager</span><span class="p">)</span>
 <span class="n">glyph</span> <span class="o">=</span> <span class="n">font</span><span class="o">.</span><span class="n">glyphs</span><span class="p">[</span><span class="s2">&quot;A&quot;</span><span class="p">]</span>
@@ -3351,6 +3412,7 @@ explicit unavailable capabilities where the input does not establish them.
 Outline components and Unicode NFD do not supply those recipes. Description,
 stored production and raw primary/legacy Unicode remain separate contracts.</p>
 <!-- example: glyport-manager-public-unknown -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">UnsupportedCapability</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSGlyphsInfo</span>
 
@@ -3424,6 +3486,7 @@ formatting does not call its <code>__format__</code>; Glyphs4 f-string formattin
 Four is minimum width, not a scalar validator. Negative/huge integers retain
 wrapper spelling. Wrong-version keywords fail ordinary Python binding.</p>
 <!-- example: glyport-manager-profile-signatures -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">inspect</span>
 
 <span class="n">manager</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">owned_manager</span><span class="p">()</span>
@@ -3448,6 +3511,7 @@ wrapper spelling. Wrong-version keywords fail ordinary Python binding.</p>
 received object. This tests the real wrapper before metadata input validation;
 it does not claim arbitrary bridge objects are valid raw Unicode keys.</p>
 <!-- example: glyport-manager-profile-format-forward -->
+
 <div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Recorder</span><span class="p">:</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">glyphInfoForUnicode_</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">value</span><span class="p">):</span>
         <span class="k">return</span> <span class="n">value</span>
@@ -3496,6 +3560,7 @@ only the latter's host constructors with owned inert objects. It invokes neither
 a real backend nor a Qt/application/framework API. Context closure closes the
 owned bridge. Production scripts obtain their provider from the execution host.</p>
 <!-- example: glyport-manager-provider-profiles -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">unittest.mock</span><span class="w"> </span><span class="kn">import</span> <span class="n">patch</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">inspect</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport</span><span class="w"> </span><span class="kn">import</span> <span class="n">ExecutionContext</span>
@@ -3554,6 +3619,7 @@ Custom description, group and legacy Unicode are not merge fields; fresh known
 nil/zero defaults differ from unknown maintained public data. Reused records can
 remain addressable in dictionaries without being appended again to a row list.</p>
 <!-- example: glyport-manager-custom-partial-failure -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">tempfile</span><span class="w"> </span><span class="kn">import</span> <span class="n">TemporaryDirectory</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimpleNamespace</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSGlyphsInfo</span>
@@ -3588,6 +3654,7 @@ Finalization also computes qualified base strings and reference fields; private
 Arabic fallback marks and fraction resources remain unavailable when unknown.
 It is a source-order mutation, not a generally repeatable reset or transaction.</p>
 <!-- example: glyport-manager-custom-finalize -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">copy</span><span class="w"> </span><span class="kn">import</span> <span class="n">copy</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">tempfile</span><span class="w"> </span><span class="kn">import</span> <span class="n">TemporaryDirectory</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimpleNamespace</span>
@@ -3622,6 +3689,7 @@ order, Finder aliases, arbitrary NSString/NSURL conversions and other filesystem
 domains remain separate. This example uses a private temporary directory with one
 matching file; it does not assume order among multiple directory entries.</p>
 <!-- example: glyport-manager-custom-discovery -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">tempfile</span><span class="w"> </span><span class="kn">import</span> <span class="n">TemporaryDirectory</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSGlyphsInfo</span>
 
@@ -3683,6 +3751,7 @@ Localization, nil collection handling, filesystem enumeration and empty image
 directories have explicit fixture policies. This qualifies those algorithms,
 that schedule and those inputs only; it supplies no proprietary embedded lists.</p>
 <!-- setup: glyport-local-lifecycle -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">contextlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">contextmanager</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimpleNamespace</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSGlyphsInfo</span>
@@ -3803,6 +3872,7 @@ it overrides none of them. The two queues and their completed jobs belong to
 the invented sequential scheduler above. A successful constructor says nothing
 about native resource availability.</p>
 <!-- example: glyport-local-connected-constructor -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_lifecycle</span><span class="p">()</span> <span class="k">as</span> <span class="p">(</span><span class="n">provider</span><span class="p">,</span> <span class="n">url</span><span class="p">,</span> <span class="n">data</span><span class="p">):</span>
     <span class="n">receiver</span> <span class="o">=</span> <span class="n">GSGlyphsInfo</span><span class="o">.</span><span class="n">alloc</span><span class="p">()</span>
     <span class="n">manager</span> <span class="o">=</span> <span class="n">receiver</span><span class="o">.</span><span class="n">initWithLocalFile_</span><span class="p">(</span><span class="n">url</span><span class="p">)</span>
@@ -3829,6 +3899,7 @@ can update an existing indexed record without relisting it. Only listed rows
 receive fresh unsigned 32-bit indices and component finalization. Earlier views
 can remain canonical and addressable even when absent from the new row list.</p>
 <!-- example: glyport-local-reload-identity -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_lifecycle</span><span class="p">()</span> <span class="k">as</span> <span class="p">(</span><span class="n">provider</span><span class="p">,</span> <span class="n">url</span><span class="p">,</span> <span class="n">data</span><span class="p">):</span>
     <span class="n">manager</span> <span class="o">=</span> <span class="n">GSGlyphsInfo</span><span class="o">.</span><span class="n">alloc</span><span class="p">()</span><span class="o">.</span><span class="n">initWithLocalFile_</span><span class="p">(</span><span class="n">url</span><span class="p">)</span>
     <span class="n">index</span> <span class="o">=</span> <span class="n">manager</span><span class="o">.</span><span class="n">_index</span>
@@ -3864,6 +3935,7 @@ custom overrides do not merge. A malformed private parse leaves those manager
 containers untouched; custom parsing can retain completed earlier rows on failure.
 Neither scanner is a general XML normalizer or a proprietary GlyphData replacement.</p>
 <!-- example: glyport-local-base-custom-fields -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_lifecycle</span><span class="p">()</span> <span class="k">as</span> <span class="p">(</span><span class="n">provider</span><span class="p">,</span> <span class="n">url</span><span class="p">,</span> <span class="n">data</span><span class="p">):</span>
     <span class="n">manager</span> <span class="o">=</span> <span class="n">GSGlyphsInfo</span><span class="o">.</span><span class="n">alloc</span><span class="p">()</span><span class="o">.</span><span class="n">initWithLocalFile_</span><span class="p">(</span><span class="n">url</span><span class="p">)</span>
     <span class="n">base</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">parent</span> <span class="o">/</span> <span class="s2">&quot;base-owned.xml&quot;</span>
@@ -3894,6 +3966,7 @@ alone. A qualified failed parse writes its error (which can be nil). A false
 loader result with a nonnil error is presented by <code>loadGlyphInfo</code>, which then
 continues; an exception has a different control path.</p>
 <!-- example: glyport-local-error-slot-boundaries -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_lifecycle</span><span class="p">()</span> <span class="k">as</span> <span class="p">(</span><span class="n">provider</span><span class="p">,</span> <span class="n">url</span><span class="p">,</span> <span class="n">data</span><span class="p">):</span>
     <span class="n">manager</span> <span class="o">=</span> <span class="n">GSGlyphsInfo</span><span class="o">.</span><span class="n">alloc</span><span class="p">()</span><span class="o">.</span><span class="n">initWithLocalFile_</span><span class="p">(</span><span class="n">url</span><span class="p">)</span>
     <span class="n">old_names</span><span class="p">,</span> <span class="n">old_codes</span><span class="p">,</span> <span class="n">old_rows</span> <span class="o">=</span> <span class="n">manager</span><span class="o">.</span><span class="n">_index</span><span class="o">.</span><span class="n">names</span><span class="p">,</span> <span class="n">manager</span><span class="o">.</span><span class="n">_index</span><span class="o">.</span><span class="n">unicodes</span><span class="p">,</span> <span class="n">manager</span><span class="o">.</span><span class="n">_index</span><span class="o">.</span><span class="n">records</span>
@@ -3922,6 +3995,7 @@ failures and deferred callback failures propagate. A constructor does not drain
 pending work on an exceptional return. These subclasses inject failures at the
 actual public dispatch boundary; they do not claim a complete alternate loader.</p>
 <!-- example: glyport-local-typed-component-recovery -->
+
 <div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">MarkedFailure</span><span class="p">(</span><span class="n">GSGlyphsInfo</span><span class="p">):</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">updateComponentsInfos</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
         <span class="k">raise</span> <span class="n">InfoNativeException</span><span class="p">(</span><span class="s2">&quot;owned component failure&quot;</span><span class="p">)</span>
@@ -3935,6 +4009,7 @@ actual public dispatch boundary; they do not claim a complete alternate loader.<
     <span class="k">assert</span> <span class="n">manager</span><span class="o">.</span><span class="n">_index</span><span class="o">.</span><span class="n">records</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">index</span> <span class="o">==</span> <span class="mi">0</span>
 </code></pre></div>
 <!-- example: glyport-local-exception-keeps-pending -->
+
 <div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">OrdinaryFailure</span><span class="p">(</span><span class="n">GSGlyphsInfo</span><span class="p">):</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">updateComponentsInfos</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
         <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span><span class="s2">&quot;owned ordinary failure&quot;</span><span class="p">)</span>
@@ -3960,6 +4035,7 @@ adds <code>Conjunct</code> after <code>Halfform</code> when present, and removes
 field reads the current rows separately. A nil field requires an explicit
 collection policy; Python truthiness is not a substitute for Foundation KVC.</p>
 <!-- example: glyport-local-summary-current-rows -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp.info_lifecycle</span><span class="w"> </span><span class="kn">import</span> <span class="n">summarize</span>
 
 <span class="k">with</span> <span class="n">owned_lifecycle</span><span class="p">()</span> <span class="k">as</span> <span class="p">(</span><span class="n">provider</span><span class="p">,</span> <span class="n">url</span><span class="p">,</span> <span class="n">data</span><span class="p">):</span>
@@ -4012,6 +4088,7 @@ letters; each listed row receives its position as its index after generation.
 The summary runs at the intermediate barrier before those rows are appended,
 so its script list need not contain <code>han</code>.</p>
 <!-- example: glyport-generation-fixed-ranges-profiles -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_lifecycle</span><span class="p">()</span> <span class="k">as</span> <span class="p">(</span><span class="n">provider</span><span class="p">,</span> <span class="n">url</span><span class="p">,</span> <span class="n">data</span><span class="p">):</span>
     <span class="n">manager</span> <span class="o">=</span> <span class="n">GSGlyphsInfo</span><span class="o">.</span><span class="n">alloc</span><span class="p">()</span><span class="o">.</span><span class="n">initWithLocalFile_</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
     <span class="k">assert</span> <span class="n">manager</span> <span class="ow">is</span> <span class="ow">not</span> <span class="n">GSGlyphsInfo</span><span class="o">.</span><span class="n">sharedManager</span><span class="p">()</span>
@@ -4054,6 +4131,7 @@ name with another encoding does not. The final name map can therefore select
 a new row while the old encoding still selects the original row. Repeated bank
 entries remain distinct listed records; the last commit wins in both maps.</p>
 <!-- example: glyport-generation-collisions -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_lifecycle</span><span class="p">()</span> <span class="k">as</span> <span class="p">(</span><span class="n">provider</span><span class="p">,</span> <span class="n">url</span><span class="p">,</span> <span class="n">data</span><span class="p">):</span>
     <span class="n">provider</span><span class="o">.</span><span class="n">base</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span><span class="n">provider</span><span class="o">.</span><span class="n">base</span><span class="o">.</span><span class="n">read_text</span><span class="p">()</span> <span class="o">+</span>
         <span class="s1">&#39;&lt;glyph name=&quot;uni2FF0&quot; unicode=&quot;E000&quot; script=&quot;owned&quot; subCategory=&quot;Other&quot;/&gt;&#39;</span><span class="p">)</span>
@@ -4081,6 +4159,7 @@ name and Unicode maps. This invented reverse scheduler runs every callback and
 all fixed ranges, but finishes the last submitted job first. It demonstrates a
 second permitted order; it does not model concurrent native queue timing.</p>
 <!-- example: glyport-generation-chunk-completion -->
+
 <div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">ReverseQueue</span><span class="p">(</span><span class="n">OwnedQueue</span><span class="p">):</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">waitUntilAllOperationsAreFinished</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">events</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="s2">&quot;wait&quot;</span><span class="p">,</span> <span class="bp">self</span><span class="p">))</span>
@@ -4112,6 +4191,7 @@ Unicode NFD and checks their exact component-record identities. It exercises the
 complete operation even though the fixture stores only three syllable targets.
 Unicode NFD supplies an independent scalar oracle, not a proprietary recipe bank.</p>
 <!-- example: glyport-generation-hangul-tuples -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">unicodedata</span>
 
 <span class="k">with</span> <span class="n">owned_lifecycle</span><span class="p">()</span> <span class="k">as</span> <span class="p">(</span><span class="n">provider</span><span class="p">,</span> <span class="n">url</span><span class="p">,</span> <span class="n">data</span><span class="p">):</span>
@@ -4134,6 +4214,7 @@ old name list and removes only the <code>components</code> unavailable-field mar
 does not rerun general component finalization or rebuild unrelated caches.
 The following snapshot checks every existing raw field by identity.</p>
 <!-- example: glyport-generation-storage-preservation -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_lifecycle</span><span class="p">()</span> <span class="k">as</span> <span class="p">(</span><span class="n">provider</span><span class="p">,</span> <span class="n">url</span><span class="p">,</span> <span class="n">data</span><span class="p">):</span>
     <span class="n">manager</span> <span class="o">=</span> <span class="n">GSGlyphsInfo</span><span class="o">.</span><span class="n">alloc</span><span class="p">()</span><span class="o">.</span><span class="n">initWithLocalFile_</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
     <span class="n">raw</span> <span class="o">=</span> <span class="n">manager</span><span class="o">.</span><span class="n">_index</span><span class="o">.</span><span class="n">unicodes</span><span class="p">[</span><span class="s2">&quot;AC00&quot;</span><span class="p">]</span>
@@ -4156,6 +4237,7 @@ or Jamo in its Unicode map before execution changes the later component links.
 These direct map assignments are owned source controls; production callers
 should use their qualified loading path.</p>
 <!-- example: glyport-generation-hangul-current-index -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_lifecycle</span><span class="p">()</span> <span class="k">as</span> <span class="p">(</span><span class="n">provider</span><span class="p">,</span> <span class="n">url</span><span class="p">,</span> <span class="n">data</span><span class="p">):</span>
     <span class="n">manager</span> <span class="o">=</span> <span class="n">GSGlyphsInfo</span><span class="o">.</span><span class="n">alloc</span><span class="p">()</span><span class="o">.</span><span class="n">initWithLocalFile_</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
     <span class="n">old</span> <span class="o">=</span> <span class="n">manager</span><span class="o">.</span><span class="n">_index</span><span class="o">.</span><span class="n">unicodes</span><span class="p">[</span><span class="s2">&quot;AC00&quot;</span><span class="p">]</span>
@@ -4182,6 +4264,7 @@ the <code>AC01</code> component tuple. Its error escapes the wait; the earlier a
 and the unrelated later queue entry remain. The constructor's protected enqueue
 interval does not catch an error raised by a later callback.</p>
 <!-- example: glyport-generation-hangul-missing-queued -->
+
 <div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">MissingTrailing</span><span class="p">(</span><span class="n">GSGlyphsInfo</span><span class="p">):</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">glyphInfoForUnicode_</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">code</span><span class="p">):</span>
         <span class="k">return</span> <span class="kc">None</span> <span class="k">if</span> <span class="n">code</span> <span class="o">==</span> <span class="s2">&quot;11A8&quot;</span> <span class="k">else</span> <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="n">glyphInfoForUnicode_</span><span class="p">(</span><span class="n">code</span><span class="p">)</span>
@@ -4211,6 +4294,7 @@ callback. The constructor below fails during the Chinese intermediate barrier.
 It does not append any partially collected Chinese rows or drain the remaining
 jobs on unwind. The supplied base rows remain and later work stays queued.</p>
 <!-- example: glyport-generation-missing-bank -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">UnsupportedCapability</span>
 
 <span class="k">with</span> <span class="n">owned_lifecycle</span><span class="p">()</span> <span class="k">as</span> <span class="p">(</span><span class="n">provider</span><span class="p">,</span> <span class="n">url</span><span class="p">,</span> <span class="n">data</span><span class="p">):</span>

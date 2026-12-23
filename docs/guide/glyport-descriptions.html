@@ -604,6 +604,62 @@
   
   
     <li class="md-nav__item">
+      <a href="whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="ui.html" class="md-nav__link">
         
   
@@ -2568,6 +2624,7 @@ records; they do not load FontLab, edit fonts or qualify a native workflow.</p>
 <p>The exact record supplies the same description when reached through its alias
 or a synthesized Unicode spelling. The string is not derived from that spelling.</p>
 <!-- example: glyport-description-stored -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_glyphs</span><span class="p">(</span><span class="n">described_letters</span><span class="p">())</span> <span class="k">as</span> <span class="n">exports</span><span class="p">:</span>
     <span class="n">app</span> <span class="o">=</span> <span class="n">exports</span><span class="o">.</span><span class="n">Glyphs</span>
     <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;OwnedAlias&quot;</span><span class="p">,</span> <span class="s2">&quot;uni0041&quot;</span><span class="p">,</span> <span class="s2">&quot;A.alt&quot;</span><span class="p">):</span>
@@ -2579,6 +2636,7 @@ or a synthesized Unicode spelling. The string is not derived from that spelling.
 <p>A known parsed record without the attribute has nil description. Explicit empty
 text remains empty; neither case is replaced with a Unicode character name.</p>
 <!-- example: glyport-description-nil-empty -->
+
 <div class="highlight"><pre><span></span><code><span class="k">for</span> <span class="n">value</span> <span class="ow">in</span> <span class="p">(</span><span class="kc">None</span><span class="p">,</span> <span class="s2">&quot;&quot;</span><span class="p">):</span>
     <span class="n">rows</span> <span class="o">=</span> <span class="n">described_letters</span><span class="p">()</span>
     <span class="k">if</span> <span class="n">value</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
@@ -2592,6 +2650,7 @@ text remains empty; neither case is replaced with a Unicode character name.</p>
 <p>The Unicode route returns the selected raw record. Reading <code>desc</code> does not
 perform the separate ordinary-name production fill.</p>
 <!-- example: glyport-description-unicode-read -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_glyphs</span><span class="p">(</span><span class="n">described_letters</span><span class="p">())</span> <span class="k">as</span> <span class="n">exports</span><span class="p">:</span>
     <span class="n">info</span> <span class="o">=</span> <span class="n">exports</span><span class="o">.</span><span class="n">Glyphs</span><span class="o">.</span><span class="n">glyphInfoForUnicode</span><span class="p">(</span><span class="s2">&quot;0042&quot;</span><span class="p">)</span>
     <span class="k">assert</span> <span class="n">info</span><span class="o">.</span><span class="n">productionName</span> <span class="ow">is</span> <span class="kc">None</span>
@@ -2603,6 +2662,7 @@ perform the separate ordinary-name production fill.</p>
 descriptions from its components. A suffix wrapper can retain a nested compound.
 Exact whole-name hits and Indic donor replacement can select another seed.</p>
 <!-- example: glyport-description-selected-seed -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_glyphs</span><span class="p">(</span><span class="n">described_letters</span><span class="p">())</span> <span class="k">as</span> <span class="n">exports</span><span class="p">:</span>
     <span class="n">app</span> <span class="o">=</span> <span class="n">exports</span><span class="o">.</span><span class="n">Glyphs</span>
     <span class="k">assert</span> <span class="n">app</span><span class="o">.</span><span class="n">glyphInfoForName</span><span class="p">(</span><span class="s2">&quot;uni00410042&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">desc</span> <span class="o">==</span> <span class="s2">&quot;Owned first Ω&quot;</span>
@@ -2614,6 +2674,7 @@ Exact whole-name hits and Indic donor replacement can select another seed.</p>
 <p>The copy retains stored text. The property has no assignment operation; editing a
 glyph or its exported font is a different contract.</p>
 <!-- example: glyport-description-copy -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">copy</span><span class="w"> </span><span class="kn">import</span> <span class="n">copy</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">UnsupportedCapability</span>
 
@@ -2635,6 +2696,7 @@ glyph or its exported font is a different contract.</p>
 the <a href="glyport-managers.html#follow-document-ownership-and-retain-old-views">attached-glyph example</a>
 exercises that implemented entry path. A detached glyph's property refuses.</p>
 <!-- example: glyport-description-model-snapshot -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_glyphs</span><span class="p">(</span><span class="n">described_letters</span><span class="p">())</span> <span class="k">as</span> <span class="n">exports</span><span class="p">:</span>
     <span class="n">glyph</span> <span class="o">=</span> <span class="n">exports</span><span class="o">.</span><span class="n">GSGlyph</span><span class="p">(</span><span class="s2">&quot;A&quot;</span><span class="p">)</span>
     <span class="n">info</span> <span class="o">=</span> <span class="n">exports</span><span class="o">.</span><span class="n">GSGlyphInfo</span><span class="p">(</span><span class="n">glyph</span><span class="p">)</span>
@@ -2644,6 +2706,7 @@ exercises that implemented entry path. A detached glyph's property refuses.</p>
 <p>An arbitrary external object with no description contract is different from a
 known parsed record with a nil description. Do not turn that uncertainty into nil.</p>
 <!-- example: glyport-description-unknown-source -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimpleNamespace</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">UnsupportedCapability</span>
 
@@ -2668,7 +2731,8 @@ parent-aware manager, font/UI effects and native workflow remain unqualified.
 The owned reader and model constructor checks do not prove that whole script.
 Fresh matching archives, ordinary providers/consumers, native histories and
 saved/reopened outputs retain separate gates. Source-lock refresh, generated
-references, rendering, accessibility and publication remain held under D29/D30.
+references, rendering and accessibility remain held under D29/D30. Check the
+published site separately.
 See <a href="glyport-production.html">stored production</a>, <a href="glyport-compounds.html">compound metadata</a>
 and the <a href="../packages/glyport.html">Glyport package</a>.</p>
 

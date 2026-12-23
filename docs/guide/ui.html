@@ -14,7 +14,7 @@
         <link rel="canonical" href="https://fontlabcom.github.io/fontlab-python-docs/guide/ui.html">
       
       
-        <link rel="prev" href="whats-new-9-1.html">
+        <link rel="prev" href="dialog-help.html">
       
       
         <link rel="next" href="glyphs.html">
@@ -584,6 +584,62 @@
     
   
     What's new in FontLab 9.1 for Python
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
   
 
     
@@ -2453,6 +2509,7 @@ owner routes <code>finished</code> through Close, including Escape/reject. Retai
 <code>_completion_lifetime</code>: <code>close_script_dialog</code> uses that attribute when it stops
 terminal callbacks. Do not add a second <code>reject()</code> override that calls <code>close()</code>.</p>
 <!-- example: owned-dialog -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">PythonQt</span><span class="w"> </span><span class="kn">import</span> <span class="n">QtGui</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">fontlabapp.core.completion</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">script_completion</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">fontlabapp.core.scripting</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">scripting</span>
@@ -2492,6 +2549,7 @@ file chooser or macOS native sheet needs the same flags.</p>
 single value in a temporary INI file, synchronizes it, and reopens the same file.
 It never changes the process-wide default format or settings paths.</p>
 <!-- example: owned-settings -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">tempfile</span><span class="w"> </span><span class="kn">import</span> <span class="n">TemporaryDirectory</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">PythonQt</span><span class="w"> </span><span class="kn">import</span> <span class="n">QtCore</span>

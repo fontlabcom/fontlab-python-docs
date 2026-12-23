@@ -599,6 +599,62 @@
   
   
     <li class="md-nav__item">
+      <a href="../guide/whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guide/dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../guide/ui.html" class="md-nav__link">
         
   
@@ -2594,7 +2650,7 @@ module names and defaults can still change.</p>
 <code>.fontlabreporter</code>, <code>.fontlabfilter</code>, <code>.fontlabtool</code>, <code>.fontlabpalette</code> and
 <code>.fontlabgeneral</code> suffixes and require App 1.2.31 or newer. Instamix installs
 their extension payloads and refuses conflicting modified/unowned legacy
-bundles. Use Instamix 1.0.9 or newer for source-project upgrades. The separate
+bundles. Use Instamix 1.0.21 or newer for source-project upgrades. The separate
 <code>fontlab_plugmix</code> compatibility runtime described below remains supported;
 do not activate both representations of the same plugins in one session.
 See <a href="instamix.html">Instamix</a> and the <a href="../guide/install.html#temporary-release-inputs">current release inputs</a>.</p>
@@ -2633,8 +2689,7 @@ FontLab's Python folder; see <a href="index.html#install-into-fontlab">Install i
 <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">error</span><span class="p">:</span> <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Plugmix startup: </span><span class="si">{</span><span class="n">error</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
 </code></pre></div>
 <p>The package ships this snippet as <code>initScript-snippet.py</code>. Nothing in the package
-edits a FontLab installation. Alternatively, run <code>Install Plugmix Menu.py</code> from
-the Script menu.</p>
+edits a FontLab installation.</p>
 <p><code>install()</code> adds menu entries and restores your choices:</p>
 <table>
 <thead>
@@ -2852,10 +2907,9 @@ margin. It omits the source plugin's delayed viewport adjustment. Shortcut
 conflicts are reported, not overridden. Shortcut handling and keyboard cursor
 mapping still need an in-app recheck.</p>
 <h2 id="the-scripts-folder">The Scripts folder</h2>
-<p>The repository's <code>Scripts/</code> folder holds two ordinary FontLab menu scripts:
-<code>Scripts/Plugmix/Install Plugmix Menu.py</code> installs the Plugmix menus, and
-<code>Scripts/Reports/Duplicate Anchor Rings.py</code> runs one reporter from the Script menu.
-Copy them into FontLab's Scripts folder to use them.</p>
+<p>Choose <strong>Scripts → Plugmix → Show Reporters</strong> to open the reporter list.
+For the Scriptmix version of <strong>Duplicate Anchor Rings</strong>, choose
+<strong>Anchors → Anchor Studio → Overlays → Open live rings</strong>.</p>
 <h2 id="limits">Limits</h2>
 <ul>
 <li>Reporters are read-only. Filters, palettes and tools edit only through Plugmix's

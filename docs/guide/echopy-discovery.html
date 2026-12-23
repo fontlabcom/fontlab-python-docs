@@ -593,6 +593,62 @@
   
   
     <li class="md-nav__item">
+      <a href="whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="ui.html" class="md-nav__link">
         
   
@@ -2314,14 +2370,15 @@ older versions omit some of these scopes. No FontLab, Qt, native framework,
 font, preference or user document is accessed. Temporary generated declarations
 in the last experiment belong only to its disposable owned directory.</p>
 <p>The experiments verify source behavior, not the deployed FontLab API. Existing
-native-capture, generated-reference, source-lock, site and publication holds
-remain in force. A successful example does not authorize refreshing those inputs.
+native-capture, generated-reference and source-lock holds remain in force.
+Check the published site separately. A successful example does not authorize refreshing those inputs.
 For live attribute delegation, see <a href="echopy-values.html">native values and aliases</a>.</p>
 <h2 id="retain-names-hidden-by-a-custom-directory-listing">Retain names hidden by a custom directory listing</h2>
 <p><code>dir()</code> is useful discovery evidence, but a custom implementation can omit public
 dictionary names. The collector unions both sources, removes duplicates and
 dunder names, and sorts the result. It records names and types rather than values.</p>
 <!-- example: echopy-discovery-hidden-names -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">ModuleType</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_echopy.tooling.capture</span><span class="w"> </span><span class="kn">import</span> <span class="n">namespace</span>
 
@@ -2346,6 +2403,7 @@ Registry keys are snapshotted before imports can modify them.</p>
 on leaving the context. Empty seeds keep the experiment entirely within those
 owned objects; they do not model every actual PythonQt namespace.</p>
 <!-- example: echopy-discovery-registry -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">ModuleType</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">unittest.mock</span><span class="w"> </span><span class="kn">import</span> <span class="n">patch</span>
@@ -2372,6 +2430,7 @@ become a successful empty namespace. Exception messages and local paths are not
 copied into the error record. The following import hook is an owned experiment,
 not a substitute implementation of discovery.</p>
 <!-- example: echopy-discovery-dependency -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">ModuleType</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">unittest.mock</span><span class="w"> </span><span class="kn">import</span> <span class="n">patch</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_echopy.tooling</span><span class="w"> </span><span class="kn">import</span> <span class="n">capture</span> <span class="k">as</span> <span class="n">tool</span>
@@ -2393,6 +2452,7 @@ interrupts and process-exit signals propagate. In particular, swallowing a host
 trace deadline can disable its execution guard. A failed root getter is recorded
 once and is not retried by child discovery.</p>
 <!-- example: echopy-discovery-deadline -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_echopy.tooling.capture</span><span class="w"> </span><span class="kn">import</span> <span class="n">namespace</span>
 
 <span class="k">class</span><span class="w"> </span><span class="nc">Deadline</span><span class="p">:</span>
@@ -2412,6 +2472,7 @@ owned namespace through actual capture, generation and merge, then parses its
 sidecar. It never instantiates its API class or calls its operation. Its zero
 missing-name count is meaningful only for this explicit owned scope.</p>
 <!-- example: echopy-discovery-pipeline -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">ast</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>

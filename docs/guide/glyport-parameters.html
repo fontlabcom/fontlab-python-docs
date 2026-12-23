@@ -604,6 +604,62 @@
   
   
     <li class="md-nav__item">
+      <a href="whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="ui.html" class="md-nav__link">
         
   
@@ -2517,7 +2573,7 @@ preimages remain in verification evidence. Old receipts do not qualify the new
 ordinary tuple or native behavior. Run the <a href="glyport-managers.html#prepare-an-owned-graph">owned graph setup</a>
 first for examples using <code>owned_parsed_manager</code>; those examples explicitly select
 actual parsed owned data before a metadata refresh or rename.</p>
-<p>Glyport's private candidate now preserves parameter order, duplicate names,
+<p>The current Glyport candidate now preserves parameter order, duplicate names,
 active flags and live parameter objects. Its Arabic presentation stage can append
 legacy presentation-form encodings during an explicit metadata refresh. These
 are source and installed-artifact capabilities; native FontLab history,
@@ -2576,6 +2632,7 @@ matters when several dirty builds share that label.</p>
 entries matter. A name assignment can change an inactive object while a later
 active duplicate still supplies the effective value.</p>
 <!-- example: glyport-ordered-parameters -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSCustomParameter</span><span class="p">,</span> <span class="n">Model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.fake_backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeBackend</span>
 
@@ -2605,6 +2662,7 @@ large positive or negative index. A negative index adds the current length once;
 <code>insert(-1, parameter)</code> therefore inserts before the last item. Replacing or
 removing an object detaches it, while the supplied replacement becomes live.</p>
 <!-- example: glyport-parameter-indexes -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSCustomParameter</span><span class="p">,</span> <span class="n">Model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.fake_backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeBackend</span>
 
@@ -2644,6 +2702,7 @@ to be a detached native object.</p>
 data changes. The presentation setting is read from the glyph's parent <strong>font</strong>;
 a master parameter does not enable the font setting.</p>
 <!-- example: glyport-parameter-master-isolation -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSCustomParameter</span><span class="p">,</span> <span class="n">Model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.fake_backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeBackend</span>
 
@@ -2669,6 +2728,7 @@ wins: the collection follows the flat keys, reads never raise, and one
 <p>This storage diagnostic reconstructs a Python model over the same owned backend.
 It is not a native font save/reopen test:</p>
 <!-- example: glyport-parameter-legacy-storage -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSCustomParameter</span><span class="p">,</span> <span class="n">Model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.fake_backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeBackend</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.proxies</span><span class="w"> </span><span class="kn">import</span> <span class="n">CUSTOM_PARAMETER_PREFIX</span>
@@ -2697,6 +2757,7 @@ spaces and case. <code>UseArabicPresentationFormUnicodes</code> is a different k
 an explicit Boolean for a setting; raw Python truthiness does not describe the
 upstream string-conversion rules.</p>
 <!-- example: glyport-arabic-presentation -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSCustomParameter</span><span class="p">,</span> <span class="n">GSGlyph</span><span class="p">,</span> <span class="n">Model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.fake_backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeBackend</span>
 
@@ -2744,6 +2805,7 @@ remain outside this bounded example matrix.</p>
 record; the overlay runs later. Conversely, storing Arabic script on a Latin
 resolved record does not make it an Arabic presentation candidate.</p>
 <!-- example: glyport-arabic-stored-overlay -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSGlyph</span><span class="p">,</span> <span class="n">Model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.fake_backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeBackend</span>
 
@@ -2764,6 +2826,7 @@ encodings. The next explicit refresh can apply presentation encodings. Native
 name-collision adjustment is a separate open route: it can clear encodings even
 with <code>changeName=False</code>. The no-conflict examples do not prove that route.</p>
 <!-- example: glyport-arabic-reset-and-refresh -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSGlyph</span><span class="p">,</span> <span class="n">Model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.fake_backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeBackend</span>
 
@@ -2838,6 +2901,7 @@ code and independent Foundation observations. It is not a recommendation to use
 malformed input. Guessing <code>bool(text)</code> or treating every parse failure as zero
 would change the setting's behaviour.</p>
 <!-- example: glyport-parameter-numeric-macos -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSCustomParameter</span><span class="p">,</span> <span class="n">Model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.fake_backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeBackend</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.parameter_numbers</span><span class="w"> </span><span class="kn">import</span> <span class="n">normalize</span>
@@ -2868,8 +2932,8 @@ inactive imported value whose conversion is unsupported. Name membership is a
 separate object lookup that can still validate the first matching object; it is
 not a substitute for those recovery operations.</p>
 <h2 id="candidate-identity-and-acceptance">Candidate identity and acceptance</h2>
-<p>These authored examples require the current private source/ordinary-artifact
-candidate. Several uncommitted builds can share one hatch-vcs version string;
+<p>These authored examples require the current Glyport source or its matching
+wheel or sdist. Several uncommitted builds can share one hatch-vcs version string;
 use its wheel/sdist hashes and byte/origin audit to identify the tested tuple.
 Historical hashes on the <a href="../packages/glyport.html">Glyport package page</a> remain
 historical and are not silently updated to identify this candidate.</p>

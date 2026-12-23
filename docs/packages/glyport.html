@@ -599,6 +599,62 @@
   
   
     <li class="md-nav__item">
+      <a href="../guide/whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guide/dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../guide/ui.html" class="md-nav__link">
         
   
@@ -2872,6 +2928,7 @@ outside FontLab. Glyport never installs packages for you.</p>
 <h2 id="quick-start">Quick start</h2>
 <p>Assess a script without running it:</p>
 <!-- example: glyport-inspect -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport</span><span class="w"> </span><span class="kn">import</span> <span class="n">inspect_source</span>
 
 <span class="n">assessment</span> <span class="o">=</span> <span class="n">inspect_source</span><span class="p">(</span><span class="s2">&quot;OriginalScript.py&quot;</span><span class="p">)</span>
@@ -2901,6 +2958,7 @@ the script, and call <code>deactivate()</code> when you are done:</p>
 </code></pre></div>
 <p>Adapt Glyphs 2 source into an owned cache, keeping a map back to original lines:</p>
 <!-- example: glyport-adapt -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport</span><span class="w"> </span><span class="kn">import</span> <span class="n">adapt_source</span>
 
 <span class="n">adapted</span> <span class="o">=</span> <span class="n">adapt_source</span><span class="p">(</span><span class="s2">&quot;OldScript.py&quot;</span><span class="p">,</span> <span class="n">profile</span><span class="o">=</span><span class="s2">&quot;glyphs2&quot;</span><span class="p">,</span> <span class="n">cache_dir</span><span class="o">=</span><span class="s2">&quot;.glyport-cache&quot;</span><span class="p">)</span>
@@ -2917,6 +2975,7 @@ they do not test copying a native layer, native rounding, Undo or saved fonts.</
 and an anchor on an owned detached layer. It does not resolve components or
 measure a native layer's bounds.</p>
 <!-- example: glyport-detached-transform -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSAnchor</span><span class="p">,</span> <span class="n">GSNode</span><span class="p">,</span> <span class="n">GSPath</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.copies</span><span class="w"> </span><span class="kn">import</span> <span class="n">DetachedLayer</span>
 
@@ -2939,6 +2998,7 @@ transform, layer scope or component policy.</p>
 history or geometry mutation. Finite zero and negative scales retain their
 existing behavior; this check does not forbid flattening or reflecting geometry.</p>
 <!-- example: glyport-nonfinite-transform -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSNode</span><span class="p">,</span> <span class="n">GSPath</span>
 
 <span class="n">path</span> <span class="o">=</span> <span class="n">GSPath</span><span class="p">([</span><span class="n">GSNode</span><span class="p">((</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">))])</span>
@@ -2956,6 +3016,7 @@ Python-managed paths, detached layers and selection-aware layer transforms
 calculate all results before entering history or writing. A failure on a later
 point therefore leaves earlier points untouched:</p>
 <!-- example: glyport-overflow-transform -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSNode</span><span class="p">,</span> <span class="n">GSPath</span>
 
 <span class="n">path</span> <span class="o">=</span> <span class="n">GSPath</span><span class="p">([</span><span class="n">GSNode</span><span class="p">((</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">)),</span> <span class="n">GSNode</span><span class="p">((</span><span class="mf">1e308</span><span class="p">,</span> <span class="mi">5</span><span class="p">))])</span>
@@ -2978,6 +3039,7 @@ recommendation to create duplicate nodes in a font. Each occurrence uses the
 previous virtual result, so two factors of two give a factor of four. If a later
 occurrence overflows, preflight refuses the operation before the first write.</p>
 <!-- example: glyport-repeated-transform -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSNode</span><span class="p">,</span> <span class="n">GSPath</span>
 
 <span class="n">node</span> <span class="o">=</span> <span class="n">GSNode</span><span class="p">((</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
@@ -3037,6 +3099,7 @@ double, not a font importer. It supplies the three auxiliary name values to the
 same proxy model used by Glyport. The example reads every glyph, keeps names
 unmodified and collects matching identities without deleting anything.</p>
 <!-- example: glyport-auxiliary-names -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">Model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">LayerInfo</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.fake_backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeBackend</span>
@@ -3076,7 +3139,8 @@ existing behavior in the repaired candidate. This is not a published release.</p
 name or converts it to an empty string. Do not use this filter as a qualified
 native deletion script. Removing layers additionally requires preservation of
 locks, active layers, automatic dependants, history and saved/reopened payloads.
-Those native workflows remain unverified. The broader Layer Cleanup menu has
+Those native workflows remain unverified. The former Layer Cleanup tool now lives under
+<strong>Masters → Layer Manager → Clean-up</strong>. It has
 its own explicit selection and layer-kind behavior; it is not an equivalent
 implementation of this predicate.</p>
 <h2 id="query-glyph-metadata-without-copying-the-current-encoding">Query glyph metadata without copying the current encoding</h2>
@@ -3095,6 +3159,7 @@ facade with owned model/bridge doubles; it does not activate GlyphsApp, load a
 native host or edit an open font. The deliberately incorrect encoding on <code>A</code>
 remains untouched after the query.</p>
 <!-- example: glyport-global-glyph-info -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimpleNamespace</span>
 
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">UnsupportedCapability</span>
@@ -3259,6 +3324,7 @@ leaves a temporary value intact.</p>
 minor-figure predicate used by kerning scripts, then changes case without editing
 an open font. <code>FakeBackend</code> supplies the attachment target; it is not a font file.</p>
 <!-- example: glyport-case-lifecycle -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">UnsupportedCapability</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSGlyph</span><span class="p">,</span> <span class="n">Model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.fake_backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeBackend</span>
@@ -3331,6 +3397,7 @@ explicit values.</p>
 <p>This owned fixture runs outside FontLab. It exercises the draft-before-append
 pattern used by script builders, followed by a stored override and reset.</p>
 <!-- example: glyport-script-lifecycle -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSGlyph</span><span class="p">,</span> <span class="n">Model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.fake_backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeBackend</span>
 
@@ -3399,6 +3466,7 @@ while <code>10FFFF</code>, which yields no record, allows the next encoding to b
 The <code>Icon</code> and <code>SF-Symbol</code> categories use the audited keep-name path.</p>
 <p>This owned example exercises the shared resolver without opening FontLab:</p>
 <!-- example: glyport-classification-resolver -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">Model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.fake_backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeBackend</span>
 
@@ -3418,7 +3486,7 @@ The <code>Icon</code> and <code>SF-Symbol</code> categories use the audited keep
 </code></pre></div>
 <p>These are owned offline checks against retained upstream analysis, not native
 measurements. Custom data, full ROS mapping, complex small-cap mapping and language suffixes remain
-unqualified. The current private parameter/presentation update is described in
+unqualified. The current parameter and presentation update is described in
 the <a href="../guide/glyport-parameters.html">ordered parameter guide</a>. Additional encodings now follow the
 audited helper gates; native workflow acceptance remains open. Earlier artifact hashes and examples above identify their
 historical, narrower candidates; they do not identify this source revision.</p>
@@ -3432,6 +3500,7 @@ This uses the glyph's current case/script, including temporary overrides, before
 stored metadata overlays. Resetting a storage flag does not write encodings.</p>
 <p>The owned example below runs without FontLab:</p>
 <!-- example: glyport-additional-unicode -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSGlyph</span><span class="p">,</span> <span class="n">Model</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.model.fake_backend</span><span class="w"> </span><span class="kn">import</span> <span class="n">FakeBackend</span>
 
@@ -3470,7 +3539,7 @@ source/artifact-tested Arabic presentation stage is described in the
 <a href="../guide/glyport-parameters.html">ordered parameter guide</a>; it does not establish
 native font-workflow acceptance.</p>
 <h2 id="ordered-parameters-and-arabic-presentation-forms">Ordered parameters and Arabic presentation forms</h2>
-<p>The current private candidate preserves ordered duplicate parameters and live
+<p>The current Glyport candidate preserves ordered duplicate parameters and live
 name/value/active edits. Name lookup selects the first active value; name writes
 and removal address the first matching object, even when inactive. Master and
 font parameter storage remain distinct from ordinary userData. The Arabic stage
@@ -3489,7 +3558,7 @@ identify this newer source candidate. No published release or native
 workflow acceptance is implied.</p>
 <h2 id="what-is-supported">What is supported</h2>
 <ul>
-<li>The private candidate’s <a href="../guide/glyport-unicode.html">global Unicode Glyph Info</a>:
+<li>Glyport’s <a href="../guide/glyport-unicode.html">global Unicode Glyph Info</a>:
   exact combined primary/legacy lookup and audited synthesis on a miss, returning
   read-only name, Unicode, separate legacy Unicode, category, subCategory, script,
   case and supported component snapshots. Font-local managers, arbitrary bridge
@@ -3613,8 +3682,8 @@ gaps:</p>
 examples for the represented-record <code>GSGlyphInfo.productionName</code> contract:
 raw nullable reads, exact-name/alias nil fill, helper output, Unicode and
 suffix copies, model overlays and explicit unavailable-source errors. An equal
-stored name stays text, and empty text stays empty. These private candidate capabilities now pass source and two independent normal
-wheel/sdist prefixes: 5,697 Glyport tests, 370 Echopy tests, 479 focused controls,
+stored name stays text, and empty text stays empty. These checks passed against
+source and in separate wheel and sdist installs: 5,697 Glyport tests, 370 Echopy tests, 479 focused controls,
 46 isolation checks, 15 package examples and all 35 central examples per prefix.
 All 702 runtime/data files, six provider versions and 40 pins match the exact
 ordinary tuple. Consumers pass 4,481 Scriptmix tests/one existing skip and 2,436

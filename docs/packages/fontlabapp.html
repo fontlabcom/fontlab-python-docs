@@ -599,6 +599,62 @@
   
   
     <li class="md-nav__item">
+      <a href="../guide/whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../guide/dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../guide/ui.html" class="md-nav__link">
         
   
@@ -1242,6 +1298,17 @@
     <span class="md-ellipsis">
       
         Quick start
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#f1-help" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        F1 help
       
     </span>
   </a>
@@ -2358,6 +2425,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#f1-help" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        F1 help
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#examples" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2467,9 +2545,9 @@ font-data interoperability only.</p>
 <p>Install <code>fontlab-fontlabapp</code> into FontLab's Python folder; see
 <a href="index.html#install-into-fontlab">Install into FontLab</a>. Its utilities import
 outside FontLab without loading native modules or creating preference files.</p>
-<p>Canonical lowercase plugin bundles require App 1.2.31 or newer. That release is
-available from GitHub while its PyPI trusted publisher is being configured;
-see the <a href="../guide/install.html#temporary-release-inputs">checked wheel inputs</a>.
+<p>Canonical lowercase plugin bundles require App 1.2.31 or newer. See the
+<a href="../guide/install.html#temporary-release-inputs">checked GitHub release wheel</a>
+for 1.2.31.
 Keep its version floor when installing a matching Plugmix pack.</p>
 <h2 id="quick-start">Quick start</h2>
 <div class="highlight"><pre><span></span><code><span class="c1"># Inside FontLab</span>
@@ -2482,6 +2560,17 @@ Keep its version floor when installing a matching Plugmix pack.</p>
     <span class="nb">print</span><span class="p">(</span><span class="n">fl</span><span class="o">.</span><span class="n">fonts</span><span class="p">())</span>
     <span class="n">fl</span><span class="o">.</span><span class="n">panel</span><span class="p">(</span><span class="s2">&quot;preview&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
     <span class="n">fl</span><span class="o">.</span><span class="n">preview</span><span class="o">.</span><span class="n">set_text</span><span class="p">(</span><span class="s2">&quot;Hamburgefonts&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">set_font_size</span><span class="p">(</span><span class="mi">48</span><span class="p">)</span>
+</code></pre></div>
+<h2 id="f1-help">F1 help</h2>
+<p>In App 1.2.44, Scriptmix tools use <code>fontlabapp.ui.set_help</code> to set a
+control’s <code>statusTip</code>. FontLab shows it as <a href="../guide/dialog-help.html">Quick Help</a>
+when you point at the control and press <strong>F1</strong>. After building the window,
+call <code>missing_help(window)</code> to list controls without help, including those
+on hidden tabs.</p>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlabapp.ui</span><span class="w"> </span><span class="kn">import</span> <span class="n">missing_help</span><span class="p">,</span> <span class="n">set_help</span>
+
+<span class="n">set_help</span><span class="p">(</span><span class="n">apply_button</span><span class="p">,</span> <span class="s2">&quot;Apply&quot;</span><span class="p">,</span> <span class="s2">&quot;Set the width of each selected glyph to 600 units.&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">missing_help</span><span class="p">(</span><span class="n">window</span><span class="p">))</span>
 </code></pre></div>
 <h2 id="examples">Examples</h2>
 <p>Draw on the Glyph window without changing the font. The overlay is removed when

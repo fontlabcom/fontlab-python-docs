@@ -17,7 +17,7 @@
         <link rel="prev" href="native-hooks.html">
       
       
-        <link rel="next" href="ui.html">
+        <link rel="next" href="whats-new-9-2.html">
       
       
         
@@ -705,6 +705,62 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -2487,8 +2543,7 @@ is gone, the clipboard JSON round trip works with a <code>QByteArray</code>, and
 passing Python <code>bytes</code> to <code>getObjectsFromJsonData</code> crashes FontLab. The
 behavior of the stroke, inktrap and presentation-override members is read
 from the FontLab 9.1 source and has not been checked in a running FontLab
-yet. The examples have not been run end to end. The API reference pages come from a FontLab 9.0 capture and
-do not list these members until Echopy ships a 9.1 capture.</p>
+yet. The examples have not been run end to end.</p>
 </div>
 <p>Detect features with <code>hasattr</code>, not with the build number:</p>
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab</span><span class="w"> </span><span class="kn">import</span> <span class="n">flModelProducer</span><span class="p">,</span> <span class="n">flShape</span>
@@ -2522,15 +2577,16 @@ a list of detached objects with fresh ids, or <code>None</code> when the data is
 <p>Pass the <code>QByteArray</code> that <code>getClipboardDataJson</code> returned, unchanged. On
 9.1.9812, passing a Python <code>bytes</code> object instead crashes FontLab (SIGBUS
 in the native QByteArray converter).</p>
+</div>
 <p>If you only have bytes, for example read from a file, wrap them first.
 This route is also verified on 9.1.9812:</p>
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">PythonQt</span><span class="w"> </span><span class="kn">import</span> <span class="n">QtCore</span>
 
+<span class="n">raw</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">data</span><span class="p">()</span>  <span class="c1"># use the clipboard JSON from the previous example</span>
 <span class="n">objects</span> <span class="o">=</span> <span class="n">flModelProducer</span><span class="o">.</span><span class="n">getObjectsFromJsonData</span><span class="p">(</span><span class="n">QtCore</span><span class="o">.</span><span class="n">QByteArray</span><span class="p">(</span><span class="n">raw</span><span class="p">))</span>
 </code></pre></div>
 <p>Do not pass <code>bytes</code>, <code>bytearray</code> or <code>str</code>. Echopy's
 <code>api91.objects_from_json(data)</code> does the wrapping for you.</p>
-</div>
 <p>Two more PythonQt details:</p>
 <ul>
 <li><code>bytes(qbytearray)</code> raises <code>TypeError</code> in FontLab's PythonQt. Use

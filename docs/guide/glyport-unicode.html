@@ -604,6 +604,62 @@
   
   
     <li class="md-nav__item">
+      <a href="whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="ui.html" class="md-nav__link">
         
   
@@ -2543,7 +2599,7 @@
 
 <h1 id="global-unicode-glyph-info">Global Unicode Glyph Info</h1>
 <p>Use <code>Glyphs.glyphInfoForUnicode(string_or_int, font=None)</code> in the default Glyphs4
-profile. Glyphs2/3 use <code>String</code> instead. The current private candidate returns
+profile. Glyphs2/3 use <code>String</code> instead. The current Glyport candidate returns
 the selected manager's read-only <code>GSGlyphInfo</code> view or <code>None</code>; omitting font
 selects shared metadata without reading the active font. Its maintained
 GlyphData index includes primary and legacy encodings. The returned record keeps
@@ -2572,6 +2628,7 @@ retain canonical record views. Public NFD does not establish a physical metadata
 recipe; an unknown <code>components</code> source now refuses instead of publishing NFD as
 that recipe. The example checks that public refusal, then verifies a known owned recipe.</p>
 <!-- example: glyport-unicode-keyword-snapshot -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">UnsupportedCapability</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimpleNamespace</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSApplication</span><span class="p">,</span> <span class="n">GSGlyphInfo</span>
@@ -2610,6 +2667,7 @@ formatting, including subclass <code>__format__</code>. Four is a minimum width 
 not validate scalar range. The example selects the real Glyphs3 profile to retain its percent-formatting
 assertions. The new guide also exercises Glyphs2 and Glyphs4.</p>
 <!-- example: glyport-unicode-integer-format -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimpleNamespace</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSApplication</span>
 
@@ -2638,6 +2696,7 @@ profiles. The former unconditional <code>.localData</code> refusal is superseded
 manager's actual result/error now propagates. The explicit Glyphs3 example below retains its integer/override contract while
 checking real string-name font delegation and its access-error propagation.</p>
 <!-- example: glyport-unicode-name-dispatch -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimpleNamespace</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">UnsupportedCapability</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSApplication</span>
@@ -2682,6 +2741,7 @@ remain supported after profile-specific integer dispatch; unqualified bridge
 payload types retain <code>.inputType</code> refusal. The example exercises conversion and selected-manager identity before default
 manager payload checks; it does not manufacture a blanket local-data refusal.</p>
 <!-- example: glyport-unicode-error-order -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimpleNamespace</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">UnsupportedCapability</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSApplication</span>
@@ -2744,6 +2804,7 @@ These public counts do not establish proprietary database completeness or the
 same record set in every resource/version. Synthesis applies only after a true
 combined-index miss.</p>
 <!-- example: glyport-unicode-primary-legacy -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimpleNamespace</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSApplication</span>
 
@@ -2779,6 +2840,7 @@ would dereference unchecked. Do not execute that native failure path. A shorter
 lone surrogate returns None at the earlier length gate; valid surrogate pairs
 are not rejected as malformed. Literal ASCII <code>D800</code> is accepted synthesis text.</p>
 <!-- example: glyport-unicode-utf16-gates -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimpleNamespace</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.errors</span><span class="w"> </span><span class="kn">import</span> <span class="n">UnsupportedCapability</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSApplication</span>
@@ -2820,6 +2882,7 @@ parsed integer. The synthesized primary encoding preserves the same text only
 when its uppercase UTF16 length is 1–7. A longer valid record has <code>unicode=None</code>.
 No encoding is assigned to a font by reading one of these snapshots.</p>
 <!-- example: glyport-unicode-raw-parser -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimpleNamespace</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSApplication</span>
 
@@ -2920,6 +2983,7 @@ Script data:</p>
 <p>The seven-digit spellings below force a combined-index miss so the historical
 classification can be observed independently of canonical maintained entries.</p>
 <!-- example: glyport-unicode-historical-classification -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">types</span><span class="w"> </span><span class="kn">import</span> <span class="n">SimpleNamespace</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">GSApplication</span>
 

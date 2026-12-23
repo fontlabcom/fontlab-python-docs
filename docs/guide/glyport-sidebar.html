@@ -593,6 +593,62 @@
   
   
     <li class="md-nav__item">
+      <a href="whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="ui.html" class="md-nav__link">
         
   
@@ -2588,6 +2644,7 @@ is deliberately identity localization; its comparator deliberately sorts in
 reverse order. Empty folders and nil-array no-op handling are explicit fixture
 choices. None establishes a native Foundation policy.</p>
 <!-- setup: glyport-owned-sidebar -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">copy</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">gc</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">contextlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">contextmanager</span>
@@ -2784,6 +2841,7 @@ application's resources.</p>
 identifier. A missing provider is a capability error, rather than a hidden or
 visible default. This makes a renamed identifier a different preference key.</p>
 <!-- example: glyport-sidebar-hidden-defaults -->
+
 <div class="highlight"><pre><span></span><code><span class="n">p</span> <span class="o">=</span> <span class="n">SidebarPrimitives</span><span class="p">()</span>
 <span class="n">item</span> <span class="o">=</span> <span class="n">row</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">&quot;OwnedGreek&quot;</span><span class="p">)</span>
 <span class="k">assert</span> <span class="n">item</span><span class="o">.</span><span class="n">hidden</span> <span class="ow">is</span> <span class="kc">False</span>
@@ -2810,6 +2868,7 @@ the format contains the exact string <code>OR</code>. It does not parse a predic
 grammar. The emoji below occupies two UTF16 units; lowercase <code>or</code> still takes
 the shortcut. General counts use option <code>1</code> inside their own lock/unlock pair.</p>
 <!-- example: glyport-sidebar-predicate-paths -->
+
 <div class="highlight"><pre><span></span><code><span class="n">p</span> <span class="o">=</span> <span class="n">SidebarPrimitives</span><span class="p">()</span>
 <span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">dynamic_manager</span><span class="p">(</span><span class="n">p</span><span class="p">)</span>
 <span class="k">for</span> <span class="n">pattern</span><span class="p">,</span> <span class="n">scripts</span><span class="p">,</span> <span class="n">counts</span><span class="p">,</span> <span class="n">expected</span><span class="p">,</span> <span class="n">general</span> <span class="ow">in</span> <span class="p">[</span>
@@ -2844,6 +2903,7 @@ copy them. Setting transferred list coverage schedules a count; transferring
 codes or the old badge is not part of this projection. The original group still
 contains the same child whose parent now points to the projection.</p>
 <!-- example: glyport-sidebar-projection-identity -->
+
 <div class="highlight"><pre><span></span><code><span class="n">p</span> <span class="o">=</span> <span class="n">SidebarPrimitives</span><span class="p">()</span>
 <span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">dynamic_manager</span><span class="p">(</span><span class="n">p</span><span class="p">)</span>
 <span class="n">old</span> <span class="o">=</span> <span class="n">row</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">&quot;Original&quot;</span><span class="p">,</span> <span class="n">coverage</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;A&quot;</span><span class="p">])</span>
@@ -2870,6 +2930,7 @@ contains the same child whose parent now points to the projection.</p>
 comparison primitive. The mapping changes icon names; no mapping entry leaves
 the category name as the icon name. No native image is loaded here.</p>
 <!-- example: glyport-sidebar-category-order -->
+
 <div class="highlight"><pre><span></span><code><span class="n">p</span> <span class="o">=</span> <span class="n">SidebarPrimitives</span><span class="p">()</span>
 <span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">dynamic_manager</span><span class="p">(</span><span class="n">p</span><span class="p">)</span>
 <span class="n">font</span> <span class="o">=</span> <span class="n">OwnedFont</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="n">rows</span><span class="o">=</span><span class="p">[</span>
@@ -2894,6 +2955,7 @@ providers cannot refresh it merely by calling the method again. Mutations to
 that same returned dictionary remain visible. The isolated cache context keeps
 these experiments from contaminating other source examples.</p>
 <!-- example: glyport-sidebar-once-mapping -->
+
 <div class="highlight"><pre><span></span><code><span class="n">first</span><span class="p">,</span> <span class="n">later</span> <span class="o">=</span> <span class="n">SidebarPrimitives</span><span class="p">(),</span> <span class="n">SidebarPrimitives</span><span class="p">()</span>
 <span class="n">first</span><span class="o">.</span><span class="n">mapping</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;Mark&quot;</span><span class="p">:</span> <span class="s2">&quot;base&quot;</span><span class="p">,</span> <span class="s2">&quot;Retained&quot;</span><span class="p">:</span> <span class="s2">&quot;keep&quot;</span><span class="p">}</span>
 <span class="n">first</span><span class="o">.</span><span class="n">category_rows</span> <span class="o">=</span> <span class="p">[{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;Mark&quot;</span><span class="p">,</span> <span class="s2">&quot;icon&quot;</span><span class="p">:</span> <span class="s2">&quot;override&quot;</span><span class="p">}]</span>
@@ -2920,6 +2982,7 @@ then system symbols. A successful image is cached on the row. Changing the
 stored icon name alone does not clear that image. These owned image objects
 are plain tokens; no image registry or native UI is consulted.</p>
 <!-- example: glyport-sidebar-icon-cache -->
+
 <div class="highlight"><pre><span></span><code><span class="n">p</span> <span class="o">=</span> <span class="n">SidebarPrimitives</span><span class="p">()</span>
 <span class="n">image</span><span class="p">,</span> <span class="n">calls</span> <span class="o">=</span> <span class="nb">object</span><span class="p">(),</span> <span class="p">[]</span>
 <span class="k">def</span><span class="w"> </span><span class="nf">image_named</span><span class="p">(</span><span class="n">name</span><span class="p">):</span>
@@ -2941,6 +3004,7 @@ categories; the second type still includes languages. Tags take the second
 coverage object and schedule actual count work. Prefix construction stops at the
 first nil item, while later languages/tags/filters can still be appended.</p>
 <!-- example: glyport-sidebar-current-tree -->
+
 <div class="highlight"><pre><span></span><code><span class="n">p</span> <span class="o">=</span> <span class="n">SidebarPrimitives</span><span class="p">()</span>
 <span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">dynamic_manager</span><span class="p">(</span><span class="n">p</span><span class="p">)</span>
 <span class="n">state</span><span class="o">.</span><span class="n">allItem</span> <span class="o">=</span> <span class="n">row</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">&quot;All&quot;</span><span class="p">)</span>
@@ -2973,6 +3037,7 @@ persistent name map: duplicate identifiers do not replace the first map identity
 although new filter rows are returned. The example invokes the real file-list
 loader and group processor, with only the property-list read supplied.</p>
 <!-- example: glyport-sidebar-filter-reload -->
+
 <div class="highlight"><pre><span></span><code><span class="n">p</span> <span class="o">=</span> <span class="n">SidebarPrimitives</span><span class="p">()</span>
 <span class="n">manager</span><span class="p">,</span> <span class="n">state</span> <span class="o">=</span> <span class="n">dynamic_manager</span><span class="p">(</span><span class="n">p</span><span class="p">)</span>
 <span class="n">p</span><span class="o">.</span><span class="n">filter_rows</span> <span class="o">=</span> <span class="p">[{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;Owned first&quot;</span><span class="p">,</span> <span class="s2">&quot;id&quot;</span><span class="p">:</span> <span class="s2">&quot;same&quot;</span><span class="p">}]</span>
@@ -3006,6 +3071,7 @@ Normal count values reset; the <code>shallHaveCount == -2</code> sentinel preser
 and badge. Bulk insertion outside the current array bounds inserts at zero.
 Removing a child removes duplicate occurrences but retains its old parent field.</p>
 <!-- example: glyport-sidebar-copy-insert -->
+
 <div class="highlight"><pre><span></span><code><span class="n">p</span> <span class="o">=</span> <span class="n">SidebarPrimitives</span><span class="p">()</span>
 <span class="n">parent</span> <span class="o">=</span> <span class="n">row</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">&quot;Parent&quot;</span><span class="p">,</span> <span class="n">coverage</span><span class="o">=</span><span class="p">[</span><span class="s2">&quot;A&quot;</span><span class="p">])</span>
 <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">c</span> <span class="o">=</span> <span class="n">row</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">&quot;A&quot;</span><span class="p">),</span> <span class="n">row</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">&quot;B&quot;</span><span class="p">),</span> <span class="n">row</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">&quot;C&quot;</span><span class="p">)</span>
@@ -3037,6 +3103,7 @@ the weak reference without adding a second count request. The scheduled body
 reads that current reference, so it counts the second font. A collected font
 becomes nil; nil-font count work does not clear calculating state.</p>
 <!-- example: glyport-sidebar-weak-delayed -->
+
 <div class="highlight"><pre><span></span><code><span class="n">p</span> <span class="o">=</span> <span class="n">SidebarPrimitives</span><span class="p">()</span>
 <span class="n">item</span> <span class="o">=</span> <span class="n">row</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">&quot;Codes&quot;</span><span class="p">)</span>
 <span class="n">item</span><span class="o">.</span><span class="n">codes</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;0041&quot;</span><span class="p">,</span> <span class="s2">&quot;0042&quot;</span><span class="p">]</span>
@@ -3066,6 +3133,7 @@ consumed without output. Missing endpoint Unicode falls back to the whole name
 token and the new-record primitive. A nil record inside a valid range raises,
 preserving old infos and original coverage.</p>
 <!-- example: glyport-sidebar-expand-ranges -->
+
 <div class="highlight"><pre><span></span><code><span class="n">p</span> <span class="o">=</span> <span class="n">SidebarPrimitives</span><span class="p">()</span>
 <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="n">c</span> <span class="o">=</span> <span class="n">record</span><span class="p">(</span><span class="s2">&quot;A&quot;</span><span class="p">,</span> <span class="s2">&quot;0041&quot;</span><span class="p">),</span> <span class="n">record</span><span class="p">(</span><span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="s2">&quot;0042&quot;</span><span class="p">),</span> <span class="n">record</span><span class="p">(</span><span class="s2">&quot;C&quot;</span><span class="p">,</span> <span class="s2">&quot;0043&quot;</span><span class="p">)</span>
 <span class="n">lookup</span> <span class="o">=</span> <span class="n">Lookup</span><span class="p">({</span><span class="s2">&quot;A&quot;</span><span class="p">:</span> <span class="n">a</span><span class="p">,</span> <span class="s2">&quot;C&quot;</span><span class="p">:</span> <span class="n">c</span><span class="p">},</span> <span class="p">{</span><span class="s2">&quot;0041&quot;</span><span class="p">:</span> <span class="n">a</span><span class="p">,</span> <span class="s2">&quot;0042&quot;</span><span class="p">:</span> <span class="n">b</span><span class="p">,</span> <span class="s2">&quot;0043&quot;</span><span class="p">:</span> <span class="n">c</span><span class="p">})</span>
@@ -3093,6 +3161,7 @@ are explicit owned record fields, not inferred proprietary metadata. A malformed
 list member clears stored coverage and warns once per item name, but expansion
 continues over the original array. Later valid members are still included.</p>
 <!-- example: glyport-sidebar-alias-collision -->
+
 <div class="highlight"><pre><span></span><code><span class="n">p</span> <span class="o">=</span> <span class="n">SidebarPrimitives</span><span class="p">()</span>
 <span class="n">locked</span><span class="p">,</span> <span class="n">mutable</span> <span class="o">=</span> <span class="n">record</span><span class="p">(</span><span class="s2">&quot;canonical&quot;</span><span class="p">,</span> <span class="n">locked</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span> <span class="n">record</span><span class="p">(</span><span class="s2">&quot;mutable&quot;</span><span class="p">)</span>
 <span class="n">lookup</span> <span class="o">=</span> <span class="n">Lookup</span><span class="p">({</span><span class="s2">&quot;Alias&quot;</span><span class="p">:</span> <span class="n">locked</span><span class="p">,</span> <span class="s2">&quot;MutableAlias&quot;</span><span class="p">:</span> <span class="n">mutable</span><span class="p">})</span>
@@ -3116,6 +3185,7 @@ publication callback. Until those callbacks run, stored count fields are unchang
 Only changed tuples emit <code>hasShallHaveCount</code> notifications. Repeating a successful
 publication still clears calculating and updates the badge.</p>
 <!-- example: glyport-sidebar-count-publication -->
+
 <div class="highlight"><pre><span></span><code><span class="n">p</span> <span class="o">=</span> <span class="n">SidebarPrimitives</span><span class="p">()</span>
 <span class="n">item</span> <span class="o">=</span> <span class="n">row</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">&quot;Count&quot;</span><span class="p">,</span> <span class="n">predicate</span><span class="o">=</span><span class="n">p</span><span class="o">.</span><span class="n">compile_predicate</span><span class="p">(</span><span class="s2">&quot;must not count&quot;</span><span class="p">))</span>
 <span class="n">item</span><span class="o">.</span><span class="n">infos</span> <span class="o">=</span> <span class="p">[</span><span class="n">record</span><span class="p">(</span><span class="s2">&quot;A&quot;</span><span class="p">),</span> <span class="n">record</span><span class="p">(</span><span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="n">kind</span><span class="o">=</span><span class="mi">1</span><span class="p">),</span> <span class="n">record</span><span class="p">(</span><span class="s2">&quot;C&quot;</span><span class="p">)]</span>
@@ -3145,6 +3215,7 @@ A marked exception in the second filter keeps the newly computed expected count
 but leaves old infos and the base count in place. Ordinary Python errors are not
 swallowed by this marked native-exception analogue.</p>
 <!-- example: glyport-sidebar-smallcaps -->
+
 <div class="highlight"><pre><span></span><code><span class="n">p</span> <span class="o">=</span> <span class="n">SidebarPrimitives</span><span class="p">()</span>
 <span class="n">item</span> <span class="o">=</span> <span class="n">row</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">&quot;Smallcaps&quot;</span><span class="p">)</span>
 <span class="n">item</span><span class="o">.</span><span class="n">codes</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;0041&quot;</span><span class="p">]</span>
@@ -3175,6 +3246,7 @@ retained float32 half-count and nearest-away rounding yield three workers, with
 QoS 17. A second call retains the first queue object. This queue is independent
 of a manager's queue and does not itself replace the delayed scheduler primitive.</p>
 <!-- example: glyport-sidebar-queue-initialize -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_glyport.glyphsapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">info_sidebar_support</span>
 
 <span class="k">class</span><span class="w"> </span><span class="nc">CountQueue</span><span class="p">:</span>
@@ -3212,6 +3284,7 @@ constructor's fallback predicate or force a stop badge. Marked count failures
 instead report error 992 and publish <code>(-2, -2)</code>. They deduplicate by the current
 predicate format; an ordinary error still propagates before publication.</p>
 <!-- example: glyport-sidebar-predicate-failures -->
+
 <div class="highlight"><pre><span></span><code><span class="n">p</span> <span class="o">=</span> <span class="n">SidebarPrimitives</span><span class="p">()</span>
 <span class="n">item</span> <span class="o">=</span> <span class="n">row</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="s2">&quot;Owned count failure&quot;</span><span class="p">)</span>
 <span class="n">item</span><span class="o">.</span><span class="n">setPredicateFormat_</span><span class="p">(</span><span class="s2">&quot;owned prior&quot;</span><span class="p">)</span>
@@ -3242,6 +3315,7 @@ NSDocument. The following setup supplies URL selectors and a superclass file
 setter only. Optional observer methods on the owned subclass record their order;
 they do not watch the filesystem. All font data lives in a temporary owned tree.</p>
 <!-- setup: glyport-owned-document -->
+
 <div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">OwnedURL</span><span class="p">:</span>
     <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="n">parent</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">name</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">parent</span> <span class="o">=</span> <span class="n">name</span><span class="p">,</span> <span class="n">parent</span>
@@ -3282,6 +3356,7 @@ superclass setter, conditional start, update and then actual loading. The new
 invalid XML experiment keeps the source's non-atomic loaded state and reported
 error; it does not invent an exception or rollback.</p>
 <!-- example: glyport-sidebar-document-loading -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">owned_lifecycle</span><span class="p">()</span> <span class="k">as</span> <span class="p">(</span><span class="n">provider</span><span class="p">,</span> <span class="n">folder_url</span><span class="p">,</span> <span class="n">data</span><span class="p">):</span>
     <span class="n">font</span> <span class="o">=</span> <span class="n">OwnedFont</span><span class="p">(</span><span class="n">SidebarPrimitives</span><span class="p">(),</span> <span class="n">types</span><span class="o">=</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
     <span class="n">file_url</span> <span class="o">=</span> <span class="n">OwnedURL</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">data</span><span class="o">.</span><span class="n">parent</span> <span class="o">/</span> <span class="s2">&quot;Owned.glyphs&quot;</span><span class="p">),</span> <span class="n">folder_url</span><span class="p">)</span>
@@ -3318,6 +3393,7 @@ branches; that does not install a monitor. Missing file primitives refuse.
 Likewise the current FontLab <code>GSFont</code> has no qualified <code>fontType()</code> mapping for
 these algorithms: ordinary model access must not silently assume type zero.</p>
 <!-- example: glyport-sidebar-document-refusals -->
+
 <div class="highlight"><pre><span></span><code><span class="n">manager</span><span class="p">,</span> <span class="n">canonical</span> <span class="o">=</span> <span class="n">owned_manager</span><span class="p">()</span>
 <span class="n">exports</span><span class="p">,</span> <span class="n">font</span> <span class="o">=</span> <span class="n">owned_exports</span><span class="p">(</span><span class="n">manager</span><span class="p">)</span>
 <span class="k">assert</span> <span class="nb">type</span><span class="p">(</span><span class="n">font</span><span class="o">.</span><span class="n">parent</span><span class="p">)</span> <span class="ow">is</span> <span class="n">GSDocument</span>

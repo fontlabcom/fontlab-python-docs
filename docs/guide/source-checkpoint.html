@@ -604,6 +604,62 @@
   
   
     <li class="md-nav__item">
+      <a href="whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="ui.html" class="md-nav__link">
         
   
@@ -2366,12 +2422,10 @@
                   
 
 <h1 id="source-checkpoint">Source checkpoint</h1>
-<p>Each build of this site reads the sibling source checkouts of every documented
-package and records a SHA-256 hash of each input file in <code>api-sources.lock.json</code>.
-The published <code>build-info.json</code> repeats those hashes together with the hash of
-every generated page and the native capture identity. A build fails when a
-source file changes without an explicit lock update, so the lock, not a list of
-commits on this page, identifies the documented source.</p>
+<p>The site builds from sibling source checkouts or an approved package directory.
+<code>api-sources.lock.json</code> lists the exact input hashes. A build stops if an input
+is missing, added or changed. The site's <code>build-info.json</code> records the sources,
+generated reference pages and native capture used for that build.</p>
 <p>The native <code>fontlab</code>, <code>fontgate</code>, <code>fontpr</code>, <code>FL</code> and PythonQt pages come from
 the declarations in fontlab-echopy and its capture identity manifest. Native
 modules absent from the captured FontLab build are listed in that manifest and
@@ -2398,7 +2452,7 @@ have no pages.</p>
 <td><a href="../reference/fontlabapp/kerning/group_proof/model.html"><code>kerning.group_proof.model.run</code></a></td>
 </tr>
 <tr>
-<td>Close But No Cigar report</td>
+<td>Close But No Cigar (Reports → Geometry Audit → Near misses)</td>
 <td><a href="../reference/fontlabapp/contours/near_miss/model.html"><code>contours.near_miss.model.show</code></a></td>
 </tr>
 <tr>

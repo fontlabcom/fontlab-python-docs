@@ -593,6 +593,62 @@
   
   
     <li class="md-nav__item">
+      <a href="whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="ui.html" class="md-nav__link">
         
   
@@ -2452,6 +2508,7 @@ outputs and overlays; leaving the context removes those scratch files and the
 invented module registrations, even if an assertion fails. The helper calls the
 real capture/generation/merge/runtime code rather than reproducing its logic.</p>
 <!-- setup: echopy-owned-values -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">ast</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">contextlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">contextmanager</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">copy</span>
@@ -2512,6 +2569,7 @@ every normally completed example; the capture example also checks its input.</p>
 the facade, then changes the native owner directly. Both module reads follow
 the owner. The earlier local reference keeps ordinary Python snapshot semantics.</p>
 <!-- example: echopy-live-value -->
+
 <div class="highlight"><pre><span></span><code><span class="n">initial</span><span class="p">,</span> <span class="n">replacement</span><span class="p">,</span> <span class="n">final</span> <span class="o">=</span> <span class="nb">object</span><span class="p">(),</span> <span class="nb">object</span><span class="p">(),</span> <span class="nb">object</span><span class="p">()</span>
 <span class="n">scope</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;attributes&quot;</span><span class="p">:</span> <span class="p">[{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;value&quot;</span><span class="p">,</span> <span class="s2">&quot;type&quot;</span><span class="p">:</span> <span class="s2">&quot;Any&quot;</span><span class="p">}]}</span>
 <span class="k">with</span> <span class="n">owned_pipeline</span><span class="p">(</span><span class="n">scope</span><span class="p">,</span> <span class="n">values</span><span class="o">=</span><span class="p">{</span><span class="s2">&quot;value&quot;</span><span class="p">:</span> <span class="n">initial</span><span class="p">})</span> <span class="k">as</span> <span class="n">case</span><span class="p">:</span>
@@ -2537,6 +2595,7 @@ Use <code>getattr</code>/<code>setattr</code>/<code>delattr</code> for the origi
 supports ordinary attribute syntax. Both routes must reach the same object.
 Deletion must remove both visible spellings, and re-creation must reconnect them.</p>
 <!-- example: echopy-sanitized-value -->
+
 <div class="highlight"><pre><span></span><code><span class="n">native_name</span> <span class="o">=</span> <span class="s2">&quot;value-with-dash&quot;</span>
 <span class="n">alias</span> <span class="o">=</span> <span class="n">source_name</span><span class="p">(</span><span class="n">native_name</span><span class="p">)</span>
 <span class="k">assert</span> <span class="n">alias</span> <span class="o">==</span> <span class="s2">&quot;value_with_dash&quot;</span>
@@ -2573,6 +2632,7 @@ checks <code>dir()</code> again. <code>_echopy_builtins</code> is an accepted in
 generation selects another private import alias when that name is occupied.
 None of these spellings is asserted to exist in the running FontLab.</p>
 <!-- example: echopy-prefix-values -->
+
 <div class="highlight"><pre><span></span><code><span class="k">for</span> <span class="n">stage</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;raw&quot;</span><span class="p">,</span> <span class="s2">&quot;merged&quot;</span><span class="p">):</span>
     <span class="k">for</span> <span class="n">native_name</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;_echopy_value&quot;</span><span class="p">,</span> <span class="s2">&quot;_echopy-value&quot;</span><span class="p">,</span>
                         <span class="s2">&quot;_echopy_value-with-dash&quot;</span><span class="p">,</span> <span class="s2">&quot;_echopy_builtins&quot;</span><span class="p">):</span>
@@ -2599,6 +2659,7 @@ and merged sidecar record an <code>AnnAssign</code> without a value. Offline loa
 the annotation while attribute reads fail. A type or doc overlay must not
 materialize a sentinel, <code>None</code> or a fabricated constant.</p>
 <!-- example: echopy-offline-absence -->
+
 <div class="highlight"><pre><span></span><code><span class="n">native_name</span> <span class="o">=</span> <span class="s2">&quot;_echopy-value&quot;</span>
 <span class="n">alias</span> <span class="o">=</span> <span class="n">source_name</span><span class="p">(</span><span class="n">native_name</span><span class="p">)</span>
 <span class="n">scope</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;attributes&quot;</span><span class="p">:</span> <span class="p">[{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="n">native_name</span><span class="p">,</span> <span class="s2">&quot;type&quot;</span><span class="p">:</span> <span class="s2">&quot;int&quot;</span><span class="p">,</span> <span class="s2">&quot;doc&quot;</span><span class="p">:</span> <span class="s2">&quot;Owned value.&quot;</span><span class="p">}]}</span>
@@ -2624,6 +2685,7 @@ without invoking the property getter. The deliberately failing getter makes the
 boundary testable. This is not a claim that every native module <code>getattr</code> is
 side-effect free, nor permission to run a fresh capture against a live host.</p>
 <!-- example: echopy-captured-value-doc -->
+
 <div class="highlight"><pre><span></span><code><span class="n">calls</span> <span class="o">=</span> <span class="p">[]</span>
 <span class="k">def</span><span class="w"> </span><span class="nf">forbidden_getter</span><span class="p">(</span><span class="n">owner</span><span class="p">):</span>
 <span class="w">    </span><span class="sd">&quot;&quot;&quot;Owned captured descriptor documentation.&quot;&quot;&quot;</span>
@@ -2653,6 +2715,7 @@ three. Each collection emits an annotation followed immediately by its captured
 docstring. The adjacent string belongs to the annotated value for documentation
 consumers; moving it to the module header loses that association.</p>
 <!-- example: echopy-value-collections -->
+
 <div class="highlight"><pre><span></span><code><span class="k">for</span> <span class="n">collection</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">&quot;attributes&quot;</span><span class="p">,</span> <span class="s2">&quot;constants&quot;</span><span class="p">,</span> <span class="s2">&quot;modules&quot;</span><span class="p">):</span>
     <span class="n">captured_doc</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">&quot;Owned </span><span class="si">{</span><span class="n">collection</span><span class="si">}</span><span class="s2"> documentation.&quot;</span>
     <span class="n">scope</span> <span class="o">=</span> <span class="p">{</span><span class="n">collection</span><span class="p">:</span> <span class="p">[{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;value-with-dash&quot;</span><span class="p">,</span> <span class="s2">&quot;type&quot;</span><span class="p">:</span> <span class="s2">&quot;Any&quot;</span><span class="p">,</span> <span class="s2">&quot;doc&quot;</span><span class="p">:</span> <span class="n">captured_doc</span><span class="p">}]}</span>
@@ -2682,6 +2745,7 @@ key to show the diagnostic, then verifies the correctly targeted source key.
 The later doc replaces the earlier supplemental doc; the earlier <code>float</code> type
 survives. Captured documentation remains first and appears once.</p>
 <!-- example: echopy-overlay-precedence -->
+
 <div class="highlight"><pre><span></span><code><span class="n">scope</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;attributes&quot;</span><span class="p">:</span> <span class="p">[{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;value-with-dash&quot;</span><span class="p">,</span> <span class="s2">&quot;type&quot;</span><span class="p">:</span> <span class="s2">&quot;int&quot;</span><span class="p">,</span> <span class="s2">&quot;doc&quot;</span><span class="p">:</span> <span class="s2">&quot;Captured value.&quot;</span><span class="p">}]}</span>
 <span class="n">first</span> <span class="o">=</span> <span class="p">{</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">OWNED_NATIVE</span><span class="si">}</span><span class="s2">.value_with_dash&quot;</span><span class="p">:</span>
          <span class="p">{</span><span class="s2">&quot;doc&quot;</span><span class="p">:</span> <span class="s2">&quot;First supplement.&quot;</span><span class="p">,</span> <span class="s2">&quot;returns&quot;</span><span class="p">:</span> <span class="s2">&quot;float&quot;</span><span class="p">,</span> <span class="s2">&quot;source&quot;</span><span class="p">:</span> <span class="s2">&quot;owned-first&quot;</span><span class="p">}}</span>
@@ -2711,6 +2775,7 @@ the member name, annotation and combined documentation. It does not import or
 execute the sidecar. Griffe documents the API in its
 <a href="https://mkdocstrings.github.io/griffe/reference/api/agents/#griffe.visit">agents reference</a>.</p>
 <!-- example: echopy-griffe-value-doc -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">griffe</span><span class="w"> </span><span class="kn">import</span> <span class="n">visit</span>
 
 <span class="n">scope</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;attributes&quot;</span><span class="p">:</span> <span class="p">[{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;value-with-dash&quot;</span><span class="p">,</span> <span class="s2">&quot;type&quot;</span><span class="p">:</span> <span class="s2">&quot;Any&quot;</span><span class="p">,</span> <span class="s2">&quot;doc&quot;</span><span class="p">:</span> <span class="s2">&quot;Captured detail.&quot;</span><span class="p">}]}</span>
@@ -2735,6 +2800,7 @@ its sidecar only inside the temporary directory, and re-executes it while its
 owned native module remains registered. If native binding required the sidecar,
 this would fail. The descriptor-free live value still has exact identity.</p>
 <!-- example: echopy-lazy-facade -->
+
 <div class="highlight"><pre><span></span><code><span class="n">initial</span> <span class="o">=</span> <span class="nb">object</span><span class="p">()</span>
 <span class="n">scope</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;attributes&quot;</span><span class="p">:</span> <span class="p">[{</span><span class="s2">&quot;name&quot;</span><span class="p">:</span> <span class="s2">&quot;value&quot;</span><span class="p">,</span> <span class="s2">&quot;type&quot;</span><span class="p">:</span> <span class="s2">&quot;Any&quot;</span><span class="p">,</span> <span class="s2">&quot;doc&quot;</span><span class="p">:</span> <span class="s2">&quot;Owned sidecar detail.&quot;</span><span class="p">}]}</span>
 <span class="k">with</span> <span class="n">owned_pipeline</span><span class="p">(</span><span class="n">scope</span><span class="p">,</span> <span class="n">values</span><span class="o">=</span><span class="p">{</span><span class="s2">&quot;value&quot;</span><span class="p">:</span> <span class="n">initial</span><span class="p">})</span> <span class="k">as</span> <span class="n">case</span><span class="p">:</span>

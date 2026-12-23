@@ -593,6 +593,62 @@
   
   
     <li class="md-nav__item">
+      <a href="whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="ui.html" class="md-nav__link">
         
   
@@ -2361,7 +2417,7 @@ FontLab; do not install PySide6 there or start another application event loop.</
 <p>The Unicode Issues Dock uses this same factory. A hidden MainWindow produces a
 floating dock. Later undocking also requests the TypeRig-style priority hint;
 the dock keeps its parent, area, content and native window type. Common Glyphs
-applies priority inside its existing bounded display/recovery path. Plugin panels
+(<strong>Names → Character Consistency → Coverage → Common Glyphs…</strong>) applies priority inside its existing bounded display/recovery path. Plugin panels
 and filter dialogs request priority through <code>OwnedMenus.tool_window</code>; their shell
 is disposable, while the supplied plugin content remains caller-owned.</p>
 <p>The generic script launcher retains an exact candidate when flags, show or raise
@@ -2374,6 +2430,7 @@ It uses actual Qt widgets and the actual App helpers over an injected binding
 namespace. It never contacts FontLab, reads a font or proves macOS host stacking.
 Run the setup afresh for each experiment; retain the QApplication for the process.</p>
 <!-- setup: owned-window-qt -->
+
 <div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
 <span class="k">assert</span> <span class="ow">not</span> <span class="p">{</span><span class="s2">&quot;fontlab&quot;</span><span class="p">,</span> <span class="s2">&quot;FL&quot;</span><span class="p">,</span> <span class="s2">&quot;PythonQt&quot;</span><span class="p">}</span><span class="o">.</span><span class="n">intersection</span><span class="p">(</span><span class="n">sys</span><span class="o">.</span><span class="n">modules</span><span class="p">)</span>
@@ -2406,6 +2463,7 @@ Run the setup afresh for each experiment; retain the QApplication for the proces
 </code></pre></div>
 <h3 id="a-hidden-host-still-exposes-an-owned-dock">A hidden host still exposes an owned dock</h3>
 <!-- example: hidden-parent-floating-dock -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">sandbox</span><span class="p">()</span> <span class="k">as</span> <span class="n">parent</span><span class="p">:</span>
     <span class="n">owned</span> <span class="o">=</span> <span class="n">widgets</span><span class="o">.</span><span class="n">create_panel</span><span class="p">(</span><span class="n">parent</span><span class="p">,</span> <span class="s2">&quot;Report&quot;</span><span class="p">,</span> <span class="kc">None</span><span class="p">,</span> <span class="s2">&quot;right&quot;</span><span class="p">)</span>
     <span class="n">dock</span><span class="p">,</span> <span class="n">content</span> <span class="o">=</span> <span class="n">owned</span><span class="o">.</span><span class="n">widget</span><span class="p">,</span> <span class="n">owned</span><span class="o">.</span><span class="n">content</span>
@@ -2419,6 +2477,7 @@ Run the setup afresh for each experiment; retain the QApplication for the proces
 </code></pre></div>
 <h3 id="docking-stays-available-when-the-host-is-visible">Docking stays available when the host is visible</h3>
 <!-- example: later-undocking-keeps-priority -->
+
 <div class="highlight"><pre><span></span><code><span class="k">with</span> <span class="n">sandbox</span><span class="p">()</span> <span class="k">as</span> <span class="n">parent</span><span class="p">:</span>
     <span class="n">parent</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
     <span class="n">owned</span> <span class="o">=</span> <span class="n">widgets</span><span class="o">.</span><span class="n">create_panel</span><span class="p">(</span><span class="n">parent</span><span class="p">,</span> <span class="s2">&quot;Report&quot;</span><span class="p">,</span> <span class="kc">None</span><span class="p">,</span> <span class="s2">&quot;left&quot;</span><span class="p">)</span>
@@ -2433,6 +2492,7 @@ Run the setup afresh for each experiment; retain the QApplication for the proces
 </code></pre></div>
 <h3 id="a-refused-close-keeps-its-visible-owner">A refused Close keeps its visible owner</h3>
 <!-- example: refused-close-retries -->
+
 <div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Draft</span><span class="p">(</span><span class="n">QtWidgets</span><span class="o">.</span><span class="n">QDialog</span><span class="p">):</span>
     <span class="n">allow_close</span> <span class="o">=</span> <span class="kc">False</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">closeEvent</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
@@ -2451,6 +2511,7 @@ Run the setup afresh for each experiment; retain the QApplication for the proces
 </code></pre></div>
 <h3 id="unregistration-failure-retains-the-unfinished-stage">Unregistration failure retains the unfinished stage</h3>
 <!-- example: dock-removal-failure-retries -->
+
 <div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Host</span><span class="p">(</span><span class="n">QtWidgets</span><span class="o">.</span><span class="n">QMainWindow</span><span class="p">):</span>
     <span class="n">fail_removal</span> <span class="o">=</span> <span class="kc">True</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">removeDockWidget</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">dock</span><span class="p">):</span>
@@ -2475,6 +2536,7 @@ Run the setup afresh for each experiment; retain the QApplication for the proces
 </code></pre></div>
 <h3 id="keep-both-setup-and-cleanup-errors">Keep both setup and cleanup errors</h3>
 <!-- example: failed-factory-exposes-recovery-owner -->
+
 <div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Refusing</span><span class="p">(</span><span class="n">QtWidgets</span><span class="o">.</span><span class="n">QDialog</span><span class="p">):</span>
     <span class="n">allow_close</span> <span class="o">=</span> <span class="kc">False</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">closeEvent</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
@@ -2498,6 +2560,7 @@ Run the setup afresh for each experiment; retain the QApplication for the proces
 </code></pre></div>
 <h3 id="parent-destruction-clears-references-without-another-close">Parent destruction clears references without another Close</h3>
 <!-- example: parent-death-releases-refused-owner -->
+
 <div class="highlight"><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Refusing</span><span class="p">(</span><span class="n">QtWidgets</span><span class="o">.</span><span class="n">QDialog</span><span class="p">):</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">closeEvent</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">event</span><span class="p">):</span>
         <span class="n">event</span><span class="o">.</span><span class="n">ignore</span><span class="p">()</span>
@@ -2516,7 +2579,7 @@ Run the setup afresh for each experiment; retain the QApplication for the proces
 Font/Glyph-window switching, foreground/background applications, Close/reopen,
 parent destruction and all four named fonts' complete preservation/history tests.
 Qt flags, a passing standalone experiment and source coverage do not establish
-those results. Generated API reference, source-lock and publication remain held.</p>
+those results. The generated API reference and source lock remain held. Check the published site separately.</p>
 
 
 

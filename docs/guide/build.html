@@ -604,6 +604,62 @@
   
   
     <li class="md-nav__item">
+      <a href="whats-new-9-2.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    What changed for scripts in FontLab 9.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="dialog-help.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Help and layout in your dialogs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="ui.html" class="md-nav__link">
         
   
@@ -2369,18 +2425,21 @@
 <p>The reference consumes Echopy's captured/enriched Python sources and adjacent
 stubs. It renders as the actual <code>fontlab</code>, <code>fontgate</code>, <code>fontpr</code>, <code>PythonQt.*</code>
 namespaces. Runtime inspection is disabled throughout normal documentation builds.</p>
-<p>Source checkout mode uses sibling ecosystem repositories. Installed artifact
+<p>Use Python 3.12 or later, Node 22 or later, and uv.
+Source checkout mode uses sibling ecosystem repositories. Installed artifact
 mode selects one provisioned Python package directory with
-<code>FONTLAB_API_SOURCE_ROOT</code>. Private sources are provisioned using authenticated
-GitHub tooling, without embedding credentials in the project.</p>
+<code>FONTLAB_API_SOURCE_ROOT</code>. Provider repositories are public on GitHub.
+Keep credentials out of the project.</p>
 <div class="highlight"><pre><span></span><code>./build.sh
 ./build.sh<span class="w"> </span>--check
 ./build.sh<span class="w"> </span>--serve
 </code></pre></div>
 <p>The first environment synchronization may fetch locked dependencies. Once the
-dependency cache and source inputs exist, normal builds require neither FontLab
-nor network access. Explicit native refresh is a separate source-production
-operation; it captures inside FontLab before generation and enrichment.</p>
+dependency cache and source inputs exist, run <code>./build.sh --offline</code> to build without network access or FontLab.
+<code>--check</code> regenerates API inputs in a temporary directory and verifies the
+existing rendered site against the accepted build. Run <code>--serve</code> for a local
+preview. Explicit native refresh captures inside FontLab before generation
+and enrichment.</p>
 <p>Generated coverage records every identity and exact source hash. Class indexes
 retain each member occurrence; identical captured text is linked to one full
 declaration. This sharing does not assert native inheritance or object identity.</p>
@@ -2393,57 +2452,109 @@ source attribution and the Qt/PySide documentation licenses.</p>
 hashes. A normal build refuses changed input bytes. Review producer changes
 before requesting a lock refresh.</p>
 <div class="highlight"><span class="filename">Source-lock helper</span><pre><span></span><code><span class="c1"># this_file: scripts/source_lock.py</span>
+
 <span class="sd">&quot;&quot;&quot;Pin the exact API source bytes across checkout and installed-artifact builds.&quot;&quot;&quot;</span>
 
+
+
 <span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+
 <span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
 
 
+
+
+
 <span class="k">def</span><span class="w"> </span><span class="nf">input_hashes</span><span class="p">(</span><span class="n">inputs</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">dict</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]:</span>
+
 <span class="w">    </span><span class="sd">&quot;&quot;&quot;Reject duplicate input identities instead of silently dropping their bytes.&quot;&quot;&quot;</span>
+
     <span class="n">actual</span> <span class="o">=</span> <span class="p">{}</span>
+
     <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">inputs</span><span class="p">:</span>
+
         <span class="k">if</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;source&quot;</span><span class="p">]</span> <span class="ow">in</span> <span class="n">actual</span><span class="p">:</span>
+
             <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;Duplicate API source input: &quot;</span> <span class="o">+</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;source&quot;</span><span class="p">])</span>
+
         <span class="n">actual</span><span class="p">[</span><span class="n">row</span><span class="p">[</span><span class="s2">&quot;source&quot;</span><span class="p">]]</span> <span class="o">=</span> <span class="n">row</span><span class="p">[</span><span class="s2">&quot;sha256&quot;</span><span class="p">]</span>
+
     <span class="k">return</span> <span class="n">actual</span>
 
 
+
+
+
 <span class="k">def</span><span class="w"> </span><span class="nf">verify_inputs</span><span class="p">(</span><span class="n">locked</span><span class="p">:</span> <span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">],</span> <span class="n">inputs</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">dict</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
+
 <span class="w">    </span><span class="sd">&quot;&quot;&quot;Fail for missing, new or modified source; never silently refresh a lock.&quot;&quot;&quot;</span>
+
     <span class="n">actual</span> <span class="o">=</span> <span class="n">input_hashes</span><span class="p">(</span><span class="n">inputs</span><span class="p">)</span>
+
     <span class="n">changed</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span>
+
         <span class="n">name</span>
+
         <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="n">locked</span><span class="o">.</span><span class="n">keys</span><span class="p">()</span> <span class="o">|</span> <span class="n">actual</span><span class="o">.</span><span class="n">keys</span><span class="p">()</span>
+
         <span class="k">if</span> <span class="n">locked</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">name</span><span class="p">)</span> <span class="o">!=</span> <span class="n">actual</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
+
     <span class="p">)</span>
+
     <span class="k">if</span> <span class="n">changed</span><span class="p">:</span>
+
         <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
+
             <span class="s2">&quot;API source lock differs: &quot;</span>
+
             <span class="o">+</span> <span class="s2">&quot;, &quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">changed</span><span class="p">[:</span><span class="mi">10</span><span class="p">])</span>
+
             <span class="o">+</span> <span class="s2">&quot;; use --update-source-lock after reviewing source changes.&quot;</span>
+
         <span class="p">)</span>
+
+
+
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">apply_lock</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">inputs</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">dict</span><span class="p">],</span> <span class="o">*</span><span class="p">,</span> <span class="n">update</span><span class="p">:</span> <span class="nb">bool</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
+
 <span class="w">    </span><span class="sd">&quot;&quot;&quot;Write only when explicitly requested; ordinary builds verify the pin.&quot;&quot;&quot;</span>
+
     <span class="n">sources</span> <span class="o">=</span> <span class="n">input_hashes</span><span class="p">(</span><span class="n">inputs</span><span class="p">)</span>
+
     <span class="k">if</span> <span class="n">update</span><span class="p">:</span>
+
         <span class="n">path</span><span class="o">.</span><span class="n">write_text</span><span class="p">(</span>
+
             <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span>
+
                 <span class="p">{</span>
+
                     <span class="s2">&quot;schema_version&quot;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span>
+
                     <span class="s2">&quot;sources&quot;</span><span class="p">:</span> <span class="n">sources</span><span class="p">,</span>
+
                 <span class="p">},</span>
+
                 <span class="n">indent</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span>
+
                 <span class="n">sort_keys</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+
             <span class="p">)</span>
+
             <span class="o">+</span> <span class="s2">&quot;</span><span class="se">\n</span><span class="s2">&quot;</span>
+
         <span class="p">)</span>
+
     <span class="k">if</span> <span class="ow">not</span> <span class="n">path</span><span class="o">.</span><span class="n">exists</span><span class="p">():</span>
+
         <span class="k">raise</span> <span class="ne">FileNotFoundError</span><span class="p">(</span><span class="s2">&quot;API source lock missing; use --update-source-lock.&quot;</span><span class="p">)</span>
+
     <span class="n">lock</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">loads</span><span class="p">(</span><span class="n">path</span><span class="o">.</span><span class="n">read_text</span><span class="p">())</span>
+
     <span class="n">verify_inputs</span><span class="p">(</span><span class="n">lock</span><span class="p">[</span><span class="s2">&quot;sources&quot;</span><span class="p">],</span> <span class="n">inputs</span><span class="p">)</span>
+
     <span class="k">return</span> <span class="n">lock</span>
 </code></pre></div>
 
