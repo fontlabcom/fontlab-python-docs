@@ -10,6 +10,10 @@ with "Search bundle drift". The files are restored from `58e7264d`, the last
 commit that built; every one matches the SHA-256 recorded in this repository.
 Do not format these folders.
 
+The same version added `build/` and `dist/` to `.gitignore` after the rule that
+keeps `docs/`, so seven published App pages below a `build` folder were ignored
+and promotion stopped. The `docs/` rule is now last.
+
 ## 2026-12-23 — Scripting guides
 
 Added F1 and FontLab 9.2 guidance, corrected the Instamix minimum and Fly aliases, and retired obsolete review notes and completed tasks.

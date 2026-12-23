@@ -259,10 +259,6 @@ fontlab7/data/settings.json
 .superpowers/
 .worktrees/
 
-# docs/ is the published site (Pages source), verified against the build manifest:
-# no generic pattern above may drop a page from it.
-!docs/**
-
 # Python and macOS (pypitrust)
 build/
 dist/
@@ -270,5 +266,9 @@ dist/
 .ruff_cache/
 __version__.py
 _version.py
+# docs/ is the published site (Pages source), verified against the build manifest:
+# no generic pattern above may drop a page from it.
+!docs/**
+
 # Re-ignore macOS metadata inside the committed site (after !docs/**)
 docs/**/.DS_Store
