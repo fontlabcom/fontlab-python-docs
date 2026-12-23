@@ -5,7 +5,7 @@ this_file: src_docs/md/packages/scriptmix.md
 # Scriptmix
 
 Use Scriptmix to space a word, compare masters or check a family before export.
-Its 48 tools appear in 14 categories in FontLab 9’s **Scripts** menu.
+Its 47 tools appear in 14 categories in FontLab 9’s **Scripts** menu.
 
 ## Install and use
 
@@ -57,7 +57,6 @@ for the **Character Info**, **Glyph Finder**, **Glyph Metadata Tree** and
 - **Background Tools** — Copy outlines to backgrounds or scale and shift existing backgrounds.
 - **Display Next Layer** — Step forward through each selected glyph’s layers within its master.
 - **Display Previous Layer** — Step back through each selected glyph’s layers within its master.
-- **Duplicate Current Layer** — Save a spare drawing of the current master or all masters before editing.
 - **Interpolation Doctor** — Find incompatible masters and preview the blend before making repairs.
 - **Layer Manager** — Back up, restore, copy and clean up glyph layers.
 - **Reorder Shapes** — Match shape order across layers without rearranging individual contours.
