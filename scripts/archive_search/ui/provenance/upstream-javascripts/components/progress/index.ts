@@ -20,9 +20,16 @@
  * IN THE SOFTWARE.
  */
 
-import { Observable, Subject, defer, finalize, map, tap } from "rxjs";
+import {
+  Observable,
+  Subject,
+  defer,
+  finalize,
+  map,
+  tap
+} from "rxjs"
 
-import { Component } from "../_";
+import { Component } from "../_"
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -32,7 +39,7 @@ import { Component } from "../_";
  * Progress indicator
  */
 export interface Progress {
-	value: number; // Progress value
+  value: number                        // Progress value
 }
 
 /* ----------------------------------------------------------------------------
@@ -43,7 +50,7 @@ export interface Progress {
  * Mount options
  */
 interface MountOptions {
-	progress$: Subject<number>; // Progress subject
+  progress$: Subject<number>           // Progress subject
 }
 
 /* ----------------------------------------------------------------------------
@@ -59,21 +66,22 @@ interface MountOptions {
  * @returns Progress indicator component observable
  */
 export function mountProgress(
-	el: HTMLElement,
-	{ progress$ }: MountOptions,
+  el: HTMLElement, { progress$ }: MountOptions
 ): Observable<Component<Progress>> {
-	// Mount component on subscription
-	return defer(() => {
-		const push$ = new Subject<Progress>();
-		push$.subscribe(({ value }) => {
-			el.style.setProperty("--md-progress-value", `${value}`);
-		});
 
-		// Create and return component
-		return progress$.pipe(
-			tap((value) => push$.next({ value })),
-			finalize(() => push$.complete()),
-			map((value) => ({ ref: el, value })),
-		);
-	});
+  // Mount component on subscription
+  return defer(() => {
+    const push$ = new Subject<Progress>()
+    push$.subscribe(({ value }) => {
+      el.style.setProperty("--md-progress-value", `${value}`)
+    })
+
+    // Create and return component
+    return progress$
+      .pipe(
+        tap(value => push$.next({ value })),
+        finalize(() => push$.complete()),
+        map(value => ({ ref: el, value }))
+      )
+  })
 }

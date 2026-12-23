@@ -20,9 +20,14 @@
  * IN THE SOFTWARE.
  */
 
-import { Observable, fromEvent, merge, switchMap } from "rxjs";
+import {
+  Observable,
+  fromEvent,
+  merge,
+  switchMap
+} from "rxjs"
 
-import { getElements } from "~/browser";
+import { getElements } from "~/browser"
 
 /* ----------------------------------------------------------------------------
  * Helper types
@@ -32,7 +37,7 @@ import { getElements } from "~/browser";
  * Patch options
  */
 interface PatchOptions {
-	document$: Observable<Document> /* Document observable */;
+  document$: Observable<Document>      /* Document observable */
 }
 
 /* ----------------------------------------------------------------------------
@@ -51,79 +56,81 @@ interface PatchOptions {
  *
  * @param options - Options
  */
-export function patchScrollfix({ document$ }: PatchOptions): void {
-	document$
-		.pipe(
-			switchMap(() =>
-				merge(
-					getElements(".md-sidebar--primary"),
-					getElements(".md-sidebar--secondary"),
-					getElements(".md-search"),
-					getElements(".md-overlay"),
-				),
-			),
-		)
-		.subscribe((el) => {
-			let startY = 0;
-			let scrollable: HTMLElement | undefined;
-			let isOverlay = false;
+export function patchScrollfix(
+  { document$ }: PatchOptions
+): void {
+  document$
+    .pipe(
+      switchMap(() => merge(
+        getElements(".md-sidebar--primary"),
+        getElements(".md-sidebar--secondary"),
+        getElements(".md-search"),
+        getElements(".md-overlay")
+      ))
+    )
+    .subscribe(el => {
+      let startY = 0
+      let scrollable: HTMLElement | undefined
+      let isOverlay = false
 
-			/* touchstart: intercept touch start to record position and prepare context */
-			fromEvent<TouchEvent>(el, "touchstart", { passive: true }).subscribe(
-				(ev) => {
-					startY = ev.touches[0].pageY;
+      /* touchstart: intercept touch start to record position and prepare context */
+      fromEvent<TouchEvent>(el, "touchstart", { passive: true })
+        .subscribe(ev => {
+          startY = ev.touches[0].pageY
 
-					/* Cache context to optimize touchmove */
-					isOverlay = el.classList.contains("md-overlay");
-					if (!isOverlay) {
-						scrollable =
-							el.querySelector<HTMLElement>(
-								".md-sidebar__scrollwrap, .md-search__scrollwrap",
-							) ?? undefined;
-					}
-				},
-			);
+          /* Cache context to optimize touchmove */
+          isOverlay = el.classList.contains("md-overlay")
+          if (!isOverlay) {
+            scrollable = el.querySelector<HTMLElement>(
+              ".md-sidebar__scrollwrap, .md-search__scrollwrap"
+            ) ?? undefined
+          }
+        })
 
-			/* touchmove: intercept touch move to prevent leaking */
-			fromEvent<TouchEvent>(el, "touchmove", { passive: false }).subscribe(
-				(ev) => {
-					/* Case 1: The element is an overlay (background) */
-					if (isOverlay) {
-						if (ev.cancelable) ev.preventDefault();
-						return;
-					}
+      /* touchmove: intercept touch move to prevent leaking */
+      fromEvent<TouchEvent>(el, "touchmove", { passive: false })
+        .subscribe(ev => {
+          /* Case 1: The element is an overlay (background) */
+          if (isOverlay) {
+            if (ev.cancelable)
+              ev.preventDefault()
+            return
+          }
 
-					/* Case 2: The element is a drawer (sidebar or search) */
-					/* If no scrollable container found, block all movement */
-					if (!scrollable) {
-						if (ev.cancelable) ev.preventDefault();
-						return;
-					}
+          /* Case 2: The element is a drawer (sidebar or search) */
+          /* If no scrollable container found, block all movement */
+          if (!scrollable) {
+            if (ev.cancelable)
+              ev.preventDefault()
+            return
+          }
 
-					const height = scrollable.offsetHeight;
-					const total = scrollable.scrollHeight;
+          const height = scrollable.offsetHeight
+          const total = scrollable.scrollHeight
 
-					/* If the content is not scrollable, prevent all movement */
-					if (total <= height) {
-						if (ev.cancelable) ev.preventDefault();
-						return;
-					}
+          /* If the content is not scrollable, prevent all movement */
+          if (total <= height) {
+            if (ev.cancelable)
+              ev.preventDefault()
+            return
+          }
 
-					const top = scrollable.scrollTop;
-					const y = ev.touches[0].pageY;
-					const delta = startY - y;
+          const top = scrollable.scrollTop
+          const y = ev.touches[0].pageY
+          const delta = startY - y
 
-					/* Prevent leaking when at the top and pulling down */
-					if (top <= 0 && delta < 0) {
-						if (ev.cancelable) ev.preventDefault();
+          /* Prevent leaking when at the top and pulling down */
+          if (top <= 0 && delta < 0) {
+            if (ev.cancelable)
+              ev.preventDefault()
 
-						/* Prevent leaking when at the bottom and pulling up */
-					} else if (top + height >= total && delta > 0) {
-						if (ev.cancelable) ev.preventDefault();
-					}
+          /* Prevent leaking when at the bottom and pulling up */
+          } else if (top + height >= total && delta > 0) {
+            if (ev.cancelable)
+              ev.preventDefault()
+          }
 
-					/* Otherwise, allow normal scrolling within the scrollable area */
-				},
-			);
-		});
+          /* Otherwise, allow normal scrolling within the scrollable area */
+        })
+    })
 }

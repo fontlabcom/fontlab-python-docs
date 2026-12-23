@@ -1,5 +1,5 @@
 // this_file: scripts/archive_search/src/templates/assets/javascripts/integrations/search/_/index.ts
-import { guard, configure, install } from "../literal";
+import { guard, configure, install } from "../literal"
 /*
  * Copyright (c) 2016-2025 Martin Donath <martin.donath@squidfunk.com>
  *
@@ -23,25 +23,25 @@ import { guard, configure, install } from "../literal";
  */
 
 import {
-	SearchDocument,
-	SearchIndex,
-	SearchOptions,
-	setupSearchDocumentMap,
-} from "../config";
+  SearchDocument,
+  SearchIndex,
+  SearchOptions,
+  setupSearchDocumentMap
+} from "../config"
 import {
-	Position,
-	PositionTable,
-	highlight,
-	highlightAll,
-	tokenize,
-} from "../internal";
+  Position,
+  PositionTable,
+  highlight,
+  highlightAll,
+  tokenize
+} from "../internal"
 import {
-	SearchQueryTerms,
-	getSearchQueryTerms,
-	parseSearchQuery,
-	segment,
-	transformSearchQuery,
-} from "../query";
+  SearchQueryTerms,
+  getSearchQueryTerms,
+  parseSearchQuery,
+  segment,
+  transformSearchQuery
+} from "../query"
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -50,17 +50,19 @@ import {
 /**
  * Search item
  */
-export interface SearchItem extends SearchDocument {
-	score: number /* Score (relevance) */;
-	terms: SearchQueryTerms /* Search query terms */;
+export interface SearchItem
+  extends SearchDocument
+{
+  score: number                        /* Score (relevance) */
+  terms: SearchQueryTerms              /* Search query terms */
 }
 
 /**
  * Search result
  */
 export interface SearchResult {
-	items: SearchItem[][] /* Search items */;
-	suggest?: string[] /* Search suggestions */;
+  items: SearchItem[][]                /* Search items */
+  suggest?: string[]                   /* Search suggestions */
 }
 
 /* ----------------------------------------------------------------------------
@@ -75,18 +77,19 @@ export interface SearchResult {
  * @returns Extractor factory
  */
 function extractor(table: Map<string, PositionTable>) {
-	return (name: keyof SearchDocument) => {
-		return (doc: SearchDocument) => {
-			if (typeof doc[name] === "undefined") return undefined;
+  return (name: keyof SearchDocument) => {
+    return (doc: SearchDocument) => {
+      if (typeof doc[name] === "undefined")
+        return undefined
 
-			/* Compute identifier and initialize table */
-			const id = [doc.location, name].join(":");
-			table.set(id, (lunr.tokenizer.table = []));
+      /* Compute identifier and initialize table */
+      const id = [doc.location, name].join(":")
+      table.set(id, lunr.tokenizer.table = [])
 
-			/* Return field value */
-			return doc[name];
-		};
-	};
+      /* Return field value */
+      return doc[name]
+    }
+  }
 }
 
 /**
@@ -98,8 +101,10 @@ function extractor(table: Map<string, PositionTable>) {
  * @returns Difference
  */
 function difference(a: string[], b: string[]): string[] {
-	const [x, y] = [new Set(a), new Set(b)];
-	return [...new Set([...x].filter((value) => !y.has(value)))];
+  const [x, y] = [new Set(a), new Set(b)]
+  return [
+    ...new Set([...x].filter(value => !y.has(value)))
+  ]
 }
 
 /* ----------------------------------------------------------------------------
@@ -110,218 +115,227 @@ function difference(a: string[], b: string[]): string[] {
  * Search index
  */
 export class Search {
-	/**
-	 * Search document map
-	 */
-	protected map: Map<string, SearchDocument>;
 
-	/**
-	 * Search options
-	 */
-	protected options: SearchOptions;
+  /**
+   * Search document map
+   */
+  protected map: Map<string, SearchDocument>
 
-	/**
-	 * The underlying Lunr.js search index
-	 */
-	protected index: lunr.Index;
+  /**
+   * Search options
+   */
+  protected options: SearchOptions
 
-	/**
-	 * Internal position table map
-	 */
-	protected table: Map<string, PositionTable>;
-	protected literalSearch: (query: string, literals: string[]) => any[];
+  /**
+   * The underlying Lunr.js search index
+   */
+  protected index: lunr.Index
 
-	/**
-	 * Create the search integration
-	 *
-	 * @param data - Search index
-	 */
-	public constructor({ config, docs, options }: SearchIndex) {
-		guard(config, docs);
-		const field = extractor((this.table = new Map()));
+  /**
+   * Internal position table map
+   */
+  protected table: Map<string, PositionTable>
+  protected literalSearch: (query: string, literals: string[]) => any[]
 
-		/* Set up document map and options */
-		this.map = setupSearchDocumentMap(docs);
-		this.options = options;
+  /**
+   * Create the search integration
+   *
+   * @param data - Search index
+   */
+  public constructor({ config, docs, options }: SearchIndex) {
+    guard(config, docs)
+    const field = extractor(this.table = new Map())
 
-		/* Set up document index */
-		this.index = lunr(function () {
-			this.metadataWhitelist = ["position"];
-			this.b(0);
+    /* Set up document map and options */
+    this.map = setupSearchDocumentMap(docs)
+    this.options = options
 
-			/* Set up (multi-)language support */
-			if (config.lang.length === 1 && config.lang[0] !== "en") {
-				// @ts-expect-error - namespace indexing not supported
-				this.use(lunr[config.lang[0]]);
-			} else if (config.lang.length > 1) {
-				this.use(lunr.multiLanguage(...config.lang));
-			}
+    /* Set up document index */
+    this.index = lunr(function () {
+      this.metadataWhitelist = ["position"]
+      this.b(0)
 
-			/* Set up custom tokenizer (must be after language setup) */
-			this.tokenizer = tokenize as typeof lunr.tokenizer;
-			lunr.tokenizer.separator = new RegExp(config.separator);
+      /* Set up (multi-)language support */
+      if (config.lang.length === 1 && config.lang[0] !== "en") {
+        // @ts-expect-error - namespace indexing not supported
+        this.use(lunr[config.lang[0]])
+      } else if (config.lang.length > 1) {
+        this.use(lunr.multiLanguage(...config.lang))
+      }
 
-			/* Set up custom segmenter, if loaded */
-			lunr.segmenter =
-				"TinySegmenter" in lunr ? new lunr.TinySegmenter() : undefined;
+      /* Set up custom tokenizer (must be after language setup) */
+      this.tokenizer = tokenize as typeof lunr.tokenizer
+      lunr.tokenizer.separator = new RegExp(config.separator)
 
-			/* Compute functions to be removed from the pipeline */
-			const fns = difference(
-				["trimmer", "stopWordFilter", "stemmer"],
-				config.pipeline,
-			);
+      /* Set up custom segmenter, if loaded */
+      lunr.segmenter = "TinySegmenter" in lunr
+        ? new lunr.TinySegmenter()
+        : undefined
 
-			/* Remove functions from the pipeline for registered languages */
-			for (const lang of config.lang.map((language) =>
-				// @ts-expect-error - namespace indexing not supported
-				language === "en" ? lunr : lunr[language],
-			))
-				for (const fn of fns) {
-					this.pipeline.remove(lang[fn]);
-					this.searchPipeline.remove(lang[fn]);
-				}
+      /* Compute functions to be removed from the pipeline */
+      const fns = difference([
+        "trimmer", "stopWordFilter", "stemmer"
+      ], config.pipeline)
 
-			/* Set up index reference */
-			this.ref("location");
+      /* Remove functions from the pipeline for registered languages */
+      for (const lang of config.lang.map(language => (
+        // @ts-expect-error - namespace indexing not supported
+        language === "en" ? lunr : lunr[language]
+      )))
+        for (const fn of fns) {
+          this.pipeline.remove(lang[fn])
+          this.searchPipeline.remove(lang[fn])
+        }
 
-			/* Set up index fields */
-			// @ts-expect-error - fix typings, if this proves to be a good idea
-			for (const [name, spec] of Object.entries(config.fields))
-				this.field(name, { ...spec, extractor: field(name) });
+      /* Set up index reference */
+      this.ref("location")
 
-			configure(this, tokenize, field, config.fields);
+      /* Set up index fields */
+      for (const [name, spec] of Object.entries(config.fields))
+        // @ts-expect-error - fix typings, if this proves to be a good idea
+        this.field(name, { ...spec, extractor: field(name) })
 
-			/* Add documents to index */
-			for (const doc of docs) this.add(doc, { boost: doc.boost });
-		});
-		this.literalSearch = install(this.index);
-	}
+      configure(this, tokenize, field, config.fields)
 
-	/**
-	 * Search for matching documents
-	 *
-	 * @param query - Search query
-	 *
-	 * @returns Search result
-	 */
-	public search(query: string): SearchResult {
-		// Experimental Chinese segmentation
-		query = query.replace(/\p{sc=Han}+/gu, (value) => {
-			return [...segment(value, this.index.invertedIndex)].join("* ");
-		});
+      /* Add documents to index */
+      for (const doc of docs)
+        this.add(doc, { boost: doc.boost })
+    })
+    this.literalSearch = install(this.index)
+  }
 
-		// @todo: move segmenter (above) into transformSearchQuery
-		const completed: string[] = [];
-		query = transformSearchQuery(query, completed);
-		if (!query) return { items: [] };
+  /**
+   * Search for matching documents
+   *
+   * @param query - Search query
+   *
+   * @returns Search result
+   */
+  public search(query: string): SearchResult {
 
-		/* Parse query to extract clauses for analysis */
-		const state = { negated: false };
-		const clauses = parseSearchQuery(query, state).filter(
-			(clause) => clause.presence !== lunr.Query.presence.PROHIBITED,
-		);
+    // Experimental Chinese segmentation
+    query = query.replace(/\p{sc=Han}+/gu, value => {
+      return [...segment(value, this.index.invertedIndex)]
+        .join("* ")
+    })
 
-		/* Perform search and post-process results */
-		const groups = this.literalSearch(query, completed)
+    // @todo: move segmenter (above) into transformSearchQuery
+    const completed: string[] = []
+    query = transformSearchQuery(query, completed)
+    if (!query)
+      return { items: [] }
 
-			/* Apply post-query boosts based on title and search query terms */
-			.reduce<SearchItem[]>((item, { ref, score, matchData }) => {
-				let doc = this.map.get(ref);
-				if (typeof doc !== "undefined") {
-					/* Shallow copy document */
-					doc = { ...doc };
-					if (doc.tags) doc.tags = [...doc.tags];
+    /* Parse query to extract clauses for analysis */
+    const state = { negated: false }
+    const clauses = parseSearchQuery(query, state)
+      .filter(clause => (
+        clause.presence !== lunr.Query.presence.PROHIBITED
+      ))
 
-					/* Compute and analyze search query terms */
-					const terms = getSearchQueryTerms(
-						clauses,
-						Object.keys(matchData.metadata),
-					);
+    /* Perform search and post-process results */
+    const groups = this.literalSearch(query, completed)
 
-					/* Highlight matches in fields */
-					for (const field of this.index.fields) {
-						if (typeof doc[field] === "undefined") continue;
+      /* Apply post-query boosts based on title and search query terms */
+      .reduce<SearchItem[]>((item, { ref, score, matchData }) => {
+        let doc = this.map.get(ref)
+        if (typeof doc !== "undefined") {
 
-						/* Collect positions from matches */
-						const positions: Position[] = [];
-						for (const match of Object.values(matchData.metadata))
-							if (typeof match[field] !== "undefined")
-								positions.push(...match[field].position);
+          /* Shallow copy document */
+          doc = { ...doc }
+          if (doc.tags)
+            doc.tags = [...doc.tags]
 
-						/* Skip highlighting, if no positions were collected */
-						if (!positions.length) continue;
+          /* Compute and analyze search query terms */
+          const terms = getSearchQueryTerms(
+            clauses,
+            Object.keys(matchData.metadata)
+          )
 
-						/* Load table and determine highlighting method */
-						const table = this.table.get([doc.location, field].join(":"))!;
-						const fn = Array.isArray(doc[field]) ? highlightAll : highlight;
+          /* Highlight matches in fields */
+          for (const field of this.index.fields) {
+            if (typeof doc[field] === "undefined")
+              continue
 
-						// @ts-expect-error - stop moaning, TypeScript!
-						doc[field] = fn(
-							doc[field],
-							table,
-							completed.length ? [...new Set(positions)] : positions,
-							field !== "text",
-						);
-					}
+            /* Collect positions from matches */
+            const positions: Position[] = []
+            for (const match of Object.values(matchData.metadata))
+              if (typeof match[field] !== "undefined")
+                positions.push(...match[field].position)
 
-					/* Highlight title and text and apply post-query boosts */
-					const boost =
-						+!doc.parent +
-						(state.negated
-							? 0
-							: Object.values(terms).filter((t) => t).length /
-								Object.keys(terms).length);
+            /* Skip highlighting, if no positions were collected */
+            if (!positions.length)
+              continue
 
-					/* Append item */
-					item.push({
-						...doc,
-						score: score * (1 + boost ** 2),
-						terms,
-					});
-				}
-				return item;
-			}, [])
+            /* Load table and determine highlighting method */
+            const table = this.table.get([doc.location, field].join(":"))!
+            const fn = Array.isArray(doc[field])
+              ? highlightAll
+              : highlight
 
-			/* Sort search results again after applying boosts */
-			.sort((a, b) => b.score - a.score)
+            // @ts-expect-error - stop moaning, TypeScript!
+            doc[field] = fn(doc[field], table, completed.length ? [...new Set(positions)] : positions, field !== "text")
+          }
 
-			/* Group search results by article */
-			.reduce((items, result) => {
-				const doc = this.map.get(result.location);
-				if (typeof doc !== "undefined") {
-					const ref = doc.parent ? doc.parent.location : doc.location;
-					items.set(ref, [...(items.get(ref) || []), result]);
-				}
-				return items;
-			}, new Map<string, SearchItem[]>());
+          /* Highlight title and text and apply post-query boosts */
+          const boost = +!doc.parent +
+            (state.negated ? 0 : Object.values(terms)
+              .filter(t => t).length /
+            Object.keys(terms).length)
 
-		/* Ensure that every item set has an article */
-		for (const [ref, items] of groups)
-			if (!items.find((item) => item.location === ref)) {
-				const doc = this.map.get(ref)!;
-				items.push({ ...doc, score: 0, terms: {} });
-			}
+          /* Append item */
+          item.push({
+            ...doc,
+            score: score * (1 + boost ** 2),
+            terms
+          })
+        }
+        return item
+      }, [])
 
-		/* Generate search suggestions, if desired */
-		let suggest: string[] | undefined;
-		if (this.options.suggest) {
-			const titles = this.index.query((builder) => {
-				for (const clause of clauses)
-					builder.term(clause.term, {
-						fields: ["title"],
-						presence: lunr.Query.presence.REQUIRED,
-						wildcard: lunr.Query.wildcard.TRAILING,
-					});
-			});
+      /* Sort search results again after applying boosts */
+      .sort((a, b) => b.score - a.score)
 
-			/* Retrieve suggestions for best match */
-			suggest = titles.length ? Object.keys(titles[0].matchData.metadata) : [];
-		}
+      /* Group search results by article */
+      .reduce((items, result) => {
+        const doc = this.map.get(result.location)
+        if (typeof doc !== "undefined") {
+          const ref = doc.parent
+            ? doc.parent.location
+            : doc.location
+          items.set(ref, [...items.get(ref) || [], result])
+        }
+        return items
+      }, new Map<string, SearchItem[]>())
 
-		/* Return search result */
-		return {
-			items: [...groups.values()],
-			...(typeof suggest !== "undefined" && { suggest }),
-		};
-	}
+    /* Ensure that every item set has an article */
+    for (const [ref, items] of groups)
+      if (!items.find(item => item.location === ref)) {
+        const doc = this.map.get(ref)!
+        items.push({ ...doc, score: 0, terms: {} })
+      }
+
+    /* Generate search suggestions, if desired */
+    let suggest: string[] | undefined
+    if (this.options.suggest) {
+      const titles = this.index.query(builder => {
+        for (const clause of clauses)
+          builder.term(clause.term, {
+            fields: ["title"],
+            presence: lunr.Query.presence.REQUIRED,
+            wildcard: lunr.Query.wildcard.TRAILING
+          })
+      })
+
+      /* Retrieve suggestions for best match */
+      suggest = titles.length
+        ? Object.keys(titles[0].matchData.metadata)
+        : []
+    }
+
+    /* Return search result */
+    return {
+      items: [...groups.values()],
+      ...typeof suggest !== "undefined" && { suggest }
+    }
+  }
 }

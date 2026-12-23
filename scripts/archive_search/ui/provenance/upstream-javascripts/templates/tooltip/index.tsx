@@ -20,9 +20,9 @@
  * IN THE SOFTWARE.
  */
 
-import { ComponentChild } from "preact";
+import { ComponentChild } from "preact"
 
-import { h } from "~/utilities";
+import { h } from "~/utilities"
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -31,7 +31,8 @@ import { h } from "~/utilities";
 /**
  * Tooltip style
  */
-export type TooltipStyle = "inline";
+export type TooltipStyle =
+  | "inline"
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -45,21 +46,22 @@ export type TooltipStyle = "inline";
  *
  * @returns Element
  */
-export function renderTooltip(id?: string, style?: TooltipStyle): HTMLElement {
-	if (style === "inline") {
-		// @todo refactor control flow
-		return (
-			<div class="md-tooltip md-tooltip--inline" id={id} role="tooltip">
-				<div class="md-tooltip__inner md-typeset"></div>
-			</div>
-		);
-	} else {
-		return (
-			<div class="md-tooltip" id={id} role="tooltip">
-				<div class="md-tooltip__inner md-typeset"></div>
-			</div>
-		);
-	}
+export function renderTooltip(
+  id?: string, style?: TooltipStyle
+): HTMLElement {
+  if (style === "inline") { // @todo refactor control flow
+    return (
+      <div class="md-tooltip md-tooltip--inline" id={id} role="tooltip">
+        <div class="md-tooltip__inner md-typeset"></div>
+      </div>
+    )
+  } else {
+    return (
+      <div class="md-tooltip" id={id} role="tooltip">
+        <div class="md-tooltip__inner md-typeset"></div>
+      </div>
+    )
+  }
 }
 
 /**
@@ -69,21 +71,27 @@ export function renderTooltip(id?: string, style?: TooltipStyle): HTMLElement {
  *
  * @returns Element
  */
-export function renderTooltip2(...children: ComponentChild[]): HTMLElement {
-	return (
-		<div class="md-tooltip2" role="dialog">
-			<div class="md-tooltip2__inner md-typeset">{children}</div>
-		</div>
-	);
+export function renderTooltip2(
+  ...children: ComponentChild[]
+): HTMLElement {
+  return (
+    <div class="md-tooltip2" role="dialog">
+      <div class="md-tooltip2__inner md-typeset">
+        {children}
+      </div>
+    </div>
+  )
 }
 
 // @todo: rename
 export function renderInlineTooltip2(
-	...children: ComponentChild[]
+  ...children: ComponentChild[]
 ): HTMLElement {
-	return (
-		<div class="md-tooltip2" role="tooltip">
-			<div class="md-tooltip2__inner md-typeset">{children}</div>
-		</div>
-	);
+  return (
+    <div class="md-tooltip2" role="tooltip">
+      <div class="md-tooltip2__inner md-typeset">
+        {children}
+      </div>
+    </div>
+  )
 }

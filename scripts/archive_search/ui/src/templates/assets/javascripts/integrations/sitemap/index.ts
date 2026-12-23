@@ -20,9 +20,19 @@
  * IN THE SOFTWARE.
  */
 
-import { Observable, catchError, map, of, share } from "rxjs";
+import {
+  Observable,
+  catchError,
+  map,
+  of,
+  share
+} from "rxjs"
 
-import { getElement, getElements, requestXML } from "~/browser";
+import {
+  getElement,
+  getElements,
+  requestXML
+} from "~/browser"
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -31,7 +41,7 @@ import { getElement, getElements, requestXML } from "~/browser";
 /**
  * Sitemap, i.e. a list of URLs
  */
-export type Sitemap = Map<string, URL[]>;
+export type Sitemap = Map<string, URL[]>
 
 /* ----------------------------------------------------------------------------
  * Helper functions
@@ -51,9 +61,9 @@ export type Sitemap = Map<string, URL[]>;
  * @returns Resolved URL
  */
 function resolve(url: URL, base: URL) {
-	url.protocol = base.protocol;
-	url.hostname = base.hostname;
-	return url;
+  url.protocol = base.protocol
+  url.hostname = base.hostname
+  return url
 }
 
 /**
@@ -82,23 +92,24 @@ function resolve(url: URL, base: URL) {
  * @returns Sitemap
  */
 function extract(document: Document, base: URL): Sitemap {
-	const sitemap: Sitemap = new Map();
-	for (const el of getElements("url", document)) {
-		const url = getElement("loc", el);
+  const sitemap: Sitemap = new Map()
+  for (const el of getElements("url", document)) {
+    const url = getElement("loc", el)
 
-		// Create entry for location and add it to the list of links
-		const links = [resolve(new URL(url.textContent!), base)];
-		sitemap.set(`${links[0]}`, links);
+    // Create entry for location and add it to the list of links
+    const links = [resolve(new URL(url.textContent!), base)]
+    sitemap.set(`${links[0]}`, links)
 
-		// Attach alternate links to current entry
-		for (const link of getElements("[rel=alternate]", el)) {
-			const href = link.getAttribute("href");
-			if (href != null) links.push(resolve(new URL(href), base));
-		}
-	}
+    // Attach alternate links to current entry
+    for (const link of getElements("[rel=alternate]", el)) {
+      const href = link.getAttribute("href")
+      if (href != null)
+        links.push(resolve(new URL(href), base))
+    }
+  }
 
-	// Return sitemap
-	return sitemap;
+  // Return sitemap
+  return sitemap
 }
 
 /* ----------------------------------------------------------------------------
@@ -116,9 +127,10 @@ function extract(document: Document, base: URL): Sitemap {
  * @returns Sitemap observable
  */
 export function fetchSitemap(base: URL | string): Observable<Sitemap> {
-	return requestXML(new URL("sitemap.xml", base)).pipe(
-		map((document) => extract(document, new URL(base))),
-		catchError(() => of(new Map())),
-		share(),
-	);
+  return requestXML(new URL("sitemap.xml", base))
+    .pipe(
+      map(document => extract(document, new URL(base))),
+      catchError(() => of(new Map())),
+      share()
+    )
 }

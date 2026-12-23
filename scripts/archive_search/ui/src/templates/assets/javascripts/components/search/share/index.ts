@@ -21,21 +21,21 @@
  */
 
 import {
-	Observable,
-	Subject,
-	endWith,
-	finalize,
-	fromEvent,
-	ignoreElements,
-	map,
-	takeUntil,
-	tap,
-} from "rxjs";
+  Observable,
+  Subject,
+  endWith,
+  finalize,
+  fromEvent,
+  ignoreElements,
+  map,
+  takeUntil,
+  tap
+} from "rxjs"
 
-import { getLocation } from "~/browser";
+import { getLocation } from "~/browser"
 
-import { Component } from "../../_";
-import { SearchQuery } from "../query";
+import { Component } from "../../_"
+import { SearchQuery } from "../query"
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -45,7 +45,7 @@ import { SearchQuery } from "../query";
  * Search sharing
  */
 export interface SearchShare {
-	url: URL /* Deep link for sharing */;
+  url: URL                             /* Deep link for sharing */
 }
 
 /* ----------------------------------------------------------------------------
@@ -56,14 +56,14 @@ export interface SearchShare {
  * Watch options
  */
 interface WatchOptions {
-	query$: Observable<SearchQuery> /* Search query observable */;
+  query$: Observable<SearchQuery>      /* Search query observable */
 }
 
 /**
  * Mount options
  */
 interface MountOptions {
-	query$: Observable<SearchQuery> /* Search query observable */;
+  query$: Observable<SearchQuery>      /* Search query observable */
 }
 
 /* ----------------------------------------------------------------------------
@@ -79,25 +79,25 @@ interface MountOptions {
  * @returns Search sharing observable
  */
 export function watchSearchShare(
-	_el: HTMLElement,
-	{ query$ }: WatchOptions,
+  _el: HTMLElement, { query$ }: WatchOptions
 ): Observable<SearchShare> {
-	return query$.pipe(
-		map(({ value }) => {
-			const url = getLocation();
-			url.hash = "";
+  return query$
+    .pipe(
+      map(({ value }) => {
+        const url = getLocation()
+        url.hash = ""
 
-			/* Compute readable query strings */
-			value = value
-				.replace(/\s+/g, "+") /* Collapse whitespace */
-				.replace(/&/g, "%26") /* Escape '&' character */
-				.replace(/=/g, "%3D"); /* Escape '=' character */
+        /* Compute readable query strings */
+        value = value
+          .replace(/\s+/g, "+")        /* Collapse whitespace */
+          .replace(/&/g, "%26")        /* Escape '&' character */
+          .replace(/=/g, "%3D")        /* Escape '=' character */
 
-			/* Replace query string */
-			url.search = `q=${value}`;
-			return { url };
-		}),
-	);
+        /* Replace query string */
+        url.search = `q=${value}`
+        return { url }
+      })
+    )
 }
 
 /**
@@ -109,25 +109,27 @@ export function watchSearchShare(
  * @returns Search sharing component observable
  */
 export function mountSearchShare(
-	el: HTMLAnchorElement,
-	options: MountOptions,
+  el: HTMLAnchorElement, options: MountOptions
 ): Observable<Component<SearchShare>> {
-	const push$ = new Subject<SearchShare>();
-	const done$ = push$.pipe(ignoreElements(), endWith(true));
-	push$.subscribe(({ url }) => {
-		el.setAttribute("data-clipboard-text", el.href);
-		el.href = `${url}`;
-	});
+  const push$ = new Subject<SearchShare>()
+  const done$ = push$.pipe(ignoreElements(), endWith(true))
+  push$.subscribe(({ url }) => {
+    el.setAttribute("data-clipboard-text", el.href)
+    el.href = `${url}`
+  })
 
-	/* Prevent following of link */
-	fromEvent(el, "click")
-		.pipe(takeUntil(done$))
-		.subscribe((ev) => ev.preventDefault());
+  /* Prevent following of link */
+  fromEvent(el, "click")
+    .pipe(
+      takeUntil(done$)
+    )
+      .subscribe(ev => ev.preventDefault())
 
-	/* Create and return component */
-	return watchSearchShare(el, options).pipe(
-		tap((state) => push$.next(state)),
-		finalize(() => push$.complete()),
-		map((state) => ({ ref: el, ...state })),
-	);
+  /* Create and return component */
+  return watchSearchShare(el, options)
+    .pipe(
+      tap(state => push$.next(state)),
+      finalize(() => push$.complete()),
+      map(state => ({ ref: el, ...state }))
+    )
 }

@@ -20,8 +20,8 @@
  * IN THE SOFTWARE.
  */
 
-import { split } from "../../internal";
-import { transform } from "../transform";
+import { split } from "../../internal"
+import { transform } from "../transform"
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -31,8 +31,8 @@ import { transform } from "../transform";
  * Search query clause
  */
 export interface SearchQueryClause {
-	presence: lunr.Query.presence /* Clause presence */;
-	term: string /* Clause term */;
+  presence: lunr.Query.presence        /* Clause presence */
+  term: string                         /* Clause term */
 }
 
 /* ------------------------------------------------------------------------- */
@@ -40,7 +40,7 @@ export interface SearchQueryClause {
 /**
  * Search query terms
  */
-export type SearchQueryTerms = Record<string, boolean>;
+export type SearchQueryTerms = Record<string, boolean>
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -56,40 +56,46 @@ export type SearchQueryTerms = Record<string, boolean>;
  *
  * @returns Search query
  */
-export function transformSearchQuery(query: string): string {
-	/* Split query terms with tokenizer */
-	return transform(query, (part) => {
-		const terms: string[] = [];
+export function transformSearchQuery(
+  query: string
+): string {
 
-		/* Initialize lexer and analyze part */
-		const lexer = new lunr.QueryLexer(part);
-		lexer.run();
+  /* Split query terms with tokenizer */
+  return transform(query, part => {
+    const terms: string[] = []
 
-		/* Extract and tokenize term from lexeme */
-		for (const { type, str: term, start, end } of lexer.lexemes)
-			switch (type) {
-				/* Hack: remove colon - see https://bit.ly/3wD3T3I */
-				case "FIELD":
-					if (!["title", "text", "tags"].includes(term))
-						part = [part.slice(0, end), " ", part.slice(end + 1)].join("");
-					break;
+    /* Initialize lexer and analyze part */
+    const lexer = new lunr.QueryLexer(part)
+    lexer.run()
 
-				/* Tokenize term */
-				case "TERM":
-					split(term, lunr.tokenizer.separator, (...range) => {
-						terms.push(
-							[
-								part.slice(0, start),
-								term.slice(...range),
-								part.slice(end),
-							].join(""),
-						);
-					});
-			}
+    /* Extract and tokenize term from lexeme */
+    for (const { type, str: term, start, end } of lexer.lexemes)
+      switch (type) {
 
-		/* Return terms */
-		return terms;
-	});
+        /* Hack: remove colon - see https://bit.ly/3wD3T3I */
+        case "FIELD":
+          if (!["title", "text", "tags"].includes(term))
+            part = [
+              part.slice(0, end),
+              " ",
+              part.slice(end + 1)
+            ].join("")
+          break
+
+        /* Tokenize term */
+        case "TERM":
+          split(term, lunr.tokenizer.separator, (...range) => {
+            terms.push([
+              part.slice(0, start),
+              term.slice(...range),
+              part.slice(end)
+            ].join(""))
+          })
+      }
+
+    /* Return terms */
+    return terms
+  })
 }
 
 /* ------------------------------------------------------------------------- */
@@ -106,30 +112,32 @@ export function transformSearchQuery(query: string): string {
  *
  * @returns Search query clauses
  */
-export function parseSearchQuery(value: string): SearchQueryClause[] {
-	const query = new lunr.Query(["title", "text", "tags"]);
-	const parser = new lunr.QueryParser(value, query);
+export function parseSearchQuery(
+  value: string
+): SearchQueryClause[] {
+  const query  = new lunr.Query(["title", "text", "tags"])
+  const parser = new lunr.QueryParser(value, query)
 
-	/* Parse Search query */
-	parser.parse();
-	for (const clause of query.clauses) {
-		clause.usePipeline = true;
+  /* Parse Search query */
+  parser.parse()
+  for (const clause of query.clauses) {
+    clause.usePipeline = true
 
-		/* Handle leading wildcard */
-		if (clause.term.startsWith("*")) {
-			clause.wildcard = lunr.Query.wildcard.LEADING;
-			clause.term = clause.term.slice(1);
-		}
+    /* Handle leading wildcard */
+    if (clause.term.startsWith("*")) {
+      clause.wildcard = lunr.Query.wildcard.LEADING
+      clause.term = clause.term.slice(1)
+    }
 
-		/* Handle trailing wildcard */
-		if (clause.term.endsWith("*")) {
-			clause.wildcard = lunr.Query.wildcard.TRAILING;
-			clause.term = clause.term.slice(0, -1);
-		}
-	}
+    /* Handle trailing wildcard */
+    if (clause.term.endsWith("*")) {
+      clause.wildcard = lunr.Query.wildcard.TRAILING
+      clause.term = clause.term.slice(0, -1)
+    }
+  }
 
-	/* Return query clauses */
-	return query.clauses;
+  /* Return query clauses */
+  return query.clauses
 }
 
 /**
@@ -141,24 +149,24 @@ export function parseSearchQuery(value: string): SearchQueryClause[] {
  * @returns Search query terms
  */
 export function getSearchQueryTerms(
-	query: SearchQueryClause[],
-	terms: string[],
+  query: SearchQueryClause[], terms: string[]
 ): SearchQueryTerms {
-	const clauses = new Set<SearchQueryClause>(query);
+  const clauses = new Set<SearchQueryClause>(query)
 
-	/* Match query clauses against terms */
-	const result: SearchQueryTerms = {};
-	for (let t = 0; t < terms.length; t++)
-		for (const clause of clauses)
-			if (terms[t].startsWith(clause.term)) {
-				result[clause.term] = true;
-				clauses.delete(clause);
-			}
+  /* Match query clauses against terms */
+  const result: SearchQueryTerms = {}
+  for (let t = 0; t < terms.length; t++)
+    for (const clause of clauses)
+      if (terms[t].startsWith(clause.term)) {
+        result[clause.term] = true
+        clauses.delete(clause)
+      }
 
-	/* Annotate unmatched non-stopword query clauses */
-	for (const clause of clauses)
-		if (lunr.stopWordFilter?.(clause.term)) result[clause.term] = false;
+  /* Annotate unmatched non-stopword query clauses */
+  for (const clause of clauses)
+    if (lunr.stopWordFilter?.(clause.term))
+      result[clause.term] = false
 
-	/* Return query terms */
-	return result;
+  /* Return query terms */
+  return result
 }

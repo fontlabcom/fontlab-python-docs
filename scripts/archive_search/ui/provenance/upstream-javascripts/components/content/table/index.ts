@@ -20,12 +20,12 @@
  * IN THE SOFTWARE.
  */
 
-import { Observable, of } from "rxjs";
+import { Observable, of } from "rxjs"
 
-import { renderTable } from "~/templates";
-import { h } from "~/utilities";
+import { renderTable } from "~/templates"
+import { h } from "~/utilities"
 
-import { Component } from "../../_";
+import { Component } from "../../_"
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -43,7 +43,7 @@ export interface DataTable {}
 /**
  * Sentinel for replacement
  */
-const sentinel = h("table");
+const sentinel = h("table")
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -60,11 +60,11 @@ const sentinel = h("table");
  * @returns Data table component observable
  */
 export function mountDataTable(
-	el: HTMLElement,
+  el: HTMLElement
 ): Observable<Component<DataTable>> {
-	el.replaceWith(sentinel);
-	sentinel.replaceWith(renderTable(el));
+  el.replaceWith(sentinel)
+  sentinel.replaceWith(renderTable(el))
 
-	/* Create and return component */
-	return of({ ref: el });
+  /* Create and return component */
+  return of({ ref: el })
 }

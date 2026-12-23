@@ -21,19 +21,22 @@
  */
 
 import {
-	Observable,
-	ObservableInput,
-	combineLatest,
-	filter,
-	map,
-	startWith,
-} from "rxjs";
+  Observable,
+  ObservableInput,
+  combineLatest,
+  filter,
+  map,
+  startWith
+} from "rxjs"
 
-import { getLocation } from "~/browser";
-import { SearchIndex, setupSearchHighlighter } from "~/integrations";
-import { h } from "~/utilities";
+import { getLocation } from "~/browser"
+import {
+  SearchIndex,
+  setupSearchHighlighter
+} from "~/integrations"
+import { h } from "~/utilities"
 
-import { Component } from "../../_";
+import { Component } from "../../_"
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -43,7 +46,7 @@ import { Component } from "../../_";
  * Search highlighting
  */
 export interface SearchHighlight {
-	nodes: Map<ChildNode, string> /* Map of replacements */;
+  nodes: Map<ChildNode, string>        /* Map of replacements */
 }
 
 /* ----------------------------------------------------------------------------
@@ -54,8 +57,8 @@ export interface SearchHighlight {
  * Mount options
  */
 interface MountOptions {
-	index$: ObservableInput<SearchIndex> /* Search index observable */;
-	location$: Observable<URL> /* Location observable */;
+  index$: ObservableInput<SearchIndex> /* Search index observable */
+  location$: Observable<URL>           /* Location observable */
 }
 
 /* ----------------------------------------------------------------------------
@@ -71,41 +74,42 @@ interface MountOptions {
  * @returns Search highlighting component observable
  */
 export function mountSearchHighlight(
-	el: HTMLElement,
-	{ index$, location$ }: MountOptions,
+  el: HTMLElement, { index$, location$ }: MountOptions
 ): Observable<Component<SearchHighlight>> {
-	return combineLatest([
-		index$,
-		location$.pipe(
-			startWith(getLocation()),
-			filter((url) => !!url.searchParams.get("h")),
-		),
-	]).pipe(
-		map(([index, url]) =>
-			setupSearchHighlighter(index.config)(url.searchParams.get("h")!),
-		),
-		map((fn) => {
-			const nodes = new Map<ChildNode, string>();
+  return combineLatest([
+    index$,
+    location$
+      .pipe(
+        startWith(getLocation()),
+        filter(url => !!url.searchParams.get("h"))
+      )
+  ])
+    .pipe(
+      map(([index, url]) => setupSearchHighlighter(index.config)(
+        url.searchParams.get("h")!
+      )),
+      map(fn => {
+        const nodes = new Map<ChildNode, string>()
 
-			/* Traverse text nodes and collect matches */
-			const it = document.createNodeIterator(el, NodeFilter.SHOW_TEXT);
-			for (let node = it.nextNode(); node; node = it.nextNode()) {
-				if (node.parentElement?.offsetHeight) {
-					const original = node.textContent!;
-					const replaced = fn(original);
-					if (replaced.length > original.length)
-						nodes.set(node as ChildNode, replaced);
-				}
-			}
+        /* Traverse text nodes and collect matches */
+        const it = document.createNodeIterator(el, NodeFilter.SHOW_TEXT)
+        for (let node = it.nextNode(); node; node = it.nextNode()) {
+          if (node.parentElement?.offsetHeight) {
+            const original = node.textContent!
+            const replaced = fn(original)
+            if (replaced.length > original.length)
+              nodes.set(node as ChildNode, replaced)
+          }
+        }
 
-			/* Replace original nodes with matches */
-			for (const [node, text] of nodes) {
-				const { childNodes } = h("span", null, text);
-				node.replaceWith(...Array.from(childNodes));
-			}
+        /* Replace original nodes with matches */
+        for (const [node, text] of nodes) {
+          const { childNodes } = h("span", null, text)
+          node.replaceWith(...Array.from(childNodes))
+        }
 
-			/* Return component */
-			return { ref: el, nodes };
-		}),
-	);
+        /* Return component */
+        return { ref: el, nodes }
+      })
+    )
 }

@@ -21,17 +21,17 @@
  */
 
 import {
-	Observable,
-	filter,
-	fromEvent,
-	map,
-	merge,
-	shareReplay,
-	startWith,
-} from "rxjs";
+  Observable,
+  filter,
+  fromEvent,
+  map,
+  merge,
+  shareReplay,
+  startWith
+} from "rxjs"
 
-import { getOptionalElement } from "~/browser";
-import { h } from "~/utilities";
+import { getOptionalElement } from "~/browser"
+import { h } from "~/utilities"
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -43,7 +43,7 @@ import { h } from "~/utilities";
  * @returns Location hash
  */
 export function getLocationHash(): string {
-	return location.hash.slice(1);
+  return location.hash.slice(1)
 }
 
 /**
@@ -57,9 +57,9 @@ export function getLocationHash(): string {
  * @param hash - Location hash
  */
 export function setLocationHash(hash: string): void {
-	const el = h("a", { href: hash });
-	el.addEventListener("click", (ev) => ev.stopPropagation());
-	el.click();
+  const el = h("a", { href: hash })
+  el.addEventListener("click", ev => ev.stopPropagation())
+  el.click()
 }
 
 /* ------------------------------------------------------------------------- */
@@ -72,17 +72,18 @@ export function setLocationHash(hash: string): void {
  * @returns Location hash observable
  */
 export function watchLocationHash(
-	location$: Observable<URL>,
+  location$: Observable<URL>
 ): Observable<string> {
-	return merge(
-		fromEvent<HashChangeEvent>(window, "hashchange"),
-		location$,
-	).pipe(
-		map(getLocationHash),
-		startWith(getLocationHash()),
-		filter((hash) => hash.length > 0),
-		shareReplay(1),
-	);
+  return merge(
+    fromEvent<HashChangeEvent>(window, "hashchange"),
+    location$
+  )
+    .pipe(
+      map(getLocationHash),
+      startWith(getLocationHash()),
+      filter(hash => hash.length > 0),
+      shareReplay(1)
+    )
 }
 
 /**
@@ -93,10 +94,11 @@ export function watchLocationHash(
  * @returns Location target observable
  */
 export function watchLocationTarget(
-	location$: Observable<URL>,
+  location$: Observable<URL>
 ): Observable<HTMLElement> {
-	return watchLocationHash(location$).pipe(
-		map((id) => getOptionalElement(`[id="${id}"]`)!),
-		filter((el) => typeof el !== "undefined"),
-	);
+  return watchLocationHash(location$)
+    .pipe(
+      map(id => getOptionalElement(`[id="${id}"]`)!),
+      filter(el => typeof el !== "undefined")
+    )
 }

@@ -20,7 +20,11 @@
  * IN THE SOFTWARE.
  */
 
-import { ReplaySubject, Subject, fromEvent } from "rxjs";
+import {
+  ReplaySubject,
+  Subject,
+  fromEvent
+} from "rxjs"
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -35,11 +39,10 @@ import { ReplaySubject, Subject, fromEvent } from "rxjs";
  * @returns Document subject
  */
 export function watchDocument(): Subject<Document> {
-	const document$ = new ReplaySubject<Document>(1);
-	fromEvent(document, "DOMContentLoaded", { once: true }).subscribe(() =>
-		document$.next(document),
-	);
+  const document$ = new ReplaySubject<Document>(1)
+  fromEvent(document, "DOMContentLoaded", { once: true })
+    .subscribe(() => document$.next(document))
 
-	/* Return document */
-	return document$;
+  /* Return document */
+  return document$
 }

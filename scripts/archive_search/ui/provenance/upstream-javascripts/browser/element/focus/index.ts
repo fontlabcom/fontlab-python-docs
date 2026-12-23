@@ -21,17 +21,17 @@
  */
 
 import {
-	Observable,
-	debounceTime,
-	distinctUntilChanged,
-	fromEvent,
-	map,
-	merge,
-	shareReplay,
-	startWith,
-} from "rxjs";
+  Observable,
+  debounceTime,
+  distinctUntilChanged,
+  fromEvent,
+  map,
+  merge,
+  shareReplay,
+  startWith
+} from "rxjs"
 
-import { getActiveElement } from "../_";
+import { getActiveElement } from "../_"
 
 /* ----------------------------------------------------------------------------
  * Data
@@ -49,14 +49,15 @@ import { getActiveElement } from "../_";
  * element, the observable would first emit `false` and then `true` again.
  */
 const observer$ = merge(
-	fromEvent(document.body, "focusin"),
-	fromEvent(document.body, "focusout"),
-).pipe(
-	debounceTime(1),
-	startWith(undefined),
-	map(() => getActiveElement() || document.body),
-	shareReplay(1),
-);
+  fromEvent(document.body, "focusin"),
+  fromEvent(document.body, "focusout")
+)
+  .pipe(
+    debounceTime(1),
+    startWith(undefined),
+    map(() => getActiveElement() || document.body),
+    shareReplay(1)
+  )
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -69,9 +70,12 @@ const observer$ = merge(
  *
  * @returns Element focus observable
  */
-export function watchElementFocus(el: HTMLElement): Observable<boolean> {
-	return observer$.pipe(
-		map((active) => el.contains(active)),
-		distinctUntilChanged(),
-	);
+export function watchElementFocus(
+  el: HTMLElement
+): Observable<boolean> {
+  return observer$
+    .pipe(
+      map(active => el.contains(active)),
+      distinctUntilChanged()
+    )
 }

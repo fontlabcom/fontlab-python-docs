@@ -2,6 +2,14 @@
 this_file: CHANGELOG.md
 ---
 
+## 2026-12-23 — Issue 280 T52 — Pinned search sources restored
+
+Version 1.2.10 reformatted 308 vendored or generated files, mostly below
+`scripts/archive_search` and `scripts/search_backend`. The build then stopped
+with "Search bundle drift". The files are restored from `58e7264d`, the last
+commit that built; every one matches the SHA-256 recorded in this repository.
+Do not format these folders.
+
 ## 2026-12-23 — Scripting guides
 
 Added F1 and FontLab 9.2 guidance, corrected the Instamix minimum and Fly aliases, and retired obsolete review notes and completed tasks.

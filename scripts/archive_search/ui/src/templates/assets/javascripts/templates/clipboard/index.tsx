@@ -20,8 +20,8 @@
  * IN THE SOFTWARE.
  */
 
-import { translation } from "~/_";
-import { h } from "~/utilities";
+import { translation } from "~/_"
+import { h } from "~/utilities"
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -35,36 +35,38 @@ import { h } from "~/utilities";
  * @returns Element
  */
 export function renderClipboardButton(id: string): HTMLElement {
-	return (
-		<button
-			class="md-code__button"
-			title={translation("clipboard.copy")}
-			data-clipboard-target={`#${id} > code`}
-			data-md-type="copy"
-		></button>
-	);
+  return (
+    <button
+      class="md-code__button"
+      title={translation("clipboard.copy")}
+      data-clipboard-target={`#${id} > code`}
+      data-md-type="copy"
+    ></button>
+  )
 }
 
 export function renderSelectionButton(): HTMLElement {
-	return (
-		<button
-			class="md-code__button"
-			title={translation("code.select")}
-			data-md-type="select"
-		></button>
-	);
+  return (
+    <button
+      class="md-code__button"
+      title={translation("code.select")}
+      data-md-type="select"
+    ></button>
+  )
 }
 
 export function renderDownloadButton(): HTMLElement {
-	return (
-		<button
-			class="md-code__button"
-			title={translation("code.download")}
-			data-md-type="download"
-		></button>
-	);
+  return (
+    <button
+      class="md-code__button"
+      title={translation("code.download")}
+      data-md-type="download"
+    ></button>
+  )
 }
 
 export function renderCodeBlockNavigation() {
-	return <nav class="md-code__nav"></nav>;
+  return (
+    <nav class="md-code__nav"></nav>
+  )
 }

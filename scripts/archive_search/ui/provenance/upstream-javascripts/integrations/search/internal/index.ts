@@ -20,7 +20,7 @@
  * IN THE SOFTWARE.
  */
 
-export * from "./_";
-export * from "./extract";
-export * from "./highlight";
-export * from "./tokenize";
+export * from "./_"
+export * from "./extract"
+export * from "./highlight"
+export * from "./tokenize"

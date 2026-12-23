@@ -31,7 +31,9 @@
  *
  * @returns String term(s)
  */
-type VisitorFn = (value: string) => string | string[];
+type VisitorFn = (
+  value: string
+) => string | string[]
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -67,33 +69,31 @@ type VisitorFn = (value: string) => string | string[];
  * @returns Transformed query value
  */
 export function transform(
-	query: string,
-	fn: VisitorFn = (term) => term,
+  query: string, fn: VisitorFn = term => term
 ): string {
-	return (
-		query
+  return query
 
-			/* => 1 */
-			.trim()
+    /* => 1 */
+    .trim()
 
-			/* => 2 */
-			.split(/"([^"]+)"/g)
-			.map((parts, index) =>
-				index & 1 ? parts.replace(/^\b|^(?![^\x00-\x7F]|$)|\s+/g, " +") : parts,
-			)
-			.join("")
+    /* => 2 */
+    .split(/"([^"]+)"/g)
+      .map((parts, index) => index & 1
+        ? parts.replace(/^\b|^(?![^\x00-\x7F]|$)|\s+/g, " +")
+        : parts
+      )
+      .join("")
 
-			/* => 3 */
-			.replace(/"|(?:^|\s+)[*+\-:^~]+(?=\s+|$)/g, "")
+    /* => 3 */
+    .replace(/"|(?:^|\s+)[*+\-:^~]+(?=\s+|$)/g, "")
 
-			/* => 4 */
-			.split(/\s+/g)
-			.reduce((prev, term) => {
-				const next = fn(term);
-				return [...prev, ...(Array.isArray(next) ? next : [next])];
-			}, [] as string[])
-			.map((term) => (/([~^]$)/.test(term) ? `${term}1` : term))
-			.map((term) => (/(^[+-]|[~^]\d+$)/.test(term) ? term : `${term}*`))
-			.join(" ")
-	);
+    /* => 4 */
+    .split(/\s+/g)
+      .reduce((prev, term) => {
+        const next = fn(term)
+        return [...prev, ...Array.isArray(next) ? next : [next]]
+      }, [] as string[])
+      .map(term => /([~^]$)/.test(term) ? `${term}1` : term)
+      .map(term => /(^[+-]|[~^]\d+$)/.test(term) ? term : `${term}*`)
+      .join(" ")
 }

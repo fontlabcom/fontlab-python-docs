@@ -20,13 +20,23 @@
  * IN THE SOFTWARE.
  */
 
-import { ObservableInput, Subject, first, merge, of, switchMap } from "rxjs";
+import {
+  ObservableInput,
+  Subject,
+  first,
+  merge,
+  of,
+  switchMap
+} from "rxjs"
 
-import { feature } from "~/_";
-import { watchToggle, watchWorker } from "~/browser";
+import { feature } from "~/_"
+import { watchToggle, watchWorker } from "~/browser"
 
-import { SearchIndex } from "../../config";
-import { SearchMessage, SearchMessageType } from "../message";
+import { SearchIndex } from "../../config"
+import {
+  SearchMessage,
+  SearchMessageType
+} from "../message"
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -58,28 +68,28 @@ import { SearchMessage, SearchMessageType } from "../message";
  * @returns Search worker
  */
 export function setupSearchWorker(
-	url: string,
-	index$: ObservableInput<SearchIndex>,
+  url: string, index$: ObservableInput<SearchIndex>
 ): Subject<SearchMessage> {
-	const worker$ = watchWorker<SearchMessage>(url);
-	merge(of(location.protocol !== "file:"), watchToggle("search"))
-		.pipe(
-			first((active) => active),
-			switchMap(() => index$),
-		)
-		.subscribe(({ config, docs }) =>
-			worker$.next({
-				type: SearchMessageType.SETUP,
-				data: {
-					config,
-					docs,
-					options: {
-						suggest: feature("search.suggest"),
-					},
-				},
-			}),
-		);
+  const worker$ = watchWorker<SearchMessage>(url)
+  merge(
+    of(location.protocol !== "file:"),
+    watchToggle("search")
+  )
+    .pipe(
+      first(active => active),
+      switchMap(() => index$)
+    )
+      .subscribe(({ config, docs }) => worker$.next({
+        type: SearchMessageType.SETUP,
+        data: {
+          config,
+          docs,
+          options: {
+            suggest: feature("search.suggest")
+          }
+        }
+      }))
 
-	/* Return search worker */
-	return worker$;
+  /* Return search worker */
+  return worker$
 }

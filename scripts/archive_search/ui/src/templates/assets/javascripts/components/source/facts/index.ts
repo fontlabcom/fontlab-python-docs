@@ -20,6 +20,6 @@
  * IN THE SOFTWARE.
  */
 
-export * from "./_";
-export * from "./github";
-export * from "./gitlab";
+export * from "./_"
+export * from "./github"
+export * from "./gitlab"

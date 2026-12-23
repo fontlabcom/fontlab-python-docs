@@ -21,22 +21,26 @@
  */
 
 import {
-	Observable,
-	Subject,
-	defer,
-	distinctUntilKeyChanged,
-	finalize,
-	map,
-	of,
-	switchMap,
-	tap,
-} from "rxjs";
+  Observable,
+  Subject,
+  defer,
+  distinctUntilKeyChanged,
+  finalize,
+  map,
+  of,
+  switchMap,
+  tap
+} from "rxjs"
 
-import { feature } from "~/_";
-import { Viewport, watchElementSize, watchViewportAt } from "~/browser";
+import { feature } from "~/_"
+import {
+  Viewport,
+  watchElementSize,
+  watchViewportAt
+} from "~/browser"
 
-import { Component } from "../_";
-import { Header } from "../header";
+import { Component } from "../_"
+import { Header } from "../header"
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -46,7 +50,7 @@ import { Header } from "../header";
  * Navigation tabs
  */
 export interface Tabs {
-	hidden: boolean /* Navigation tabs are hidden */;
+  hidden: boolean                      /* Navigation tabs are hidden */
 }
 
 /* ----------------------------------------------------------------------------
@@ -57,16 +61,16 @@ export interface Tabs {
  * Watch options
  */
 interface WatchOptions {
-	viewport$: Observable<Viewport> /* Viewport observable */;
-	header$: Observable<Header> /* Header observable */;
+  viewport$: Observable<Viewport>      /* Viewport observable */
+  header$: Observable<Header>          /* Header observable */
 }
 
 /**
  * Mount options
  */
 interface MountOptions {
-	viewport$: Observable<Viewport> /* Viewport observable */;
-	header$: Observable<Header> /* Header observable */;
+  viewport$: Observable<Viewport>      /* Viewport observable */
+  header$: Observable<Header>          /* Header observable */
 }
 
 /* ----------------------------------------------------------------------------
@@ -82,18 +86,18 @@ interface MountOptions {
  * @returns Navigation tabs observable
  */
 export function watchTabs(
-	el: HTMLElement,
-	{ viewport$, header$ }: WatchOptions,
+  el: HTMLElement, { viewport$, header$ }: WatchOptions
 ): Observable<Tabs> {
-	return watchElementSize(document.body).pipe(
-		switchMap(() => watchViewportAt(el, { header$, viewport$ })),
-		map(({ offset: { y } }) => {
-			return {
-				hidden: y >= 10,
-			};
-		}),
-		distinctUntilKeyChanged("hidden"),
-	);
+  return watchElementSize(document.body)
+    .pipe(
+      switchMap(() => watchViewportAt(el, { header$, viewport$ })),
+      map(({ offset: { y } }) => {
+        return {
+          hidden: y >= 10
+        }
+      }),
+      distinctUntilKeyChanged("hidden")
+    )
 }
 
 /**
@@ -108,32 +112,33 @@ export function watchTabs(
  * @returns Navigation tabs component observable
  */
 export function mountTabs(
-	el: HTMLElement,
-	options: MountOptions,
+  el: HTMLElement, options: MountOptions
 ): Observable<Component<Tabs>> {
-	return defer(() => {
-		const push$ = new Subject<Tabs>();
-		push$.subscribe({
-			/* Handle emission */
-			next({ hidden }) {
-				el.hidden = hidden;
-			},
+  return defer(() => {
+    const push$ = new Subject<Tabs>()
+    push$.subscribe({
 
-			/* Handle complete */
-			complete() {
-				el.hidden = false;
-			},
-		});
+      /* Handle emission */
+      next({ hidden }) {
+        el.hidden = hidden
+      },
 
-		/* Create and return component */
-		return (
-			feature("navigation.tabs.sticky")
-				? of({ hidden: false })
-				: watchTabs(el, options)
-		).pipe(
-			tap((state) => push$.next(state)),
-			finalize(() => push$.complete()),
-			map((state) => ({ ref: el, ...state })),
-		);
-	});
+      /* Handle complete */
+      complete() {
+        el.hidden = false
+      }
+    })
+
+    /* Create and return component */
+    return (
+      feature("navigation.tabs.sticky")
+        ? of({ hidden: false })
+        : watchTabs(el, options)
+    )
+      .pipe(
+        tap(state => push$.next(state)),
+        finalize(() => push$.complete()),
+        map(state => ({ ref: el, ...state }))
+      )
+  })
 }

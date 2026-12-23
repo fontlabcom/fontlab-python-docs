@@ -41,10 +41,10 @@
  * @returns Rounded value
  */
 export function round(value: number): string {
-	if (value > 999) {
-		const digits = +((value - 950) % 1000 > 99);
-		return `${((value + 0.000001) / 1000).toFixed(digits)}k`;
-	} else {
-		return value.toString();
-	}
+  if (value > 999) {
+    const digits = +((value - 950) % 1000 > 99)
+    return `${((value + 0.000001) / 1000).toFixed(digits)}k`
+  } else {
+    return value.toString()
+  }
 }

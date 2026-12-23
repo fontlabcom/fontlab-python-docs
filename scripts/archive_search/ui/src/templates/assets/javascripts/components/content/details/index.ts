@@ -21,17 +21,17 @@
  */
 
 import {
-	Observable,
-	Subject,
-	defer,
-	filter,
-	finalize,
-	map,
-	merge,
-	tap,
-} from "rxjs";
+  Observable,
+  Subject,
+  defer,
+  filter,
+  finalize,
+  map,
+  merge,
+  tap
+} from "rxjs"
 
-import { Component } from "../../_";
+import { Component } from "../../_"
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -41,8 +41,8 @@ import { Component } from "../../_";
  * Details
  */
 export interface Details {
-	action: "open" | "close" /* Details state */;
-	reveal?: boolean /* Details is revealed */;
+  action: "open" | "close"             /* Details state */
+  reveal?: boolean                     /* Details is revealed */
 }
 
 /* ----------------------------------------------------------------------------
@@ -53,16 +53,16 @@ export interface Details {
  * Watch options
  */
 interface WatchOptions {
-	target$: Observable<HTMLElement> /* Location target observable */;
-	print$: Observable<boolean> /* Media print observable */;
+  target$: Observable<HTMLElement>     /* Location target observable */
+  print$: Observable<boolean>          /* Media print observable */
 }
 
 /**
  * Mount options
  */
 interface MountOptions {
-	target$: Observable<HTMLElement> /* Location target observable */;
-	print$: Observable<boolean> /* Media print observable */;
+  target$: Observable<HTMLElement>     /* Location target observable */
+  print$: Observable<boolean>          /* Media print observable */
 }
 
 /* ----------------------------------------------------------------------------
@@ -78,36 +78,31 @@ interface MountOptions {
  * @returns Details observable
  */
 export function watchDetails(
-	el: HTMLDetailsElement,
-	{ target$, print$ }: WatchOptions,
+  el: HTMLDetailsElement, { target$, print$ }: WatchOptions
 ): Observable<Details> {
-	let open = true;
-	return merge(
-		/* Open and focus details on location target */
-		target$.pipe(
-			map((target) => target.closest("details:not([open])")!),
-			filter((details) => el === details),
-			map(
-				() =>
-					({
-						action: "open",
-						reveal: true,
-					}) as Details,
-			),
-		),
+  let open = true
+  return merge(
 
-		/* Open details on print and close afterwards */
-		print$.pipe(
-			filter((active) => active || !open),
-			tap(() => (open = el.open)),
-			map(
-				(active) =>
-					({
-						action: active ? "open" : "close",
-					}) as Details,
-			),
-		),
-	);
+    /* Open and focus details on location target */
+    target$
+      .pipe(
+        map(target => target.closest("details:not([open])")!),
+        filter(details => el === details),
+        map(() => ({
+          action: "open", reveal: true
+        }) as Details)
+      ),
+
+    /* Open details on print and close afterwards */
+    print$
+      .pipe(
+        filter(active => active || !open),
+        tap(() => open = el.open),
+        map(active => ({
+          action: active ? "open" : "close"
+        }) as Details)
+      )
+  )
 }
 
 /**
@@ -122,21 +117,22 @@ export function watchDetails(
  * @returns Details component observable
  */
 export function mountDetails(
-	el: HTMLDetailsElement,
-	options: MountOptions,
+  el: HTMLDetailsElement, options: MountOptions
 ): Observable<Component<Details>> {
-	return defer(() => {
-		const push$ = new Subject<Details>();
-		push$.subscribe(({ action, reveal }) => {
-			el.toggleAttribute("open", action === "open");
-			if (reveal) el.scrollIntoView();
-		});
+  return defer(() => {
+    const push$ = new Subject<Details>()
+    push$.subscribe(({ action, reveal }) => {
+      el.toggleAttribute("open", action === "open")
+      if (reveal)
+        el.scrollIntoView()
+    })
 
-		/* Create and return component */
-		return watchDetails(el, options).pipe(
-			tap((state) => push$.next(state)),
-			finalize(() => push$.complete()),
-			map((state) => ({ ref: el, ...state })),
-		);
-	});
+    /* Create and return component */
+    return watchDetails(el, options)
+      .pipe(
+        tap(state => push$.next(state)),
+        finalize(() => push$.complete()),
+        map(state => ({ ref: el, ...state }))
+      )
+  })
 }

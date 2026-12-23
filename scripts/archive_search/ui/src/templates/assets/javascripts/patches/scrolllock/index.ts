@@ -21,16 +21,19 @@
  */
 
 import {
-	Observable,
-	combineLatest,
-	delay,
-	map,
-	of,
-	switchMap,
-	withLatestFrom,
-} from "rxjs";
+  Observable,
+  combineLatest,
+  delay,
+  map,
+  of,
+  switchMap,
+  withLatestFrom
+} from "rxjs"
 
-import { Viewport, watchToggle } from "~/browser";
+import {
+  Viewport,
+  watchToggle
+} from "~/browser"
 
 /* ----------------------------------------------------------------------------
  * Helper types
@@ -40,8 +43,8 @@ import { Viewport, watchToggle } from "~/browser";
  * Patch options
  */
 interface PatchOptions {
-	viewport$: Observable<Viewport> /* Viewport observable */;
-	tablet$: Observable<boolean> /* Media tablet observable */;
+  viewport$: Observable<Viewport>      /* Viewport observable */
+  tablet$: Observable<boolean>         /* Media tablet observable */
 }
 
 /* ----------------------------------------------------------------------------
@@ -58,29 +61,29 @@ interface PatchOptions {
  *
  * @param options - Options
  */
-export function patchScrolllock({ viewport$, tablet$ }: PatchOptions): void {
-	combineLatest([watchToggle("search"), tablet$])
-		.pipe(
-			map(([active, tablet]) => active && !tablet),
-			switchMap((active) => of(active).pipe(delay(active ? 400 : 100))),
-			withLatestFrom(viewport$),
-		)
-		.subscribe(
-			([
-				active,
-				{
-					offset: { y },
-				},
-			]) => {
-				if (active) {
-					document.body.setAttribute("data-md-scrolllock", "");
-					document.body.style.top = `-${y}px`;
-				} else {
-					const value = -1 * parseInt(document.body.style.top, 10);
-					document.body.removeAttribute("data-md-scrolllock");
-					document.body.style.top = "";
-					if (value) window.scrollTo(0, value);
-				}
-			},
-		);
+export function patchScrolllock(
+  { viewport$, tablet$ }: PatchOptions
+): void {
+  combineLatest([watchToggle("search"), tablet$])
+    .pipe(
+      map(([active, tablet]) => active && !tablet),
+      switchMap(active => of(active)
+        .pipe(
+          delay(active ? 400 : 100)
+        )
+      ),
+      withLatestFrom(viewport$)
+    )
+      .subscribe(([active, { offset: { y }}]) => {
+        if (active) {
+          document.body.setAttribute("data-md-scrolllock", "")
+          document.body.style.top = `-${y}px`
+        } else {
+          const value = -1 * parseInt(document.body.style.top, 10)
+          document.body.removeAttribute("data-md-scrolllock")
+          document.body.style.top = ""
+          if (value)
+            window.scrollTo(0, value)
+        }
+      })
 }

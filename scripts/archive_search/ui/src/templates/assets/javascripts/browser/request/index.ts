@@ -20,7 +20,13 @@
  * IN THE SOFTWARE.
  */
 
-import { Observable, Subject, map, shareReplay, switchMap } from "rxjs";
+import {
+  Observable,
+  Subject,
+  map,
+  shareReplay,
+  switchMap
+} from "rxjs"
 
 /* ----------------------------------------------------------------------------
  * Helper types
@@ -30,7 +36,7 @@ import { Observable, Subject, map, shareReplay, switchMap } from "rxjs";
  * Options
  */
 interface Options {
-	progress$?: Subject<number>; // Progress subject
+  progress$?: Subject<number>          // Progress subject
 }
 
 /* ----------------------------------------------------------------------------
@@ -56,58 +62,57 @@ interface Options {
  * @returns Data observable
  */
 export function request(
-	url: URL | string,
-	options?: Options,
+  url: URL | string, options?: Options
 ): Observable<Blob> {
-	return new Observable<Blob>((observer) => {
-		const req = new XMLHttpRequest();
-		req.open("GET", `${url}`);
-		req.responseType = "blob";
+  return new Observable<Blob>(observer => {
+    const req = new XMLHttpRequest()
+    req.open("GET", `${url}`)
+    req.responseType = "blob"
 
-		// Handle response
-		req.addEventListener("load", () => {
-			if (req.status >= 200 && req.status < 300) {
-				observer.next(req.response);
-				observer.complete();
+    // Handle response
+    req.addEventListener("load", () => {
+      if (req.status >= 200 && req.status < 300) {
+        observer.next(req.response)
+        observer.complete()
 
-				// Every response that is not in the 2xx range is considered an error
-			} else {
-				observer.error(new Error(req.statusText));
-			}
-		});
+      // Every response that is not in the 2xx range is considered an error
+      } else {
+        observer.error(new Error(req.statusText))
+      }
+    })
 
-		// Handle network errors
-		req.addEventListener("error", () => {
-			observer.error(new Error("Network error"));
-		});
+    // Handle network errors
+    req.addEventListener("error", () => {
+      observer.error(new Error("Network error"))
+    })
 
-		// Handle aborted requests
-		req.addEventListener("abort", () => {
-			observer.complete();
-		});
+    // Handle aborted requests
+    req.addEventListener("abort", () => {
+      observer.complete()
+    })
 
-		// Handle download progress
-		if (typeof options?.progress$ !== "undefined") {
-			req.addEventListener("progress", (event) => {
-				if (event.lengthComputable) {
-					options.progress$!.next((event.loaded / event.total) * 100);
+    // Handle download progress
+    if (typeof options?.progress$ !== "undefined") {
+      req.addEventListener("progress", event => {
+        if (event.lengthComputable) {
+          options.progress$!.next((event.loaded / event.total) * 100)
 
-					// Hack: Chromium doesn't report the total number of bytes if content
-					// is compressed, so we need this fallback - see https://t.ly/ZXofI
-				} else {
-					const length = req.getResponseHeader("Content-Length") ?? 0;
-					options.progress$!.next((event.loaded / +length) * 100);
-				}
-			});
+        // Hack: Chromium doesn't report the total number of bytes if content
+        // is compressed, so we need this fallback - see https://t.ly/ZXofI
+        } else {
+          const length = req.getResponseHeader("Content-Length") ?? 0
+          options.progress$!.next((event.loaded / +length) * 100)
+        }
+      })
 
-			// Immediately set progress to 5% to indicate that we're loading
-			options.progress$.next(5);
-		}
+      // Immediately set progress to 5% to indicate that we're loading
+      options.progress$.next(5)
+    }
 
-		// Send request and automatically abort request upon unsubscription
-		req.send();
-		return () => req.abort();
-	});
+    // Send request and automatically abort request upon unsubscription
+    req.send()
+    return () => req.abort()
+  })
 }
 
 /* ------------------------------------------------------------------------- */
@@ -123,14 +128,14 @@ export function request(
  * @returns Data observable
  */
 export function requestJSON<T>(
-	url: URL | string,
-	options?: Options,
+  url: URL | string, options?: Options
 ): Observable<T> {
-	return request(url, options).pipe(
-		switchMap((res) => res.text()),
-		map((body) => JSON.parse(body) as T),
-		shareReplay(1),
-	);
+  return request(url, options)
+    .pipe(
+      switchMap(res => res.text()),
+      map(body => JSON.parse(body) as T),
+      shareReplay(1)
+    )
 }
 
 /**
@@ -142,15 +147,15 @@ export function requestJSON<T>(
  * @returns Data observable
  */
 export function requestHTML(
-	url: URL | string,
-	options?: Options,
+  url: URL | string, options?: Options
 ): Observable<Document> {
-	const dom = new DOMParser();
-	return request(url, options).pipe(
-		switchMap((res) => res.text()),
-		map((res) => dom.parseFromString(res, "text/html")),
-		shareReplay(1),
-	);
+  const dom = new DOMParser()
+  return request(url, options)
+    .pipe(
+      switchMap(res => res.text()),
+      map(res => dom.parseFromString(res, "text/html")),
+      shareReplay(1)
+    )
 }
 
 /**
@@ -162,13 +167,13 @@ export function requestHTML(
  * @returns Data observable
  */
 export function requestXML(
-	url: URL | string,
-	options?: Options,
+  url: URL | string, options?: Options
 ): Observable<Document> {
-	const dom = new DOMParser();
-	return request(url, options).pipe(
-		switchMap((res) => res.text()),
-		map((res) => dom.parseFromString(res, "text/xml")),
-		shareReplay(1),
-	);
+  const dom = new DOMParser()
+  return request(url, options)
+    .pipe(
+      switchMap(res => res.text()),
+      map(res => dom.parseFromString(res, "text/xml")),
+      shareReplay(1)
+    )
 }

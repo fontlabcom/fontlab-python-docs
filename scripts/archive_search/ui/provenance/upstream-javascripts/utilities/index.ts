@@ -20,5 +20,5 @@
  * IN THE SOFTWARE.
  */
 
-export * from "./h";
-export * from "./round";
+export * from "./h"
+export * from "./round"

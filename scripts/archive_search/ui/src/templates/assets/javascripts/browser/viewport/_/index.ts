@@ -20,10 +20,21 @@
  * IN THE SOFTWARE.
  */
 
-import { Observable, combineLatest, map, shareReplay } from "rxjs";
+import {
+  Observable,
+  combineLatest,
+  map,
+  shareReplay
+} from "rxjs"
 
-import { ViewportOffset, watchViewportOffset } from "../offset";
-import { ViewportSize, watchViewportSize } from "../size";
+import {
+  ViewportOffset,
+  watchViewportOffset
+} from "../offset"
+import {
+  ViewportSize,
+  watchViewportSize
+} from "../size"
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -33,8 +44,8 @@ import { ViewportSize, watchViewportSize } from "../size";
  * Viewport
  */
 export interface Viewport {
-	offset: ViewportOffset /* Viewport offset */;
-	size: ViewportSize /* Viewport size */;
+  offset: ViewportOffset               /* Viewport offset */
+  size: ViewportSize                   /* Viewport size */
 }
 
 /* ----------------------------------------------------------------------------
@@ -47,8 +58,12 @@ export interface Viewport {
  * @returns Viewport observable
  */
 export function watchViewport(): Observable<Viewport> {
-	return combineLatest([watchViewportOffset(), watchViewportSize()]).pipe(
-		map(([offset, size]) => ({ offset, size })),
-		shareReplay(1),
-	);
+  return combineLatest([
+    watchViewportOffset(),
+    watchViewportSize()
+  ])
+    .pipe(
+      map(([offset, size]) => ({ offset, size })),
+      shareReplay(1)
+    )
 }

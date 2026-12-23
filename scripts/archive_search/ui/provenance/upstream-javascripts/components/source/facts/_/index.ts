@@ -20,10 +20,10 @@
  * IN THE SOFTWARE.
  */
 
-import { EMPTY, Observable } from "rxjs";
+import { EMPTY, Observable } from "rxjs"
 
-import { fetchSourceFactsFromGitHub } from "../github";
-import { fetchSourceFactsFromGitLab } from "../gitlab";
+import { fetchSourceFactsFromGitHub } from "../github"
+import { fetchSourceFactsFromGitLab } from "../gitlab"
 
 /* ----------------------------------------------------------------------------
  * Types
@@ -33,16 +33,16 @@ import { fetchSourceFactsFromGitLab } from "../gitlab";
  * Repository facts for repositories
  */
 export interface RepositoryFacts {
-	stars?: number /* Number of stars */;
-	forks?: number /* Number of forks */;
-	version?: string /* Latest version */;
+  stars?: number                       /* Number of stars */
+  forks?: number                       /* Number of forks */
+  version?: string                     /* Latest version */
 }
 
 /**
  * Repository facts for organizations
  */
 export interface OrganizationFacts {
-	repositories?: number /* Number of repositories */;
+  repositories?: number                /* Number of repositories */
 }
 
 /* ------------------------------------------------------------------------- */
@@ -50,7 +50,9 @@ export interface OrganizationFacts {
 /**
  * Repository facts
  */
-export type SourceFacts = RepositoryFacts | OrganizationFacts;
+export type SourceFacts =
+  | RepositoryFacts
+  | OrganizationFacts
 
 /* ----------------------------------------------------------------------------
  * Functions
@@ -63,21 +65,24 @@ export type SourceFacts = RepositoryFacts | OrganizationFacts;
  *
  * @returns Repository facts observable
  */
-export function fetchSourceFacts(url: string): Observable<SourceFacts> {
-	/* Try to match GitHub repository */
-	let match = url.match(/^.+github\.com\/([^/]+)\/?([^/]+)?/i);
-	if (match) {
-		const [, user, repo] = match;
-		return fetchSourceFactsFromGitHub(user, repo);
-	}
+export function fetchSourceFacts(
+  url: string
+): Observable<SourceFacts> {
 
-	/* Try to match GitLab repository */
-	match = url.match(/^.+?([^/]*gitlab[^/]+)\/(.+?)\/?$/i);
-	if (match) {
-		const [, base, slug] = match;
-		return fetchSourceFactsFromGitLab(base, slug);
-	}
+  /* Try to match GitHub repository */
+  let match = url.match(/^.+github\.com\/([^/]+)\/?([^/]+)?/i)
+  if (match) {
+    const [, user, repo] = match
+    return fetchSourceFactsFromGitHub(user, repo)
+  }
 
-	/* Fallback */
-	return EMPTY;
+  /* Try to match GitLab repository */
+  match = url.match(/^.+?([^/]*gitlab[^/]+)\/(.+?)\/?$/i)
+  if (match) {
+    const [, base, slug] = match
+    return fetchSourceFactsFromGitLab(base, slug)
+  }
+
+  /* Fallback */
+  return EMPTY
 }

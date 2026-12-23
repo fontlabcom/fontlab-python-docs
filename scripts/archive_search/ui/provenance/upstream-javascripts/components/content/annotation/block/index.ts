@@ -20,11 +20,11 @@
  * IN THE SOFTWARE.
  */
 
-import { EMPTY, Observable, defer } from "rxjs";
+import { EMPTY, Observable, defer } from "rxjs"
 
-import { Component } from "../../../_";
-import { Annotation } from "../_";
-import { mountAnnotationList } from "../list";
+import { Component } from "../../../_"
+import { Annotation } from "../_"
+import { mountAnnotationList } from "../list"
 
 /* ----------------------------------------------------------------------------
  * Helper types
@@ -34,8 +34,8 @@ import { mountAnnotationList } from "../list";
  * Mount options
  */
 interface MountOptions {
-	target$: Observable<HTMLElement> /* Location target observable */;
-	print$: Observable<boolean> /* Media print observable */;
+  target$: Observable<HTMLElement>     /* Location target observable */
+  print$: Observable<boolean>          /* Media print observable */
 }
 
 /* ----------------------------------------------------------------------------
@@ -50,18 +50,18 @@ interface MountOptions {
  * @returns List element or nothing
  */
 function findList(el: HTMLElement): HTMLElement | undefined {
-	if (el.nextElementSibling) {
-		const sibling = el.nextElementSibling as HTMLElement;
-		if (sibling.tagName === "OL") return sibling;
-		/* Skip empty paragraphs - see https://bit.ly/3r4ZJ2O */ else if (
-			sibling.tagName === "P" &&
-			!sibling.children.length
-		)
-			return findList(sibling);
-	}
+  if (el.nextElementSibling) {
+    const sibling = el.nextElementSibling as HTMLElement
+    if (sibling.tagName === "OL")
+      return sibling
 
-	/* Everything else */
-	return undefined;
+    /* Skip empty paragraphs - see https://bit.ly/3r4ZJ2O */
+    else if (sibling.tagName === "P" && !sibling.children.length)
+      return findList(sibling)
+  }
+
+  /* Everything else */
+  return undefined
 }
 
 /* ----------------------------------------------------------------------------
@@ -77,13 +77,12 @@ function findList(el: HTMLElement): HTMLElement | undefined {
  * @returns Annotation component observable
  */
 export function mountAnnotationBlock(
-	el: HTMLElement,
-	options: MountOptions,
+  el: HTMLElement, options: MountOptions
 ): Observable<Component<Annotation>> {
-	return defer(() => {
-		const list = findList(el);
-		return typeof list !== "undefined"
-			? mountAnnotationList(list, el, options)
-			: EMPTY;
-	});
+  return defer(() => {
+    const list = findList(el)
+    return typeof list !== "undefined"
+      ? mountAnnotationList(list, el, options)
+      : EMPTY
+  })
 }

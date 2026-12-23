@@ -20,7 +20,7 @@
  * IN THE SOFTWARE.
  */
 
-export * from "./_";
-export * from "./at";
-export * from "./offset";
-export * from "./size";
+export * from "./_"
+export * from "./at"
+export * from "./offset"
+export * from "./size"
