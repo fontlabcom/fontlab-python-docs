@@ -11,7 +11,7 @@ the current limits; the API reference links lead to every documented member.
 
 | Package                           | Import                     | Use it to                                                                                         |
 | --------------------------------- | -------------------------- | ------------------------------------------------------------------------------------------------- |
-| [Instamix](instamix.md)           | `fontlab_instamix`         | Bootstrap and install distributions, scripts and extensions                                       |
+| [Instamix](instamix.md)           | `fontlab_instamix`         | Install extensions, scripts and Python packages into FontLab                                      |
 | [Echopy](echopy.md)               | `echopy`, `fontlab_echopy` | Read FontLab's native API as typed, documented Python                                             |
 | [Fly](fly.md)                     | `fly`                      | Import FontLab-related modules under short aliases                                                |
 | [Fontlabapp](fontlabapp.md)       | `fontlabapp`               | Drive menus, panels, preferences, windows and drawing overlays                                    |
@@ -25,7 +25,6 @@ the current limits; the API reference links lead to every documented member.
 | [Aidus Agentus](aidus-agentus.md) | `fontlab_aidus_agentus`    | Chat with an AI agent that inspects and edits fonts in FontLab                                    |
 | [Scriptmix](scriptmix.md)         | scripts                    | Copy practical menu tools into FontLab's Scripts folder                                           |
 | [Examples](examples.md)           | scripts                    | Separate site with PythonQt example scripts                                                       |
-| [Instamix](instamix.md)           | `fontlab_instamix`         | Install extensions, scripts and Python packages into FontLab                                      |
 | [Plugmix](plugmix.md)             | `fontlab_plugmix`          | Add reporters, filters, palettes, tools and General plugins                                       |
 
 ## Install into FontLab
@@ -34,7 +33,7 @@ Start with [Instamix 1.0.21 or newer](instamix.md), then use the reviewed projec
 installer or extension manifest. It provisions uv and a matching shared Python
 environment; distribution requirements can be installed from FontLab with
 `fontlab_instamix.install_packages(...)`. Read [Install and connect](../guide/install.md)
-for the current bootstrap, data-folder rules and GitHub release inputs.
+for the bootstrap, the data-folder rules and the published packages.
 
 ### Editable install from a checkout
 
@@ -70,7 +69,8 @@ tooling and out of scripts and URLs.
 Every API page is generated without running FontLab:
 
 - `fontlab`, `fontgate`, `fontpr` and `PythonQt` come from Echopy's captures of the
-  live host (242,654 captured identities, each one documented).
+  live host (243,134 captured identities, each one documented). The names that
+  FontLab 9.2 added were taken from the source of its bindings.
 - Echopy shims only `fontlab`, `fontgate`, `fontpr`, `FL` and `PythonQt`.
   The Glyphs.app emulation modules (`GlyphsApp`, `vanilla`, `AppKit`, `Cocoa`,
   `Foundation`, `objc`) live in Glyport, FontLab's menu and panel names live in

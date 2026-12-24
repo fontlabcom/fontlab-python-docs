@@ -19,10 +19,9 @@ Install `fontlab-fontlabapp` into FontLab's Python folder; see
 [Install into FontLab](index.md#install-into-fontlab). Its utilities import
 outside FontLab without loading native modules or creating preference files.
 
-Canonical lowercase plugin bundles require App 1.2.31 or newer. See the
-[checked GitHub release wheel](../guide/install.md#temporary-release-inputs)
-for 1.2.31.
-Keep its version floor when installing a matching Plugmix pack.
+The package is on PyPI; see [Package releases](../guide/install.md#package-releases).
+Plugin bundles with lowercase suffixes need App 1.2.31 or newer. The Fly windows
+below need App 1.2.45 or newer.
 
 ## Quick start
 
@@ -39,9 +38,57 @@ with app.control as fl:
     fl.preview.set_text("Hamburgefonts").set_font_size(48)
 ```
 
+## Fly windows
+
+A script supplies its controls and actions; App supplies the window. The tools in
+Scriptmix and Examples use the same layout: a preview at the top, the controls in
+the middle and one bar with the buttons at the bottom.
+
+| Name | Use |
+| --- | --- |
+| [`FlyWidget`](../reference/fontlabapp/fontui/fly/FlyWidget.md) | The content of the tool: tabs, preview, controls, buttons. Override `build`. |
+| [`FlyPalette`](../reference/fontlabapp/fontui/fly_windows/FlyPalette.md) | A floating window for one `FlyWidget`. |
+| [`FlyDialog`](../reference/fontlabapp/fontui/fly_windows/FlyDialog.md) | A modal window. `exec_()` returns `True` when the user confirms. |
+| [`TText`](../reference/fontlabapp/fontui/ttext/TText.md) | The preview of a glyph, a line or many lines. `FlyWidget(title, preview="text")` makes one. |
+
+Import them from `fontlabapp.ui`:
+
+```python
+# Inside FontLab, with a font open
+from PythonQt import QtGui
+from fontlabapp.ui import FlyPalette, FlyWidget
+
+
+class SelectionList(FlyWidget):
+    def build(self):
+        page = self.add_page("Selection")
+        self.glyphs = page.add_glyphs()          # left: the glyphs to work on
+        self.answer = QtGui.QLabel("", page.widget)
+        page.process_row("Names", self.answer, help="The glyphs that the tool will use.")
+        self.set_actions(page, refresh=self.read)
+
+    def read(self):
+        names = self.glyphs.names()
+        self.answer.setText(", ".join(names))
+        self.set_status(f"{len(names)} glyphs")
+
+
+palette = FlyPalette(SelectionList("Selection list"))   # keep this name
+palette.show()
+```
+
+`set_actions` puts Refresh, Preview and Apply into the bar and gives each tab one
+blue main button; `primary=` selects another one. Use `self.history(...)` for the
+change itself: one Apply is then one Undo step. In a dialog of your own,
+`fontlabapp.ui.set_primary(button)` makes a `QPushButton` the blue one. A window
+with a preview opens at 5:3 and 70 % of the screen height.
+
+App's [Fly windows guide](https://code.fontlab.com/fontlab-fontlabapp/guides/fly-windows/)
+explains what goes where. The example above was run with Qt outside FontLab.
+
 ## F1 help
 
-In App 1.2.44, Scriptmix tools use `fontlabapp.ui.set_help` to set a
+The tools use `fontlabapp.ui.set_help` to set a
 control’s `statusTip`. FontLab shows it as [Quick Help](../guide/dialog-help.md)
 when you point at the control and press **F1**. After building the window,
 call `missing_help(window)` to list controls without help, including those
@@ -120,7 +167,7 @@ Install the extra that matches the tools you need:
 | Extra                                                                                               | Adds                                                                                                                                                                                  |
 | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `fontlab-fontlabapp[fontui]`                                                                        | `font_browser`, `glyph_browser`, `glyph_preview`, `features_editor`, `designspace_panel`                                                                                              |
-| `fontlab-fontlabapp[fontport]` (once Fontport is published; until then install both from checkouts) | The FontParts-bound editors, which call [Fontport](fontport.md) lazily: `font_info_editor`, `groups_editor`, `kerning_editor`, `transform_editor`, `batch_panel` and `glyph_sequence` |
+| `fontlab-fontlabapp[fontport]` | The FontParts-bound editors, which call [Fontport](fontport.md) lazily: `font_info_editor`, `groups_editor`, `kerning_editor`, `transform_editor`, `batch_panel` and `glyph_sequence` |
 
 The FontParts-bound editors moved here from Fontport. Importing them from
 `fontlab_fontport.ui` raises an `ImportError` that names this module.

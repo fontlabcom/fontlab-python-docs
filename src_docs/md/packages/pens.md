@@ -12,8 +12,8 @@ pen set. Fontport builds its FontGate point pens on it.
 
 ## Install
 
-Pens is not on a package index. Install a tagged release from GitHub, or open
-`install.vfpy` from a checkout in FontLab and restart; see
+Pens is on PyPI as `fontlab-python-pens`. For FontLab, open `install.vfpy` from a
+checkout in FontLab and restart; see
 [Install into FontLab](index.md#install-into-fontlab). It needs Python 3.11 or
 later. Importing `fontlab_pens` is safe outside FontLab: the native pens load
 `fontgate` and `fontlab` lazily.

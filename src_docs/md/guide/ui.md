@@ -31,6 +31,11 @@ reporter painting also requires actual native paint ordering, per-glyph item
 transforms, clipping and callback-scoped painter lifetime. That expanded Glyport
 integration is pending; a child overlay alone does not prove background painting.
 
+For a tool with a preview, tabs and an action bar, use App's
+[Fly windows](../packages/fontlabapp.md#fly-windows). They own their widgets,
+size themselves to the screen and make one Undo step per Apply. The rest of this
+page is for dialogs that you build yourself.
+
 ## Keep an owned dialog alive until cleanup
 
 A modeless dialog returns control immediately. Retain it, connect only callbacks

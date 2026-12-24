@@ -10,10 +10,11 @@ dialogs in FontLab 9.1 or later.
 
 Read the [published documentation](https://code.fontlab.com/fontlab-python-docs/).
 
-## Development status
-
-The guides cover [F1 Quick Help](src_docs/md/guide/dialog-help.md) and
-[scripting changes in FontLab 9.2](src_docs/md/guide/whats-new-9-2.md).
+The reference describes the packages tagged on 23 and 24 December 2026, for example
+App 1.2.46 and Fontport 1.2.22. New guides cover App's
+[Fly windows](src_docs/md/packages/fontlabapp.md),
+[F1 Quick Help](src_docs/md/guide/dialog-help.md) and the
+[changes in FontLab 9.2](src_docs/md/guide/whats-new-9-2.md).
 
 ## Repository and development
 
@@ -22,25 +23,26 @@ build and check scripts are in `scripts/`, and Python tests are in `tests/`.
 `api-sources.lock.json` pins API inputs. `docs/` holds the generated Pages
 site, and `archive/` holds the frozen FontLab 7 snapshot.
 
-Use Python 3.12+ (CI uses 3.12), Node 22+ and uv. With the approved sibling
-Echopy checkout, run the Python source tests:
+Use Python 3.12+ (CI uses 3.12), Node 22+ and uv. The tests need the package
+sources that match the lock. Set `PACKAGES` to that folder:
 
 ```bash
 uv sync --locked --group dev
-uv run --group dev --with-editable ../fontlab-echopy python -B -m pytest -q -p no:cacheprovider tests
+export FONTLAB_API_SOURCE_ROOT="$PACKAGES" PYTHONPATH="$PACKAGES"
+uv run python -B -m pytest -q -p no:cacheprovider tests
 ```
 
-The CI build exposes the approved source packet through
-`FONTLAB_API_SOURCE_ROOT` and `PYTHONPATH` before running the suite.
-Some tests also require matching provider sources or a working Playwright Chromium.
+CI takes these sources from a private packet. Some tests also need Playwright
+Chromium. Rules for contributors are in [AGENTS.md](AGENTS.md).
 
 Open checks, remaining work and release history are in [TODO.md](TODO.md),
 [PLAN.md](PLAN.md) and [CHANGELOG.md](CHANGELOG.md).
 
 ## Build
 
-Provision the locked provider sources as sibling checkouts or use the
-package directory described below.
+You do not need a build to change a guide: every push to `main` builds, checks and
+publishes the site. A full local build takes about an hour. It needs the locked
+sources as sibling checkouts or in the package directory described below.
 
 ```bash
 ./build.sh
@@ -126,9 +128,8 @@ descriptors.
 
 - **Pages present in the archive and the current reference.** Old FontLab7 routes
   redirect to their archived pages with the fragment. The root index and 404
-  keep their own handling. The checked-in route map records 128,733 old
-  route/fragment pairs, including 45,149 with current targets. Where a match
-  exists, **Current version of this page** follows the mapped fragment.
+  keep their own handling. `route-map.json` records every old
+  route and fragment. Where a current target exists, **Current version of this page** follows the mapped fragment.
 - **After the 1.8 s shard deadline.** A search whose shard misses the deadline
   shows **Retry search**. Each retry of the same query doubles the per-shard
   deadline up to 30 s. Typing a new query resets it to 1.8 s.
@@ -160,22 +161,14 @@ Qt/PySide documentation attribution. See [THEME.md](THEME.md) for shared theme o
 
 ## Status
 
-The checked-in site snapshot records 260,651 member identities on 9,241
-generated reference pages, including all 243,134 captured native identities.
-Its complete-search manifest records 92,775 rows. See `docs/build-info.json`
-and `docs/search/complete/manifest.json` for the snapshot counts.
+The 1.2.12 site has 9,426 generated reference pages with 261,914 member identities,
+among them all 243,134 that were captured in FontLab. Its search index has 94,615
+rows. `docs/build-info.json` and `docs/search/complete/manifest.json` hold the
+counts of the checked-in site, and `api-sources.lock.json` names its inputs.
 
-The checked-in Pages workflow builds on pushes to `main` with the locked
-input packet. It checks the generated commit in a second build before requesting
-publication from `main:/docs`. Hosted checks and live Pages acceptance are open
-for this release.
-
-## Pinned source checkpoint
-
-The [source checkpoint](src_docs/md/guide/source-checkpoint.md) describes the
-workflows introduced in App .98. The current provider inputs are identified by
-`api-sources.lock.json`. See the [Scriptmix guide](src_docs/md/packages/scriptmix.md)
-for the current menu layout.
+The Pages workflow builds each push to `main` with the locked input packet. It
+builds the generated commit a second time before it asks GitHub to publish
+`main:/docs`. It passed for 1.2.12.
 
 ## Search backend development lane
 

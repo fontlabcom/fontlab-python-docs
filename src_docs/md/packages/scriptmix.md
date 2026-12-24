@@ -5,7 +5,9 @@ this_file: src_docs/md/packages/scriptmix.md
 # Scriptmix
 
 Use Scriptmix to space a word, compare masters or check a family before export.
-Its 47 tools appear in 14 categories in FontLab 9’s **Scripts** menu.
+Its 47 tools appear in 14 categories in FontLab 9’s **Scripts** menu. The tools
+share one window: a preview at the top, the controls in the middle and one bar
+with the buttons at the bottom. Scriptmix 1.2.19 needs App 1.2.45 or later.
 
 ## Install and use
 

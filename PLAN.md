@@ -2,66 +2,36 @@
 this_file: PLAN.md
 ---
 
-# Forward plan
+# Remaining work
 
-## Guide checks
+[TODO.md](TODO.md) has the single checks.
 
-Verify the live Instamix and 9.1 pages. Test Instamix setup and reinstall on
-Windows and run the documented connection workflows in FontLab. Check Quick
-Help in both themes and verify the 9.1 and 9.2 API changes in FontLab.
+## Keep the reference in step with the packages
 
-## Functional work order — 2026-11-14
+Each package release needs a new input packet, a reviewed lock and a build. Now this is
+manual work after the last package is tagged. Echopy still takes the FontLab 9.2 names
+from source; after a new capture, the reviewed exceptions can go. Choose one exact set of
+sources for a packet. Keep the Issue 207 candidate, installed packages, FontLab checks and
+publication apart from each other. Issue 123 stays paused, and its checks stay open.
 
-Prioritize usable current-provider reference pages, search and runnable teaching. Reconcile current App/Plugmix/Fly interfaces without rewriting frozen inputs or traversing excluded repositories.
+## Prove the examples
 
-Use small smoke checks and focused regressions for changed behavior and package boundaries. Keep the existing detailed acceptance tasks for a later testing pass; mandatory delivery hooks and current holds remain in force.
+Guides and examples were checked in different ways: against the source, with stand-in
+objects, or in FontLab. Make one list of the examples that are tagged today and run it
+three times: from source, from ordinary installed packages, and in FontLab. Old counts of
+examples belong to their own versions; do not add them up. Keep the seven held examples
+and do not invent missing private or default resources.
 
-## Offline build and promotion
+## Native guides
 
-Provision the matched native sidecars and provider inputs and use working
-Playwright Chromium. Rerun the full Python and offline build gates, verify
-full promotion and compare actual Mac and CI output. Confirm whether the
-77 historical output differences are resolved.
+The guides for windows, node actions, layers, Glyph Info and managers describe contracts
+that only FontLab can prove: the owner and lifetime of windows, history with Undo, Redo and
+reopen, exact raw and missing values, order, shared caches, and real Foundation and font
+objects. Check them on all four test fonts. Passing code outside FontLab is not enough.
 
-## Public Pages acceptance (Issue 233)
+## Accept the whole site
 
-Independently review the complete frozen-input light-theme/CI candidate. Qualify
-its real main-triggered X build, normal docs-only Y commit, immutable Y rebuild
-and full output parity, explicit branch-source Pages build and live bytes/search.
-Include code-only, unchanged-output, stale-main and cross-UTC-day cases. Preserve
-the reviewed source lock; this publication checkpoint does not qualify current
-provider parity or native workflows.
-
-Issue 123 implementation remains paused; its acceptance backlog below is preserved, not resumed. Keep qualified Issue 207 candidates distinct from canonical source, ordinary installed artifacts, native acceptance and publication. Issue 210 defines the future plugin split; Issue 211 retains follow-up checks. The preparation catalogue reference is Issue 214.
-
-## Authored guides and exact input tuple
-
-Reconcile current reviewed App, TypeRig, Pythonqtside, Remopy, Glyport, Fontport, Fly, Aidus and enriched native providers. Keep Issue 207's qualified source/generated candidate separate from current canonical providers. After current producer integration, refresh Echopy using its actual tooling and choose one exact source/artifact tuple before intentional source-lock regeneration. Preserve every inherited guide body/tag/mode/source identity and actual held native examples; record any source-backed fixture migration with its exact preimage and negative control.
-
-Qualify all current source examples and both ordinary installed prefixes with asserted origins and no source overrides. Keep manager-state 142-example, sidebar117-example, values99-example, generation90-example, connected82-example, parent-aware75-example, description63-example, compound56-example and earlier Unicode24/production35+12 snapshots as dated denominators for their own source stages, not additive current totals. The final active matrix must be inventoried from current tags. Do not weaken the seven held native/UI bodies or invent missing private/default resources.
-
-## Native guide contracts
-
-Qualify owned-window recovery and every original node action on all four fonts: constructor/parent death, priority/Close refusal, dock transition, cleanup failure, exact retained owner, font/layer selection/copy/cache/lifetime, full history/Undo/Redo/save-reopen. Qualify layer identity/import None-versus-empty, stored roles/order and pending-slot/full Transform differences.
-
-Retain manager/default/custom/local/resource/ABI/version and original font-workflow requirements: Foundation/CF/CG/CT/NSNumber/NSObject, once/destruction/concurrency, predicates/images/counts, file/URL/FontLab observer and document binding, production factories/application conversion and all 1,580 unqualified routes. Source primitives do not accept real providers. Preserve raw nil versus copy/frozen fields, exact wrappers, shared-index/ROS/Arabic/ordered-parameter rules and current-font independence.
-
-Run the two Echopy native identity snippets in the installed host; signature/descriptor/receiver/constructor/alias/collision examples also need rendered-page checks. The two PythonQt UI examples need actual QFileDialog isolation in a disposable OS account or VM. Native writer guidance, background preview/apply, bound selection/chart/filter semantics, Glyph Info custom-data lookup and script lifecycle remain separately unqualified even when offline snippets pass.
-
-## Python, Node and generated-site checks
-
-Run the repository checks in [AGENTS.md](AGENTS.md) with the approved
-source/artifact tuple and Playwright Chromium. Treat browser launch failures
-as errors. Use the isolated tree and serialize suites that write catalogues. Use the root search and both archive Node suites. Qualify source
-changes, generated references, rendered site and publication separately.
-Review producer and input changes before refreshing the source lock.
-
-## Full site and delivery acceptance
-
-Qualify strict full coverage and all provider renders, source/inventory/type/deep anchors, complete sharded search and the 20 shipped-worker queries, initial/page transfer budgets, slow/late-shard Retry, keyboard/focus/back restoration, archive fragment/route preservation and real browser accessibility. Retain multilingual asset and legacy FontLab7 conditions, attribution/licences/source-availability and release-content audit across every decoded published byte. Final publication and owner/native capture need their own receipts.
-
-Retain the X4 D14 review of Fontport docstrings/signatures (Apache-2.0), fly.fp exception removal d2ed4c1 and final-10 lock6395a8f. Reconcile that dated review range against the current tuple rather than resetting current source to it. The historical final-rebuild.sh/16-gate receipt is context for the next current short rebuild; verify availability and current exact inputs before use. Local 2026-10-18 src_docs setup/build/browser acceptance does not publish the present site.
-
-## Review, integration and cleanup
-
-Use the detailed open tasks in [TODO.md](TODO.md) as the acceptance checklist. Complete one scoped MVP, then run the exact repository checks and unchanged 80% gate for each complete changed production module. Keep source, genuine artifacts, ordinary origins and native behavior separate. Obtain independent review before a milestone commit/push and verify the actual remote head. Reconcile concurrent source and all callers before main integration. Preserve recovery/unique work and fresh owner/worktree attachments before obsolete branch/file cleanup. Update TODO/PLAN and record only scoped verified results in CHANGELOG. Do not drive the owner's FontLab or install into its user folder.
+Check the published site as a reader uses it: complete search with slow or missing shards,
+page sizes, keyboard and focus, archive routes, licences and source offers, and a last
+search for private text in every published file. Review the Fontport docstrings and
+signatures and their licence against the current packet.

@@ -2,6 +2,24 @@
 this_file: CHANGELOG.md
 ---
 
+## 1.2.13 — 2026-12-24
+
+- The Fontlabapp page explains the Fly windows (`FlyWidget`, `FlyPalette`, `FlyDialog`,
+  `TText`, `set_primary`) with an example that was run with Qt outside FontLab. The
+  Scriptmix page and "Panels and drawing" point to it.
+- The FontLab 9.2 page explains why a loop over all layers of a font fills the memory
+  (fontlab/fl#8772) and how to read the names through FontGate, which
+  shortens the names of layers with a location.
+- Installation pages say that the packages are on PyPI. Removed the temporary list of
+  GitHub wheels, the old version floors of Fontport and App, and a second Instamix row.
+- Corrected the number of Fly aliases (ten) and of captured identities.
+- Documentation cleanup: AGENTS is one guide for contributors, README has the current
+  counts, and TODO and PLAN hold open work only.
+- Old entries of this file no longer show the folders of the computer they were written on.
+- Checked the 1.2.11 and 1.2.12 deliveries: the 1.2.11 GitHub release exists. For 1.2.12
+  the "Complete documentation" workflow passed on `988aa2727`, which is also the tag and
+  the head of `main`; the live `build-info.json` is identical to the committed file.
+
 ## 1.2.12 — 2026-12-24
 
 - The API reference now describes the packages tagged on 23 and 24 December 2026,
@@ -1063,7 +1081,7 @@ were corrected. Both failed commands and final outputs are retained externally.
 
 Exact commands/exit codes: ../commands-initial.json (exit1 twice), ../commands.json
 (exit0 twice), using the external verify_examples.py with -I -B. Evidence root:
-/Volumes/Falstaff4T/fontlab-scripting-data/issue123/docs-signatures-20261101/.
+DATA/issue123/docs-signatures-20261101/.
 AST reference: https://docs.python.org/3.11/library/ast.html#ast.arguments .
 
 No generated reference, source-lock refresh, full site build, browser check,
@@ -1094,8 +1112,8 @@ D29 still blocks the complete site build/render/publication acceptance.
 
 Commands through rtk proxy, final exit0 (initial failures retained):
 
-- env QT_QPA_PLATFORM=offscreen PYTHONDONTWRITEBYTECODE=1 /Volumes/Falstaff4T/fontlab-scripting-data/issue123/standard-message-priority-20261101/ordinary-artifacts/wheel-env/bin/python -B /Volumes/Falstaff4T/fontlab-scripting-data/issue123/chooser-settings-audit-20261101/verify_guide.py /Volumes/Falstaff4T/fontlab-scripting-data/issue123/docs-guide-20261101/src_docs/md/guide/ui.md
-- env QT_QPA_PLATFORM=offscreen PYTHONDONTWRITEBYTECODE=1 FONTLABAPP_TEST_QT5=1 PYTHONPATH=/Volumes/Falstaff4T/fontlab-scripting-data/issue123/standard-message-priority-20261101/fontlab-fontlabapp/src:/Users/adam/Developer/vcs3/github.fontlabcom/fontlab-scripting/fontlab-fly/src /Volumes/Falstaff4T/fontlab-scripting-data/verification/issue-120/typed-date-z11/qt5-env/bin/python -B /Volumes/Falstaff4T/fontlab-scripting-data/issue123/chooser-settings-audit-20261101/verify_guide.py /Volumes/Falstaff4T/fontlab-scripting-data/issue123/docs-guide-20261101/src_docs/md/guide/ui.md
+- env QT_QPA_PLATFORM=offscreen PYTHONDONTWRITEBYTECODE=1 DATA/issue123/standard-message-priority-20261101/ordinary-artifacts/wheel-env/bin/python -B DATA/issue123/chooser-settings-audit-20261101/verify_guide.py DATA/issue123/docs-guide-20261101/src_docs/md/guide/ui.md
+- env QT_QPA_PLATFORM=offscreen PYTHONDONTWRITEBYTECODE=1 FONTLABAPP_TEST_QT5=1 PYTHONPATH=DATA/issue123/standard-message-priority-20261101/fontlab-fontlabapp/src:WORKSPACE/fontlab-fly/src DATA/verification/issue-120/typed-date-z11/qt5-env/bin/python -B DATA/issue123/chooser-settings-audit-20261101/verify_guide.py DATA/issue123/docs-guide-20261101/src_docs/md/guide/ui.md
 - Docs candidate: git diff --check:exit0.
 
 Wait, but: only the two new examples were exercised, not the older controller
@@ -1471,9 +1489,9 @@ failure, warning de-duplication and original exception identity are checked. All
 3Python blocks compile; the original native identity/construction block is not
 executed. No generated reference, producer lock, theme or build output changed.
 
-Command from /Volumes/Falstaff4T/fontlab-scripting-data/issue123/native-guide-20261101
+Command from DATA/issue123/native-guide-20261101
 (exit0; result.log):
-`rtk proxy env UV_CACHE_DIR=/Volumes/Falstaff4T/fontlab-scripting-data/uv-cache TMPDIR=/Volumes/Falstaff4T/fontlab-scripting-data/tmp PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 uv run --isolated --no-project --python /opt/homebrew/bin/python3.11 --with /Volumes/Falstaff4T/fontlab-scripting-data/issue123/perpendicular-queue-20261101/dist/fontlab_fontlabapp-0.2.26.dev155+g5513c0783-py3-none-any.whl --with pytest python -I -B -m pytest -q -p no:cacheprovider test_guide.py`.
+`rtk proxy env UV_CACHE_DIR=DATA/uv-cache TMPDIR=DATA/tmp PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 uv run --isolated --no-project --python /opt/homebrew/bin/python3.11 --with DATA/issue123/perpendicular-queue-20261101/dist/fontlab_fontlabapp-0.2.26.dev155+g5513c0783-py3-none-any.whl --with pytest python -I -B -m pytest -q -p no:cacheprovider test_guide.py`.
 `rtk proxy git diff --check`:exit0. External report.json pins the final page.
 Wait, but substituted native calls do not qualify FontLab editing or preservation.
 Native execution and site build/browser/publication remain behind existing gates.
@@ -1495,7 +1513,7 @@ D29 still holds those stages; source-only authored documentation is permitted.
 
 Evidence: external issue123/background-guide-20261101/checks.log and sdist-checks.log.
 Command cwd is that evidence directory:
-`rtk proxy env UV_CACHE_DIR=/Volumes/Falstaff4T/fontlab-scripting-data/uv-cache TMPDIR=/Volumes/Falstaff4T/fontlab-scripting-data/tmp PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 uv run --isolated --no-project --python /opt/homebrew/bin/python3.11 --with /Volumes/Falstaff4T/fontlab-scripting-data/issue123/background-interruption-20261101/dist/fontlab_fontlabapp-0.2.26.dev158+g55fc09868-py3-none-any.whl --with pytest python -I -B -m pytest -q -p no:cacheprovider test_guide.py test_background_guide.py` — exit0.
+`rtk proxy env UV_CACHE_DIR=DATA/uv-cache TMPDIR=DATA/tmp PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 uv run --isolated --no-project --python /opt/homebrew/bin/python3.11 --with DATA/issue123/background-interruption-20261101/dist/fontlab_fontlabapp-0.2.26.dev158+g55fc09868-py3-none-any.whl --with pytest python -I -B -m pytest -q -p no:cacheprovider test_guide.py test_background_guide.py` — exit0.
 Repeat with the same version's .tar.gz in place of the wheel — exit0.
 
 ## 2026-11-01 — bound selection examples
@@ -1514,7 +1532,7 @@ changed; no full build, browser or native run under D29.
 
 Command from external docs-selection-20261101/tests:
 rtk proxy env -u PYTHONPATH PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1
-/Volumes/Falstaff4T/fontlab-scripting-data/issue123/colour-selection-20261101/env/bin/python
+DATA/issue123/colour-selection-20261101/env/bin/python
 -I -B -m pytest -q -p no:cacheprovider test_selection_examples.py test_artifact_integrity.py
 (exit0). Tests, hashes and exact snippets retained externally; root report records
 review and commit. git diff --check exits0.

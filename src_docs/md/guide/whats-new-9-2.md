@@ -43,3 +43,28 @@ When constructing text, set the location on each `fgSymbol` before
 building the `fgSymbolList`. Use `setLayerOverride(name)` to switch
 back to a named layer. Assigning `layerName` directly leaves the location
 in effect.
+
+## Reading a whole font costs memory
+
+FontLab 9.2.9835 never frees the strings and `fl*` objects that its getters
+return to Python ([fontlab/fl#8772](https://github.com/Fontlab/fl/issues/8772)).
+A few glyphs do not matter. A loop over `flGlyph.layers` of a whole font leaves
+every layer object behind each time it runs, until you quit FontLab.
+
+For names, Unicode values and layer names of a whole font, read the FontGate font
+instead:
+
+```python
+# Inside FontLab, with a font open
+from fontlabapp.core.scripting import current_package
+
+font = current_package().fgPackage
+layers = {glyph.name: [layer.name for layer in glyph.layers] for glyph in font}
+```
+
+FontGate cuts the location off a layer name: `Brace:wt=400` becomes `Brace`. Do
+not use these names to find such layers. Read them from `flGlyph.layers`, for the
+glyphs that you need.
+
+Read the whole font once and keep the result; do not repeat the loop for every redraw. Never
+read `fgPackage` of a package that is not open in FontLab.

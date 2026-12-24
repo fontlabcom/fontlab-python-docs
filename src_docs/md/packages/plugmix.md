@@ -24,7 +24,7 @@ use PySide2, and it does not emulate Glyphs.app.
     bundles. Use Instamix 1.0.21 or newer for source-project upgrades. The separate
     `fontlab_plugmix` compatibility runtime described below remains supported;
     do not activate both representations of the same plugins in one session.
-    See [Instamix](instamix.md) and the [current release inputs](../guide/install.md#temporary-release-inputs).
+    See [Instamix](instamix.md) and the [package releases](../guide/install.md#package-releases).
 
 ## How it works
 

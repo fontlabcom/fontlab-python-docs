@@ -15,10 +15,10 @@ objects bound to an open FontLab document.
 
 ## Install
 
-Fontport requires `fontlab-fontlabapp` (version 0.2.26.dev150 or later), plus
-defcon, fontTools, fontPens, FontParts and ufoLib2. Fontlabapp is not on a package
-index, so install it from a checkout or wheel first, then Fontport, into FontLab's
-Python folder; see [Install into FontLab](index.md#install-into-fontlab).
+Fontport is on PyPI as `fontlab-fontport`. It brings defcon, fontTools, fontPens,
+FontParts, ufoLib2 and [Pens](pens.md). In FontLab, install the `fontlab` extra too:
+it adds Fontlabapp 1.2.0 or later, which edits of an open font need. See
+[Install into FontLab](index.md#install-into-fontlab).
 Importing the package outside FontLab is safe; native access loads on demand.
 
 ## Quick start
@@ -150,8 +150,7 @@ See `docs/UFO-INTERCHANGE.md` in the Fontport repository for the full table.
 The six FontParts-bound Qt editors (`font_info_editor`, `groups_editor`,
 `kerning_editor`, `transform_editor`, `batch_panel` and `glyph_sequence`) live in
 `fontlabapp.fontui`. They call Fontport lazily, so install both packages in the
-same environment (Fontlabapp first). Once both are published, the Fontlabapp
-`fontport` extra installs Fontport for you.
+same environment. The `fontport` extra of Fontlabapp installs Fontport for you.
 
 ```python
 # old (removed): from fontlab_fontport.ui import font_info_editor

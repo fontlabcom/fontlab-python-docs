@@ -2,6 +2,13 @@
 this_file: AGENTS.md
 ---
 
+# Guide for changing the FontLab Python documentation
+
+This repository builds <https://code.fontlab.com/fontlab-python-docs/>: hand-written guides,
+an API reference generated from pinned package sources, and a frozen FontLab 7 archive.
+In the FontLab scripting workspace, read the workspace `AGENTS.md` first; this file adds
+the rules of this repository. Then read [PLAN.md](PLAN.md) and [TODO.md](TODO.md).
+
 ## Owner priority: functional progress first (2026-11-15)
 
 Future agents must make large, swift advances in working functionality. Prioritize visible user problems and useful, coherent feature increments. This instruction sets the work order and supersedes older requirements to complete exhaustive testing or build test infrastructure before ordinary implementation.
@@ -14,35 +21,62 @@ Record deferred checks and known limits plainly. Do not call untested native, in
 
 Choose the next substantial useful feature or shared fix and carry its affected providers and consumers together. Timebox supporting investigation; once focused checks establish a usable increment, continue functionality work. Queue detailed testing for a later pass with its concrete remaining checks instead of letting test infrastructure displace product delivery.
 
-## Current scope
+## Layout
 
-See TODO.md for current verification work. Issue 123 remains paused. The qualified Issue 207 isolated candidate is separate from canonical source, installed artifacts, native acceptance and publication. Reconcile that candidate with later work before integration. Issue 210 specifies future architecture; Issue 211 retains unfinished follow-up checks. Retained dated receipts describe their original source and acceptance surface only.
+| Path | Content |
+| --- | --- |
+| `src_docs/md/` | Guides and package pages; navigation in `.nav.yml` |
+| `src_docs/mkdocs.yml`, `overrides/` | Site configuration and templates |
+| `scripts/` | Build, search, checks and publication |
+| `api-sources.lock.json` | SHA-256 of every API input |
+| `docs/` | The generated site that GitHub Pages serves |
+| `archive/` | The frozen FontLab 7 snapshot |
+| `tests/` | Python tests |
 
-The earlier reconciliation inspected canonical source `a07ffa5c1258`. Use the source lock to identify the inputs to the current reference.
+## What a change makes stale
 
-Reconcile Issue 207 provider/source-lock and generated documentation with current App/Plugmix APIs. Complete the source and artifact tuple before intentional lock refresh.
+- `src_docs/md`, `scripts`, `overrides`, `archive`, `src_docs/mkdocs.yml`, `api-sources.lock.json`, `pyproject.toml` and `uv.lock` are inputs of the site. README, CHANGELOG, TODO, PLAN and this file are not.
+- A push to `main` starts "Complete documentation": it unpacks the pinned private packet, builds and checks the site, commits `docs/` when it changed, builds that commit again and asks for the Pages build. You do not have to build locally for a change of a guide. A full local build takes about an hour and much disk space.
+- Never edit `docs/` by hand and never weaken a check to make it pass.
 
-Qualify strict rendering, every provider, complete search, archive routes, browser accessibility and licences; owner installation, native capture and publication need their own evidence.
+## Commands
 
-## Organization and checks
+Use Python 3.12 or later (CI uses 3.12), Node 22 or later and uv.
 
-Author pages in `src_docs/md/` and configure the site in `src_docs/mkdocs.yml`.
-`scripts/` builds and verifies the site, `tests/` holds the Python tests, and
-`api-sources.lock.json` pins API inputs. Build with `FONTLAB_API_SOURCE_ROOT` set to
-the unpacked CI packet (`python -m scripts.pages_inputs prepare STORE TARGET`), not with
-the repositories next to this one: their newer sources differ from the lock. Builds stage the site at `.build/site`
-and can promote it into `docs/`, the Pages source. `archive/` holds the frozen
-FontLab 7 snapshot.
+```bash
+uv sync --locked --group dev
+# STORE is a checkout of the private repository fontlab-python-docs-inputs:
+uv run python -m scripts.pages_inputs prepare STORE TARGET
+export FONTLAB_API_SOURCE_ROOT=TARGET/inputs/packages PYTHONPATH=TARGET/inputs/packages
+uv run python -B -m pytest -q -p no:cacheprovider tests
+node --test scripts/search_backend/tests.cjs
+```
 
-Use Python 3.12+ (CI uses 3.12), Node 22+ and `uv sync --locked --group dev`.
-With the approved sibling Echopy checkout, run
-`uv run --group dev --with-editable ../fontlab-echopy python -B -m pytest -q -p no:cacheprovider tests`.
-CI runs against the approved source packet with `FONTLAB_API_SOURCE_ROOT` and
-`PYTHONPATH` set. Provision the matching inputs, locked dependencies and
-Playwright Chromium before `./scripts/accept-consumer.sh --offline`. The
-wrapper synchronizes dependencies and runs the browser installer before
-invoking the offline build. `./build.sh --check` regenerates API inputs in a
-temporary tree and verifies the existing accepted rendered site.
+- Give `prepare` a new target folder and an absolute path. Do not use the repositories next to this one as inputs: their newer sources differ from the lock.
+- The two archive suites, `node --test scripts/archive_search/tests.cjs` and `node --test scripts/archive_search/tests-ui.cjs`, need the locked archive dependencies. The browser tests need Playwright Chromium. A browser that does not start is an error, not a skip.
+- Full acceptance: `./scripts/accept-consumer.sh --offline`, after the inputs, dependencies and Chromium are there. `./build.sh --check` generates the API inputs again in a temporary tree and compares the existing site. Do not run two suites that write catalogues in one checkout.
+
+## New API inputs
+
+1. Make a packet from the released packages, review the source changes and commit it to `fontlab-python-docs-inputs`. The packet and its file names are private; public logs must not show them.
+2. Change the archive name and hash in `scripts/pages_inputs.py`, the commit in `.github/workflows/docs.yml` (two places) and in `tests/test_pages_workflow.py`, and refresh the lock with `./build.sh --update-source-lock`.
+3. `REVIEWED_SOURCE_ADDITIONS` in `scripts/reconcile_coverage.py` lists FontLab 9.2 names that Echopy declares but has not captured. Remove a name when a capture contains it.
+4. The TypeRig snapshot stays as it is until its refresh is approved.
+
+## Pinned files
+
+- Do not run a formatter over the repository. Files in `scripts/archive_search`, `scripts/search_backend` and `archive/` are pinned by SHA-256; version 1.2.10 reformatted 308 of them and stopped the build.
+- After a change in the handwritten search backend, use the esbuild 0.25.12 recipe in the README, run `node scripts/search_backend/compile.cjs` and commit the bundles and hashes together. Normal builds use the committed bundles.
+- Keep the `docs/` rule last in `.gitignore`. Published pages below folders named `build` were ignored once.
+- Keep every licence text, the Qt and PySide attribution and the archive's anchors and routes.
+
+## Guides
+
+- Check every name in a guide against the pinned sources, and say how an example was checked. Do not call something tested in FontLab, installed or published without evidence.
+- Every documented package needs a page in `packages/`, a navigation entry and a row in `packages/index.md`; a test checks this.
+- FontLab 9.2.9835 never frees the strings and `fl*` objects that its getters return ([fontlab/fl#8772](https://github.com/Fontlab/fl/issues/8772)). An example that loops over a whole font reads names, Unicode values and layers from `package.fgPackage`. FontGate cuts the location off a layer name (`Brace:wt=400` becomes `Brace`), so never use its layer names to find such layers; read those from `flGlyph.layers`.
+- Examples must not call native constructors with arguments that are not proven in the C++ source; a wrong count has crashed FontLab.
+- Issue 123 stays paused. The candidate of Issue 207 is separate from the current sources; compare it with them before you use it. The seven held native examples and private or default resources are not to be replaced by invented ones.
 
 <!-- shared-theme-integration:start -->
 
@@ -61,52 +95,37 @@ Work directly unless the current user explicitly requests delegation.
 
 <!-- shared-theme-integration:end -->
 
-## Milestones and delivery
+## Live font testing in FontLab (owner instruction, 2026-11-10)
 
-Read [PLAN.md](PLAN.md), [TODO.md](TODO.md) and [WORK.md](WORK.md) before work.
-Make the smallest complete MVP for one named acceptance task. Find all callers,
-tests, fixtures, exports and documentation first. Use graph impact before source
-symbol edits; confirm stale or unknown graph results against current source.
-Keep product work in isolated successors and preserve the owner's checkout.
+Test, verify and edit in the font that is open in FontLab 9. Don't hold back
+because the owner might be working on it. Just work in it. If no font is open,
+open a VFJ from `~/Desktop` first (File > Open, or `fontlab.flPackage(path)`
+and `flWorkspace.instance().addPackage`). Those VFJs are for agents. Add glyphs,
+kerning pairs, elements, contours, masters or anything else the test needs,
+and save the files when that helps. This replaces older rules that required an
+empty FontLab session or forbade editing open fonts. Only one native run at a
+time: use the workspace's shared lock. Don't quit or restart FontLab, and don't
+close fonts from Python, because that has crashed the host. Never touch FontLab
+preferences, the Output panel and folders, or the global update queues.
 
-Run this repository's exact checks and the unchanged 80% gate for each complete
-changed production module. Use an independent review before a milestone commit.
-Under the current owner task, commit and push reviewed, passing milestones;
-verify remote heads rather than inferring delivery from local tracking refs.
-Before main integration, reconcile concurrent work and all consumers, run graph
-change analysis and repeat the required acceptance on the combined source.
+## Changes, review and delivery
 
-Before removing obsolete branches or files, prove integration, retain recoverable
-unique work and check fresh owner/worktree attachments. Preserve sealed reports,
-licences, archives and private data. Do not rewrite history by implication.
-Remove verified completed work from PLAN/TODO and record scoped evidence in
-CHANGELOG. Keep implemented-only native/artifact checks open in TODO. Issue 123
-remains paused; no instruction here authorizes driving the owner's FontLab,
-installing into its user folder or publishing a site.
+- Before you edit a symbol, find its callers, tests, exports and documentation. Use the code graph for impact and check stale, empty or unknown results against the source. Check the graph changes again before a commit.
+- Work in a separate clone or worktree of the current `origin/main`. FontLab loads the owner's checkout, so a change there is live. Never pull, switch, reset, stash or clean it.
+- Keep at least 80% coverage for every production module that you change. A reviewer who did not write the change must check it before the commit.
+- Before you integrate, fetch `origin/main` again, keep both sides' work and all CHANGELOG, PLAN and TODO entries, and run the checks on the merged result. Push through the pre-push hook. Never use `--no-verify`, never force-push and never rewrite published history. Then check the remote commit and its CI run.
+- Delegated agents never commit, push or tag. Use one writer for each worktree.
+- Before you remove an old branch or file, prove that its work is integrated and that nobody uses it, and keep a recoverable copy of unique work. Keep sealed reports, licences, archives and private data.
+- Never publish credentials, private configuration, private paths or private source.
+- CHANGELOG holds finished, checked work. TODO holds open work and native checks that still have to run. PLAN holds the larger remaining work. WORK.md holds the current round only.
+- Install only released, checked packages into the FontLab 9 user folder, and record the installed version first so that it can be restored.
+- Report FontLab, FontGate and pyfontgate defects only as detailed issues in [fontlab/fl](https://github.com/fontlab/fl/issues), with a reproduction and a suggested change. Do not open pull requests for them and never edit the local C++ source.
+- For graph work in a separate clone, set `GITNEXUS_HOME` and `GITNEXUS_STORAGE_PATH` to two folders of your own before the first call. Do not use the global MCP defaults, `list-repos`, setup or bootstrap there, and do not edit the global registry. Record the command and settings. If an index lands outside your folders, keep the evidence and get a review before you repair only your own entry; never restore an old copy of the whole registry.
 
-## Search backend development lane
+## Release
 
-Run `node --test scripts/search_backend/tests.cjs` separately from Python
-pytest. CI also runs `node --test scripts/archive_search/tests.cjs` and
-`node --test scripts/archive_search/tests-ui.cjs` with the locked archive
-dependencies. If handwritten backend source changes, follow README's locked
-esbuild 0.25.12 setup, run `node scripts/search_backend/compile.cjs` and commit
-the rebuilt bundles and hashes together. Ordinary builds consume the committed
-bundles. Offline recompilation needs the provisioned npm cache. Preserve
-byte-pinned assets and provenance. Browser/search, source-lock, archive and
-publication checks remain separate.
+There is no PyPI package. A push to `main` publishes the site.
 
-## Integration rounds
-
-After each important round, independently verify the result, refresh the actual upstream main (or existing default branch), and reconcile concurrent team work in an isolated successor. Integrate qualified changes upstream through normal gates without force-pushing. Move only verified solved TODO items to cumulative CHANGELOG, update PLAN for remaining work, and continue the authorized backlog. Existing preservation rules, exclusions, pauses, native/install restrictions, private P/L holds and capability gates remain in force.
-
-## Agent workflow (Issue 250, 2026-11-10)
-
-- Plan with `superpowers:subagent-driven-development`: one fresh implementer per task, a separate read-only reviewer, then the controller runs the gates and commits.
-- Send bulk, well-specified work to Codex via the `codex-delegate` skill (`node ~/.agents/skills/codex-delegate/scripts/relay.mjs --brief BRIEF --cd WORKTREE`, in the background). Use `claude-delegate` or `cursor-delegate` for second opinions or independent lanes. Delegates never commit, push or tag.
-- Work in a fresh worktree of `origin/main` on the workspace data volume; never pull, switch or reset the owner checkout. Merge `origin/main` again before pushing, keep both sides' CHANGELOG/PLAN/TODO entries, rerun the full suite, lint and graph change analysis, push through the pre-push hook where one is installed (never force), verify the remote SHA and the CI run where a workflow is configured. Held private Pages operations (workspace D41) stay held.
-- Release: tag the next semver above the latest tag and publish a GitHub release. Install released, gated packages into `~/Library/Application Support/FontLab/FontLab 9/` and test live in FontLab 9. This owner route (Issue 250) supersedes, for released packages only, every older line in this guide that forbids installing into the FontLab user folder or its site-packages, owner-managed editable installs, or starting FontLab for a live test (the owner's canonical editable checkouts themselves stay owner-managed): record the previous installed distribution first so it can be restored, and never touch FontLab preferences (owner fonts and documents: see live font editing below); native work goes through the workspace `verification/issue-104/fl-native.sh` gate.
-- Documents: CHANGELOG holds verified completed work; TODO only open or to-verify items; PLAN the major remaining changes; WORK.md the current round only (older WORK bytes are archived on the owner's workspace data volume, not public).
-- Native defects: issues at github.com/fontlab/fl; fixes as pull requests to fontlab/Proteus, fontlab/FontGate or fontlab/pyfontgate. Never commit to the local C++ snapshot.
-- Older "work directly" or "no delegation" lines in this guide are superseded by this section (Issue 250).
-- Live font editing (owner, 2026-11-10; workspace D44): test, verify and edit the font open in FontLab 9, and do not stop because the owner might be working in it. If no font is open, open a VFJ from `~/Desktop` first (those files are for agents), then add glyphs, kerning pairs, elements, contours, masters or whatever the test needs, and save them freely. `FL_REQUIRE_EMPTY=1` restores the empty-session check. This supersedes, for live testing, every older line here that forbids mutating owner fonts or documents or requires owned fixtures only. FontLab preferences, Output folders and global update queues stay untouched. Keep the serialized host lock (`fl-native.sh`, one native run at a time; `--mutating` now allows open fonts); do not quit or restart FontLab and do not close fonts from Python, which has crashed the host.
+1. Put the new version at the top of CHANGELOG and run the pre-push gate by hand with `FONTLAB_API_SOURCE_ROOT` set.
+2. `./publish.sh` runs `./release.sh` and waits for the workflow. `release.sh` builds the complete site first, so it needs the matching inputs. It commits all pending changes, untracked files included, makes the tag with `uvx gitnextver` and pushes branch and tag together.
+3. Check that the tag and `main` on GitHub have the expected commit, that the workflow passed, and that the live pages changed. If GitHub answers 408 to a large push, use `git -c http.postBuffer=1048576000 -c http.version=HTTP/1.1 push --atomic`.

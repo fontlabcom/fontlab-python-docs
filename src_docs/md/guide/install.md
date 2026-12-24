@@ -4,7 +4,8 @@ this_file: src_docs/md/guide/install.md
 
 # Install and connect
 
-Use the reviewed wheel or source distribution from each package's GitHub release.
+The packages are on PyPI. The GitHub releases carry the wheels and source
+distributions too.
 The repositories are public on GitHub. Keep credentials in your GitHub tooling
 and out of documentation, URLs and Python scripts.
 
@@ -53,20 +54,19 @@ explains explicit targets and the external CLI. FontLab supplies its native
 bindings and existing Qt application; install neither PySide binaries nor a
 second Qt application into that host.
 
-### Temporary release inputs
+### Package releases
 
-App 1.2.31, Plugmix 1.1.19 and Remopy 2.0.7 have checked GitHub release artifacts,
-but their PyPI uploads failed because trusted publishers were not configured.
-Do not lower a dependency floor to work around a missing release. Use the checked
-release-wheel download URLs with `uv pip install` in an ordinary Python
-environment. The App and Plugmix versions above resolved together in a fresh
-ordinary arm64 Python 3.11 environment.
+These packages are on PyPI: `fontlab-echopy`, `fontlab-fly`, `fontlab-fontlabapp`,
+`fontlab-fontport`, `fontlab-glyport`, `fontlab-grablab`, `fontlab-python-instamix`,
+`fontlab-python-pens`, `fontlab-python-plugmix`, `fontlab-remopy`,
+`fontlab-aidus-agentus` and `pythonqtside`. Scriptmix, Examples and this site are not
+packages; get them from GitHub.
 
-That is an ordinary package-install check, not a FontLab plugin deployment test.
-Use the reviewed source installer or extension pack for its Scripts and bundles.
-Recheck publication status when choosing later releases; keep version floors and
-artifact identity aligned. Instamix 1.0.21 or newer is still needed for legacy
-project upgrades.
+A tag on GitHub can be newer than the version on PyPI. This reference describes the
+versions that are tagged, so check `__version__` or the PyPI page when a name is
+missing. Do not lower a version floor to work around a missing release. A package
+installation does not copy scripts or plugin bundles into FontLab: use the
+project's `install.vfpy` or its extension pack for those.
 
 The captured API uses FontLab9, Python3.11 and Qt5. The source-only documentation
 environment uses Python3.12 or newer. A PySide2 binary wheel is a reference input;
@@ -81,6 +81,7 @@ it is not loaded into FontLab's PythonQt runtime.
     outcome is unknown until its receipt is checked. Do not retry automatically.
     Until a fixed bridge ships, run an owned `.vfpy` directly through FontLab's
     File > Open and have it write a result file; submission alone proves no work.
+    The crash was not seen in several hundred runs on FontLab 9.2.9835.
 
 On a build with a working MCP bridge, enable FontLab's MCP server, then connect:
 

@@ -17,7 +17,7 @@ matches your answer instead of reaching across a boundary.
 | [Pens](pens.md)                   | The fontTools Pen and PointPen protocol with native FontGate and `fontlab` layer pens. No dependencies.      |
 | [Echopy](echopy.md)               | Generates documented, pure-Python passthrough shims of `fontlab`, `fontgate`, `fontpr`, `FL` and `PythonQt`. |
 | [Fontlabapp](fontlabapp.md)       | The large object and UI API: menus, panels, windows, drawing overlays, dialogs.                              |
-| [Fly](fly.md)                     | Nine short, lazy import aliases for the packages above. It adds no behaviour.                                |
+| [Fly](fly.md)                     | Ten short, lazy import aliases for the packages above. It adds no behaviour.                                |
 | [Aidus Agentus](aidus-agentus.md) | An in-FontLab coding agent with a graphical dock.                                                            |
 | [Pythonqtside](pythonqtside.md)   | Runs PySide2-style code on FontLab's PythonQt.                                                               |
 | [Scriptmix](scriptmix.md)         | A collection of practical menu scripts for FontLab 9.                                                        |
@@ -74,7 +74,7 @@ The same dependencies as a plain list:
 - Fontport requires Fontlabapp; Fontlabapp's Qt editors call Fontport lazily through its `fontport` extra.
 - Aidus Agentus can reach FontLab from outside through Remopy.
 - Remopy talks to FontLab's native MCP server, not to the host modules.
-- Fly optionally aliases Echopy, Fontlabapp, Glyport, Fontport and Pythonqtside.
+- Fly optionally aliases Echopy, Fontlabapp, Glyport, Fontport, Pens, TypeRig and Pythonqtside.
 
 Two edges are worth stating in words. Remopy never imports the host: it talks to
 FontLab's native MCP server, so it runs anywhere Python runs. Fly imports nothing
