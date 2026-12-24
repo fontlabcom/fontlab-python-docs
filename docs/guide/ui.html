@@ -2499,6 +2499,10 @@ upstream PySide2 calls. Qt5/PySide2 documentation is labeled in this reference.<
 reporter painting also requires actual native paint ordering, per-glyph item
 transforms, clipping and callback-scoped painter lifetime. That expanded Glyport
 integration is pending; a child overlay alone does not prove background painting.</p>
+<p>For a tool with a preview, tabs and an action bar, use App's
+<a href="../packages/fontlabapp.html#fly-windows">Fly windows</a>. They own their widgets,
+size themselves to the screen and make one Undo step per Apply. The rest of this
+page is for dialogs that you build yourself.</p>
 <h2 id="keep-an-owned-dialog-alive-until-cleanup">Keep an owned dialog alive until cleanup</h2>
 <p>A modeless dialog returns control immediately. Retain it, connect only callbacks
 you own, and disconnect those callbacks before deleting the widget. Closing a

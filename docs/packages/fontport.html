@@ -2542,10 +2542,10 @@ objects bound to an open FontLab document.</p>
 <a href="fontlabapp.html#fontui-font-and-glyph-browsers-and-editors"><code>fontlabapp.fontui</code></a>.</p>
 </div>
 <h2 id="install">Install</h2>
-<p>Fontport requires <code>fontlab-fontlabapp</code> (version 0.2.26.dev150 or later), plus
-defcon, fontTools, fontPens, FontParts and ufoLib2. Fontlabapp is not on a package
-index, so install it from a checkout or wheel first, then Fontport, into FontLab's
-Python folder; see <a href="index.html#install-into-fontlab">Install into FontLab</a>.
+<p>Fontport is on PyPI as <code>fontlab-fontport</code>. It brings defcon, fontTools, fontPens,
+FontParts, ufoLib2 and <a href="pens.html">Pens</a>. In FontLab, install the <code>fontlab</code> extra too:
+it adds Fontlabapp 1.2.0 or later, which edits of an open font need. See
+<a href="index.html#install-into-fontlab">Install into FontLab</a>.
 Importing the package outside FontLab is safe; native access loads on demand.</p>
 <h2 id="quick-start">Quick start</h2>
 <p>Draw into a native glyph with a fontTools pen:</p>
@@ -2645,8 +2645,7 @@ See <code>docs/UFO-INTERCHANGE.md</code> in the Fontport repository for the full
 <p>The six FontParts-bound Qt editors (<code>font_info_editor</code>, <code>groups_editor</code>,
 <code>kerning_editor</code>, <code>transform_editor</code>, <code>batch_panel</code> and <code>glyph_sequence</code>) live in
 <code>fontlabapp.fontui</code>. They call Fontport lazily, so install both packages in the
-same environment (Fontlabapp first). Once both are published, the Fontlabapp
-<code>fontport</code> extra installs Fontport for you.</p>
+same environment. The <code>fontport</code> extra of Fontlabapp installs Fontport for you.</p>
 <div class="highlight"><pre><span></span><code><span class="c1"># old (removed): from fontlab_fontport.ui import font_info_editor</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlabapp.fontui</span><span class="w"> </span><span class="kn">import</span> <span class="n">font_info_editor</span>
 </code></pre></div>

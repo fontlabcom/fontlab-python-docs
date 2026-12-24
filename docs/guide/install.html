@@ -575,10 +575,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#temporary-release-inputs" class="md-nav__link">
+  <a href="#package-releases" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Temporary release inputs
+        Package releases
       
     </span>
   </a>
@@ -2410,10 +2410,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#temporary-release-inputs" class="md-nav__link">
+  <a href="#package-releases" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Temporary release inputs
+        Package releases
       
     </span>
   </a>
@@ -2500,7 +2500,8 @@
                   
 
 <h1 id="install-and-connect">Install and connect</h1>
-<p>Use the reviewed wheel or source distribution from each package's GitHub release.
+<p>The packages are on PyPI. The GitHub releases carry the wheels and source
+distributions too.
 The repositories are public on GitHub. Keep credentials in your GitHub tooling
 and out of documentation, URLs and Python scripts.</p>
 <h2 id="install-inside-fontlab">Install inside FontLab</h2>
@@ -2538,18 +2539,17 @@ to embedded FontLab. <a href="../packages/instamix.html#targets-and-the-shared-e
 explains explicit targets and the external CLI. FontLab supplies its native
 bindings and existing Qt application; install neither PySide binaries nor a
 second Qt application into that host.</p>
-<h3 id="temporary-release-inputs">Temporary release inputs</h3>
-<p>App 1.2.31, Plugmix 1.1.19 and Remopy 2.0.7 have checked GitHub release artifacts,
-but their PyPI uploads failed because trusted publishers were not configured.
-Do not lower a dependency floor to work around a missing release. Use the checked
-release-wheel download URLs with <code>uv pip install</code> in an ordinary Python
-environment. The App and Plugmix versions above resolved together in a fresh
-ordinary arm64 Python 3.11 environment.</p>
-<p>That is an ordinary package-install check, not a FontLab plugin deployment test.
-Use the reviewed source installer or extension pack for its Scripts and bundles.
-Recheck publication status when choosing later releases; keep version floors and
-artifact identity aligned. Instamix 1.0.21 or newer is still needed for legacy
-project upgrades.</p>
+<h3 id="package-releases">Package releases</h3>
+<p>These packages are on PyPI: <code>fontlab-echopy</code>, <code>fontlab-fly</code>, <code>fontlab-fontlabapp</code>,
+<code>fontlab-fontport</code>, <code>fontlab-glyport</code>, <code>fontlab-grablab</code>, <code>fontlab-python-instamix</code>,
+<code>fontlab-python-pens</code>, <code>fontlab-python-plugmix</code>, <code>fontlab-remopy</code>,
+<code>fontlab-aidus-agentus</code> and <code>pythonqtside</code>. Scriptmix, Examples and this site are not
+packages; get them from GitHub.</p>
+<p>A tag on GitHub can be newer than the version on PyPI. This reference describes the
+versions that are tagged, so check <code>__version__</code> or the PyPI page when a name is
+missing. Do not lower a version floor to work around a missing release. A package
+installation does not copy scripts or plugin bundles into FontLab: use the
+project's <code>install.vfpy</code> or its extension pack for those.</p>
 <p>The captured API uses FontLab9, Python3.11 and Qt5. The source-only documentation
 environment uses Python3.12 or newer. A PySide2 binary wheel is a reference input;
 it is not loaded into FontLab's PythonQt runtime.</p>
@@ -2561,7 +2561,8 @@ build (<a href="https://github.com/Fontlab/fl/issues/8657">fontlab/fl#8657</a>).
 setup/tools/run and Instamix <code>--remote</code> can time out. A submitted operation's
 outcome is unknown until its receipt is checked. Do not retry automatically.
 Until a fixed bridge ships, run an owned <code>.vfpy</code> directly through FontLab's
-File &gt; Open and have it write a result file; submission alone proves no work.</p>
+File &gt; Open and have it write a result file; submission alone proves no work.
+The crash was not seen in several hundred runs on FontLab 9.2.9835.</p>
 </div>
 <p>On a build with a working MCP bridge, enable FontLab's MCP server, then connect:</p>
 <div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">fontlab_remopy</span><span class="w"> </span><span class="kn">import</span> <span class="n">FontLab</span>

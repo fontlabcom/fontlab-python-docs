@@ -1305,6 +1305,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fly-windows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fly windows
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#f1-help" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2425,6 +2436,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#fly-windows" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fly windows
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#f1-help" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2545,10 +2567,9 @@ font-data interoperability only.</p>
 <p>Install <code>fontlab-fontlabapp</code> into FontLab's Python folder; see
 <a href="index.html#install-into-fontlab">Install into FontLab</a>. Its utilities import
 outside FontLab without loading native modules or creating preference files.</p>
-<p>Canonical lowercase plugin bundles require App 1.2.31 or newer. See the
-<a href="../guide/install.html#temporary-release-inputs">checked GitHub release wheel</a>
-for 1.2.31.
-Keep its version floor when installing a matching Plugmix pack.</p>
+<p>The package is on PyPI; see <a href="../guide/install.html#package-releases">Package releases</a>.
+Plugin bundles with lowercase suffixes need App 1.2.31 or newer. The Fly windows
+below need App 1.2.45 or newer.</p>
 <h2 id="quick-start">Quick start</h2>
 <div class="highlight"><pre><span></span><code><span class="c1"># Inside FontLab</span>
 <span class="kn">from</span><span class="w"> </span><span class="nn">fontlabapp</span><span class="w"> </span><span class="kn">import</span> <span class="n">Application</span>
@@ -2561,8 +2582,68 @@ Keep its version floor when installing a matching Plugmix pack.</p>
     <span class="n">fl</span><span class="o">.</span><span class="n">panel</span><span class="p">(</span><span class="s2">&quot;preview&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
     <span class="n">fl</span><span class="o">.</span><span class="n">preview</span><span class="o">.</span><span class="n">set_text</span><span class="p">(</span><span class="s2">&quot;Hamburgefonts&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">set_font_size</span><span class="p">(</span><span class="mi">48</span><span class="p">)</span>
 </code></pre></div>
+<h2 id="fly-windows">Fly windows</h2>
+<p>A script supplies its controls and actions; App supplies the window. The tools in
+Scriptmix and Examples use the same layout: a preview at the top, the controls in
+the middle and one bar with the buttons at the bottom.</p>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../reference/fontlabapp/fontui/fly/FlyWidget.html"><code>FlyWidget</code></a></td>
+<td>The content of the tool: tabs, preview, controls, buttons. Override <code>build</code>.</td>
+</tr>
+<tr>
+<td><a href="../reference/fontlabapp/fontui/fly_windows/FlyPalette.html"><code>FlyPalette</code></a></td>
+<td>A floating window for one <code>FlyWidget</code>.</td>
+</tr>
+<tr>
+<td><a href="../reference/fontlabapp/fontui/fly_windows/FlyDialog.html"><code>FlyDialog</code></a></td>
+<td>A modal window. <code>exec_()</code> returns <code>True</code> when the user confirms.</td>
+</tr>
+<tr>
+<td><a href="../reference/fontlabapp/fontui/ttext/TText.html"><code>TText</code></a></td>
+<td>The preview of a glyph, a line or many lines. <code>FlyWidget(title, preview="text")</code> makes one.</td>
+</tr>
+</tbody>
+</table>
+<p>Import them from <code>fontlabapp.ui</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># Inside FontLab, with a font open</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">PythonQt</span><span class="w"> </span><span class="kn">import</span> <span class="n">QtGui</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">fontlabapp.ui</span><span class="w"> </span><span class="kn">import</span> <span class="n">FlyPalette</span><span class="p">,</span> <span class="n">FlyWidget</span>
+
+
+<span class="k">class</span><span class="w"> </span><span class="nc">SelectionList</span><span class="p">(</span><span class="n">FlyWidget</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">build</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="n">page</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">add_page</span><span class="p">(</span><span class="s2">&quot;Selection&quot;</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">glyphs</span> <span class="o">=</span> <span class="n">page</span><span class="o">.</span><span class="n">add_glyphs</span><span class="p">()</span>          <span class="c1"># left: the glyphs to work on</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">answer</span> <span class="o">=</span> <span class="n">QtGui</span><span class="o">.</span><span class="n">QLabel</span><span class="p">(</span><span class="s2">&quot;&quot;</span><span class="p">,</span> <span class="n">page</span><span class="o">.</span><span class="n">widget</span><span class="p">)</span>
+        <span class="n">page</span><span class="o">.</span><span class="n">process_row</span><span class="p">(</span><span class="s2">&quot;Names&quot;</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">answer</span><span class="p">,</span> <span class="n">help</span><span class="o">=</span><span class="s2">&quot;The glyphs that the tool will use.&quot;</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">set_actions</span><span class="p">(</span><span class="n">page</span><span class="p">,</span> <span class="n">refresh</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">read</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">read</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="n">names</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">glyphs</span><span class="o">.</span><span class="n">names</span><span class="p">()</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">answer</span><span class="o">.</span><span class="n">setText</span><span class="p">(</span><span class="s2">&quot;, &quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">names</span><span class="p">))</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">set_status</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">names</span><span class="p">)</span><span class="si">}</span><span class="s2"> glyphs&quot;</span><span class="p">)</span>
+
+
+<span class="n">palette</span> <span class="o">=</span> <span class="n">FlyPalette</span><span class="p">(</span><span class="n">SelectionList</span><span class="p">(</span><span class="s2">&quot;Selection list&quot;</span><span class="p">))</span>   <span class="c1"># keep this name</span>
+<span class="n">palette</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</code></pre></div>
+<p><code>set_actions</code> puts Refresh, Preview and Apply into the bar and gives each tab one
+blue main button; <code>primary=</code> selects another one. Use <code>self.history(...)</code> for the
+change itself: one Apply is then one Undo step. In a dialog of your own,
+<code>fontlabapp.ui.set_primary(button)</code> makes a <code>QPushButton</code> the blue one. A window
+with a preview opens at 5:3 and 70 % of the screen height.</p>
+<p>App's <a href="https://code.fontlab.com/fontlab-fontlabapp/guides/fly-windows/">Fly windows guide</a>
+explains what goes where. The example above was run with Qt outside FontLab.</p>
 <h2 id="f1-help">F1 help</h2>
-<p>In App 1.2.44, Scriptmix tools use <code>fontlabapp.ui.set_help</code> to set a
+<p>The tools use <code>fontlabapp.ui.set_help</code> to set a
 control’s <code>statusTip</code>. FontLab shows it as <a href="../guide/dialog-help.html">Quick Help</a>
 when you point at the control and press <strong>F1</strong>. After building the window,
 call <code>missing_help(window)</code> to list controls without help, including those
@@ -2634,7 +2715,7 @@ Install the extra that matches the tools you need:</p>
 <td><code>font_browser</code>, <code>glyph_browser</code>, <code>glyph_preview</code>, <code>features_editor</code>, <code>designspace_panel</code></td>
 </tr>
 <tr>
-<td><code>fontlab-fontlabapp[fontport]</code> (once Fontport is published; until then install both from checkouts)</td>
+<td><code>fontlab-fontlabapp[fontport]</code></td>
 <td>The FontParts-bound editors, which call <a href="fontport.html">Fontport</a> lazily: <code>font_info_editor</code>, <code>groups_editor</code>, <code>kerning_editor</code>, <code>transform_editor</code>, <code>batch_panel</code> and <code>glyph_sequence</code></td>
 </tr>
 </tbody>
