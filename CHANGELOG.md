@@ -2,6 +2,10 @@
 this_file: CHANGELOG.md
 ---
 
+## 1.2.15 — 2026-12-30
+
+- `publish.py` waits for a documentation run that GitHub lists after the release run, and says so when it found none. Before, it could report success while that run failed.
+
 ## 1.2.14 — 2026-12-30
 
 - Fixed: the build failed when Finder wrote a `.DS_Store` file into `docs/` while the site was copied there.

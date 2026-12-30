@@ -22,7 +22,7 @@ from release import ROOT, git, release
 
 WAIT_SECONDS = 5
 TRIES = 24
-RELEASE_ONLY_AFTER = 6  # GitHub can list the documentation run later than the release
+GRACE_TRIES = 6  # GitHub can list the documentation run later than the release
 RELEASE = "Release"
 
 
@@ -40,13 +40,20 @@ def find_runs(repo: str, commit: str) -> dict[str, int]:
     """
     fields = "databaseId,workflowName,event"
     command = ["run", "list", "-R", repo, "--commit", commit, "--json", fields]
-    for attempt in range(TRIES):
+    release_seen = 0
+    for attempt in range(TRIES + GRACE_TRIES):
         if attempt:
             time.sleep(WAIT_SECONDS)
         runs = [run for run in json.loads(gh(*command)) if run["event"] == "push"]
         found = {run["workflowName"]: run["databaseId"] for run in reversed(runs)}
-        if RELEASE in found and (len(found) > 1 or attempt >= RELEASE_ONLY_AFTER):
+        release_seen += RELEASE in found
+        if release_seen and len(found) > 1:
             return found
+        if release_seen > GRACE_TRIES:
+            print("Only the Release run was found; no documentation run was checked")
+            return found
+        if not release_seen and attempt >= TRIES - 1:
+            break
     sys.exit(f"error: workflows missing for {commit}; see gh run list -R {repo}")
 
 
