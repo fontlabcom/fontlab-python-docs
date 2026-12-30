@@ -21,6 +21,7 @@ from .api_inventory import inventory_sources, plan_pages
 from .export_aliases import resolved_aliases
 from .reconcile_coverage import enforce, reconcile
 from .reference_pages import PACKAGE_GUIDES, relative_link, render_page
+from .remove_tree import remove_tree
 from .source_lock import apply_lock
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -119,7 +120,7 @@ def generate(*, check: bool = False, update_source_lock: bool = False) -> dict:
                     target = fresh / path.relative_to(old)
                     target.parent.mkdir(parents=True, exist_ok=True)
                     shutil.copyfile(path, target)
-                shutil.rmtree(old)
+                remove_tree(old)
             fresh.rename(old)
         for name in ("coverage.json", "mkdocs.yml"):
             (stage / name).replace(build / name)

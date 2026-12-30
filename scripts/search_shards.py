@@ -10,6 +10,8 @@ import tempfile
 from collections import Counter
 from pathlib import Path
 
+from .remove_tree import remove_tree
+
 ROOT = Path(__file__).resolve().parents[1]
 BACKEND = ROOT / "scripts/search_backend"
 WORKER = ROOT / "overrides/assets/javascripts/workers/complete-search.js"
@@ -200,8 +202,7 @@ def build_shards(path: Path, *, shard_bytes: int = 1024 * 1024) -> dict:
                 f"Initial complete-search payload exceeds {INITIAL_BUDGET} bytes: {report}"
             )
         output = path.parent / "complete"
-        if output.exists():
-            shutil.rmtree(output)
+        remove_tree(output)
         shutil.copytree(directory, output)
         path.write_bytes(encode(bootstrap))
     return report

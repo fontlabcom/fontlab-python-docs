@@ -18,6 +18,7 @@ import sys
 from pathlib import Path
 
 from .build_provenance import file_manifest, verify_build
+from .remove_tree import remove_tree
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -79,11 +80,7 @@ def promote(root: Path = ROOT) -> dict:
     # Copy exactly the accepted manifest: anything else in the site (Finder
     # metadata, __pycache__) is never published.
     wanted = [*json.loads(accepted)["rendered"], "build-provenance.json"]
-    if docs.exists():
-        try:
-            shutil.rmtree(docs)
-        except OSError:  # Finder can add .DS_Store during the removal; repeat once
-            shutil.rmtree(docs)
+    remove_tree(docs)
     for relative in wanted:
         target = docs / relative
         target.parent.mkdir(parents=True, exist_ok=True)
