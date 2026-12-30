@@ -127,5 +127,5 @@ preferences, the Output panel and folders, or the global update queues.
 There is no PyPI package. A push to `main` publishes the site.
 
 1. Put the new version at the top of CHANGELOG and run the pre-push gate by hand with `FONTLAB_API_SOURCE_ROOT` set.
-2. `./publish.sh` runs `./release.sh` and waits for the workflow. `release.sh` builds the complete site first, so it needs the matching inputs. It commits all pending changes, untracked files included, makes the tag with `uvx gitnextver` and pushes branch and tag together.
+2. `./publish.py` runs `./release.py` and waits for the workflow. `release.py` builds the complete site first, so it needs the matching inputs. It commits all pending changes, untracked files included, makes the tag with `uvx gitnextver` and pushes branch and tag together.
 3. Check that the tag and `main` on GitHub have the expected commit, that the workflow passed, and that the live pages changed. If GitHub answers 408 to a large push, use `git -c http.postBuffer=1048576000 -c http.version=HTTP/1.1 push --atomic`.

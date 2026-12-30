@@ -1,0 +1,22 @@
+# this_file: .github/workflows/release.yml
+# Makes the GitHub release for every pushed vX.Y.Z tag; ./release.py makes and
+# pushes one. This repository has no PyPI package: GitHub Pages serves the site.
+name: Release
+on:
+  push:
+    tags: ['v[0-9]+.[0-9]+.[0-9]+']
+permissions:
+  contents: read
+jobs:
+  github-release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          gh release view "$TAG" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 ||
+            gh release create "$TAG" --verify-tag --generate-notes --title "$TAG" -R "$GITHUB_REPOSITORY"

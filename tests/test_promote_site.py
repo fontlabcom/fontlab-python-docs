@@ -2,6 +2,7 @@
 """docs/ (the Pages source) must be exactly the accepted build, never stale or partial."""
 
 import json
+import shutil
 
 import pytest
 
@@ -44,6 +45,20 @@ def test_promote_when_build_is_accepted_then_docs_is_an_exact_copy_without_finde
         p.relative_to(docs).as_posix() for p in docs.rglob("*") if p.is_file()
     ) == [".nojekyll", "build-provenance.json", "index.html", "reference/a.html"]
     assert report["files"] == 4
+
+
+def test_promote_when_finder_writes_metadata_during_the_copy_then_it_is_not_counted(
+    tmp_path, monkeypatch
+):
+    _accepted(tmp_path, {"index.html": "new", ".nojekyll": ""})
+    copy = shutil.copy2
+
+    def copy_with_finder(source, target):
+        (target.parent / ".DS_Store").write_bytes(b"\0")
+        return copy(source, target)
+
+    monkeypatch.setattr(shutil, "copy2", copy_with_finder)
+    assert promote(tmp_path)["files"] == 3
 
 
 def test_promote_when_site_differs_from_accepted_build_then_docs_is_untouched(tmp_path):

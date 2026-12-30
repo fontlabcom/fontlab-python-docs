@@ -2,6 +2,13 @@
 this_file: CHANGELOG.md
 ---
 
+## 1.2.14 — 2026-12-30
+
+- Fixed: the build failed when Finder wrote a `.DS_Store` file into `docs/` while the site was copied there.
+- `build.sh` stays, because the acceptance scripts use it; `build.py` starts it.
+- Every pushed `vX.Y.Z` tag now makes the GitHub release.
+- `build.py`, `release.py` and `publish.py` replace the shell scripts in the root folder. `publish.py` waits for the documentation build and the release.
+
 ## 1.2.13 — 2026-12-24
 
 - The Fontlabapp page explains the Fly windows (`FlyWidget`, `FlyPalette`, `FlyDialog`,

@@ -80,14 +80,20 @@ def promote(root: Path = ROOT) -> dict:
     # metadata, __pycache__) is never published.
     wanted = [*json.loads(accepted)["rendered"], "build-provenance.json"]
     if docs.exists():
-        shutil.rmtree(docs)
+        try:
+            shutil.rmtree(docs)
+        except OSError:  # Finder can add .DS_Store during the removal; repeat once
+            shutil.rmtree(docs)
     for relative in wanted:
         target = docs / relative
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(site / relative, target)
     (docs / ".nojekyll").touch()
+    # Git ignores .DS_Store, which Finder can write here while a window shows docs/.
     published = sorted(
-        p.relative_to(docs).as_posix() for p in docs.rglob("*") if p.is_file()
+        p.relative_to(docs).as_posix()
+        for p in docs.rglob("*")
+        if p.is_file() and p.name != ".DS_Store"
     )
     if published != sorted({*wanted, ".nojekyll"}):
         raise ValueError("Promoted docs/ holds files outside the accepted build")
@@ -98,8 +104,7 @@ def promote(root: Path = ROOT) -> dict:
         raise ValueError("Promoted docs/ differs from accepted build")
     if (docs / "build-provenance.json").read_bytes() != accepted:
         raise ValueError("Promoted docs/ provenance differs from accepted build")
-    files = sum(1 for path in docs.rglob("*") if path.is_file())
-    return {"files": files, "provenance": "build-provenance.json"}
+    return {"files": len(published), "provenance": "build-provenance.json"}
 
 
 def main() -> int:
